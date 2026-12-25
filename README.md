@@ -18,11 +18,8 @@ console, and add a screenshot.
 
 ## Play it
 
-**There is no patch to download yet.** The current version is 0.8.2, a local test
-build. Until the first release you can build it from your own disc image, as shown
-under [Translate it](#translate-it).
-
-What the build covers:
+The latest release is **[v0.8.0](https://github.com/retro-trans/Sotsugyou-Crossworld/releases/tag/v0.8.0)**,
+the first public one. It covers:
 
 - all 35,294 lines of dialogue and narration, the menus, the quiz and the system
   messages, in a proportional font with word wrap
@@ -32,8 +29,31 @@ What the build covers:
 
 The voices stay in Japanese.
 
-**Load an in-game save through Continue, not an emulator save state** from an older
-build. A save state brings the old program back with it.
+### Apply
+
+You need your own disc image, split into one `.bin` per track.
+
+| Platform | Edition | Required input | Patch |
+| --- | --- | --- | --- |
+| Sega Saturn | Japan (T-10503G V1.002) | Track 1 `.bin`, 531,888,336 bytes | `Sotsugyou-Crossworld-English-v0.8.0.xdelta` |
+
+1. Open [Retro Trans](https://github.com/retro-trans/retro-trans-tools), choose
+   **Automatic**, select the **Track 1 `.bin`** (not the `.cue`), and choose **Latest**.
+   Or use DeltaPatcher or xdelta3 with source checksum verification enabled:
+
+       xdelta3 -d -s "Sotsugyou Crossworld (Japan) (Track 1).bin" Sotsugyou-Crossworld-English-v0.8.0.xdelta "Sotsugyou Crossworld (English v0.8.0) (Track 1).bin"
+
+2. Name the result `Sotsugyou Crossworld (English v0.8.0) (Track 1).bin` and leave it
+   beside your original Track 2, which the patch does not change.
+3. Put the `.cue` from `Sotsugyou-Crossworld-CUE-v0.8.0.zip` in the same folder and open
+   that in your emulator. It expects Track 2 to be called
+   `Sotsugyou Crossworld (Japan) (Track 2).bin`.
+
+The checksums are in `BUILD-MANIFEST.json`. A CHD has to be extracted first, and a disc
+image with both tracks in a single `.bin` will not work.
+
+**Start the new image fresh and load in-game saves through Continue.** An emulator save
+state from another version brings the old program back with it.
 
 ## Translate it
 
@@ -60,12 +80,12 @@ file per scene) and build:
 
 ```sh
 py -3.11 tools/textcheck.py         # does everything fit its box?
-py -3.11 tools/build.py 0.8.2       # writes a .bin/.cue to work/output
-py -3.11 tools/integrity.py "work/output/Sotsugyou Crossworld (English v0.8.2) (Track 1).bin"
-py -3.11 tools/discaudit.py "work/output/Sotsugyou Crossworld (English v0.8.2) (Track 1).bin"
+py -3.11 tools/build.py 0.8.0       # writes a .bin/.cue to work/output
+py -3.11 tools/integrity.py "work/output/Sotsugyou Crossworld (English v0.8.0) (Track 1).bin"
+py -3.11 tools/discaudit.py "work/output/Sotsugyou Crossworld (English v0.8.0) (Track 1).bin"
 ```
 
-With no edits, these steps rebuild v0.8.2 byte for byte (Track 1 SHA-256
+With no edits, these steps rebuild v0.8.0 byte for byte (Track 1 SHA-256
 `fdc33447d82b632662ff3ac372033b0048b85bd71a6ea7bf745c333d955a579b`).
 
 Before committing, run `py -3.11 tools/strip_jp.py`. It writes the `*.en.json` copies,

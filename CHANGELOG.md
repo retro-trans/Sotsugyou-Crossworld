@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.0 public release — 2026-12-26
+First public release. The disc is byte for byte the local test build 0.8.2 described below, so it includes the
+save fix of 0.8.1 and the new font of 0.8.2. The local test builds 0.1.0 to 0.8.2, one of them also numbered
+0.8.0, were never published. The next version will be 0.8.3 or higher.
+
 ## 0.8.2 — 2026-12-26 (local test build, not released)
 New text font: Fusion Pixel 12px, the same one the Eberouge project uses.
 
@@ -52,7 +57,7 @@ Starting the game no longer erases the Saturn's saves.
 - The removed instruction only cleared bits in save memory; its result was not used. Whether the original
   damages saves on a real Saturn is not known.
 
-## 0.8.0 — 2026-12-22 (local test build, not released)
+## 0.8.0 (local) — 2026-12-22 (local test build, not released)
 The last Japanese lettering found in the pictures is gone. Text and program are the same as in 0.7.0.
 
 ### Graphics
