@@ -1,0 +1,161 @@
+{
+ "file": "SBG_D02B.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_D02B.MSG#0.0",
+   "en": "Izakaya, snack bars, and other places line the narrow street.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#1.0",
+   "en": "This street on the west side of Sakaemachi is one of the best-known entertainment districts in Naka Ward.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#2.0",
+   "en": "Neon sparkles like a city that never sleeps.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#2.1",
+   "en": "It's totally different from the daytime.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#3.0",
+   "en": "There's a snack bar.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#3.1",
+   "en": "And I don't mean the kind that serves snacks.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#4.0",
+   "en": "There's a telephone club further in.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#4.1",
+   "en": "A place that has nothing to do with wholesome high school students.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#5.0",
+   "en": "The shop up front is a night-only \"specialty shop.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#5.1",
+   "en": "What kind of \"specialty shop\" it is, is a secret.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#6.0",
+   "en": "Izakaya and slightly shady-looking places line the eaves one after another.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#7.0",
+   "en": "The lights are on at the oden stand up front.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#8.0",
+   "en": "Looking closely, there are marks where flyers were peeled off.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#9.0",
+   "en": "The bottom of the utility pole is pretty filthy...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#10.0",
+   "en": "Looking at the utility pole any longer will just depress me.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#11.0",
+   "en": "Huh? You need something?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#12.0",
+   "en": "This is no place for a punk kid like you to be wandering around.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#13.0",
+   "en": "I've got nothing to say to a whippersnapper like you.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#14.0",
+   "en": "I don't know why, but this person seems angry. Better not talk to them.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SBG_D02B.MSG#15.0",
+   "en": "Are you a schoolgirl watcher too?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#15.1",
+   "en": "Just between us, sometimes Seika Girls' High School students wander around the nightlife district at night.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#16.0",
+   "en": "Well, well.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#16.1",
+   "en": "It's summer, after all. Maybe the girls are looking for a summer fling too.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#16.2",
+   "en": "Seriously, man.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#17.0",
+   "en": "Thanks to that, schoolgirl watchers like me get to run into them.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#18.0",
+   "en": "What kind of girls come here a lot?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#18.1",
+   "en": "A quiet-looking girl with glasses, and a girl with a distinctive hairstyle that's curled on both sides.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#19.0",
+   "en": "Hey, you're a schoolgirl watcher too, right? Let's trade info.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#20.0",
+   "en": "Sorry, but I'm not a schoolgirl watcher.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#21.0",
+   "en": "This kind of entertainment district is no place for an ordinary high school student.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D02B.MSG#22.0",
+   "en": "I'd better pull out before I get dragged into trouble.",
+   "status": "edited"
+  }
+ ]
+}

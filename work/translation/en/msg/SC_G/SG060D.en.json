@@ -1,0 +1,141 @@
+{
+ "file": "SG060D.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG060D.MSG#0.0",
+   "en": "The library.",
+   "status": "edited"
+  },
+  {
+   "id": "SG060D.MSG#0.1",
+   "en": "Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SG060D.MSG#1.0",
+   "en": "Hey, Megumi. You're here too?",
+   "status": "edited"
+  },
+  {
+   "id": "SG060D.MSG#1.1",
+   "en": "Shinjo, are you doing research?",
+   "status": "edited"
+  },
+  {
+   "id": "SG060D.MSG#2.0",
+   "en": "This is the library.",
+   "status": "edited"
+  },
+  {
+   "id": "SG060D.MSG#2.1",
+   "en": "Did you come here to look something up?",
+   "status": "edited"
+  },
+  {
+   "id": "SG060D.MSG#2.2",
+   "en": "Hmm, it'd be more accurate to say I came to cool off.",
+   "status": "edited"
+  },
+  {
+   "id": "SG060D.MSG#2.3",
+   "en": "Oh my?",
+   "status": "edited"
+  },
+  {
+   "id": "SG060D.MSG#3.0",
+   "en": "Lots of students here. A student's duty is to study, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SG060D.MSG#3.1",
+   "en": "And what's your duty, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SG060D.MSG#3.2",
+   "en": "To fly in the sky, of course.",
+   "status": "edited"
+  },
+  {
+   "id": "SG060D.MSG#3.3",
+   "en": "Hee hee, I knew you'd say that.",
+   "status": "edited"
+  },
+  {
+   "id": "SG060D.MSG#4.0",
+   "en": "Are you here for homework, Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SG060D.MSG#4.1",
+   "en": "Yes. Research for my homework.",
+   "status": "edited"
+  },
+  {
+   "id": "SG060D.MSG#5.0",
+   "en": "So, how's the homework going?",
+   "status": "edited"
+  },
+  {
+   "id": "SG060D.MSG#5.1",
+   "en": "I'm still in the middle of researching.",
+   "status": "edited"
+  },
+  {
+   "id": "SG060D.MSG#5.2",
+   "en": "Huh, want me to help?",
+   "status": "edited"
+  },
+  {
+   "id": "SG060D.MSG#5.3",
+   "en": "More importantly, please go take care of your own business, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG060D.MSG#5.4",
+   "en": "My business... what could it be?",
+   "status": "edited"
+  },
+  {
+   "id": "SG060D.MSG#6.0",
+   "en": "How's your homework going?",
+   "status": "edited"
+  },
+  {
+   "id": "SG060D.MSG#6.1",
+   "en": "I haven't done a single thing. Not. One. Bit.",
+   "status": "edited"
+  },
+  {
+   "id": "SG060D.MSG#6.2",
+   "en": "If you don't start soon, won't it get tough?",
+   "status": "edited"
+  },
+  {
+   "id": "SG060D.MSG#6.3",
+   "en": "Yeah, you're right, Megumi, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SG060D.MSG#6.4",
+   "en": "I know you don't want to do it, but putting it off is a bad idea, you know?",
+   "status": "edited"
+  },
+  {
+   "id": "SG060D.MSG#7.0",
+   "en": "Well, I'm off. Sorry to bother you.",
+   "status": "edited"
+  },
+  {
+   "id": "SG060D.MSG#7.1",
+   "en": "Please do your homework, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG060D.MSG#7.2",
+   "en": "Ngh!",
+   "status": "edited"
+  }
+ ]
+}

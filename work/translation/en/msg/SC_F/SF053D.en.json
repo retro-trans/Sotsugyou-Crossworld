@@ -1,0 +1,166 @@
+{
+ "file": "SF053D.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF053D.MSG#0.0",
+   "en": "Hey, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#0.1",
+   "en": "Huh, isn't that Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#1.0",
+   "en": "That shop behind you is the cafe 'Twilight,' right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#1.1",
+   "en": "It's pretty popular among the students.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#1.2",
+   "en": "Do you come here a lot too, Maki?",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#1.3",
+   "en": "Not really. If I want coffee, I go to Blue Label.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#1.4",
+   "en": "I guess that's true.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#2.0",
+   "en": "Totally different from Blue Label.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#2.1",
+   "en": "Right. When you picture a coffee shop, this is the usual image.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#3.0",
+   "en": "You're in your uniform, so you're on your way home from school?",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#3.1",
+   "en": "Yeah, I pass through here on my way to and from school.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#4.0",
+   "en": "Speaking of school, was it a committee thing?",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#4.1",
+   "en": "I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#5.0",
+   "en": "How about some tea?",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#5.1",
+   "en": "...Come to think of it, you've asked me before, haven't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#5.2",
+   "en": "I did. So what'll it be?",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#5.3",
+   "en": "Not now, please. They get all fussy if you stop at places like this on the way home.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#5.4",
+   "en": "The school, you mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#5.5",
+   "en": "Yeah. I don't want to get on their radar too much.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#5.6",
+   "en": "Then it can't be helped.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#5.7",
+   "en": "I'm sorry, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#6.0",
+   "en": "Then how about next time?",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#6.1",
+   "en": "You said that last time too, didn't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#6.2",
+   "en": "Did I? So what's your answer this time?",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#6.3",
+   "en": "Hmm... I'll think about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#6.4",
+   "en": "Is your answer the same as last time, Maki?",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#6.5",
+   "en": "Ahaha, you got it!",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#7.0",
+   "en": "Then I guess I'll wander around somewhere else.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#7.1",
+   "en": "See you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#8.0",
+   "en": "I'm going into the shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#8.1",
+   "en": "I'm going straight home. My uniform's all sweaty and uncomfortable, so I want to hurry up, shower, and change.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053D.MSG#8.2",
+   "en": "I see. See you, Maki.",
+   "status": "edited"
+  }
+ ]
+}

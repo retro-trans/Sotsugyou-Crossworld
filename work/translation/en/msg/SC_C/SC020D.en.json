@@ -1,0 +1,371 @@
+{
+ "file": "SC020D.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC020D.MSG#0.0",
+   "en": "Mm, it's nice and cool around here.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#0.1",
+   "en": "The cool breeze running through the trees feels wonderful.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#0.2",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#0.3",
+   "en": "Isn't that Mami over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#1.0",
+   "en": "It's an old wooden shrine.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#1.1",
+   "en": "It's not very big.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#1.2",
+   "en": "Either it's well kept or it was rebuilt recently, because it's pretty clean.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#2.0",
+   "en": "Things you can't see from the front show up when you look from behind.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#3.0",
+   "en": "Graffiti found!",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#3.1",
+   "en": "Beautiful girl spotted in Yamanote.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#3.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#4.0",
+   "en": "It looks like it's over a hundred years old.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#4.1",
+   "en": "These days it seems like no kids climb trees.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#4.2",
+   "en": "The bark isn't peeling at all, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#5.0",
+   "en": "I feel an eerie gaze when I look at this thing...",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#5.1",
+   "en": "Not a suspicious gaze. An eerie gaze.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#5.2",
+   "en": "There's a story that spirits dwell in old trees like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#5.3",
+   "en": "And on top of that, it's a shrine.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#5.4",
+   "en": "...Let's drop it. It's ruining the refreshing morning mood.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#6.0",
+   "en": "Standing here, what has this tree seen...",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#6.1",
+   "en": "...............",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#7.0",
+   "en": "What would anyone be doing behind a shrine?",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#7.1",
+   "en": "Don't tell me, an ox-hour curse ritual?",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#7.2",
+   "en": "...Even so, this is an odd hour for it.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#7.3",
+   "en": "It's the time of day for morning radio calisthenics.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#8.0",
+   "en": "It's rare to run into Mami this early in the morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#8.1",
+   "en": "Mami getting up early is an unthinkable event.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#9.0",
+   "en": "Should I talk to her...",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#10.0",
+   "en": "She looks like she's about to burst into tears.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#11.0",
+   "en": "She seems relieved now. Good, good.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#12.0",
+   "en": "Hey, what's got you up so early?",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#13.0",
+   "en": "Oh, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#13.1",
+   "en": "Huh? What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#13.2",
+   "en": "Is something worrying you?",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#13.3",
+   "en": "...............",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#13.4",
+   "en": "If you don't want to talk about it, you don't have to force yourself.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#14.0",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#14.1",
+   "en": "Well, see, Mami had a scary dream...",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#14.2",
+   "en": "A dream?",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#14.3",
+   "en": "Shin-chan was going far, far away.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#14.4",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#14.5",
+   "en": "Hey, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#14.6",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#14.7",
+   "en": "Shin-chan, you're going to leave here when summer ends, aren't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#14.8",
+   "en": "I'm fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#14.9",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#14.10",
+   "en": "I'll be back. Next spring.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#15.0",
+   "en": "So don't worry.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#15.1",
+   "en": "Okay.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#16.0",
+   "en": "This town is one I'll never forget.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#16.1",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#16.2",
+   "en": "Yeah. In this town I met all kinds of people, and they gave me courage.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#16.3",
+   "en": "Gave you courage?",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#16.4",
+   "en": "Yeah. I found the confidence to believe I shouldn't give up on my dream, and that I'm not wrong to chase it.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#16.5",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#16.6",
+   "en": "So I'll come back. To Naka Ward.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#16.7",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#16.8",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#17.0",
+   "en": "So why were you behind the shrine, anyway? If you wanted to pray, the main grounds are that way.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#17.1",
+   "en": "I didn't come to the shrine to pray.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#17.2",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#17.3",
+   "en": "But I'm glad you came, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#17.4",
+   "en": "Thanks.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#17.5",
+   "en": "Now Mami can go home and sleep like a log.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#17.6",
+   "en": "I'm glad I could put your mind at ease, Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#17.7",
+   "en": "Thank you, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#17.8",
+   "en": "Don't mention it.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#18.0",
+   "en": "Well, I'm off.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#18.1",
+   "en": "Mm-hm. Be careful, okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#18.2",
+   "en": "You head home soon too, Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#19.0",
+   "en": "Maybe I should say a prayer before I head home.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#19.1",
+   "en": "There might be ghosts.",
+   "status": "edited"
+  },
+  {
+   "id": "SC020D.MSG#19.2",
+   "en": "...Maybe I'll skip it.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "file": "SG073A.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG073A.MSG#0.0",
+   "en": "Oh, hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SG073A.MSG#0.1",
+   "en": "Oh, Shinjo, hello.",
+   "status": "edited"
+  },
+  {
+   "id": "SG073A.MSG#0.2",
+   "en": "What are you doing in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SG073A.MSG#0.3",
+   "en": "I'm on my way home from school. I had a committee meeting.",
+   "status": "edited"
+  },
+  {
+   "id": "SG073A.MSG#0.4",
+   "en": "I see... Oh, hey, are you free now? If so, how about getting some tea together?",
+   "status": "edited"
+  },
+  {
+   "id": "SG073A.MSG#0.5",
+   "en": "Oh, I'm sorry, I have to go home for my shrine maiden duties.",
+   "status": "edited"
+  },
+  {
+   "id": "SG073A.MSG#0.6",
+   "en": "I see, that's too bad...",
+   "status": "edited"
+  },
+  {
+   "id": "SG073A.MSG#0.7",
+   "en": "I'm really sorry. Excuse me.",
+   "status": "edited"
+  },
+  {
+   "id": "SG073A.MSG#0.8",
+   "en": "Yeah. Do your best.",
+   "status": "edited"
+  },
+  {
+   "id": "SG073A.MSG#1.0",
+   "en": "Timing is pretty tricky when it comes to asking her out...",
+   "status": "edited"
+  }
+ ]
+}

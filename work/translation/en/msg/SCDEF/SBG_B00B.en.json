@@ -1,0 +1,76 @@
+{
+ "file": "SBG_B00B.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_B00B.MSG#0.0",
+   "en": "Restaurants line up all around this area.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B00B.MSG#0.1",
+   "en": "The shop in front, Choju-an, is one of the best soba places in Naka Ward.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B00B.MSG#1.0",
+   "en": "The cafe next to Choju-an, Sedan, is known for its authentic coffee.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B00B.MSG#1.1",
+   "en": "...Or so Unc said.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B00B.MSG#2.0",
+   "en": "All the shops are closed.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B00B.MSG#2.1",
+   "en": "The only things open are the vending machines.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B00B.MSG#3.0",
+   "en": "It looks like an Edo-period storehouse that's been converted.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B00B.MSG#4.0",
+   "en": "Business hours are already over.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B00B.MSG#5.0",
+   "en": "I told you, it's closed.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B00B.MSG#6.0",
+   "en": "Nobody's here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B00B.MSG#7.0",
+   "en": "At this hour, there's nobody to talk to.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B00B.MSG#8.0",
+   "en": "If you want someone to talk to, you should go to Sakaemachi.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B00B.MSG#9.0",
+   "en": "Right, let's go somewhere else.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B00B.MSG#10.0",
+   "en": "Right, if you're Japanese, it's gotta be soba.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,291 @@
+{
+ "file": "SG062D.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG062D.MSG#0.0",
+   "en": "Huh, Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#0.1",
+   "en": "Oh, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#0.2",
+   "en": "Running into someone unexpected in an unexpected place.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#0.3",
+   "en": "Hehe, I'll hand the same line right back to you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#1.0",
+   "en": "The inside of the shop is made up like the Earth in the Mesozoic. Ferns, herds of dinosaurs... Ugh, it's giving me a headache.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#1.1",
+   "en": "I like this kind of thing, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#2.0",
+   "en": "As expected, the customers are all girls.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#2.1",
+   "en": "I was surprised when you walked in, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#2.2",
+   "en": "It's not like I have a sweet tooth or anything. I just felt like it.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#2.3",
+   "en": "Hehe, ice cream really doesn't suit you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#3.0",
+   "en": "What you're eating looks good, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#3.1",
+   "en": "Oh, this? It's just plain old vanilla ice cream.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#4.0",
+   "en": "...Want a taste?",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#4.1",
+   "en": "Huh, really?",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#4.2",
+   "en": "Yes, please do.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#4.3",
+   "en": "Then I'll take you up on that... Whoa, sweet!",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#4.4",
+   "en": "Delicious, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#5.0",
+   "en": "Do you come here often?",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#5.1",
+   "en": "Only once in a while.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#5.2",
+   "en": "Hmm, that's really nice, somehow.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#5.3",
+   "en": "Huh? What is?",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#5.4",
+   "en": "Ha ha, just talking to myself.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#5.5",
+   "en": "You're strange, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#6.0",
+   "en": "So you like ice cream?",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#6.1",
+   "en": "Yes, I do. But if I eat too much I'll gain weight, so I've made it a rule to have it once a month.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#6.2",
+   "en": "Wow, being a girl is tough. You have to watch your figure.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#6.3",
+   "en": "But I'm not the type to gain weight so easily, so I'm still okay.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#6.4",
+   "en": "The only place you're plump is your chest, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#7.0",
+   "en": "Oh, honestly, Shinjo, you pervert!",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#7.1",
+   "en": "Sorry. I think it's attractive.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#8.0",
+   "en": "...Flattery won't get you out of this, you know, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#8.1",
+   "en": "Yes, ma'am. I'll take it to heart...",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#9.0",
+   "en": "Since I'm here, I guess I'll order something.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#9.1",
+   "en": "Welcome!",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#9.2",
+   "en": "Um, let's see, uh, I'd like the least sweet one you have, please.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#9.3",
+   "en": "Not sweet, huh... Then how about the thick-baked rice cracker ice cream?",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#9.4",
+   "en": "...What's that?",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#9.5",
+   "en": "It's just what it sounds like! It's ice cream that tastes like rice crackers.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#9.6",
+   "en": "...Okay, I'll have that.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#9.7",
+   "en": "Thank you very much!",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#9.8",
+   "en": "That's quite the gimmicky thing you ordered, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#9.9",
+   "en": "Yeah. A-anyway, let's try it...",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#10.0",
+   "en": "...Well?",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#10.1",
+   "en": "...It tastes like rice crackers.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#10.2",
+   "en": "Is it good?",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#10.3",
+   "en": "The moment I realize it's ice cream, it tastes awful.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#11.0",
+   "en": "...You really should've ordered regular ice cream.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#11.1",
+   "en": "I couldn't agree more.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#12.0",
+   "en": "Welcome!",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#12.1",
+   "en": "Vanilla ice cream, please.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#12.2",
+   "en": "Yes, thank you very much!",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#12.3",
+   "en": "...Yep, ice cream. This time it really tastes like ice cream.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#12.4",
+   "en": "Hee hee.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#13.0",
+   "en": "Well, time to head out. What about you, Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#13.1",
+   "en": "Oh, I'm meeting someone here.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#13.2",
+   "en": "I see. Well, see you later.",
+   "status": "edited"
+  },
+  {
+   "id": "SG062D.MSG#13.3",
+   "en": "Yes, see you.",
+   "status": "edited"
+  }
+ ]
+}

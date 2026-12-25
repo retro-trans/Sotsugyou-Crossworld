@@ -1,0 +1,141 @@
+{
+ "file": "SF013A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF013A.MSG#0.0",
+   "en": "Hey, isn't that Nishikawa?",
+   "status": "edited"
+  },
+  {
+   "id": "SF013A.MSG#0.1",
+   "en": "...It is. Hey, Nishikawa!",
+   "status": "edited"
+  },
+  {
+   "id": "SF013A.MSG#1.0",
+   "en": "...What? Don't yell my name like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013A.MSG#1.1",
+   "en": "No, I just thought it was strange to run into you in a place like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013A.MSG#1.2",
+   "en": "It's got nothing to do with you where I am.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013A.MSG#2.0",
+   "en": "Food stalls are lined up all along this area.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013A.MSG#3.0",
+   "en": "It looks pretty busy.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013A.MSG#4.0",
+   "en": "Nishikawa at a food-stall village. What an odd combination.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013A.MSG#5.0",
+   "en": "Come to think of it, where did she leave her car? There's nowhere to park around here.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013A.MSG#5.1",
+   "en": "That's none of your business, is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF013A.MSG#6.0",
+   "en": "Not to be rude, but you don't seem like the food-stall-village type, Nishikawa.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013A.MSG#6.1",
+   "en": "...Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SF013A.MSG#6.2",
+   "en": "Yeah. You've always had a sleeker image in my mind.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013A.MSG#6.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF013A.MSG#6.4",
+   "en": "But that's exactly why I'm glad to run into you here, Nishikawa.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013A.MSG#6.5",
+   "en": "...Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SF013A.MSG#6.6",
+   "en": "Because it feels like you've become a little more approachable.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013A.MSG#6.7",
+   "en": "...That's a selfish way to put it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013A.MSG#6.8",
+   "en": "But you're the same, aren't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SF013A.MSG#6.9",
+   "en": "...Me?",
+   "status": "edited"
+  },
+  {
+   "id": "SF013A.MSG#6.10",
+   "en": "Whoa, I don't mean it badly. Nishikawa is a girl who acts on her own ideas. That takes really strong willpower.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013A.MSG#6.11",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF013A.MSG#7.0",
+   "en": "...Sorry, but",
+   "status": "edited"
+  },
+  {
+   "id": "SF013A.MSG#7.1",
+   "en": "Hm?",
+   "status": "edited"
+  },
+  {
+   "id": "SF013A.MSG#7.2",
+   "en": "I've got a friend waiting for me over there. I'd like to get going.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013A.MSG#8.0",
+   "en": "Well, I'm off. Sorry for calling out to you so suddenly.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013A.MSG#8.1",
+   "en": "...",
+   "status": "edited"
+  }
+ ]
+}

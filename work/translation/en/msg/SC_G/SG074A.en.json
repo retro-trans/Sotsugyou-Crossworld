@@ -1,0 +1,36 @@
+{
+ "file": "SG074A.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG074A.MSG#0.0",
+   "en": "Oh, Shinjo. Hello.",
+   "status": "edited"
+  },
+  {
+   "id": "SG074A.MSG#0.1",
+   "en": "Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SG074A.MSG#0.2",
+   "en": "I'm sorry, I'm in a bit of a hurry, so excuse me...",
+   "status": "edited"
+  },
+  {
+   "id": "SG074A.MSG#0.3",
+   "en": "Yeah, see you.",
+   "status": "edited"
+  },
+  {
+   "id": "SG074A.MSG#0.4",
+   "en": "Sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SG074A.MSG#1.0",
+   "en": "...She was carrying a shopping basket, so maybe she was going shopping?",
+   "status": "edited"
+  }
+ ]
+}

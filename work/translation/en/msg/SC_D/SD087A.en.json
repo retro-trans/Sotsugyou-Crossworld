@@ -1,0 +1,66 @@
+{
+ "file": "SD087A.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD087A.MSG#0.0",
+   "en": "Congratulations, Hayato. You finally get to fly.",
+   "status": "edited"
+  },
+  {
+   "id": "SD087A.MSG#0.1",
+   "en": "Thanks. I owe it all to you, Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD087A.MSG#0.2",
+   "en": "No, I didn't do anything. You solved everything yourself, didn't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SD087A.MSG#0.3",
+   "en": "That was only because you and Reiko and the others helped me. To thank you, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SD087A.MSG#0.4",
+   "en": "What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD087A.MSG#0.5",
+   "en": "This balloon still has about fifty kilos of room to spare. Do you know what that means?",
+   "status": "edited"
+  },
+  {
+   "id": "SD087A.MSG#0.6",
+   "en": "Could that possibly mean...",
+   "status": "edited"
+  },
+  {
+   "id": "SD087A.MSG#0.7",
+   "en": "Exactly...",
+   "status": "edited"
+  },
+  {
+   "id": "SD087A.MSG#0.8",
+   "en": "Wait, wait, let me go change!",
+   "status": "edited"
+  },
+  {
+   "id": "SD087A.MSG#0.9",
+   "en": "Hey, hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SD087A.MSG#0.10",
+   "en": "Well, it's Sylphide's first flight, so I should wear something easy to move in!",
+   "status": "edited"
+  },
+  {
+   "id": "SD087A.MSG#0.11",
+   "en": "Hurry up, okay? It's this baby's turn to fly next.",
+   "status": "edited"
+  }
+ ]
+}

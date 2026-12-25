@@ -1,0 +1,386 @@
+{
+ "file": "SH006.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SH006.MSG#0.0",
+   "en": "Good evening, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#0.1",
+   "en": "Hey, having dinner in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#0.2",
+   "en": "No, an inspection.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#0.3",
+   "en": "...An inspection?",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#1.0",
+   "en": "This place has an amazing interior every time I come.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#1.1",
+   "en": "Chinese restaurant interiors have a style all their own.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#1.2",
+   "en": "Which is probably why it works, I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#2.0",
+   "en": "The scent of spices drifts faintly through the air.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#2.1",
+   "en": "It's a smell that whets the appetite.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#3.0",
+   "en": "The temperature inside is a little cooler than outside.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#4.0",
+   "en": "It's a rotating turntable.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#4.1",
+   "en": "...Why do I suddenly want to spin it at high speed?",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#5.0",
+   "en": "A deep crimson table.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#5.1",
+   "en": "One I had brought in from Shanghai.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#5.2",
+   "en": "Shanghai? Not Hong Kong?",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#5.3",
+   "en": "Thanks to the recent reform and opening-up policy, good mainland-made goods have become available.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#5.4",
+   "en": "I'm no good with politics.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#6.0",
+   "en": "Why is the table so big?",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#6.1",
+   "en": "So that many customers can enjoy the food.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#6.2",
+   "en": "Thanks for the straight answer.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#6.3",
+   "en": "You're welcome.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#7.0",
+   "en": "Well, let's take a look at the menu.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#7.1",
+   "en": "Do you know the basics of Chinese food?",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#7.2",
+   "en": "Dumplings and fried rice. I know that much.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#8.0",
+   "en": "Would you care to eat something?",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#8.1",
+   "en": "Unfortunately, I don't have any money on me.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#8.2",
+   "en": "For that little, I'll pay.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#8.3",
+   "en": "No, I'm not the type to let a girl treat me.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#8.4",
+   "en": "Oh, what a pity.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#9.0",
+   "en": "Fried rice and Chinese soup.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#9.1",
+   "en": "I'd like to hear your thoughts afterward.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#9.2",
+   "en": "I'm no gourmet.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#10.0",
+   "en": "Thanks for the meal.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#10.1",
+   "en": "Your thoughts?",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#10.2",
+   "en": "It was delicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#11.0",
+   "en": "...It seems it was my mistake to expect a proper answer from you.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#11.1",
+   "en": "What do you mean by that?",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#12.0",
+   "en": "Why don't you think that over yourself.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#13.0",
+   "en": "Oh, what a pity.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#13.1",
+   "en": "Sorry. Actually...",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#13.2",
+   "en": "Yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#13.3",
+   "en": "I forgot my wallet.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#13.4",
+   "en": "It's all right. I'll pay.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#13.5",
+   "en": "I'm not the type to let a girl treat me, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#14.0",
+   "en": "I never thought you'd treat me as a girl, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#14.1",
+   "en": "My dad's last words were never to let a girl treat me.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#15.0",
+   "en": "He sounds like a splendid father.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#16.0",
+   "en": "She's kind of high and mighty.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#16.1",
+   "en": "Every employee in the place bows as she passes.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#16.2",
+   "en": "Come to think of it, she did say something about an inspection.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#17.0",
+   "en": "Why is she wearing a sailor uniform even in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#17.1",
+   "en": "Should I ask?",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#18.0",
+   "en": "A moment ago she was giving instructions to some important-looking chef.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#18.1",
+   "en": "What is she up to?",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#18.2",
+   "en": "Running into this sort of thing makes me not want to believe she's still in high school.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#19.0",
+   "en": "Do you like Chinese food, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#19.1",
+   "en": "I don't love it, but there are times I figure I'll have some.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#19.2",
+   "en": "Hmm. So that's the extent of it.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#19.3",
+   "en": "Yep, that's the extent of it.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#20.0",
+   "en": "Do you eat Chinese food too, Reiko?",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#20.1",
+   "en": "It's not that I don't.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#20.2",
+   "en": "Then did you come for dinner tonight?",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#20.3",
+   "en": "No, an inspection.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#21.0",
+   "en": "...What do you mean, an inspection?",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#21.1",
+   "en": "Yes, well, my father is the owner of this restaurant.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#21.2",
+   "en": "Is that so. That's amazing.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#22.0",
+   "en": "I handle various duties in place of my busy father.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#22.1",
+   "en": "That sounds tough for a high-schooler.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#22.2",
+   "en": "It's effort so that I won't struggle later.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#22.3",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#22.4",
+   "en": "I will one day stand above others. My struggles now are for that time.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#22.5",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#23.0",
+   "en": "Well, I'm heading out now.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#23.1",
+   "en": "Oh, what a pity.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#23.2",
+   "en": "Next time, I'll come when you're not here, Reiko.",
+   "status": "edited"
+  },
+  {
+   "id": "SH006.MSG#23.3",
+   "en": "My, how unpopular I am.",
+   "status": "edited"
+  }
+ ]
+}

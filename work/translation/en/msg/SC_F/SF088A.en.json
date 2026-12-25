@@ -1,0 +1,751 @@
+{
+ "file": "SF088A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF088A.MSG#0.0",
+   "en": "...U-ugh...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#1.0",
+   "en": "...Ugh, ow...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#2.0",
+   "en": "W-where am I...?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#3.0",
+   "en": "Right, the balloon came down and I got swept away...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#4.0",
+   "en": "That's right, Maki! Where's Maki?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#5.0",
+   "en": "This is... probably some island in Tokyo Bay.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#5.1",
+   "en": "You ask if there are islands in Tokyo Bay? Actually, there are a few. The most famous is one called Hihi Island, where they say there was some kind of old Imperial Japanese Army base during the Pacific War.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#6.0",
+   "en": "...I don't know the details, but there's a good chance this is Hihi Island. If so, there's a ferry, so we'll manage somehow.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#6.1",
+   "en": "Even if it isn't, a search party must be out looking for us.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#6.2",
+   "en": "More importantly, I have to find Maki!",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#7.0",
+   "en": "The balloon... Where is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#7.1",
+   "en": "There's an emergency kit aboard the gondola. I hope it washed ashore intact somewhere...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#8.0",
+   "en": "...There it is! The gondola!",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#8.1",
+   "en": "...No good. It'll never fly again. Damn it!",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#8.2",
+   "en": "Right. The emergency kit...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#8.3",
+   "en": "Found it! This should get us through two or three days.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#9.0",
+   "en": "I hope Maki washed up here too...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#10.0",
+   "en": "Hey, Maki! It's Hayato! Maki, are you out there!",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#11.0",
+   "en": "...The balloon and I both got swept here. She must be on this beach too.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#12.0",
+   "en": "Maki! Hey, Maki!",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#12.1",
+   "en": "...Wait, is that...? Could it be?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#13.0",
+   "en": "It is Maki! Thank goodness!",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#13.1",
+   "en": "Maki, are you okay!",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#13.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#13.3",
+   "en": "Maki, hold on! Maki!",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#13.4",
+   "en": "...Damn it, she's not breathing?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#14.0",
+   "en": "Hey, cut the music! That's bad luck. Don't play such gloomy music!",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#15.0",
+   "en": "Damn it, I won't let her die in a place like this!",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#15.1",
+   "en": "...Mmm...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#15.2",
+   "en": "Anyway, I have to press on her chest and get her to cough up the water she swallowed...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#15.3",
+   "en": "...Oh, come on, this is no time to be shy. Open her jacket, and, here goes...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#16.0",
+   "en": "Squish.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#17.0",
+   "en": "...Ah...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#17.1",
+   "en": "...E-evil thoughts, get out of my head! Hyah!",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#18.0",
+   "en": "Squeeze.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#18.1",
+   "en": "...A-ah...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#19.0",
+   "en": "...All right, she's breathing!",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#19.1",
+   "en": "Mmm. Haa, haa...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#19.2",
+   "en": "Okay, she's safe for now. Next...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#19.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#19.4",
+   "en": "Artificial respiration... mouth-to-mouth... but...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#19.5",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#19.6",
+   "en": "Sorry, Maki. They say desperate times call for desperate measures...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#19.7",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#20.0",
+   "en": "...Oh.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#20.1",
+   "en": "...Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#20.2",
+   "en": "O-oh, I'm so glad you're okay!",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#20.3",
+   "en": "...Why is my chest bare?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#20.4",
+   "en": "A-ah, no, it's not like I did it with any improper intentions...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#21.0",
+   "en": "Ow!",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#21.1",
+   "en": "...Hmph!",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#22.0",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#22.1",
+   "en": "Hey...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#22.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#22.3",
+   "en": "Say something...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#22.4",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#22.5",
+   "en": "I was in the wrong earlier, so...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#22.6",
+   "en": "What's wrong? Why so sudden?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#22.7",
+   "en": "I'm scared...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#22.8",
+   "en": "Scared?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#22.9",
+   "en": "Hey, Hayato... what's going to happen to us?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#22.10",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#23.0",
+   "en": "Where are we?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#23.1",
+   "en": "Somewhere in Tokyo Bay, at least. A rescue party will come tomorrow morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#23.2",
+   "en": "...How can you say that so surely?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#23.3",
+   "en": "How can you say they won't come?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#23.4",
+   "en": "Because there's nothing here! The emergency radio got swept away, and we don't even have a compass. We're completely isolated... so how can you be so confident?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#23.5",
+   "en": "We've got a bare-minimum kit. It's like camping, kind of fun, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#23.6",
+   "en": "...Hayato, you're an optimist to the core, aren't you. And I'm scared to death.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#23.7",
+   "en": "...What are you so afraid of?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#23.8",
+   "en": "Loneliness. I'm scared of being alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#23.9",
+   "en": "Come on, I'm here, aren't I?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#23.10",
+   "en": "Right now, it's just you and me here. I've never felt this lonely before...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#23.11",
+   "en": "Is that so? Your house is always pretty much the same, isn't it? You're always alone, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#23.12",
+   "en": "It's totally different.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#23.13",
+   "en": "Different?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#23.14",
+   "en": "Because there's family warmth there. Even if they work and work and don't come home, there's the feeling that I have a family...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#23.15",
+   "en": "The feeling of family, huh. You love your parents, don't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#23.16",
+   "en": "Ever since I was little, my parents have put work before me. Even so, I was happy when Father and Mother came home. No, even now I'm happy, and I want to be with them... but",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#23.17",
+   "en": "But?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#23.18",
+   "en": "At eighteen, I can't go clinging to my parents...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#23.19",
+   "en": "Don't talk nonsense.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#23.20",
+   "en": "Nonsense?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#23.21",
+   "en": "If you've got parents, lean on them while you still can... while they're still alive.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#23.22",
+   "en": "Hayato... you... are you crying?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#23.23",
+   "en": "...Please don't point that kind of thing out.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#23.24",
+   "en": "...Sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#23.25",
+   "en": "Don't worry about it. I just remembered something, that's all...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#24.0",
+   "en": "It's beautiful...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#24.1",
+   "en": "Huh? What did you say?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#24.2",
+   "en": "I said it's beautiful.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#24.3",
+   "en": "The beach?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#24.4",
+   "en": "...I'm never saying it again.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#24.5",
+   "en": "Hahaha, I'm kidding.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#24.6",
+   "en": "You seem a lot more energetic now. That's good.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#24.7",
+   "en": "Do I?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#24.8",
+   "en": "You sure didn't show a smile like that last night.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#24.9",
+   "en": "...Hey, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#24.10",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#24.11",
+   "en": "Keep what I told you last night a secret, okay? It's embarrassing.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#24.12",
+   "en": "...Right. I'll keep it secret.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#24.13",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#24.14",
+   "en": "Really.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#24.15",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#24.16",
+   "en": "Come on, trust me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#24.17",
+   "en": "Then I'll trust you. But if you tell anyone else...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#24.18",
+   "en": "I won't tell. I don't want Maki to hate me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#24.19",
+   "en": "...Is that the only reason?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#24.20",
+   "en": "...It's a big reason for me. By the way, Maki, wouldn't you like to give me a reward for keeping the secret?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#24.21",
+   "en": "...?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#24.22",
+   "en": "I want... your lips.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#24.23",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#25.0",
+   "en": "I love you... Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#26.0",
+   "en": "The rescue party didn't find us until a whole two days later.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#26.1",
+   "en": "...Well, thanks to the delay, Maki and I got to enjoy a vacation for just the two of us to our hearts' content.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#26.2",
+   "en": "...Well, it's all in how you look at it. Right, Maki?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#26.3",
+   "en": "...I'm... not talking to you anymore!",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#27.0",
+   "en": "Look, Maki... This is it. This is what my dad wanted to show me!",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#27.1",
+   "en": "What a great view.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#27.2",
+   "en": "You think so too, right? This is it. Look, Maki. This is the sky. Amazing, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#27.3",
+   "en": "Yeah. It's really wide.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#27.4",
+   "en": "...Thank you, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#27.5",
+   "en": "What? Why so formal all of a sudden?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#27.6",
+   "en": "If you hadn't brought Fred at the last minute, I could never have made my dream come true. Let me thank you again. Thank you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#27.7",
+   "en": "Hey, Hayato. Don't get the wrong idea.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#27.8",
+   "en": "The wrong idea?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#27.9",
+   "en": "You made your dream of flying come true yourself. All I did was use Fred to give you a little push.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#27.10",
+   "en": "But...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#27.11",
+   "en": "Hayato, you gave me confidence.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#27.12",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#27.13",
+   "en": "Today's flight proved that dreams can come true. So now it's my turn.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#27.14",
+   "en": "An F1 racer, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#27.15",
+   "en": "I will become one, no matter what. I swear it to this sky...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#27.16",
+   "en": "All right! I'll help too. If there's anything I can do, just say so! This time I'm the one who'll push Maki's back so she can take that last step.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#27.17",
+   "en": "Thanks. Just hearing you say it makes me happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#27.18",
+   "en": "It's not just words. I'm a guy who does what he says he'll do. You must know that by now, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#27.19",
+   "en": "Right. Watching you, I start to feel like nothing is impossible.",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#28.0",
+   "en": "W-what is it, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#28.1",
+   "en": "Damn it, the burner's acting up again...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#28.2",
+   "en": "The burner? We can't use the boost anymore, you know?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#28.3",
+   "en": "I know. I've got to do something...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#29.0",
+   "en": "We keep losing altitude... What if we drop the weights?",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#29.1",
+   "en": "Yeah, let's do that...",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#30.0",
+   "en": "It's no good. We keep falling!",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#30.1",
+   "en": "Damn, forget the race, this is bad!",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#30.2",
+   "en": "The sea's getting close, Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#30.3",
+   "en": "Damn, here goes nothing!",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#31.0",
+   "en": "Kyaa!",
+   "status": "edited"
+  },
+  {
+   "id": "SF088A.MSG#31.1",
+   "en": "Waaaah!!",
+   "status": "edited"
+  }
+ ]
+}

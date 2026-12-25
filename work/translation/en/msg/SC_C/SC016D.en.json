@@ -1,0 +1,406 @@
+{
+ "file": "SC016D.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC016D.MSG#0.0",
+   "en": "Good evening! Shin-chan. Over here!",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#0.1",
+   "en": "Whoa! What are you doing here at this hour?",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#0.2",
+   "en": "Hee hee.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#1.0",
+   "en": "This place has an amazing interior every time I come.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#1.1",
+   "en": "The ceiling is so high, too...",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#2.0",
+   "en": "The ceiling is painted blue to look like a blue sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#2.1",
+   "en": "At this hour, the customers aren't only high school girls.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#2.2",
+   "en": "Do office ladies these days use places like this as date spots?",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#3.0",
+   "en": "It's a little cooler inside the shop than outside.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#3.1",
+   "en": "This temperature feels pleasant.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#4.0",
+   "en": "True to the name Jurassic Parlor, ferns are placed around to evoke the Jurassic age, when dinosaurs walked the earth.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#5.0",
+   "en": "They must put in tremendous effort after closing to keep this many plants from dying.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#5.1",
+   "en": "Maybe they just open the windows.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#6.0",
+   "en": "How about letting chameleons roam free among the plants?",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#6.1",
+   "en": "Or letting green iguanas loose on the floor...",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#6.2",
+   "en": "Reptiles seem to be popular as pets lately, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#6.3",
+   "en": "...But would it drive away female customers?",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#7.0",
+   "en": "Well, let's take a look at the menu.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#7.1",
+   "en": "The recommendation is the Tyranno Parfait.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#7.2",
+   "en": "Mami's recommendation, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#7.3",
+   "en": "They're big and the price is reasonable, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#7.4",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#8.0",
+   "en": "I think I'll have a parfait.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#8.1",
+   "en": "If you pick this option next time, you'll end up eating a parfait.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#8.2",
+   "en": "If you don't want to eat one, don't pick [Look] > [Menu].",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#9.0",
+   "en": "Two Tyrano Parfaits, please!",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#9.1",
+   "en": "Two?",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#9.2",
+   "en": "One's for you, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#10.0",
+   "en": "You like parfaits too, huh, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#10.1",
+   "en": "I could probably learn to like anything Mami likes.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#10.2",
+   "en": "That makes me happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#10.3",
+   "en": "Okay, let's eat our parfaits.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#10.4",
+   "en": "Okay.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#11.0",
+   "en": "She's happily eating a giant parfait.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#11.1",
+   "en": "She's got a healthy appetite, every time I see her.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#12.0",
+   "en": "Beside her is an empty cake saucer.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#12.1",
+   "en": "And she's in her uniform...",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#12.2",
+   "en": "Coming home from school, maybe?",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#13.0",
+   "en": "Mami looks so happy when she's eating.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#14.0",
+   "en": "Do you like parfaits too, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#14.1",
+   "en": "I like them about as much as pudding a la mode.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#14.2",
+   "en": "Mami loves both.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#14.3",
+   "en": "You'll get fat.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#14.4",
+   "en": "It's okay, Mami doesn't gain weight.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#14.5",
+   "en": "True, you've got a great figure.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#14.6",
+   "en": "Hee hee.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#15.0",
+   "en": "Why are you in your uniform today?",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#15.1",
+   "en": "A change of pace.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#15.2",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#15.3",
+   "en": "Don't you wear a uniform, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#15.4",
+   "en": "It's summer break.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#15.5",
+   "en": "Oh, right. Now that you mention it, it is.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#15.6",
+   "en": "Honestly, what an airhead.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#15.7",
+   "en": "Ahaha!",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#16.0",
+   "en": "Mami, you really love sweets, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#16.1",
+   "en": "Mami likes other things besides sweets, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#16.2",
+   "en": "Oh yeah? Like what?",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#16.3",
+   "en": "Cool guys, for one.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#16.4",
+   "en": "What about me?",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#16.5",
+   "en": "Totally OK!",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#16.6",
+   "en": "Whoa, that's unexpected.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#16.7",
+   "en": "Because you're cool, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#16.8",
+   "en": "Heh.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#16.9",
+   "en": "And you're a little weird, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#17.0",
+   "en": "...Oh, is that so.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#17.1",
+   "en": "Mami likes fun people better than people who are just handsome.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#17.2",
+   "en": "So does that make me Mami's type?",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#17.3",
+   "en": "Like a perfect fit.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#17.4",
+   "en": "I have mixed feelings about that...",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#18.0",
+   "en": "Well, I'm heading out ahead of you.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#18.1",
+   "en": "Oh, Shin-chan...",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#18.2",
+   "en": "Don't worry, I'll pay for what you ate. Go straight home, no detours.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#18.3",
+   "en": "Thank you... Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#19.0",
+   "en": "Urp...",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#19.1",
+   "en": "What's wrong, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#19.2",
+   "en": "I... I can't. No more, please.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#19.3",
+   "en": "Aw, you're pathetic.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#19.4",
+   "en": "Say what you like, I can't eat any more.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#19.5",
+   "en": "Then Mami will eat by herself, and Shin-chan can just have some coffee.",
+   "status": "edited"
+  },
+  {
+   "id": "SC016D.MSG#19.6",
+   "en": "Sorry.",
+   "status": "edited"
+  }
+ ]
+}

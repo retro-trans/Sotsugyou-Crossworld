@@ -1,0 +1,51 @@
+{
+ "file": "SH074.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SH074.MSG#0.0",
+   "en": "Thud!",
+   "status": "edited"
+  },
+  {
+   "id": "SH074.MSG#1.0",
+   "en": "Whoa!",
+   "status": "edited"
+  },
+  {
+   "id": "SH074.MSG#1.1",
+   "en": "Eek!",
+   "status": "edited"
+  },
+  {
+   "id": "SH074.MSG#1.2",
+   "en": "Who's there?!",
+   "status": "edited"
+  },
+  {
+   "id": "SH074.MSG#2.0",
+   "en": "That's my line.",
+   "status": "edited"
+  },
+  {
+   "id": "SH074.MSG#2.1",
+   "en": "Oh, Reiko.",
+   "status": "edited"
+  },
+  {
+   "id": "SH074.MSG#2.2",
+   "en": "Don't \"Reiko\" me. Honestly, watch where you're going.",
+   "status": "edited"
+  },
+  {
+   "id": "SH074.MSG#3.0",
+   "en": "She just left.",
+   "status": "edited"
+  },
+  {
+   "id": "SH074.MSG#3.1",
+   "en": "I wonder what she was doing here.",
+   "status": "edited"
+  }
+ ]
+}

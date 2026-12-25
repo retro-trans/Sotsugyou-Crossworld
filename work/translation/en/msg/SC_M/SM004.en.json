@@ -1,0 +1,266 @@
+{
+ "file": "SM004.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM004.MSG#0.0",
+   "en": "Some of the shops still aren't open.",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#0.1",
+   "en": "Oh, u-um, you there!",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#0.2",
+   "en": "Hm?",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#0.3",
+   "en": "Have you seen a Seika girl named Maina Yasuda? Oh, I haven't introduced myself, I'm this person.",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#0.4",
+   "en": "Masahiro Inoue? A scout?",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#1.0",
+   "en": "Some of the shutters are still down. It's surprisingly late. Maybe it's that lordly way of doing business.",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#1.1",
+   "en": "I don't care whether the shops are open. I'm asking whether you know Maina Yasuda!",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#1.2",
+   "en": "What's with you, anyway? Whether I know Maina Yasuda or not, it's none of your business.",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#1.3",
+   "en": "It is my business! That Yasuda girl is a once-in-ten-years, no, once-in-a-hundred-years find! She's a golden egg who can change the Japanese entertainment world!",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#1.4",
+   "en": "Hmm, her, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#1.5",
+   "en": "The way you talk, it sounds like you do know her.",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#2.0",
+   "en": "Oh, that shirt's nice. Hey, Mr. Inoue, let's make a deal.",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#2.1",
+   "en": "W-what is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#2.2",
+   "en": "For that shirt and breakfast, I might tell you about Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#2.3",
+   "en": "That shirt? Do you have any idea how many tens of thousands of yen a high-end brand shirt like that costs?",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#2.4",
+   "en": "If you don't want to, that's fine. Well, bye.",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#2.5",
+   "en": "Ah, wait a second!",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#2.6",
+   "en": "So you'll buy it for me?",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#2.7",
+   "en": "All right... no! I can't do this kind of thing! I'll win that girl over with my own ability and make her a star!",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#2.8",
+   "en": "I thought he was off his rocker, but he might be a decent guy.",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#3.0",
+   "en": "This bag would look good on Yasuda.",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#3.1",
+   "en": "So you do know her?",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#3.2",
+   "en": "Yeah. But you've already looked into where she lives, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#3.3",
+   "en": "Well, yes, that's true.",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#3.4",
+   "en": "Then I've got nothing to tell you. Whether she goes into show business is up to Yasuda herself. Well, good luck.",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#4.0",
+   "en": "What's this?",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#4.1",
+   "en": "They say a famous artist donated it when the shopping mall was built. I don't know the details.",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#4.2",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#5.0",
+   "en": "I don't really get it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#5.1",
+   "en": "Art is always hard to understand. Same with Yasuda. Not a single person has seen the rare talent that girl has.",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#5.2",
+   "en": "Is Yasuda really that talented?",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#5.3",
+   "en": "Of course! She could be at the top of show business in two years!",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#6.0",
+   "en": "If you bought her a present or something, wouldn't Yasuda's attitude change?",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#6.1",
+   "en": "You... think so?",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#6.2",
+   "en": "Sure. Why not buy one of those bags over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#6.3",
+   "en": "It feels like trying to win her over with stuff, so I'd rather not...",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#7.0",
+   "en": "When he said \"scout,\" I figured he'd be some total weirdo, but he's surprisingly decent.",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#8.0",
+   "en": "You really want to scout Yasuda that badly?",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#8.1",
+   "en": "I do!",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#8.2",
+   "en": "No matter what?",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#8.3",
+   "en": "No matter what!",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#8.4",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#9.0",
+   "en": "So why are you at the shopping mall?",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#9.1",
+   "en": "Well, I heard Yasuda comes here often.",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#9.2",
+   "en": "She wouldn't be here at this hour. Afternoon, maybe?",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#9.3",
+   "en": "That's true.",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#10.0",
+   "en": "Shouldn't you go to her house?",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#10.1",
+   "en": "You think so?",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#10.2",
+   "en": "It's a surer bet, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#10.3",
+   "en": "Then I'll go try Yamanote.",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#11.0",
+   "en": "Maina, a celebrity, huh. I don't think she's really cut out for it, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SM004.MSG#12.0",
+   "en": "Hmm, Yasuda, huh... Maina's just easier to say.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "file": "SBG_H00B.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_H00B.MSG#0.0",
+   "en": "It gets pretty dark here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_H00B.MSG#1.0",
+   "en": "Do biker gangs show up here, maybe?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_H00B.MSG#1.1",
+   "en": "This is Yokohama, after all. It might be pretty sketchy.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_H00B.MSG#2.0",
+   "en": "Huh? I thought I heard a motorcycle.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_H00B.MSG#3.0",
+   "en": "Yeah, the Bay Bridge is best at night. It has to be like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_H00B.MSG#4.0",
+   "en": "The Bay Bridge all lit up... it's beautiful.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_H00B.MSG#5.0",
+   "en": "The sea at night is creepy. All you hear is the waves.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_H00B.MSG#6.0",
+   "en": "The lamplight is shimmering on the waves.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_H00B.MSG#7.0",
+   "en": "Should I just jump in? Nah, nah, forget it.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_H00B.MSG#8.0",
+   "en": "Even in summer, the sea at night must be cold.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_H00B.MSG#9.0",
+   "en": "Standing here lost in thought is kind of weird, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_H00B.MSG#10.0",
+   "en": "Nobody's around at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_H00B.MSG#11.0",
+   "en": "I should head home.",
+   "status": "edited"
+  }
+ ]
+}

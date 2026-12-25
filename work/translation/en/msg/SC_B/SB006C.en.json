@@ -1,0 +1,286 @@
+{
+ "file": "SB006C.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB006C.MSG#0.0",
+   "en": "Good afternoon, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#1.0",
+   "en": "...Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#1.1",
+   "en": "What happened to your summer classes?",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#1.2",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#2.0",
+   "en": "PBC Shopping Mall Store -- From Comics to History Books",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#2.1",
+   "en": "A bookstore. Come to think of it, I still haven't read that novel I bought recently.",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#2.2",
+   "en": "I wonder what genres Shizuka reads?",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#3.0",
+   "en": "Did you know that designing a sign costs a pretty penny?",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#3.1",
+   "en": "The really fancy ones have no price ceiling.",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#3.2",
+   "en": "Nothing to do with this place, but that Jurassic Parlor sign must have cost a fortune.",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#4.0",
+   "en": "Enough looking at signs.",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#5.0",
+   "en": "It's summer vacation, so the place is full of people enjoying some window-shopping.",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#5.1",
+   "en": "Window-shopping basically means \"just looo-king,\" right?",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#5.2",
+   "en": "I guess it's fine as long as they're having fun.",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#6.0",
+   "en": "The middle is one huge open atrium, so the view is great.",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#6.1",
+   "en": "They say the light coming in is 100% natural sunlight.",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#6.2",
+   "en": "Not bad, ONO International.",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#7.0",
+   "en": "There are lots of little shops next door, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#7.1",
+   "en": "It's like an apartment building full of small stores.",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#8.0",
+   "en": "Did she come here to buy something?",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#8.1",
+   "en": "But she's empty-handed...",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#8.2",
+   "en": "Maybe Shizuka's a window-shopper too.",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#9.0",
+   "en": "She's in her Seika uniform.",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#10.0",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#10.1",
+   "en": "N-no, nothing!",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#10.2",
+   "en": "Whoa, careful. Staring is bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#11.0",
+   "en": "Are you shopping too, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#11.1",
+   "en": "Sort of, yeah. You too, Shizuka?",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#11.2",
+   "en": "Hee hee.",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#11.3",
+   "en": "Did I guess wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#11.4",
+   "en": "I came to the bookstore today to buy a reference book.",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#11.5",
+   "en": "A reference book, huh. Did you find what you wanted?",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#11.6",
+   "en": "No. I didn't find the reference book, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#11.7",
+   "en": "But?",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#11.8",
+   "en": "They had a full set of my favorite author's books. From now on, I'm going to buy one every time I stop by.",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#12.0",
+   "en": "Are you really that happy about finding books you like?",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#13.0",
+   "en": "Of course I am!",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#13.1",
+   "en": "You get happy when your paper airplane flies well, don't you, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#13.2",
+   "en": "You're right. Sorry about that.",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#13.3",
+   "en": "As long as you understand.",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#13.4",
+   "en": "But you still seem mad.",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#13.5",
+   "en": "...I know in my head that you didn't mean any harm, Shinjo, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#13.6",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#13.7",
+   "en": "...I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#13.8",
+   "en": "No, it was my fault too.",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#14.0",
+   "en": "By the way, didn't you come here to shop, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#14.1",
+   "en": "I did, but... I don't care about that anymore.",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#14.2",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#14.3",
+   "en": "Because I got to talk with you, Shizuka...",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#14.4",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#14.5",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#15.0",
+   "en": "...W-well, excuse me. I have summer classes to get to.",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#15.1",
+   "en": "Oh, sorry. Are you okay for time?",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#15.2",
+   "en": "Yes, I'm fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#16.0",
+   "en": "I've got somewhere to be too...",
+   "status": "edited"
+  },
+  {
+   "id": "SB006C.MSG#16.1",
+   "en": "Okay.",
+   "status": "edited"
+  }
+ ]
+}

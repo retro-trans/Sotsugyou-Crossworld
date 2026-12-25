@@ -1,0 +1,356 @@
+{
+ "file": "SC010D.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC010D.MSG#0.0",
+   "en": "Hey, Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#0.1",
+   "en": "Oh, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#1.0",
+   "en": "There's something of a 60s atmosphere hanging in the air.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#1.1",
+   "en": "In the middle of the rotary in front of the station there's a small park, often used by couples as a meeting spot.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#1.2",
+   "en": "At this time of day, there's nobody waiting for anyone, of course.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#2.0",
+   "en": "Apparently this station building is going to be torn down for renovations soon. Which means even if I come back here next year, I'll never see this view again.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#2.1",
+   "en": "I'll keep it in my heart so I don't forget.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#3.0",
+   "en": "So this is the last year for a station that makes me feel so nostalgic...",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#3.1",
+   "en": "Shin-chan, what are you looking at?",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#3.2",
+   "en": "I'm pretending to look at the station, but I'm looking at you, Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#4.0",
+   "en": "Oh, Shin-chan, honestly.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#4.1",
+   "en": "Why are you mad?",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#4.2",
+   "en": "Because people can see us!",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#4.3",
+   "en": "You can't look away from the truth.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#4.4",
+   "en": "What's that supposed to mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#4.5",
+   "en": "It means you're cute, Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#5.0",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#5.1",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#6.0",
+   "en": "A shabby ramen shop, the kind every station front has.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#7.0",
+   "en": "Places like this are always either amazingly good or terrible, nothing in between.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#7.1",
+   "en": "I'm praying it's good.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#7.2",
+   "en": "Mami would know which place is good... surely.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#7.3",
+   "en": "Should I ask her?",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#8.0",
+   "en": "I wonder if this ramen shop will get torn down too when they renovate the station.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#8.1",
+   "en": "That's enough ramen-shop gazing.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#8.2",
+   "en": "It's not like I'm going to eat at this place anyway.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#9.0",
+   "en": "What's up? She looks really happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#9.1",
+   "en": "Did something good happen or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#9.2",
+   "en": "Let's ask her.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#10.0",
+   "en": "Mami's outfits show a unique sense of style.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#10.1",
+   "en": "Well, as long as they suit her.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#11.0",
+   "en": "Is she waiting for someone?",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#11.1",
+   "en": "If so, it'd be rude to interrupt.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#12.0",
+   "en": "Hey, Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#12.1",
+   "en": "Yahoo, Shin-chan!",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#12.2",
+   "en": "Heading out somewhere?",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#12.3",
+   "en": "Nope, I'm not going out.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#12.4",
+   "en": "Ouch, how cold.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#12.5",
+   "en": "Come on, you're being so dramatic!",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#12.6",
+   "en": "I'm sensitive to anything a girl I like says.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#13.0",
+   "en": "Do you mean Mami?",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#13.1",
+   "en": "Bingo.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#14.0",
+   "en": "Mami's meeting someone today.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#14.1",
+   "en": "Meeting someone? Who?",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#14.2",
+   "en": "A new trainee coming to Mama's shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#14.3",
+   "en": "A trainee? Is your mom a chef or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#14.4",
+   "en": "No. Not a chef.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#14.5",
+   "en": "Then what kind of trainee?",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#14.6",
+   "en": "A salon trainee. They call it an intern, I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#14.7",
+   "en": "Why are you the one meeting them?",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#14.8",
+   "en": "They say it's because Mami's hairstyle stands out.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#14.9",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#15.0",
+   "en": "It'd be rude to interrupt her meetup.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#15.1",
+   "en": "Well, Mami, I'm heading home first.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#16.0",
+   "en": "Aww, you're leaving already?",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#16.1",
+   "en": "Feeling lonely?",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#16.2",
+   "en": "Yeah. Because what if we can't find each other...",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#16.3",
+   "en": "Don't worry, I could spot your hairstyle from a kilometer away.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#16.4",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#16.5",
+   "en": "Do you think I'd lie?",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#16.6",
+   "en": "Nope.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#16.7",
+   "en": "Then there's nothing to worry about, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#17.0",
+   "en": "...Yeah, you're right.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#17.1",
+   "en": "You're not feeling nervous anymore, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#17.2",
+   "en": "Yeah. Thanks, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#17.3",
+   "en": "Or would you rather I stay with you?",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#17.4",
+   "en": "No. I'll be fine by myself.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#17.5",
+   "en": "Okay, good luck.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#17.6",
+   "en": "Okay.",
+   "status": "edited"
+  },
+  {
+   "id": "SC010D.MSG#18.0",
+   "en": "Well, where should I go now?",
+   "status": "edited"
+  }
+ ]
+}

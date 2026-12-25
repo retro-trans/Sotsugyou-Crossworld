@@ -1,0 +1,91 @@
+{
+ "file": "SBG_B02A.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_B02A.MSG#0.0",
+   "en": "It's on the edge of the Shin-Motomachi shopping street. If it were a little closer to the busy part of town, it'd get more customers.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02A.MSG#1.0",
+   "en": "The shop's clean, the selection's good, so the only thing left is... the staff.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02A.MSG#2.0",
+   "en": "Unc should hire a girl for part-time work or something.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02A.MSG#2.1",
+   "en": "Looking at it like this, I think we've got some pretty good merchandise.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02A.MSG#3.0",
+   "en": "The way the products are displayed isn't bad, either.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02A.MSG#4.0",
+   "en": "Huh? Dust's built up a little. I'll clean it next time.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02A.MSG#5.0",
+   "en": "A place that's hard for customers to walk into... there's no way that's it.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02A.MSG#6.0",
+   "en": "Okay, it's small and doesn't stand out, that's true. But it'd be weird to draw attention with flashy decorations.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02A.MSG#7.0",
+   "en": "Yeah, putting up a stylish sign might help. I'll mention it to Unc.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02A.MSG#8.0",
+   "en": "Surprisingly, people do walk by. Then again, outdoor gear isn't something people need all the time.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02A.MSG#9.0",
+   "en": "Oh, a customer. I hope Unc isn't dozing off.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02A.MSG#10.0",
+   "en": "I only get to stay here for one month. In that time I want to at least cure my fear of heights somehow.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02A.MSG#11.0",
+   "en": "It'd be weird to talk to a customer who's just gone into the shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02A.MSG#12.0",
+   "en": "If I talk to people out here, I'll end up being a barker. It might hurt the shop's image, so maybe I should skip it.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02A.MSG#13.0",
+   "en": "Maybe I'll drop by the shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02A.MSG#14.0",
+   "en": "I'm tired. Let me rest a bit.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02A.MSG#15.0",
+   "en": "Now, where should I go?",
+   "status": "edited"
+  }
+ ]
+}

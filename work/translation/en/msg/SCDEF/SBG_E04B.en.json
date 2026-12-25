@@ -1,0 +1,51 @@
+{
+ "file": "SBG_E04B.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_E04B.MSG#0.0",
+   "en": "This is the upscale residential area in Yamanote.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E04B.MSG#1.0",
+   "en": "It's quiet even in the daytime, and at night the silence is even deeper.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E04B.MSG#2.0",
+   "en": "It's so quiet, I almost wonder if anyone lives here at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E04B.MSG#3.0",
+   "en": "Well, the lights are on, so somebody must live here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E04B.MSG#4.0",
+   "en": "I bet the taxes are really high, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E04B.MSG#5.0",
+   "en": "I wonder who lives here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E04B.MSG#6.0",
+   "en": "Are the people in houses like this all bourgeois types?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E04B.MSG#7.0",
+   "en": "It'd be a different story if a sheltered young lady lived here, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E04B.MSG#8.0",
+   "en": "Hanging around here is a waste of time. Let's try somewhere else.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "file": "SB030C.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB030C.MSG#0.0",
+   "en": "Good afternoon, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#0.1",
+   "en": "Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#0.2",
+   "en": "What's wrong, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#0.3",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#0.4",
+   "en": "This is the front gate of Seika Girls' High School. A man loitering around here might cause unwanted misunderstandings.",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#1.0",
+   "en": "Shizuka stands with her back to the old, musty gate.",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#2.0",
+   "en": "The cherry trees that bloom so beautifully in spring are swaying in the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#3.0",
+   "en": "A cherry tree stands right beside the gate.",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#4.0",
+   "en": "The school building on the hill overlooking Naka Ward... It's truly imposing.",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#4.1",
+   "en": "The view from the roof must be amazing.",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#5.0",
+   "en": "They say that clock tower was moved here from the old school building.",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#6.0",
+   "en": "I'd better not look at anything weirder than this.",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#7.0",
+   "en": "She looks well today.",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#7.1",
+   "en": "Her eyes behind her glasses are smiling gently.",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#7.2",
+   "en": "Is something wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#7.3",
+   "en": "Nothing... really.",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#8.0",
+   "en": "She's in her school uniform, not the casual clothes I usually see.",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#8.1",
+   "en": "The scarf at her chest flutters in the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#8.2",
+   "en": "It's strange how green doesn't make you feel the heat, when you look at it like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#9.0",
+   "en": "Please don't stare at me like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#9.1",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#9.2",
+   "en": "Because it's embarrassing!",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#10.0",
+   "en": "Is it a school day today?",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#10.1",
+   "en": "Similar, but no.",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#10.2",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#10.3",
+   "en": "Special remedial classes.",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#10.4",
+   "en": "Why would you need remedial classes, Shizuka?",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#10.5",
+   "en": "Actually... my attendance is a little short...",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#10.6",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#11.0",
+   "en": "Come to think of it, why are you in front of my school, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#11.1",
+   "en": "I just happened to be passing by.",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#11.2",
+   "en": "Really, just by chance?",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#11.3",
+   "en": "Or would it have been better if I'd said, \"I wanted to see you\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#12.0",
+   "en": "Honestly. Shinjo...",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#12.1",
+   "en": "Did you take me seriously?",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#12.2",
+   "en": "Honestly...",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#13.0",
+   "en": "Why are you at the gate?",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#13.1",
+   "en": "Kiyomi, who's supposed to take the remedial class with me, hasn't shown up.",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#13.2",
+   "en": "Kiyomi?",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#13.3",
+   "en": "She's my classmate. She can be a little rough, but she's really a kind girl who cares about her friends.",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#13.4",
+   "en": "Oh, so you like her.",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#13.5",
+   "en": "Of course. She's an irreplaceable classmate.",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#13.6",
+   "en": "She really cares about her friends.",
+   "status": "edited"
+  },
+  {
+   "id": "SB030C.MSG#14.0",
+   "en": "Well, I'm off.",
+   "status": "edited"
+  }
+ ]
+}

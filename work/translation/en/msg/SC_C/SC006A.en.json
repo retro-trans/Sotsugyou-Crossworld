@@ -1,0 +1,261 @@
+{
+ "file": "SC006A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC006A.MSG#0.0",
+   "en": "Hm! This theme song...",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#1.0",
+   "en": "Yahoo! Shin-chan. Good evening!",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#1.1",
+   "en": "I figured...",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#1.2",
+   "en": "What do you mean, \"I knew it\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#2.0",
+   "en": "Isn't there a ramen place around here?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#2.1",
+   "en": "You mean Daikotei, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#2.2",
+   "en": "I wonder if anyone's ever finished that Ultra Super Jumbo there.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#2.3",
+   "en": "Mami's right in front of you, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#2.4",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#3.0",
+   "en": "It totally feels like the seedy side of town.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#3.1",
+   "en": "This area's livelier at night, which fits the vibe perfectly...",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#4.0",
+   "en": "If I keep looking around, I feel like I'll get dragged into something weird.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#5.0",
+   "en": "It's a narrow, filthy street.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#5.1",
+   "en": "Around the drain are the remains of what used to be food...",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#6.0",
+   "en": "If I collapsed here, I'd get pretty grimy.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#6.1",
+   "en": "There's not even a sign that anyone has ever cleaned this street.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#7.0",
+   "en": "Do you really like roads that much?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#8.0",
+   "en": "Club Love...",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#8.1",
+   "en": "...What kind of club is that, exactly?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#8.2",
+   "en": "...There's no Japanese on it besides that.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#9.0",
+   "en": "Karaoke Snack Charade... Why do bars write their names on their signs in kanji?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#10.0",
+   "en": "Staring at signs won't get me anywhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#11.0",
+   "en": "She's standing in the neon glow in a frilly outfit like a doll's.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#11.1",
+   "en": "It'd be terrible if she got mixed up in something dangerous.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#12.0",
+   "en": "Come to think of it, how does she style that hair?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#12.1",
+   "en": "If she let it down straight, it'd easily reach her waist.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#13.0",
+   "en": "Don't stare at me so much!",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#13.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#13.2",
+   "en": "Wasn't that sexy?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#13.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#13.4",
+   "en": "Don't go blank on me!",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#13.5",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#14.0",
+   "en": "What are you doing in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#14.1",
+   "en": "Karaoke with friends.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#14.2",
+   "en": "Oh?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#14.3",
+   "en": "A little ways from here there's a karaoke room called No Replay. It's super big.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#15.0",
+   "en": "By the way, how do you style that hair?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#15.1",
+   "en": "That's one of Mami's 24 secrets.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#15.2",
+   "en": "A secret, huh. Well, if it's a secret, it can't be helped.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#15.3",
+   "en": "Right? Kyahahaha!",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#15.4",
+   "en": "Wahahaha!",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#15.5",
+   "en": "Tell me.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#15.6",
+   "en": "No way...",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#16.0",
+   "en": "Anyway, I think you'd better head home soon.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#16.1",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#16.2",
+   "en": "I saw a teacher from your school wandering around.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#16.3",
+   "en": "True. It's this late, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#16.4",
+   "en": "You don't like drunks, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#16.5",
+   "en": "Nope. Mami doesn't like drunks.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#17.0",
+   "en": "Well, I've got somewhere to be.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006A.MSG#17.1",
+   "en": "See ya!",
+   "status": "edited"
+  }
+ ]
+}

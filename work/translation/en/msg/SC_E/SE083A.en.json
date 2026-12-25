@@ -1,0 +1,396 @@
+{
+ "file": "SE083A.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE083A.MSG#0.0",
+   "en": "It's not like I came here to shop. I just ended up coming.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#1.0",
+   "en": "From comics to history books, PBC Shopping Mall Store",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#1.1",
+   "en": "A bookstore... Come to think of it, I haven't read that novel I bought recently.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#2.0",
+   "en": "I've heard that sign design fees can get pretty expensive.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#2.1",
+   "en": "The really fancy ones apparently have no ceiling.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#3.0",
+   "en": "No point in staring at signs.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#4.0",
+   "en": "It's summer vacation, so the place is packed with people enjoying some window-shopping.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#4.1",
+   "en": "Window-shopping sounds nice, but basically it just means looking.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#4.2",
+   "en": "If it's fun, maybe that's fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#5.0",
+   "en": "With the huge open atrium in the middle, the view is great.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#5.1",
+   "en": "Supposedly the light coming in is 100% natural.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#6.0",
+   "en": "Huh? Maina's over there.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#6.1",
+   "en": "Is she shopping?",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#7.0",
+   "en": "Oh well, let's go somewhere else.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#8.0",
+   "en": "Oh, Hayato! Actually, I came to buy a new machine.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#8.1",
+   "en": "A new machine? Maina, do you like tinkering with computers?",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#8.2",
+   "en": "Oh, stop it. These days, a girl using a computer is nothing unusual.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#8.3",
+   "en": "True, you see computers everywhere these days.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#8.4",
+   "en": "That's right, Hayato. Do you know about the new models?",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#8.5",
+   "en": "Nope, not a clue. They all just look like boxes to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#8.6",
+   "en": "Really? They're all completely different, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#8.7",
+   "en": "I know. Since we're here, could you teach me about computers?",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#8.8",
+   "en": "Of course. How about this one, for instance? It's the fastest of the 486 machines. And it's on sale right now.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#8.9",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#8.10",
+   "en": "And this one is the newest 68K machine. Personally, I just love it, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#8.11",
+   "en": "Oh?",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#8.12",
+   "en": "Buying this machine and upgrading it with an ODP is nice too, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#8.13",
+   "en": "Uh-huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#8.14",
+   "en": "Do you follow?",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#8.15",
+   "en": "Nope, I still don't get any of it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#8.16",
+   "en": "Do you think so? There's quite a difference, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#8.17",
+   "en": "We're wasting time like this, so let's find the machine you were looking for, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#8.18",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#8.19",
+   "en": "Yeah. Time is limited, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#8.20",
+   "en": "But there's no need to look.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#8.21",
+   "en": "Huh? Why not?",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#8.22",
+   "en": "I already reserved it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#8.23",
+   "en": "Then why were you wandering around?",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#8.24",
+   "en": "Well, I wanted to know the specs on the newest models, of course.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#8.25",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#9.0",
+   "en": "Hayato. Thank you for today.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#9.1",
+   "en": "Huh? I didn't do anything.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#9.2",
+   "en": "Thanks to you being there, they threw in a free disk.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#9.3",
+   "en": "Oh yeah, that happened.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#9.4",
+   "en": "Now, what should I do next?",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#10.0",
+   "en": "Well, I've got somewhere else to be.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#10.1",
+   "en": "Yes. I'll have the computer delivered.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#10.2",
+   "en": "See you.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#11.0",
+   "en": "That's a lot to carry, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#11.1",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#11.2",
+   "en": "I'll see you home.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#11.3",
+   "en": "May I?",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#11.4",
+   "en": "Yeah, leave it to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#12.0",
+   "en": "...Isn't it heavy?",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#12.1",
+   "en": "It's a bit bulky, but it's nothing much.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#12.2",
+   "en": "It's such a help that you're here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#12.3",
+   "en": "What were you going to do if you were alone?",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#12.4",
+   "en": "I'd have it delivered to my house.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#12.5",
+   "en": "I see, home delivery.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#12.6",
+   "en": "But then I couldn't use it right after buying it. So with you here...",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#12.7",
+   "en": "It's a help, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#12.8",
+   "en": "Oh, my house is just a little further, so do your best! There's delicious cake waiting when we get home. Please do have some.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#12.9",
+   "en": "All right, one more heave.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#12.10",
+   "en": "Yes. Please give it one more heave.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#12.11",
+   "en": "...Um, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#12.12",
+   "en": "Yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#12.13",
+   "en": "I don't think \"one more heave\" is something a girl like you should be saying.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#12.14",
+   "en": "Is it? Oh, how embarrassing of me...",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#12.15",
+   "en": "Anyway, a little more is easy. I'm confident in my stamina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#12.16",
+   "en": "Yes. Please do your best. My house is at the top of this hill.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#12.17",
+   "en": "Ugh...",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#13.0",
+   "en": "Thank you so much for today.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#13.1",
+   "en": "Don't mention it. You thanked me plenty.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#13.2",
+   "en": "Yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#13.3",
+   "en": "The cake was delicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#13.4",
+   "en": "Honestly... Hayato. Maina made that cake by hand, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#13.5",
+   "en": "Well, I'm off.",
+   "status": "edited"
+  },
+  {
+   "id": "SE083A.MSG#13.6",
+   "en": "Yes.",
+   "status": "edited"
+  }
+ ]
+}

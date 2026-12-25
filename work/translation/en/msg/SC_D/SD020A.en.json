@@ -1,0 +1,271 @@
+{
+ "file": "SD020A.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD020A.MSG#0.0",
+   "en": "Huh? Yurika?",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#0.1",
+   "en": "Good evening, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#1.0",
+   "en": "Yurika's out here in the middle of the night.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#1.1",
+   "en": "I wonder what's going on.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#2.0",
+   "en": "There's no point looking at other things when Yurika's right in front of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#2.1",
+   "en": "The only others around are the food-stall guy and some shoppers.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#3.0",
+   "en": "If I keep looking around, people will think I'm weird.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#3.1",
+   "en": "Maybe they already do...",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#3.2",
+   "en": "I mean, I'm the \"paper airplane boy\"...",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#4.0",
+   "en": "Oh, Hayato. What are you looking around for?",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#4.1",
+   "en": "See, now she thinks I'm weird.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#4.2",
+   "en": "It's like you're explaining something to somebody.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#4.3",
+   "en": "No, I'm not.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#5.0",
+   "en": "Yurika is looking this way.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#6.0",
+   "en": "Yurika is looking this way.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#6.1",
+   "en": "What she's wearing looks like a miniskirt at first glance, but it's not.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#6.2",
+   "en": "It's culottes, a variation of shorts.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#7.0",
+   "en": "What's wrong, Hayato? Is there something funny about Yurika?",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#7.1",
+   "en": "See, she started talking to me. I'm not so tongue-tied that I can't answer, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#7.2",
+   "en": "It's startling when someone talks to you out of the blue.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#8.0",
+   "en": "If I keep staring, she'll just get suspicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#8.1",
+   "en": "After all, she's looking at me too.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#9.0",
+   "en": "I wonder what she's doing out at this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#9.1",
+   "en": "Even if it's summer vacation, this is no time for a girl to be wandering around alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#9.2",
+   "en": "Well, there are probably exceptions.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#10.0",
+   "en": "It's kind of weird for a girl like Yurika to be out walking alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#10.1",
+   "en": "What's wrong, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#10.2",
+   "en": "You've been muttering for a while now...",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#10.3",
+   "en": "Did I say my thoughts out loud again?",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#11.0",
+   "en": "I should save the deep thinking for when I'm alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#12.0",
+   "en": "If you wander around alone at this hour, the police will pick you up for curfew.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#12.1",
+   "en": "It's okay! I have Dad's permission.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#12.2",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#12.3",
+   "en": "So, a night out approved by my parent. Though it's actually a bit different.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#12.4",
+   "en": "Oh? What is it, really?",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#12.5",
+   "en": "Want to know?",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#12.6",
+   "en": "I definitely want to hear it.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#13.0",
+   "en": "Could you tell me why you're out this late at night?",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#13.1",
+   "en": "You know how some food stalls only open at night?",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#13.2",
+   "en": "Uh-huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#13.3",
+   "en": "I asked Dad if I could try what they taste like.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#13.4",
+   "en": "I see. And how was it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#13.5",
+   "en": "Totally satisfied!",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#13.6",
+   "en": "Well, well.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#14.0",
+   "en": "Even so, it's already pretty late.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#14.1",
+   "en": "You're right!",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#14.2",
+   "en": "Want me to walk you home?",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#14.3",
+   "en": "No, that's okay. If a teacher saw me walking with a guy this late at night, it'd get complicated.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#14.4",
+   "en": "So the discipline teacher is inflexible, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#14.5",
+   "en": "Exactly. I actually do want you to take me home, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#15.0",
+   "en": "Well then, Hayato, Yurika's going now.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#15.1",
+   "en": "You'll trip if you run in a panic.",
+   "status": "edited"
+  },
+  {
+   "id": "SD020A.MSG#15.2",
+   "en": "I'll be fine! I've got great reflexes!",
+   "status": "edited"
+  }
+ ]
+}

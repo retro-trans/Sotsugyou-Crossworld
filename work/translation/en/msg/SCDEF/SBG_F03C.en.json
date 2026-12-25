@@ -1,0 +1,61 @@
+{
+ "file": "SBG_F03C.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_F03C.MSG#0.0",
+   "en": "I'm not great with the smell of hospital rooms.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F03C.MSG#1.0",
+   "en": "I don't like how unnaturally white it is, either. It makes me uneasy.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F03C.MSG#2.0",
+   "en": "At this hour, the patient seems to be somewhere else.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F03C.MSG#3.0",
+   "en": "Why are hospital beds so hard?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F03C.MSG#4.0",
+   "en": "I wouldn't want to sleep in one.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F03C.MSG#5.0",
+   "en": "I wonder what it's like to stay in a hospital for ages.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F03C.MSG#5.1",
+   "en": "It must be boring. Even more so if you can't move.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F03C.MSG#6.0",
+   "en": "If I had an accident in the sky, I'd end up in the hospital, too... no, it'd be way worse than that.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F03C.MSG#6.1",
+   "en": "Let's not think about it. First I've got to cure my fear of heights.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F03C.MSG#7.0",
+   "en": "Looks like nobody's here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F03C.MSG#8.0",
+   "en": "No point staying any longer. Let's go back.",
+   "status": "edited"
+  }
+ ]
+}

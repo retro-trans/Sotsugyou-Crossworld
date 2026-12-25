@@ -1,0 +1,116 @@
+{
+ "file": "SG009D.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG009D.MSG#0.0",
+   "en": "Good evening, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG009D.MSG#0.1",
+   "en": "Hey, if it isn't Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG009D.MSG#1.0",
+   "en": "This time of night, the drinking-type food stalls start opening up.",
+   "status": "edited"
+  },
+  {
+   "id": "SG009D.MSG#1.1",
+   "en": "You shouldn't go into stalls like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SG009D.MSG#1.2",
+   "en": "Ha ha ha, I won't.",
+   "status": "edited"
+  },
+  {
+   "id": "SG009D.MSG#2.0",
+   "en": "Takoyaki again?",
+   "status": "edited"
+  },
+  {
+   "id": "SG009D.MSG#2.1",
+   "en": "Yes. I felt like having some, so I came to buy it.",
+   "status": "edited"
+  },
+  {
+   "id": "SG009D.MSG#2.2",
+   "en": "Still doing good business?",
+   "status": "edited"
+  },
+  {
+   "id": "SG009D.MSG#2.3",
+   "en": "Yes. I had to wait in quite a line.",
+   "status": "edited"
+  },
+  {
+   "id": "SG009D.MSG#2.4",
+   "en": "Wow.",
+   "status": "edited"
+  },
+  {
+   "id": "SG009D.MSG#3.0",
+   "en": "Oh, I can't give you any today. I'm taking them home for my grandfather.",
+   "status": "edited"
+  },
+  {
+   "id": "SG009D.MSG#3.1",
+   "en": "...Did I look like I was begging for some? I'd better be careful.",
+   "status": "edited"
+  },
+  {
+   "id": "SG009D.MSG#3.2",
+   "en": "Oh, was I wrong? I-I'm sorry!",
+   "status": "edited"
+  },
+  {
+   "id": "SG009D.MSG#3.3",
+   "en": "No, it's my fault for looking that way. Seriously, I need to watch myself.",
+   "status": "edited"
+  },
+  {
+   "id": "SG009D.MSG#4.0",
+   "en": "It's unusual to see you out this late.",
+   "status": "edited"
+  },
+  {
+   "id": "SG009D.MSG#4.1",
+   "en": "Yes. I told my grandfather about the takoyaki here, and he insisted I get some for him.",
+   "status": "edited"
+  },
+  {
+   "id": "SG009D.MSG#4.2",
+   "en": "Thanks for your hard work.",
+   "status": "edited"
+  },
+  {
+   "id": "SG009D.MSG#5.0",
+   "en": "Then you'd better head home before they get cold.",
+   "status": "edited"
+  },
+  {
+   "id": "SG009D.MSG#5.1",
+   "en": "You're right. I want him to eat them while they're warm...",
+   "status": "edited"
+  },
+  {
+   "id": "SG009D.MSG#6.0",
+   "en": "Well, I'll be going home.",
+   "status": "edited"
+  },
+  {
+   "id": "SG009D.MSG#6.1",
+   "en": "Yeah. See you later.",
+   "status": "edited"
+  },
+  {
+   "id": "SG009D.MSG#6.2",
+   "en": "Goodbye, Shinjo.",
+   "status": "edited"
+  }
+ ]
+}

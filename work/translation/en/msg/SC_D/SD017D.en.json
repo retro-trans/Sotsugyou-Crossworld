@@ -1,0 +1,211 @@
+{
+ "file": "SD017D.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD017D.MSG#0.0",
+   "en": "Huh? Yurika, is that you?",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#0.1",
+   "en": "What's wrong, I wonder?",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#1.0",
+   "en": "Yurika is standing at the entrance to my uncle's shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#1.1",
+   "en": "I wonder what's going on.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#1.2",
+   "en": "She's looking at me, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#2.0",
+   "en": "There's nobody behind me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#3.0",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#3.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#3.2",
+   "en": "Our eyes met.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#4.0",
+   "en": "Hayato. Do you need something from Yurika?",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#4.1",
+   "en": "That's my line.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#4.2",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#5.0",
+   "en": "It's unusual for Yurika to come this way.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#5.1",
+   "en": "Maybe she's on her way back from the shopping street.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#6.0",
+   "en": "Maybe she had some business with my uncle?",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#7.0",
+   "en": "I was helping out today.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#7.1",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#7.2",
+   "en": "Or are you about to go out?",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#7.3",
+   "en": "Hold on, wait. I'm not following you.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#7.4",
+   "en": "This is your uncle's shop, right, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#7.5",
+   "en": "Yep.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#7.6",
+   "en": "You said you help out at your uncle's shop, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#7.7",
+   "en": "Uh-huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#7.8",
+   "en": "Every time Yurika walks by, you're never there.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#7.9",
+   "en": "Ha ha, we just keep missing each other.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#7.10",
+   "en": "Is that so?",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#7.11",
+   "en": "Yep.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#7.12",
+   "en": "But you're always wandering around town, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#8.0",
+   "en": "That's because my job is marketing research.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#8.1",
+   "en": "What's that?",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#8.2",
+   "en": "I walk around town checking out what kind of things are selling.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#8.3",
+   "en": "Wow, like a detective!",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#8.4",
+   "en": "Well, you could call me a trend detective.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#8.5",
+   "en": "That's kind of cool.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#8.6",
+   "en": "Looks like I got away with it.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#9.0",
+   "en": "Right. If I keep talking to Yurika and my uncle comes out, I won't be able to slip away today.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#10.0",
+   "en": "Well, I've still got things to do.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#11.0",
+   "en": "I've got work today.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#11.1",
+   "en": "Oh, I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#11.2",
+   "en": "See you.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017D.MSG#11.3",
+   "en": "Yeah. Bye-bye.",
+   "status": "edited"
+  }
+ ]
+}

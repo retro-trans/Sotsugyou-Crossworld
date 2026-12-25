@@ -1,0 +1,301 @@
+{
+ "file": "SA008A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA008A.MSG#0.0",
+   "en": "Hey, if it isn't Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#0.1",
+   "en": "Uh-oh. Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#1.0",
+   "en": "What's that \"uh-oh\" supposed to mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#1.1",
+   "en": "Oh, it's just a pose.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#1.2",
+   "en": "Then knock it off. It's kind of annoying.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#1.3",
+   "en": "Fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#1.4",
+   "en": "Good.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#2.0",
+   "en": "There's a faint 60s atmosphere hanging around the place.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#2.1",
+   "en": "There's a little park in the middle of the rotary in front of the station, and apparently couples often use it as a meeting spot.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#2.2",
+   "en": "At this time of day, there's nobody waiting for anyone, of course.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#3.0",
+   "en": "Apparently this station building is going to be torn down for renovations soon. Which means if I came back next year, I wouldn't see this view anymore.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#3.1",
+   "en": "I'll keep it in my heart so I don't forget.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#4.0",
+   "en": "So this is the last year for a station that makes me feel so nostalgic...",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#4.1",
+   "en": "What are you looking at?",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#4.2",
+   "en": "The station.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#4.3",
+   "en": "I hear they're tearing it down soon.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#4.4",
+   "en": "That's too bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#4.5",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#4.6",
+   "en": "I was finally getting used to it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#4.7",
+   "en": "Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#4.8",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#4.9",
+   "en": "You really are a romantic, aren't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#5.0",
+   "en": "A shabby ramen shop, the kind every station front has.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#6.0",
+   "en": "Places like this are always either insanely good or awful, nothing in between.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#7.0",
+   "en": "That's enough ramen-shop gazing.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#8.0",
+   "en": "What's going on? She's in her school uniform.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#8.1",
+   "en": "Did she have something at school?",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#8.2",
+   "en": "Let's ask her.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#9.0",
+   "en": "I wonder who altered Kiyomi's uniform.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#9.1",
+   "en": "Does she do it herself?",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#9.2",
+   "en": "If so, Kiyomi might be pretty domestic, don't you think?",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#10.0",
+   "en": "Is she waiting for someone?",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#10.1",
+   "en": "If so, it'd be rude to interrupt.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#10.2",
+   "en": "But she was the one who talked to me first...",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#11.0",
+   "en": "Hey, Kiyomi. No bike today?",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#11.1",
+   "en": "Just because I love bikes doesn't mean I ride one all the time.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#11.2",
+   "en": "Right.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#11.3",
+   "en": "Besides, just wearing a riding suit is pretty tiring.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#11.4",
+   "en": "True. It forces the rider's body into position.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#11.5",
+   "en": "Huh, you actually know your stuff.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#12.0",
+   "en": "Believe it or not, I used to race scooters in amateur races for a while.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#12.1",
+   "en": "So you're a rider too, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#12.2",
+   "en": "Yeah, something like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#13.0",
+   "en": "What are you doing here?",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#13.1",
+   "en": "None of your business, is what I'd like to say.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#13.2",
+   "en": "\"Like to say\" means you'll tell me, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#13.3",
+   "en": "Yeah. Actually, I'm waiting to meet someone right now.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#13.4",
+   "en": "Who are you meeting?",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#13.5",
+   "en": "A guy from a bike parts shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#13.6",
+   "en": "A parts shop?",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#13.7",
+   "en": "Yeah. With this, my machine will be perfect.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#13.8",
+   "en": "I see. So that's why you walked here. But what does that have to do with the uniform?",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#13.9",
+   "en": "I figured this outfit would be the easiest way for him to spot me.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#13.10",
+   "en": "Yeah, that's definitely easy to spot.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#14.0",
+   "en": "Well, I shouldn't interrupt her meeting.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#14.1",
+   "en": "Okay, Kiyomi, I'll get out of your hair.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#14.2",
+   "en": "You're leaving already?",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#14.3",
+   "en": "It'd be rude to interrupt your meeting.",
+   "status": "edited"
+  },
+  {
+   "id": "SA008A.MSG#15.0",
+   "en": "Well, where should I go now?",
+   "status": "edited"
+  }
+ ]
+}

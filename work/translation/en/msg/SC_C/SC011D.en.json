@@ -1,0 +1,281 @@
+{
+ "file": "SC011D.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC011D.MSG#0.0",
+   "en": "Oh, Shin-chan. Good afternoon.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#0.1",
+   "en": "Hey, hot again today, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#0.2",
+   "en": "I know! Mami can't stand the heat...",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#1.0",
+   "en": "It's a shop near Fieldscape.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#2.0",
+   "en": "A shop curtain out front, plastic food samples in the window...",
+   "status": "reviewed"
+  },
+  {
+   "id": "SC011D.MSG#2.1",
+   "en": "It really looks like a Japanese soba place.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#3.0",
+   "en": "This shop is the home of Mami's friend Mika-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#3.1",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#3.2",
+   "en": "Mika-chan, you know, has a guy she's going out with, supposedly.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#4.0",
+   "en": "Compared to Yamanote and Sakuramachi, this feels ordinary.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#5.0",
+   "en": "It feels like an everyday neighborhood street.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#5.1",
+   "en": "There's even a delivery bike parked in the shade.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#6.0",
+   "en": "There isn't a single piece of trash on the ground.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#6.1",
+   "en": "I bet everyone here keeps an eye on it.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#6.2",
+   "en": "\"Crime Prevention Model District\"... You see these everywhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#7.0",
+   "en": "This area is residential. Old-downtown style, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#7.1",
+   "en": "In this heat, the juice vending machine is a lifesaver.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#8.0",
+   "en": "It's kind of lacking in mood for a date spot...",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#8.1",
+   "en": "Well, a date at a soba shop might be nice in a Japanese-style way.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#9.0",
+   "en": "What are you looking around at?",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#9.1",
+   "en": "Anything but Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#10.0",
+   "en": "...Shin-chan, you jerk.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#10.1",
+   "en": "Don't get mad over that.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#10.2",
+   "en": "Hmph!",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#11.0",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#11.1",
+   "en": "Nothing... I just think you look cute every time I see you.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#12.0",
+   "en": "Hearing that from you makes me so happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#13.0",
+   "en": "Is your sunburn okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#13.1",
+   "en": "It was stinging until recently, but it's fine now.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#13.2",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#13.3",
+   "en": "Because I shed a layer of skin.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#13.4",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#13.5",
+   "en": "I've become a hot woman, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#13.6",
+   "en": "Let's just leave it at that.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#14.0",
+   "en": "If I stare too much, she's going to call me a pervert.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#15.0",
+   "en": "Mami, what brings you to a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#15.1",
+   "en": "This is Mika-chan's house.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#15.2",
+   "en": "A friend?",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#16.0",
+   "en": "We're classmates and best buddies.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#17.0",
+   "en": "I thought you came to eat soba.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#17.1",
+   "en": "They won't let me eat here until I pay off my tab.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#17.2",
+   "en": "How big is the tab?",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#17.3",
+   "en": "Um, like 80 bowls or so...",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#17.4",
+   "en": "How many months' worth is that?",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#17.5",
+   "en": "Um, about two weeks' worth, I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#17.6",
+   "en": "So per day that's...",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#17.7",
+   "en": "A lot... maybe?",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#18.0",
+   "en": "Are you going to eat soba now, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#18.1",
+   "en": "I haven't decided yet.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#18.2",
+   "en": "Choju-an's soba is delicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#19.0",
+   "en": "Well, I've decided where to go for now.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#19.1",
+   "en": "You've decided already?",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#19.2",
+   "en": "I make snap decisions. That's me.",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#20.0",
+   "en": "Is the soba here good?",
+   "status": "edited"
+  },
+  {
+   "id": "SC011D.MSG#20.1",
+   "en": "Choju-an is the very best.",
+   "status": "edited"
+  }
+ ]
+}

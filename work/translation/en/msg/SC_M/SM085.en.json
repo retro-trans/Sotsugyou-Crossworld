@@ -1,0 +1,166 @@
+{
+ "file": "SM085.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM085.MSG#0.0",
+   "en": "It's almost rush hour, so it's pretty crowded... Huh? I stepped on something. This is... a pass holder?",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#1.0",
+   "en": "What's that person doing with their bag open? Looking for something... maybe this pass holder?",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#2.0",
+   "en": "There's a student ID in here. It's from Seika. The name is... Misako Ishibashi... could it belong to the girl over there with her bag open?",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#3.0",
+   "en": "Is this what you dropped, miss?",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#3.1",
+   "en": "Pardon?",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#3.2",
+   "en": "I saw you drop it a moment ago and followed you. Am I wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#3.3",
+   "en": "Oh, yes, this is it. Thank you very much.",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#3.4",
+   "en": "Glad I could help. See you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#3.5",
+   "en": "Please wait a moment. I really must thank you somehow.",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#3.6",
+   "en": "No, you don't need to thank me. It's not like I did anything big.",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#3.7",
+   "en": "No, I cannot let it go like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#3.8",
+   "en": "Well, then, could you tell me your name?",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#3.9",
+   "en": "Come to think of it, I haven't introduced myself. My name is Misako Ishibashi.",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#3.10",
+   "en": "Ishibashi, huh... I'm Hayato Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#4.0",
+   "en": "Thank you very much, Shinjo. Thanks to you, I won't have to buy my commuter pass all over again.",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#4.1",
+   "en": "You don't have to be so formal. I only did what anyone would do.",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#4.2",
+   "en": "Not many people are able to do what you call \"what anyone would do.\" You sized up the situation in front of you accurately and responded on the spot. That is wonderful.",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#4.3",
+   "en": "Aw, it's really not worth that much praise...",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#4.4",
+   "en": "No, it is worth that much praise.",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#4.5",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#4.6",
+   "en": "It is.",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#4.7",
+   "en": "By the way, you looked like you were in a hurry... Is it okay? Time-wise, I mean.",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#4.8",
+   "en": "Oh, that's right... Oh no. Is it that late already?! I'm terribly sorry, but I must take my leave for today.",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#4.9",
+   "en": "Sure. Take care, and don't drop it again.",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#4.10",
+   "en": "Yes, I will be careful. Oh, that's right, I haven't thanked you properly yet...",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#4.11",
+   "en": "I said you don't need to thank me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#4.12",
+   "en": "But... I know! Could you tell me your address? I would like to visit you and thank you properly.",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#4.13",
+   "en": "You really don't have to go that far.",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#4.14",
+   "en": "No, I won't be able to rest easy otherwise!",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#4.15",
+   "en": "...Fine. My place is an outdoor shop called Fieldscape in Shin-Motomachi. It's apparently pretty well known, so you'll find it right away.",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#4.16",
+   "en": "Fieldscape in Shin-Motomachi... Understood. I'm in a rush, so please excuse me now.",
+   "status": "edited"
+  },
+  {
+   "id": "SM085.MSG#5.0",
+   "en": "Ishibashi, huh... She's a little stiff for a high schooler these days, but... she's not bad. A girl like that.",
+   "status": "edited"
+  }
+ ]
+}

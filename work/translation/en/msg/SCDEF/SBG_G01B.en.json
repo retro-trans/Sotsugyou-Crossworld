@@ -1,0 +1,66 @@
+{
+ "file": "SBG_G01B.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_G01B.MSG#0.0",
+   "en": "It's dark. I feel kind of helpless.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01B.MSG#1.0",
+   "en": "Huh, I can hear a motorcycle somewhere far off.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01B.MSG#2.0",
+   "en": "Is there a race going on somewhere?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01B.MSG#3.0",
+   "en": "It's too dark to see well, but with no lights in sight, there probably aren't any ships out.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01B.MSG#4.0",
+   "en": "I can see a faint light far away. Is that a ship? A plane in the night sky is lonely, but the sea is the same.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01B.MSG#5.0",
+   "en": "The sea at night is scary. Feels like it could suck me in.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01B.MSG#6.0",
+   "en": "What's that flashing light? It can't be firefly squid, obviously. Could it be St. Elmo's fire... nah.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01B.MSG#7.0",
+   "en": "msg",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01B.MSG#8.0",
+   "en": "On the pier, I can get by without thinking about anything much.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01B.MSG#9.0",
+   "en": "I'm curious about that motorcycle sound from before. They say there's a circuit around here. Maybe I'll go check it out.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01B.MSG#10.0",
+   "en": "There's no way anyone's on the pier at this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01B.MSG#11.0",
+   "en": "Waaaaaaah! ...Shouting won't help. The sea breeze will just swallow it.",
+   "status": "edited"
+  }
+ ]
+}

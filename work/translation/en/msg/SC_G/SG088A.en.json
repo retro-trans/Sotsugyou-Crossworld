@@ -1,0 +1,516 @@
+{
+ "file": "SG088A.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG088A.MSG#0.0",
+   "en": "msg",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#1.0",
+   "en": "...Wow.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#1.1",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#1.2",
+   "en": "Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#1.3",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#1.4",
+   "en": "Are you okay with your fear of heights?",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#1.5",
+   "en": "Thanks to you, somehow... Besides, in front of this view and this thrill, it's blown right out of my head.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#1.6",
+   "en": "Hey, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#1.7",
+   "en": "Hm?",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#1.8",
+   "en": "What did you mean before we took off, when you said \"you who've lost your wings\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#1.9",
+   "en": "...My dad used to say all the time, \"Humans have wings to flap toward their dreams.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#1.10",
+   "en": "Wings to flap toward your dreams...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#1.11",
+   "en": "Yeah. I've stepped up to the starting line of my dream. Next, it's your turn to take off.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#1.12",
+   "en": "My turn...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#1.13",
+   "en": "Yeah, look at this wide-open sky. There aren't any limits here. You get to decide for yourself how to fly.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#1.14",
+   "en": "By my own will...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#1.15",
+   "en": "Right, your heart is the same as the sky. It's a world where you can soar toward your own dreams. There aren't any borders in the heart, are there?",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#1.16",
+   "en": "No borders... in the heart.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#1.17",
+   "en": "Right. If you think so now, then it was worth bringing you up in the balloon.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#1.18",
+   "en": "Shinjo. Don't tell me...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#1.19",
+   "en": "...It was all a coincidence.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#1.20",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#1.21",
+   "en": "Now, let's overtake the balloon ahead of us! Help me out!",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#1.22",
+   "en": "Yes!",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#2.0",
+   "en": "...Um, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#2.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#2.2",
+   "en": "...It seems like this balloon is losing altitude, somehow.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#2.3",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#3.0",
+   "en": "...See?",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#3.1",
+   "en": "...You're right.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#3.2",
+   "en": "I'm sorry. Because I came aboard...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#3.3",
+   "en": "No, I dropped ballast to make up for your weight, so that's not the problem.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#3.4",
+   "en": "But...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#3.5",
+   "en": "Anyway, burner at full blast. We've got to heat the air inside the balloon. Megumi, help me.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#3.6",
+   "en": "Y-yes!",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#4.0",
+   "en": "S-Shinjo, the surface of the sea!",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#4.1",
+   "en": "Damn, what's going on? We're not gaining altitude!",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#4.2",
+   "en": "A-at this rate, we're going to fall!",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#4.3",
+   "en": "Damn, here goes nothing!",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#5.0",
+   "en": "Aaaah, Shinjo!!",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#5.1",
+   "en": "Waaah!!",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#6.0",
+   "en": "...Ow... that hurts...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#6.1",
+   "en": "Are you okay?! Shinjo!",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#6.2",
+   "en": "...U-ugh...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#6.3",
+   "en": "Hang in there! I'll help you right now!",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#6.4",
+   "en": "...M... e... gu... mi...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#6.5",
+   "en": "Are you okay? Shinjo! Hang in there!",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#6.6",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#6.7",
+   "en": "Shinjo! Don't die!",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#7.0",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#7.1",
+   "en": "What do I do... The sweat won't stop.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#7.2",
+   "en": "...Huh, Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#7.3",
+   "en": "Thank goodness. You came to.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#7.4",
+   "en": "Where... is this... ow...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#7.5",
+   "en": "A cave near the beach...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#7.6",
+   "en": "...I see... We crashed... ow...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#7.7",
+   "en": "You shouldn't talk too much. Your ribs are broken.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#7.8",
+   "en": "...No wonder... it hurts... every time I breathe...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#7.9",
+   "en": "...Shinjo!",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#7.10",
+   "en": "Don't make such a worried face... It's just a fracture... What about you, Megumi...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#7.11",
+   "en": "I'm all right. Because you shielded me right away.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#7.12",
+   "en": "Good... If I'd let a girl get hurt... I couldn't face my dad... could I...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#7.13",
+   "en": "Shinjo! Hang in there!",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#7.14",
+   "en": "Somehow, it's cold... even though it's midsummer...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#7.15",
+   "en": "Shinjo! Hang in there! Shinjo!",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#7.16",
+   "en": "...Today... I'm a little... tired...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#7.17",
+   "en": "Shinjo! Shinjooooo!",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#8.0",
+   "en": "...It's warm... Strange... I was shivering until just a moment ago...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#9.0",
+   "en": "...If you take even this person from me, too, God... I will never...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#9.1",
+   "en": "...Who's there? Mom? Dad is...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#9.2",
+   "en": "I see... Dad went somewhere far away...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#9.3",
+   "en": "...What happened to me...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#9.4",
+   "en": "...Right. We crashed...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#9.5",
+   "en": "...Mom... I'm so sleepy...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#9.6",
+   "en": "...Mom... it hurts...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#9.7",
+   "en": "...Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#10.0",
+   "en": "...Huh... Where... Wh-whoa!!",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#10.1",
+   "en": "Oh, thank goodness. You came to.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#10.2",
+   "en": "I-I'm about to pass out again, in a different way...☆",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#10.3",
+   "en": "I'm sorry. Shinjo, you were shivering, and there was no other way to keep warm... Please don't think I'm an improper girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#10.4",
+   "en": "...Damn. I made a girl lose face.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#10.5",
+   "en": "No, not at all. If anything, I'd have regretted it if I hadn't done this. That's the one thing I never want again.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#10.6",
+   "en": "R-regret...?",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#10.7",
+   "en": "My parents died in a plane crash... So when I heard your dream was \"to fly through the sky,\" I wished it would never come true.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#10.8",
+   "en": "Because I don't want to lose you, too... It's a selfish wish. I knew I couldn't take your dream away from you like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#10.9",
+   "en": "But I really didn't want you to fly. I couldn't shake the feeling that you'd go up and never come back...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#10.10",
+   "en": "...So that's why you came to the venue.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#10.11",
+   "en": "I didn't think I could stop you... but still, still...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#10.12",
+   "en": "Uh, listen, could you not cry in this situation? ...If you're going to do anything, I'd feel better if you smiled.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#10.13",
+   "en": "...Oh, how embarrassing...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#10.14",
+   "en": "There, you finally smiled.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#10.15",
+   "en": "Good. You seem a lot more energetic than before.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#10.16",
+   "en": "Yeah, it still hurts a lot. But in a different way, it feels amazing.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#10.17",
+   "en": "Feels amazing?",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#10.18",
+   "en": "Well, you know. Where your chest and thighs are pressing against me...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#10.19",
+   "en": "Honestly! Pervert!",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#11.0",
+   "en": "Gah!",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#12.0",
+   "en": "...The rescue team didn't arrive until a day later.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#12.1",
+   "en": "Megumi devoted herself to taking care of me while I couldn't move.",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#12.2",
+   "en": "But, frankly, sharing one blanket for warmth at night wasn't great for my mental health... Man, I'm glad my ribs were broken. If I'd been in perfect shape, I might have turned into a wolf...",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#12.3",
+   "en": "Huh, did you say something, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SG088A.MSG#12.4",
+   "en": "...See? This is what I mean. She really doesn't get how a guy's heart works.",
+   "status": "edited"
+  }
+ ]
+}

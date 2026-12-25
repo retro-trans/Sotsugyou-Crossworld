@@ -1,0 +1,271 @@
+{
+ "file": "SC001A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC001A.MSG#0.0",
+   "en": "Oh! Good morning, Shin-chan!",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#0.1",
+   "en": "You're lively this early in the morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#0.2",
+   "en": "You're just acting like an old man, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#0.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#1.0",
+   "en": "The shopping street around here looks brand new, but it has a really long history.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#1.1",
+   "en": "For instance, the Japanese sweets shop in front of me says it was founded in Taisho 5.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#1.2",
+   "en": "On top of that, it opens really early.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#1.3",
+   "en": "These days, a shopping street where shops open at six in the morning, and not even a market at that, has to be pretty rare.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#2.0",
+   "en": "Fieldscape, where I'm staying, is also in a corner of this shopping street.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#3.0",
+   "en": "I'll stop looking. I didn't come here to shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#4.0",
+   "en": "It looks well maintained.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#5.0",
+   "en": "Greenery soothes the heart.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#6.0",
+   "en": "Why don't roadside trees ever grow fruit?",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#6.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#7.0",
+   "en": "What a refreshing blue sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#7.1",
+   "en": "Looks like it's gonna be hot again today... Mami's bad with heat.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#8.0",
+   "en": "Doesn't just looking at a blue sky make you feel good?",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#8.1",
+   "en": "It looks like blue Hawaii sherbet.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#8.2",
+   "en": "...Shaved ice, huh. A summer classic.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#8.3",
+   "en": "Mami would pick strawberry.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#9.0",
+   "en": "Someday, I want to go up there...",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#9.1",
+   "en": "Shin-chan, what have you been looking at this whole time?",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#9.2",
+   "en": "The sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#9.3",
+   "en": "Doesn't that cloud over there look like a bean-jam bun?",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#9.4",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#10.0",
+   "en": "For some reason, she's in her school uniform.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#11.0",
+   "en": "The plastic bag she's holding is full of...",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#11.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#11.2",
+   "en": "Snacks.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#12.0",
+   "en": "If you stare at Mami that much, she'll get all flustered!",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#13.0",
+   "en": "Are you shopping too, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#13.1",
+   "en": "Out for a saunter.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#13.2",
+   "en": "A sauna? It's way too hot for that!",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#13.3",
+   "en": "A saun-ter. Meaning a stroll.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#13.4",
+   "en": "Oh, is that all? If you mean a walk, just say walk.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#13.5",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#14.0",
+   "en": "Why are you in your uniform?",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#14.1",
+   "en": "Does it bother you?",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#14.2",
+   "en": "It does.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#14.3",
+   "en": "Hee hee, Mami'll tell only you, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#15.0",
+   "en": "The truth is, the sweets shop here gives girls in uniform ten percent off.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#15.1",
+   "en": "A student discount, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#15.2",
+   "en": "Nope. Apparently the owner just likes uniforms.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#15.3",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#16.0",
+   "en": "You should've worn your uniform too, Shin-chan!",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#16.1",
+   "en": "Sorry, but it's at the cleaners right now.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#16.2",
+   "en": "Mami wants to see you in your school uniform, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#16.3",
+   "en": "I don't think you do.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#16.4",
+   "en": "Why not?",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#16.5",
+   "en": "It's seriously uncool.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#16.6",
+   "en": "Ha ha ha!",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#17.0",
+   "en": "Well, I'm off somewhere else.",
+   "status": "edited"
+  },
+  {
+   "id": "SC001A.MSG#17.1",
+   "en": "Okay. Bye-bye!",
+   "status": "edited"
+  }
+ ]
+}

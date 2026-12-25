@@ -1,0 +1,41 @@
+{
+ "file": "SH071.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SH071.MSG#0.0",
+   "en": "Huh? Reiko?",
+   "status": "edited"
+  },
+  {
+   "id": "SH071.MSG#0.1",
+   "en": "Shinjo. You really should think about your uncle once in a while.",
+   "status": "edited"
+  },
+  {
+   "id": "SH071.MSG#0.2",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SH071.MSG#0.3",
+   "en": "If you know that, then look after him.",
+   "status": "edited"
+  },
+  {
+   "id": "SH071.MSG#0.4",
+   "en": "Why do you care so much about Unc, Reiko?",
+   "status": "edited"
+  },
+  {
+   "id": "SH071.MSG#0.5",
+   "en": "...............",
+   "status": "edited"
+  },
+  {
+   "id": "SH071.MSG#1.0",
+   "en": "She just left.",
+   "status": "edited"
+  }
+ ]
+}

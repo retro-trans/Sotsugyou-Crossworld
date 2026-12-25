@@ -1,0 +1,281 @@
+{
+ "file": "SM095.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM095.MSG#0.0",
+   "en": "Calling me out to a place like this... You've gotten quite full of yourself, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#0.1",
+   "en": "I know it's more than I deserve.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#0.2",
+   "en": "Oh, how unusually modest.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#0.3",
+   "en": "You don't need a reason to fall in love with someone. Right, Reiko?",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#0.4",
+   "en": "That's true. You don't need a reason. It would only be a pretext.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#0.5",
+   "en": "You've probably noticed already, but I'm head over heels for you, Reiko.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#0.6",
+   "en": "I don't care what you think of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#0.7",
+   "en": "I just want to tell you how I feel.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#0.8",
+   "en": "That Hayato Shinjo has fallen for Reiko Takagi.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#0.9",
+   "en": "...............",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#1.0",
+   "en": "Shinjo... You seem to be mistaken. The only reason I lent you a hand was to make Kamijo's dream come true. It was certainly not because I have any special feelings for you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#2.0",
+   "en": "It's over... My summer...",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#3.0",
+   "en": "Hello, Shinjo? Oh, no one's home, it seems. And here I went out of my way to call you... Well, never mind.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#3.1",
+   "en": "It's a shame the Sylphide crashed, but in recognition of your courage, I've decided to give you a chance.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#3.2",
+   "en": "In other words, I would like you to be the balloon pilot at the next hot-air balloon festival as well. Shinjo. I'll be expecting a good answer.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#4.0",
+   "en": "Strangely, I can be honest when I'm in front of you, Shinjo... I like you too... I want to know more and more about you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#5.0",
+   "en": "I like you too, Shinjo. But unless you keep polishing yourself as a man, I won't be satisfied. Hee hee hee...",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#6.0",
+   "en": "Oh? Wanting to go out with me is a million years too soon. But in recognition of your courage, I'll be your friend, if you like.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#7.0",
+   "en": "Shinjo, you seem to be mistaken. The only reason I lent you a hand was to make Kamijo's dream come true. It was certainly not because I have any special feelings for you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#8.0",
+   "en": "Oh? Shinjo. What brings you all the way out here?",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#8.1",
+   "en": "Well, before I leave for America, I wanted to get one look at Reiko, now a college girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#8.2",
+   "en": "Hmm, I thought you'd be busy with preparations, but you seem to have plenty of free time. And when did you start calling me by just my name, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#8.3",
+   "en": "Gulp... Reiko's cold today.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#8.4",
+   "en": "Of course. You haven't shown your face at all lately.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#8.5",
+   "en": "No, it's really just that the preparations are a lot of work.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#8.6",
+   "en": "Still, ignoring me? That makes you a failure as a boyfriend, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#8.7",
+   "en": "S-sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#8.8",
+   "en": "Hee hee hee, I'm joking. Joking.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#8.9",
+   "en": "Huh? That's cruel.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#8.10",
+   "en": "So, when do you leave?",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#8.11",
+   "en": "Next week. But I can't keep you waiting forever, so I plan to come right back once I get my pilot's license. Besides...",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#8.12",
+   "en": "There's also the preparation for the next balloon contest, isn't there!",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#8.13",
+   "en": "How do you know that?",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#8.14",
+   "en": "I heard it from Kamijo. You'll be entering yourself next year, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#8.15",
+   "en": "Yeah, this time Unc's a rival too!",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#8.16",
+   "en": "In that case, would you let me join you? Seeing you all pour yourselves into the last contest, I seem to have become completely captivated by the sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#8.17",
+   "en": "Really? I'm so happy!",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#8.18",
+   "en": "My longing for the sky is no longer only your dream, it's mine too, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#8.19",
+   "en": "By the way, could you please stop calling me \"Shinjo-kun\" already?",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#8.20",
+   "en": "Oh? Is something wrong with it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#8.21",
+   "en": "It's not wrong, but I figured there might be some other way to call me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#8.22",
+   "en": "Let me think... Then how about plain \"Shinjo\"! How's that?",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#8.23",
+   "en": "Come on, no way! At least call me Hayato or something!",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#8.24",
+   "en": "Honestly, what a pain. Ha-ya-to.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#8.25",
+   "en": "Yeah, yeah, that's it. Then I'll come back from America right away, so wait for me for a while!",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#8.26",
+   "en": "Hee, I'll be looking forward to it, Shinjo-kun! Oh, I mean, Hayato...",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM095.MSG#9.0",
+   "en": "The day has finally come!",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#9.1",
+   "en": "Yeah, it's finally here. The two of us are going to fly this balloon!",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#9.2",
+   "en": "Oh, Hayato, pull that rope over there!",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#9.3",
+   "en": "Got it! Reiko, you're really good at this!",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#9.4",
+   "en": "Hee hee hee, of course! I studied ballooning hard while you were in America.",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#9.5",
+   "en": "I see, no wonder!",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#9.6",
+   "en": "Because I told you, remember? That I wasn't only going to help, it's my dream too!",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#9.7",
+   "en": "You did!",
+   "status": "edited"
+  },
+  {
+   "id": "SM095.MSG#9.8",
+   "en": "Now, let's start!",
+   "status": "edited"
+  }
+ ]
+}

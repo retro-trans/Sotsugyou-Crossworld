@@ -1,0 +1,376 @@
+{
+ "file": "SM028.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM028.MSG#0.0",
+   "en": "Hey, if it isn't Ryu!",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#0.1",
+   "en": "... Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#0.2",
+   "en": "Hm, what's wrong, Ryu? You look scary.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#0.3",
+   "en": "... Come with me for a minute.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#0.4",
+   "en": "O-okay... But what's this about?",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#0.5",
+   "en": "Just shut up and follow me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#1.0",
+   "en": "Huh, isn't this behind Samidare Shrine?",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#1.1",
+   "en": "... Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#1.2",
+   "en": "Y-yeah, what is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#1.3",
+   "en": "... Do you know Megumi Yokoyama?",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#1.4",
+   "en": "Yeah, of course I do. She's the shrine maiden at this shrine.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#1.5",
+   "en": "What do you think of her?",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#1.6",
+   "en": "Megumi? ... What do I think? She's beautiful, she's got a great personality, she's perfect. I like her.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#1.7",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#1.8",
+   "en": "What about Megumi, Ryu?",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#1.9",
+   "en": "Megumi Yokoyama is... my sister.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#1.10",
+   "en": "Your sister? Megumi is your older sister?",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#1.11",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#1.12",
+   "en": "I-I see... Same last name, of course.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#1.13",
+   "en": "Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#2.0",
+   "en": "Gah!",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#3.0",
+   "en": "... I've been driving off the flies buzzing around my sister. With these fists.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#3.1",
+   "en": "R-Ryu...",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#3.2",
+   "en": "I never thought you'd turn into one of them... No, I suspected it, which is exactly why I never told you where I live and never introduced you to my sister. Damn it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#3.3",
+   "en": "... I don't know why you'd do that, but all the more reason I can't go along with what you say.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#3.4",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#3.5",
+   "en": "If I were the type to stop seeing Megumi just because someone told me to, I wouldn't have started seeing her in the first place. You've known me a long time. You should know that much.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#3.6",
+   "en": "Is that so!",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#4.0",
+   "en": "Ugh!",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#4.1",
+   "en": "If words won't get through to you, I'll make your body understand!",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#5.0",
+   "en": "What's the matter, Hayato, why aren't you fighting back?!",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#5.1",
+   "en": "Ugh, uuugh...",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#6.0",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#6.1",
+   "en": "...jo... Shinjo...",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM028.MSG#6.2",
+   "en": "Ugh, uuh...",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#6.3",
+   "en": "Hayato... please, hold on... Shinjo!",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#6.4",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#7.0",
+   "en": "... Ugh... Me... gumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#7.1",
+   "en": "Mr. Shinjo!",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#7.2",
+   "en": "... W-where... Ow, ow...",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#7.3",
+   "en": "A-are you all right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#7.4",
+   "en": "Y-yeah. Somehow... I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#7.5",
+   "en": "I'm sorry, I'm so sorry...",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#7.6",
+   "en": "... You've got nothing to apologize for, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#7.7",
+   "en": "But Ryu did this, and I... what should I do?",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#7.8",
+   "en": "... Ryu is your little brother, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#7.9",
+   "en": "... Yes. He's really a good kid. Please believe me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#7.10",
+   "en": "Yeah. I've been his best friend for years. I know.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#7.11",
+   "en": "... Shinjo, I think we shouldn't see each other anymore.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#7.12",
+   "en": "Why not?",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#7.13",
+   "en": "My brother does terrible things to every man who gets close to me. I don't want to cause you any more trouble, Shinjo...",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#7.14",
+   "en": "... No.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#7.15",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#7.16",
+   "en": "Nobody has any right to blame me for being friends with Megumi. Right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#8.0",
+   "en": "...Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#8.1",
+   "en": "Yeah, that's right... Well, I'm going.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#8.2",
+   "en": "Oh, are you all right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#8.3",
+   "en": "I'm fine, I'm fine. Leave this to me. It's a promise.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#8.4",
+   "en": "Y-yes... I'm sorry, truly...",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#9.0",
+   "en": "msg",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#10.0",
+   "en": "W-what?",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#10.1",
+   "en": "Stay away from my sister.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#10.2",
+   "en": "W-what?",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#10.3",
+   "en": "If you go near my sister any more, that's the end of you and me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#10.4",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#10.5",
+   "en": "Promise me you'll stay away from my sister, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#10.6",
+   "en": "... I can't do that.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#10.7",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#10.8",
+   "en": "I don't know what you think, but I'm not seeing Megumi with any shady intentions.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#10.9",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#10.10",
+   "en": "Honestly, I was shocked that you're Megumi's brother, but that doesn't give you the right to hassle me. Does it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#10.11",
+   "en": "... That's not it, you idiot.",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#10.12",
+   "en": "What do you mean...",
+   "status": "edited"
+  },
+  {
+   "id": "SM028.MSG#10.13",
+   "en": "This is what I mean!",
+   "status": "edited"
+  }
+ ]
+}

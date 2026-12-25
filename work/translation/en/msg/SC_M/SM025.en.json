@@ -1,0 +1,386 @@
+{
+ "file": "SM025.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM025.MSG#0.0",
+   "en": "Chinatown at night feels kind of sketchy. Not like it's weird or anything, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#0.1",
+   "en": "Are you still out wandering at this hour, boy?",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#1.0",
+   "en": "Who are you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#1.1",
+   "en": "We meet at last, paper-airplane boy Hayato Shinjo. I, a discipline teacher of venerable Seika, will set your outrageous lifestyle straight.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#1.2",
+   "en": "Mind your own business! And how do you even know about me?",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#1.3",
+   "en": "Heh, one can't be a discipline teacher without knowing everything about Seika High School.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#1.4",
+   "en": "I see. So I'm being talked about at Seika, too. And you came to exterminate the pest that's a bad influence on your school's students.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#1.5",
+   "en": "Precisely.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#1.6",
+   "en": "Tch, this is why being famous is rough.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#1.7",
+   "en": "Aren't you misunderstanding something?",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#2.0",
+   "en": "The atmosphere sure changes a lot at night. It's like a huge entertainment district.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#2.1",
+   "en": "Is that how it looks to you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#2.2",
+   "en": "Well, yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#2.3",
+   "en": "Chinatown at night just has dazzling neon lights. It's no different from daytime.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#3.0",
+   "en": "Is that over there a club or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#3.1",
+   "en": "Soliciting customers in Chinese dresses is certainly unusual... but it's probably just a restaurant. I've never heard of a club in Chinatown.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#3.2",
+   "en": "Maybe you just don't know about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#3.3",
+   "en": "You really want to overturn my opinion, don't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#3.4",
+   "en": "Not really...",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#4.0",
+   "en": "It's late, so the atmosphere in the shops probably changes.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#4.1",
+   "en": "Nothing good comes of wandering around until this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#4.2",
+   "en": "Still, it must be tough for you too, Mr. Akagi, being out this late.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#4.3",
+   "en": "This is my life's work. Raising Japanese women who could stand proudly on the world stage.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#4.4",
+   "en": "Then isn't playing in the nighttime city part of the experience too?",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#4.5",
+   "en": "That's... true, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#5.0",
+   "en": "The street stalls are the same as ever.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#5.1",
+   "en": "At this hour, a lot of shops are closed.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#6.0",
+   "en": "Oh? Something's going on over there.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#6.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#7.0",
+   "en": "Aw man, here it comes.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#7.1",
+   "en": "W-w-what do we do?",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#7.2",
+   "en": "Leave it alone. It's just drunks, anyway.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#8.0",
+   "en": "Looks like the fight's over.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#8.1",
+   "en": "Yes, and that's thanks to my appropriate and swift handling of the situation.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#8.2",
+   "en": "You're taking all the credit?",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#8.3",
+   "en": "Well, you know. I only gave a little help.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#8.4",
+   "en": "Give it a rest. You didn't do anything, did you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#8.5",
+   "en": "Sorry...",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#9.0",
+   "en": "A lot of shops are closed.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#9.1",
+   "en": "It can't be helped at this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#10.0",
+   "en": "Tch, nothing to be done. Should we head home?",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#11.0",
+   "en": "Oh? What's going on?",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#11.1",
+   "en": "What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#11.2",
+   "en": "A suspicious man is chasing me! Help... Mr. Akagi!",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#11.3",
+   "en": "Aren't you one of our students? What are you doing out at this hour?",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#11.4",
+   "en": "Hold on a second. Sounds like there's a story here. Let's hear her out.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#11.5",
+   "en": "Um... I was dancing at a place called \"Think 1215.\" Then some weird guy talked to me... I turned him down and left, but he chased after me! Flashing a butterfly knife!",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#11.6",
+   "en": "I see. Mr. Akagi, you should take this girl home.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#11.7",
+   "en": "Hm, but that ruffian...",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#11.8",
+   "en": "Student safety comes first, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#11.9",
+   "en": "...Understood. I'll leave the rest to you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#11.10",
+   "en": "Leave it to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#12.0",
+   "en": "He may not be very dependable, but I'm sure he's doing his best.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#13.0",
+   "en": "Now, what should I do...",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#14.0",
+   "en": "Thanks for the hard work this late at night. I get that you're trying, so go home already.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#14.1",
+   "en": "Once I finish my scheduled patrol, I'll go home without being told.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#15.0",
+   "en": "I think I'll head home soon.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#15.1",
+   "en": "That would be best.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#15.2",
+   "en": "You make everything sound so irritating.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#15.3",
+   "en": "It's my nature. It can't be helped.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#16.0",
+   "en": "I hear there's a disco near here called \"Think 1215.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#16.1",
+   "en": "I-I wouldn't know.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#16.2",
+   "en": "Oh? That panic is kind of funny.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#16.3",
+   "en": "I-I-I am not panicking.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#16.4",
+   "en": "I get it! Seika students go in and out of there, don't they?",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#16.5",
+   "en": "I never said any such thing!",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#16.6",
+   "en": "Yeah, yeah, understood.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#17.0",
+   "en": "Better get home quick.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#18.0",
+   "en": "Well, this is a problem.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#19.0",
+   "en": "Come on, this is no time for this. I can't beat a ruffian.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#20.0",
+   "en": "Even if I hide behind a stall, he'll find me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#21.0",
+   "en": "Running into a shop won't change anything. Running away is the only option.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#22.0",
+   "en": "Make sure you get her home safe, Teacher.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#23.0",
+   "en": "Now, what should I do...",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#24.0",
+   "en": "Talking to a ruffian won't make us understand each other, either.",
+   "status": "edited"
+  },
+  {
+   "id": "SM025.MSG#25.0",
+   "en": "Better get home quick.",
+   "status": "edited"
+  }
+ ]
+}

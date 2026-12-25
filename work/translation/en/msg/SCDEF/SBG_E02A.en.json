@@ -1,0 +1,81 @@
+{
+ "file": "SBG_E02A.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_E02A.MSG#0.0",
+   "en": "This is the back of the shrine.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E02A.MSG#1.0",
+   "en": "A wood of old-fashioned mixed trees presses right up against it.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E02A.MSG#2.0",
+   "en": "Sure enough, redevelopment doesn't seem to have reached this area.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E02A.MSG#3.0",
+   "en": "There's not even any pigeon droppings. Proof that it's well looked after.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E02A.MSG#4.0",
+   "en": "The sacred object behind the wire fence is polished spotless, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E02A.MSG#5.0",
+   "en": "You always find weird stuff lying around behind a shrine.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E02A.MSG#6.0",
+   "en": "Like dirty magazines somebody's finished reading, or cigarette butts...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E02A.MSG#7.0",
+   "en": "Nope, nothing like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E02A.MSG#7.1",
+   "en": "The shrine near my house had some, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E02A.MSG#8.0",
+   "en": "Standing around thinking here won't get me anywhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E02A.MSG#9.0",
+   "en": "I wonder if she's the one who cleans it.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E02A.MSG#10.0",
+   "en": "Handling all the housework and the shrine maiden duties on top of that...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E02A.MSG#11.0",
+   "en": "She probably doesn't even have time to catch her breath.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E02A.MSG#12.0",
+   "en": "Isn't there something I can do for her...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E02A.MSG#13.0",
+   "en": "Okay, back to the shrine grounds.",
+   "status": "edited"
+  }
+ ]
+}

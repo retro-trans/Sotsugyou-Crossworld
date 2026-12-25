@@ -1,0 +1,106 @@
+{
+ "file": "SF081A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF081A.MSG#0.0",
+   "en": "...Are you Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SF081A.MSG#0.1",
+   "en": "I am. Do you need something?",
+   "status": "edited"
+  },
+  {
+   "id": "SF081A.MSG#0.2",
+   "en": "...Not really.",
+   "status": "edited"
+  },
+  {
+   "id": "SF081A.MSG#0.3",
+   "en": "Then, if you'll excuse me...",
+   "status": "edited"
+  },
+  {
+   "id": "SF081A.MSG#0.4",
+   "en": "...Do you recognize this scrap of paper?",
+   "status": "edited"
+  },
+  {
+   "id": "SF081A.MSG#0.5",
+   "en": "T-that's...",
+   "status": "edited"
+  },
+  {
+   "id": "SF081A.MSG#0.6",
+   "en": "Looks like you do... well, whatever.",
+   "status": "edited"
+  },
+  {
+   "id": "SF081A.MSG#0.7",
+   "en": "Hm? What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF081A.MSG#0.8",
+   "en": "I just wanted to see the face of the idiot who writes his own name on a paper airplane and throws it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF081A.MSG#0.9",
+   "en": "Hey, where did you pick that up?",
+   "status": "edited"
+  },
+  {
+   "id": "SF081A.MSG#0.10",
+   "en": "...Does it matter where?",
+   "status": "edited"
+  },
+  {
+   "id": "SF081A.MSG#0.11",
+   "en": "It does. Wait a second.",
+   "status": "edited"
+  },
+  {
+   "id": "SF081A.MSG#1.0",
+   "en": "What are you doing!",
+   "status": "edited"
+  },
+  {
+   "id": "SF081A.MSG#1.1",
+   "en": "...Don't touch me so casually.",
+   "status": "edited"
+  },
+  {
+   "id": "SF081A.MSG#1.2",
+   "en": "What the heck is her problem?",
+   "status": "edited"
+  },
+  {
+   "id": "SF081A.MSG#2.0",
+   "en": "What's with her... I can't make heads or tails of this.",
+   "status": "edited"
+  },
+  {
+   "id": "SF081A.MSG#2.1",
+   "en": "Huh? What's this?",
+   "status": "edited"
+  },
+  {
+   "id": "SF081A.MSG#3.0",
+   "en": "Matches... did that girl drop them?",
+   "status": "edited"
+  },
+  {
+   "id": "SF081A.MSG#3.1",
+   "en": "Oh well. I'll just give them back next time I see her.",
+   "status": "edited"
+  },
+  {
+   "id": "SF081A.MSG#3.2",
+   "en": "For now, I'll take them back to the shop and leave them there.",
+   "status": "edited"
+  }
+ ]
+}

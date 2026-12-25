@@ -1,0 +1,71 @@
+{
+ "file": "SBG_B00C.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_B00C.MSG#0.0",
+   "en": "Whoa, this is exactly what a soba shop's interior should look like.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B00C.MSG#1.0",
+   "en": "Kitsune soba, tanuki soba...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B00C.MSG#2.0",
+   "en": "Duck and leek mayonnaise soba...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B00C.MSG#2.1",
+   "en": "I can't be the only one who's really curious, can I?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B00C.MSG#3.0",
+   "en": "As expected, tatami seating is the basic for a Japanese restaurant.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B00C.MSG#4.0",
+   "en": "Excuse me. One soba, please.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B00C.MSG#5.0",
+   "en": "Am I really going to order it? Duck and leek mayonnaise soba...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B00C.MSG#6.0",
+   "en": "Excuuuse me (voice cracking). One duck and leek mayonnaise soba!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B00C.MSG#6.1",
+   "en": "Coming right up!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B00C.MSG#6.2",
+   "en": "...What a flavor. It's truly beyond comment.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B00C.MSG#7.0",
+   "en": "Are you planning to eat soba today?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B00C.MSG#8.0",
+   "en": "...Come to think of it, where did the \"poster girl\" go?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B00C.MSG#9.0",
+   "en": "Thanks for the meal.",
+   "status": "edited"
+  }
+ ]
+}

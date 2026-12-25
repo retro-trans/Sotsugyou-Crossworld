@@ -1,0 +1,311 @@
+{
+ "file": "SE027D.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE027D.MSG#0.0",
+   "en": "Huh? Maina?",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#0.1",
+   "en": "Oh, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#0.2",
+   "en": "What are you doing out here in the middle of the night?",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#0.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#1.0",
+   "en": "It's an old wooden shrine.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#1.1",
+   "en": "At this hour, I really can feel a different kind of presence.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#1.2",
+   "en": "...It's a feeling I can't describe.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#2.0",
+   "en": "Looking closely, the sacred object is glowing eerily, or...",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#2.1",
+   "en": "...no, no way.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#3.0",
+   "en": "Let's stop looking. I might start imagining weird things.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#4.0",
+   "en": "The big stone torii looms out of the darkness.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#4.1",
+   "en": "Its overwhelming presence is a little frightening.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#5.0",
+   "en": "Apparently, a torii has the same effect and meaning as a sacred shimenawa rope.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#5.1",
+   "en": "In other words, it symbolizes that beyond this point lies another world.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#5.2",
+   "en": "...So does that mean the place where I'm standing isn't the human world?",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#5.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#6.0",
+   "en": "Supposedly, a torii brings more curses than the shrine itself.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#6.1",
+   "en": "...Let's stop. Only scary thoughts are going to come to mind.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#7.0",
+   "en": "Behind me is an impressive stone staircase.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#7.1",
+   "en": "Just climbing it is pretty exhausting.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#8.0",
+   "en": "It's a staircase you could use for a judo club training camp.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#9.0",
+   "en": "There are hooks on both sides for hanging lanterns.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#9.1",
+   "en": "At festival time, I bet they hang lanterns in a row...",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#10.0",
+   "en": "What is she doing at a shrine?",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#10.1",
+   "en": "Don't tell me, an ox-hour curse ritual?",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#10.2",
+   "en": "...That'd be scary.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#11.0",
+   "en": "She can't hide her anxiety... that's the impression I get.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#12.0",
+   "en": "Maybe she'd feel better if I talked to her...",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#13.0",
+   "en": "What's wrong? Out here in the middle of the night...",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#13.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#13.2",
+   "en": "I can't tell what's wrong if you don't say anything. Or is it something you can't tell anyone?",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#13.3",
+   "en": "...Actually.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#13.4",
+   "en": "I have an awful, uneasy feeling... and I didn't know what to do...",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#13.5",
+   "en": "And before you knew it, you'd ended up here, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#13.6",
+   "en": "...Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#14.0",
+   "en": "I wondered if something might have happened to Father, who's traveling abroad.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#14.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#14.2",
+   "en": "When I thought that...",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#14.3",
+   "en": "No problem. I'm sure he's fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#14.4",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#14.5",
+   "en": "I'm telling you I'm fine, so I'm fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#15.0",
+   "en": "...Hee hee.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#16.0",
+   "en": "Thank you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#16.1",
+   "en": "Don't worry about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#16.2",
+   "en": "But...",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#16.3",
+   "en": "If you think something bad will happen, it does. So don't worry about an uneasy feeling.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#16.4",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#16.5",
+   "en": "If you're still worried, you can call me.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#16.6",
+   "en": "May I?",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#16.7",
+   "en": "A call from you, Maina, is always welcome.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#16.8",
+   "en": "Except",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#16.9",
+   "en": "Yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#16.10",
+   "en": "Not in the middle of the night, though. Spare me that.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#16.11",
+   "en": "Hee hee.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#17.0",
+   "en": "Come on, you'd better head home.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#17.1",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#18.0",
+   "en": "Want me to see you home?",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#18.1",
+   "en": "I'm fine now. I can get home on my own.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#18.2",
+   "en": "Be careful, okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#18.3",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SE027D.MSG#19.0",
+   "en": "Maybe I'll go around back?",
+   "status": "edited"
+  }
+ ]
+}

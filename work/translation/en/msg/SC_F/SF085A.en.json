@@ -1,0 +1,586 @@
+{
+ "file": "SF085A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF085A.MSG#0.0",
+   "en": "...Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#1.0",
+   "en": "What's that?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#2.0",
+   "en": "That's Maki's Trans Am... What's she doing here so early in the morning?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#3.0",
+   "en": "...Hey, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#3.1",
+   "en": "Well, well, Maki coming to visit me for once? What's gotten into you?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#3.2",
+   "en": "Is it not allowed, me visiting you?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#3.3",
+   "en": "No, not at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#3.4",
+   "en": "So, how about it. Want to go for a drive together?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#3.5",
+   "en": "...Right now, huh. What should I do?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#4.0",
+   "en": "Well, what would happen if I said no, knowing Maki's personality...",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#4.1",
+   "en": "...Imagination mode, start.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#5.0",
+   "en": "...Right. I guess it was an imposition, asking so suddenly...",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#5.1",
+   "en": "If you want, we could go another day...",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#5.2",
+   "en": "It's fine. I wanted to go today. See you, Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#6.0",
+   "en": "...This means I should take her up on it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#7.0",
+   "en": "...Yeah, sure. I don't have anything special going on.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#7.1",
+   "en": "I'm the one who invited you, but is the shop okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#7.2",
+   "en": "It's fine. Unc's there.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#8.0",
+   "en": "...You're in a really good mood, aren't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#8.1",
+   "en": "Am I?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#8.2",
+   "en": "Yeah, you're a little different from the usual Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#8.3",
+   "en": "...Maybe it's because the roads are empty.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#8.4",
+   "en": "Well, it beats a traffic jam, but can empty roads alone really put you in a good mood?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#8.5",
+   "en": "What does it matter? It's nothing...",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#8.6",
+   "en": "I'm curious, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#8.7",
+   "en": "Don't worry about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#8.8",
+   "en": "...You sure?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#8.9",
+   "en": "Now then... is there anywhere you want to go?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#8.10",
+   "en": "...Anywhere I want to go?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#8.11",
+   "en": "...The truth is, I invited you on a date, but I'm not used to this kind of thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#8.12",
+   "en": "So you don't know where to go... is that it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#8.13",
+   "en": "Well, yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#8.14",
+   "en": "What do you mean, \"well, yeah\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#8.15",
+   "en": "So I'll take you wherever you want to go, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#8.16",
+   "en": "Hmm... then anywhere you usually go is fine, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#8.17",
+   "en": "Are you really okay with that?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#8.18",
+   "en": "Yeah, I don't mind.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#8.19",
+   "en": "Then we need to kill some time somewhere first.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#8.20",
+   "en": "Killing time... oh, you mean Blue Label?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#8.21",
+   "en": "See, I've hardly ever gone out with a guy, so I don't know where to go.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#8.22",
+   "en": "Sure, anywhere you want to go, Maki. We've got the car navi, so we can go anywhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#8.23",
+   "en": "All right, then how about touring around Hakone?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#8.24",
+   "en": "Yeah. Let's do that.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#9.0",
+   "en": "...To the two of us meeting.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#9.1",
+   "en": "...And to both our dreams.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#9.2",
+   "en": "But is this really okay? Minors alone together at this hour, in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#9.3",
+   "en": "We're not drinking or anything, so it's no problem.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#9.4",
+   "en": "...Right. Don't worry about it, don't worry about it...",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#9.5",
+   "en": "Did you have fun today?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#9.6",
+   "en": "Yeah, of course. I got to see a side of you I didn't expect.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#9.7",
+   "en": "What's that supposed to mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#9.8",
+   "en": "Well, when we first met, I thought you were a nasty girl...",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#9.9",
+   "en": "If we're going there, I thought you were a weirdo too, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#9.10",
+   "en": "Hey, hey, wait. There's more.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#9.11",
+   "en": "Yes, yes. Go ahead and finish.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#9.12",
+   "en": "Now that we've been hanging out, I think you're a girl who doesn't need to put on airs.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#9.13",
+   "en": "Oh, stop it, really...",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#9.14",
+   "en": "Don't blush. It makes me embarrassed too.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#9.15",
+   "en": "...Oh, right, I'll sing a song just for you, Hayato. That okay, Master?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#9.16",
+   "en": "Okay. It's been a while since I heard Maki sing...",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#10.0",
+   "en": "Waking to the wind that brushes my cheek",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#10.1",
+   "en": "What's there is the same feeling as always",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#10.2",
+   "en": "Putting my aching heart into both hands",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#10.3",
+   "en": "I reach out, this feeling of mine, please let it reach you...",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#11.0",
+   "en": "Oh...",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#11.1",
+   "en": "...I haven't heard her in a while, but I've never heard her this good. I guess it's true what they say, love changes a woman.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#11.2",
+   "en": "...Oh? Is she in love with someone?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#11.3",
+   "en": "Don't play dumb, lover boy.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#11.4",
+   "en": "...Heh, thanks.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#12.0",
+   "en": "...So, how was it? My song.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#12.1",
+   "en": "Yeah. It was really good.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#12.2",
+   "en": "How was it good?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#12.3",
+   "en": "How do I put it, I don't know much about music, but... it calmed me down. I thought it was really good.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#12.4",
+   "en": "I see, good... actually, there's something I want to tell you, Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#12.5",
+   "en": "Heeey! Japanese, and Maki! Long time no see!",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#12.6",
+   "en": "There he is.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#13.0",
+   "en": "Geez, Fred! You weren't invited. I came here with Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#13.1",
+   "en": "Oh, shit! Can you believe this!",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#13.2",
+   "en": "Hayato, forget this idiot, let's go over there.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#13.3",
+   "en": "Y-yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#13.4",
+   "en": "Heeey, Japanese! How'd you get Maki to give up?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#13.5",
+   "en": "I-idiot! What are you saying!",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#13.6",
+   "en": "Beats me. I don't know either.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#13.7",
+   "en": "Japanese, I'm bitter about losing Maki, but now that it's happened, I'll give you my blessing!",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#13.8",
+   "en": "Then tonight's on Fred, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#13.9",
+   "en": "Of course. A toast for the Japanese and Maki!",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#13.10",
+   "en": "Fred. Enough with the \"Japanese\" already. I'm Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#13.11",
+   "en": "OK, Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#14.0",
+   "en": "...Oh boy.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#14.1",
+   "en": "Servicemen don't have much in the way of entertainment, so we should cut him a little slack.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#14.2",
+   "en": "...Oh yeah? Yet you're the one who found him a nuisance, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#14.3",
+   "en": "I-idiot, that's not true!",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#14.4",
+   "en": "Ha ha ha.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#14.5",
+   "en": "...Hey, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#14.6",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#14.7",
+   "en": "Did you have fun today?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#14.8",
+   "en": "Honestly? It was so hectic I didn't know what was going on.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#14.9",
+   "en": "I see... I guess you really shouldn't do things you're not used to.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#14.10",
+   "en": "Oh, right, next date, I'll decide the route. Okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#14.11",
+   "en": "Oh? Where would you go if you picked, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#14.12",
+   "en": "...There.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#14.13",
+   "en": "...The sky?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#14.14",
+   "en": "That's right. When I can fly, I'll take you. I want to show you the night sky you love from a closer place.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#14.15",
+   "en": "...Thanks, Hayato. I'll leave it to you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#14.16",
+   "en": "All right, leave it to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#14.17",
+   "en": "...I feel like I could leave other things to you too.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#14.18",
+   "en": "Huh? What did you say?",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#14.19",
+   "en": "It's nothing. Come on, let's go home. I'll drive you to Fieldscape.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#15.0",
+   "en": "Thank you for today... I'm looking forward to you taking me up to the sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#15.1",
+   "en": "Yeah. Look forward to it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#15.2",
+   "en": "...See you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#15.3",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#16.0",
+   "en": "...To the sky, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#16.1",
+   "en": "Well then, I think I'll go to bed now.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#16.2",
+   "en": "...Oh, but first, I'll go show my face at the shop for once.",
+   "status": "edited"
+  },
+  {
+   "id": "SF085A.MSG#16.3",
+   "en": "I wonder if Unc is still going strong as ever.",
+   "status": "edited"
+  }
+ ]
+}

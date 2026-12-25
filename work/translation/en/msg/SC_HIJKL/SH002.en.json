@@ -1,0 +1,351 @@
+{
+ "file": "SH002.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SH002.MSG#0.0",
+   "en": "Well, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#0.1",
+   "en": "Hey, Reiko.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#0.2",
+   "en": "What happened to helping Kamijo?",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#0.3",
+   "en": "I'm off today.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#0.4",
+   "en": "Isn't it more like \"off today, too\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#0.5",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#1.0",
+   "en": "Yokohama's signature exotic spot: Yokohama Chinatown.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#2.0",
+   "en": "The exotic neon and decorations glitter brilliantly.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#2.1",
+   "en": "A town that gives visitors an atmosphere beyond time and place...",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#3.0",
+   "en": "The shop-front displays in Chinatown are amazing.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#3.1",
+   "en": "Dragons and tigers, of course, and lately there are even pandas.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#3.2",
+   "en": "Come to think of it, there's supposedly a Chinese restaurant around here run by Seika's chairman... Takagi, was it?",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#3.3",
+   "en": "Seika's board does a bit of everything, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#3.4",
+   "en": "Not that it's my business, but I worry it'll go bankrupt...",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#3.5",
+   "en": "Come to think of it, the name of the girl standing in front of me right now is Reiko Takagi...",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#3.6",
+   "en": "...No way. Let's try not to think about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#4.0",
+   "en": "A golden dragon. Is it gold leaf over carved wood?",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#4.1",
+   "en": "It's a renewal of something I found in Nanjing.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#4.2",
+   "en": "Wow, you know a lot.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#4.3",
+   "en": "Well, it is my restaurant, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#4.4",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#5.0",
+   "en": "What about that giant panda over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#5.1",
+   "en": "A custom piece I had the decorative craftsmen of Tiger Balm Garden make.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#5.2",
+   "en": "About how much did it cost?",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#5.3",
+   "en": "I don't remember.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#5.4",
+   "en": "Don't blame me if you go bankrupt.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#5.5",
+   "en": "Don't worry. The Takagi Group won't so much as flinch at this much.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#6.0",
+   "en": "Then what about that giant dumpling over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#6.1",
+   "en": "I know nothing about something so utterly lacking in taste.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#6.2",
+   "en": "I think the giant panda is pretty much the same thing...",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#7.0",
+   "en": "There are a lot of tourists at this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#7.1",
+   "en": "As expected of Yokohama's number one tourist spot.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#8.0",
+   "en": "If I listen closely, I can hear languages other than Japanese, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#9.0",
+   "en": "As one of Yokohama's top tourist spots, all sorts of dialects are flying around.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#9.1",
+   "en": "Tourists come from all over Japan, after all...",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#10.0",
+   "en": "Why is she in her uniform?",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#10.1",
+   "en": "A rich young lady like her wearing nothing but a uniform... I wonder if there's some reason.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#11.0",
+   "en": "She's been going back and forth through Chinatown for a while now.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#11.1",
+   "en": "She'd stand out anyway, and in a Seika uniform she stands out even more.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#11.2",
+   "en": "...Does she know she stands out?",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#11.3",
+   "en": "She probably does.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#12.0",
+   "en": "What's she here for?",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#12.1",
+   "en": "I'll ask, for now.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#12.2",
+   "en": "Or maybe there's no need to ask?",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#13.0",
+   "en": "Here for a meal?",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#13.1",
+   "en": "It's still too early for that.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#13.2",
+   "en": "Then, dim sum, perhaps?",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#13.3",
+   "en": "Unfortunately I'm not in the habit of drinking tea alone. Besides, I'm not good with greasy food.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#14.0",
+   "en": "Well, that's because you've never had real Chinese food, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#14.1",
+   "en": "Is that so?",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#14.2",
+   "en": "Some of the dishes are light and delicious, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#14.3",
+   "en": "As expected, four thousand years of Chinese flavor is different, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#14.4",
+   "en": "Precisely.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#15.0",
+   "en": "What are you doing here, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#15.1",
+   "en": "I came looking for a good place to eat.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#15.2",
+   "en": "How fortunate.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#15.3",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#15.4",
+   "en": "There's a restaurant of mine nearby, you see.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#16.0",
+   "en": "But I won't tell you its name.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#16.1",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#16.2",
+   "en": "If I told you the name, a proud person like you would surely say something like \"A samurai doesn't eat...\" and refuse to go in.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#16.3",
+   "en": "You know me well.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#16.4",
+   "en": "I'm a proud person myself, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#17.0",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#18.0",
+   "en": "Well, I'll be going.",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#18.1",
+   "en": "Where to?",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#18.2",
+   "en": "Heh, ask the wind...",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#19.0",
+   "en": "Well, where should I go now?",
+   "status": "edited"
+  },
+  {
+   "id": "SH002.MSG#20.0",
+   "en": "Surely it can't be this restaurant...",
+   "status": "edited"
+  }
+ ]
+}

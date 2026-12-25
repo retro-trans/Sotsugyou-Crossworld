@@ -1,0 +1,46 @@
+{
+ "file": "SC073A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC073A.MSG#0.0",
+   "en": "Oh, did you come to eat a parfait too, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC073A.MSG#0.1",
+   "en": "Y-yeah, sort of. What about you, Mami?",
+   "status": "edited"
+  },
+  {
+   "id": "SC073A.MSG#0.2",
+   "en": "Mami's totally full! I'm just on my way home!",
+   "status": "edited"
+  },
+  {
+   "id": "SC073A.MSG#0.3",
+   "en": "I see. Well, see you.",
+   "status": "edited"
+  },
+  {
+   "id": "SC073A.MSG#0.4",
+   "en": "Bye-bye!",
+   "status": "edited"
+  },
+  {
+   "id": "SC073A.MSG#1.0",
+   "en": "Mami says she's full... I wonder how much she ate?",
+   "status": "edited"
+  },
+  {
+   "id": "SC073A.MSG#1.1",
+   "en": "...What's that thing three waiters are clearing away...",
+   "status": "edited"
+  },
+  {
+   "id": "SC073A.MSG#1.2",
+   "en": "............I'm starting to feel sick. I'm gonna stop thinking about it.",
+   "status": "edited"
+  }
+ ]
+}

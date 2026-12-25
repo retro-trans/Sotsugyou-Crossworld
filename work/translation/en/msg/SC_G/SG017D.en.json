@@ -1,0 +1,381 @@
+{
+ "file": "SG017D.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG017D.MSG#0.0",
+   "en": "Oh, Shinjo!",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#1.0",
+   "en": "Huh, Megumi, waiting for the bus?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#1.1",
+   "en": "Yes. What about you, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#1.2",
+   "en": "Same as ever.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#1.3",
+   "en": "Oh my.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#1.4",
+   "en": "Looks like the bus won't be here for a while.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#1.5",
+   "en": "Yes. About ten more minutes, I think?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#1.6",
+   "en": "Then I'll keep you company until the bus comes.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#1.7",
+   "en": "Oh, really? Thank you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#2.0",
+   "en": "The bus still isn't here.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#2.1",
+   "en": "It seems like it'll take a little longer...",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#3.0",
+   "en": "Hey, what's that bundle?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#3.1",
+   "en": "Oh, it's my shrine maiden outfit.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#3.2",
+   "en": "Oh, did you have shrine maiden work today?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#3.3",
+   "en": "Yes. Construction on a new house is about to start, so my grandfather and I went to perform a purification prayer.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#3.4",
+   "en": "I see. So where's the old man?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#3.5",
+   "en": "My grandfather was invited somewhere by the client. Probably for some sake, I think?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#3.6",
+   "en": "I get it, so you came back ahead of him, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#3.7",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#4.0",
+   "en": "Right, you can't exactly go out in your shrine maiden outfit.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#4.1",
+   "en": "Yes. I change over there.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#4.2",
+   "en": "And the old man does too, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#4.3",
+   "en": "That's right.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#5.0",
+   "en": "Come to think of it, I haven't ridden a bus once since I came to Naka Ward.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#5.1",
+   "en": "Oh, really?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#5.2",
+   "en": "Yeah. Besides trains, I walk everywhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#5.3",
+   "en": "You're amazing, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#5.4",
+   "en": "Am I? I'm just not good with buses and stuff. It feels like someone's forcing a schedule on me.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#6.0",
+   "en": "...Oh my, you sound just like Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#6.1",
+   "en": "Huh, Nishikawa says the same thing?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#6.2",
+   "en": "Yes. Maki absolutely refuses to ride the bus. She says, \"No way, never the bus.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#6.3",
+   "en": "Well, she's got a car... Wait, but you can't drive to school, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#6.4",
+   "en": "Right, of course not.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#6.5",
+   "en": "So what does she do? Don't tell me she walks?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#6.6",
+   "en": "She takes a taxi to school.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#6.7",
+   "en": "...That gets expensive.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#6.8",
+   "en": "Yes. But Maki's family is rich, so she seems fine with it.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#6.9",
+   "en": "Impressive.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#7.0",
+   "en": "Megumi, don't you want to get some kind of license?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#7.1",
+   "en": "M-me?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#7.2",
+   "en": "Yeah. A car or a motorcycle, say. Getting a license is allowed, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#7.3",
+   "en": "...I'm hopeless with that sort of thing. I'm too slow with machines.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#7.4",
+   "en": "Slow? Hardly. The way you moved in that incident on the shopping street was incredible. Your athletic ability and reflexes are really something.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#8.0",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#8.1",
+   "en": "Hey, what's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#8.2",
+   "en": "...You must think I'm awful, Shinjo. A girl this... violent.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#8.3",
+   "en": "That was self-defense, wasn't it? It's got nothing to do with that.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#8.4",
+   "en": "But normal girls can't do something like that. And I might have hurt those men...",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#8.5",
+   "en": "Megumi...",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#8.6",
+   "en": "I don't want to, but my body just moves. My grandfather has taught me the naginata and aikido since I was little... so my body moves without my even thinking.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#8.7",
+   "en": "You must hate a violent girl like me, too, Shinjo. A girl is supposed to be much quieter, kinder, and more ladylike...",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#8.8",
+   "en": "But you are quiet, kind, and ladylike, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#8.9",
+   "en": "No, I'm not... I'm...",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#8.10",
+   "en": "Don't let it bother you.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#8.11",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#8.12",
+   "en": "By that logic, every girl who does martial arts would be violent. And there's no way that's true.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#8.13",
+   "en": "But... but...",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#8.14",
+   "en": "Megumi, you're a quiet, kind, ladylike girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#8.15",
+   "en": "...Shinjo...",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#8.16",
+   "en": "I think you're fine just as you are. If there's anything to fix, it's the way you brood over it. Deciding on your own like that isn't good.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#8.17",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#8.18",
+   "en": "Have more confidence in yourself.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#8.19",
+   "en": "...You're right. I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#9.0",
+   "en": "I won't say things like that anymore. I'm sorry, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#9.1",
+   "en": "That's right, you're always better off smiling.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#9.2",
+   "en": "...Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#10.0",
+   "en": "...Anyway, getting back to what we were saying.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#10.1",
+   "en": "Huh... oh, the license? But really, I can't. Martial arts reflexes and athleticism are different from driving a car, I think. My friend told me, too, \"Maybe you're not cut out for it.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#10.2",
+   "en": "Do you think so...?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#11.0",
+   "en": "...Anyway, getting back to what we were saying.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#11.1",
+   "en": "Huh... oh, the license? But really, I can't. Martial arts reflexes and athleticism are different from driving a car, I think. Maki told me, too, \"Maybe you're not cut out for it.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#11.2",
+   "en": "Do you think so...?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#12.0",
+   "en": "...Oh, the bus is here.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#12.1",
+   "en": "Then I guess I'll get going, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017D.MSG#12.2",
+   "en": "Well then, Shinjo, see you...",
+   "status": "edited"
+  }
+ ]
+}

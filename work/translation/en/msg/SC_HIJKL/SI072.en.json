@@ -1,0 +1,41 @@
+{
+ "file": "SI072.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SI072.MSG#0.0",
+   "en": "Oh, welcome!",
+   "status": "edited"
+  },
+  {
+   "id": "SI072.MSG#0.1",
+   "en": "Hey!",
+   "status": "edited"
+  },
+  {
+   "id": "SI072.MSG#0.2",
+   "en": "The tatami room is open, so go ahead. See you!",
+   "status": "edited"
+  },
+  {
+   "id": "SI072.MSG#0.3",
+   "en": "Huh, a delivery?",
+   "status": "edited"
+  },
+  {
+   "id": "SI072.MSG#0.4",
+   "en": "That's about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SI072.MSG#0.5",
+   "en": "That's a little disappointing.",
+   "status": "edited"
+  },
+  {
+   "id": "SI072.MSG#0.6",
+   "en": "You're not here to eat soba while looking at girls, are you? Well, enjoy!",
+   "status": "edited"
+  }
+ ]
+}

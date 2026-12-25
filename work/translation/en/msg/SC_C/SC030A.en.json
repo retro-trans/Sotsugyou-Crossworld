@@ -1,0 +1,306 @@
+{
+ "file": "SC030A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC030A.MSG#0.0",
+   "en": "Oh! Shin-chan!",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#0.1",
+   "en": "Hey, out shopping?",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#0.2",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#1.0",
+   "en": "The shopping street around here is known as a tourist spot, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#1.1",
+   "en": "It's even in the travel guides.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#1.2",
+   "en": "\"A shopping street that keeps the charm of old Yokohama,\" they say.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#2.0",
+   "en": "Fieldscape, where I'm mooching off my uncle, is on a corner of this shopping street too.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#2.1",
+   "en": "A lot of the shops around here are run by people my uncle knows.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#3.0",
+   "en": "I'll stop looking. I didn't come here to shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#4.0",
+   "en": "It looks well maintained.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#4.1",
+   "en": "I can almost hear the trees rustling in the gentle cool breeze.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#5.0",
+   "en": "Plenty of greenery is a good thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#5.1",
+   "en": "Above all, it calms the heart.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#6.0",
+   "en": "Why don't roadside trees ever grow fruit?",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#6.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#7.0",
+   "en": "What a refreshing blue sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#7.1",
+   "en": "Looks like it's gonna be hot again today... Mami's bad with heat.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#8.0",
+   "en": "The blue sky looks like blue Hawaii sherbet, doesn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#8.1",
+   "en": "...Shaved ice, huh. A summer classic.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#8.2",
+   "en": "And watermelon and chilled Chinese noodles, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#8.3",
+   "en": "...Yeah, those are definitely summer things.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#9.0",
+   "en": "Someday I want to reach that sky...",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#9.1",
+   "en": "Shin-chan, what have you been looking at this whole time?",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#9.2",
+   "en": "The sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#9.3",
+   "en": "Doesn't that cloud over there look like a bean-jam bun?",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#9.4",
+   "en": "Mami, all you ever talk about is food.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#9.5",
+   "en": "Well, Mami's still growing!",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#10.0",
+   "en": "msg",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#11.0",
+   "en": "Maybe she came to do some shopping.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#12.0",
+   "en": "Her outfit is covered in frills...",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#12.1",
+   "en": "She looks just like a doll.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#12.2",
+   "en": "...It might actually suit Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#13.0",
+   "en": "Why are you staring at me like that?",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#13.1",
+   "en": "Well, I was thinking that's a cute outfit.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#13.2",
+   "en": "Is it only the clothes that are cute?",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#14.0",
+   "en": "...Well... um...",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#14.1",
+   "en": "Shin-chan's so cute when he's embarrassed.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#14.2",
+   "en": "............Look, about that.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#15.0",
+   "en": "Are you shopping too, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#15.1",
+   "en": "What about you, Mami?",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#15.2",
+   "en": "Shopping, of course!",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#15.3",
+   "en": "Mami's mom works too, so Mami's the one who buys the ingredients for meals.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#15.4",
+   "en": "Funny, but I don't think I've ever run into you at this time of day before.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#15.5",
+   "en": "You're just imagining things, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#16.0",
+   "en": "Why is there so much ice cream and stuff in with the meal ingredients?",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#16.1",
+   "en": "Does it bother you?",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#16.2",
+   "en": "It does.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#16.3",
+   "en": "Hehe, I'll tell only you, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#17.0",
+   "en": "Ice cream tempura is really good!",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#17.1",
+   "en": "............Seriously?",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#17.2",
+   "en": "Yep. Seriously!",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#17.3",
+   "en": "I'll have to try it sometime.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#18.0",
+   "en": "What do you do about meals, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#18.1",
+   "en": "Whatever works.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#18.2",
+   "en": "Do you eat out, or cook for yourself?",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#18.3",
+   "en": "Yeah, something like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#18.4",
+   "en": "Then you can cook! Wow... Mami's really bad at cooking.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#18.5",
+   "en": "Don't worry, girls get good at it naturally.",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#18.6",
+   "en": "Really?!",
+   "status": "edited"
+  },
+  {
+   "id": "SC030A.MSG#18.7",
+   "en": "Really.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,561 @@
+{
+ "file": "SA011A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA011A.MSG#0.0",
+   "en": "They're still racing at this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#0.1",
+   "en": "It's a wonder they don't get complaints...",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#1.0",
+   "en": "Then again, maybe nobody lives around here.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#1.1",
+   "en": "......Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#1.2",
+   "en": "Kiyomi?",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#2.0",
+   "en": "You're still riding even at this hour?",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#3.0",
+   "en": "Yo, if it isn't Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#3.1",
+   "en": "Hey, Kiyomi. You look like you're having a great time.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#3.2",
+   "en": "Of course I am. That's why I'm out here.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#3.3",
+   "en": "You ride here too, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#3.4",
+   "en": "Of course. I think I can post a good time today.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#4.0",
+   "en": "This is the far end of the pier. There's a pretty big lot, and the circuit's made of tires and those construction triangle poles... what are they called, the ones that flash at construction sites...",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#4.1",
+   "en": "Looks like there's a course on the other side too. On this side, lots of bikes are running, competing hard to show off their skills.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#4.2",
+   "en": "Seriously, there's nothing beyond speed.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#4.3",
+   "en": "You serious? If so, I overestimated you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#4.4",
+   "en": "What's on the other side isn't speed. It's something else.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#4.5",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#4.6",
+   "en": "I know a guy who went beyond it, to the other side.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#4.7",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#4.8",
+   "en": "My father.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#5.0",
+   "en": "...Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#5.1",
+   "en": "Don't worry about it. It's old history.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#6.0",
+   "en": "The course on the other side looks like four-wheelers only. They're doing something called zero-yon.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#6.1",
+   "en": "By the way, do you know what zero-yon really is? It's a brutal race between four-wheelers, \"yon\" as in four, fitted with Zero fighter engines.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SA011A.MSG#6.2",
+   "en": "There's no such race.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#6.3",
+   "en": "You're no fun at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#6.4",
+   "en": "I have no intention of being nice to you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#7.0",
+   "en": "It's a small course, but a really well-made one.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#7.1",
+   "en": "Here's the layout. Start on the home straight, then a chicane to the right, and right after that, a hairpin to the left.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#7.2",
+   "en": "Shift straight up to sixth and you hit a top speed of 500 km/h on the three-kilometer Mass Drive Straight. Then you brake all the way down to third gear and take a right-angle left corner...",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#7.3",
+   "en": "And past that is the terrifying 720-degree Double Typhoon Bank. Clear it with power and skill!",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#8.0",
+   "en": "Where's there a course like that? Huh?!",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#8.1",
+   "en": "...Ow, you really hit me. And with a closed fist, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#8.2",
+   "en": "Damn, she faked me out. She must be pretty used to fighting.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#8.3",
+   "en": "I'm used to dealing with idiots.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#9.0",
+   "en": "...It's amazing.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#9.1",
+   "en": "What's amazing?",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#9.2",
+   "en": "The road is this wide, yet every machine runs the exact same line.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#9.3",
+   "en": "Everybody wants to be the fastest. That's why it ends up the same line.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#9.4",
+   "en": "Hmm, I kind of get it, and kind of don't...",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#9.5",
+   "en": "Well, it's like how you read the wind, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#9.6",
+   "en": "Oh, now I sort of get it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#10.0",
+   "en": "It's starting to get faintly bright.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#10.1",
+   "en": "Summer dawns come early.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#11.0",
+   "en": "There's a certain color to the moment night turns into morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#11.1",
+   "en": "From dark blue, the color of night, to grape purple, then for just an instant milky white, and then blue sky, a summer sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#11.2",
+   "en": "What a dreamlike sight.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#12.0",
+   "en": "At this hour, there are hardly any spectators.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#13.0",
+   "en": "Hey, Kiyomi, you'd rather ride than watch, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#14.0",
+   "en": "Of course I do! What a stupid thing to ask.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#14.1",
+   "en": "Hey, hey, don't get so mad. Maybe your blood pressure's high?",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#14.2",
+   "en": "Why do I need you worrying about my blood pressure?!",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#14.3",
+   "en": "Don't get so worked up.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#15.0",
+   "en": "You're the one making me mad!",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#16.0",
+   "en": "And that's because I care about you, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#16.1",
+   "en": "After the punch, a kick?",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#16.2",
+   "en": "I'm not interested in tasting your racing boots.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#17.0",
+   "en": "Sure enough, there aren't many spectators at this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#17.1",
+   "en": "Working adults have it rough, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#17.2",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#17.3",
+   "en": "They've got their jobs and everything.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#17.4",
+   "en": "Unlike school, skipping work hits your livelihood directly.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#17.5",
+   "en": "School hits your livelihood too.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#17.6",
+   "en": "Oh?",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#17.7",
+   "en": "You can't earn your credits.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#18.0",
+   "en": "...Everyone's so serious about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#18.1",
+   "en": "Everybody who rides here is entrusting their dreams to their machine.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#18.2",
+   "en": "I won't stand for anyone riding this course as a joke.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#18.3",
+   "en": "Entrusting your dreams to a machine... That's a nice way to put it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#18.4",
+   "en": "Everybody just loves riding.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#18.5",
+   "en": "Like they couldn't live without this baby.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#19.0",
+   "en": "But looking around, I noticed this circuit has no start or finish.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#19.1",
+   "en": "The rider decides the start and the finish. That's the rule here.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#19.2",
+   "en": "You ride in whatever way suits you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#19.3",
+   "en": "Yeah, pretty much.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#20.0",
+   "en": "...By the way, who's the fastest rider on this circuit?",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#21.0",
+   "en": "Probably, nine times out of ten, me.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#21.1",
+   "en": "Oh, is that so?",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#21.2",
+   "en": "And if it isn't, then everybody who rides here thinks they're the champ.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#21.3",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#21.4",
+   "en": "By the way, I think the top four-wheeler is the black Trans Am.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#22.0",
+   "en": "...She seems way more cheerful than whenever I run into her anywhere else.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#22.1",
+   "en": "She's as blunt and curt as ever.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#23.0",
+   "en": "...So cool.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#23.1",
+   "en": "When she's in a place like this, Kiyomi looks more dashing than most guys.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#23.2",
+   "en": "If I were a girl, I might end up calling her \"big sister\" without thinking...",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#23.3",
+   "en": "...Let's stop with the pointless imagining.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#24.0",
+   "en": "The usual standoffish Kiyomi is charming too, but a smile is still the best look on a girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#25.0",
+   "en": "...You really love racing, don't you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#25.1",
+   "en": "Duh!",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#25.2",
+   "en": "If I could, I'd skip school and focus on racing.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#25.3",
+   "en": "Oh, you're serious.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#25.4",
+   "en": "But my dad told me I at least had to graduate high school.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#25.5",
+   "en": "Even you can't stand up to your dad, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#25.6",
+   "en": "Leave me alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#26.0",
+   "en": "...Hey, got a sec?",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#26.1",
+   "en": "Sure. What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#26.2",
+   "en": "Do you like motorsports?",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#26.3",
+   "en": "I do. But my specialty is more the motorsport that happens up there.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#26.4",
+   "en": "Why are you pointing up?",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#26.5",
+   "en": "That's my stage.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#26.6",
+   "en": "Space? Are you going to be an astronaut or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#26.7",
+   "en": "That'd be cool, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#26.8",
+   "en": "\"Too,\" huh. So you're not going to be an astronaut.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#26.9",
+   "en": "Exactly. The sky is what I'm aiming for. Aerobatic planes. Motorsport played out in the big sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#26.10",
+   "en": "Wow.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#26.11",
+   "en": "Someday I'll make it there. To the big sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#26.12",
+   "en": "I definitely think you can do it, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#27.0",
+   "en": "Well, I guess it's about time I made myself scarce.",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#27.1",
+   "en": "See ya, Shinjo!",
+   "status": "edited"
+  },
+  {
+   "id": "SA011A.MSG#27.2",
+   "en": "Don't pull an all-nighter, Kiyomi.",
+   "status": "edited"
+  }
+ ]
+}

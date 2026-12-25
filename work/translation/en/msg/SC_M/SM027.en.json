@@ -1,0 +1,226 @@
+{
+ "file": "SM027.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM027.MSG#0.0",
+   "en": "Hey, if it isn't Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#0.1",
+   "en": "Hm? ... Oh, Ryu?",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#0.2",
+   "en": "It's been forever! Hey, if you're in town, at least give me a call.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#0.3",
+   "en": "Ha ha ha, sorry, sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#1.0",
+   "en": "This is Ryu Yokoyama. He's two years younger, a first-year in high school, but he's been my best friend since my middle-school days.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#1.1",
+   "en": "You couldn't exactly call him a model citizen, but he's a pretty easygoing guy.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#1.2",
+   "en": "Don't be ridiculous. If I'm a delinquent, you're about the same, aren't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#2.0",
+   "en": "Ryu, you go to Akaishi Academy, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#2.1",
+   "en": "Yeah. It's all boarding, so it's suffocating as hell.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#2.2",
+   "en": "You say that, but I bet you sneak out of the dorm and run around anyway.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#2.3",
+   "en": "I don't sneak out.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#2.4",
+   "en": "Liar.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#2.5",
+   "en": "It's true. See, our dorm has a weird rule. If you beat up the dorm mother, you're free to break curfew, no questions asked.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#2.6",
+   "en": "... So you do sneak out.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#2.7",
+   "en": "That's why it doesn't count as sneaking out.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#2.8",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#2.9",
+   "en": "Including me, there aren't five guys who can beat up the dorm mother and wipe out a curfew violation.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#3.0",
+   "en": "... Well, you do have fast fists.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#3.1",
+   "en": "You're one to talk.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#3.2",
+   "en": "I quit all that after starting high school. Come on, believe me already.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#3.3",
+   "en": "Hmm, I wonder?",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#4.0",
+   "en": "Anyway, it's been a while. Haven't seen each other in about half a year, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#4.1",
+   "en": "Not since you started high school, so yeah, about that long.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#4.2",
+   "en": "Right, it really has been a while.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#4.3",
+   "en": "Actually, I'm staying with Unc during summer vacation. I plan to be in Yokohama for a while.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#4.4",
+   "en": "I see... Oh, that Fieldscape place?",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#4.5",
+   "en": "That's the one. Come visit.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#4.6",
+   "en": "Hmm, I'll pass. Your uncle's always been tough for me to deal with.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#4.7",
+   "en": "Ha ha ha, it's always been that way.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#4.8",
+   "en": "Seriously, I can't beat your uncle, whether it's talking or fists.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#5.0",
+   "en": "More importantly, tell me where you live. I'll come visit you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#5.1",
+   "en": "I'm in the dorm, so there's no point going to my house. Outsiders aren't allowed in the dorm.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#5.2",
+   "en": "I see... But why won't you tell me where you live? It's always bugged me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#5.3",
+   "en": "Forget it. Anyway, you'll be in Naka Ward all summer vacation, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#5.4",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#5.5",
+   "en": "Then we'll run into each other. I'm out and about quite a bit.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#5.6",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#6.0",
+   "en": "Still, it's been a while. Are you still doing that flying thing?",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#6.1",
+   "en": "Sort of.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#6.2",
+   "en": "I can't help you out, but, well, good luck.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#6.3",
+   "en": "Yeah. Thanks.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#7.0",
+   "en": "Well, I'm off.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#7.1",
+   "en": "Okay. See you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM027.MSG#7.2",
+   "en": "Yeah.",
+   "status": "edited"
+  }
+ ]
+}

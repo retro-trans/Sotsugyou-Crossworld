@@ -1,0 +1,26 @@
+{
+ "file": "SC074A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC074A.MSG#0.0",
+   "en": "Hey, if it isn't Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC074A.MSG#0.1",
+   "en": "Oh, Shin-chan. Gotta go!",
+   "status": "edited"
+  },
+  {
+   "id": "SC074A.MSG#0.2",
+   "en": "Ah, hey!",
+   "status": "edited"
+  },
+  {
+   "id": "SC074A.MSG#1.0",
+   "en": "............What's the rush?",
+   "status": "edited"
+  }
+ ]
+}

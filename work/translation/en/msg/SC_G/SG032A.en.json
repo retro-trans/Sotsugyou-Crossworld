@@ -1,0 +1,196 @@
+{
+ "file": "SG032A.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG032A.MSG#0.0",
+   "en": "Oh, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#0.1",
+   "en": "Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#1.0",
+   "en": "The shopping mall is bustling with shoppers... Are you shopping too, Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#1.1",
+   "en": "Yes. My washing machine has started acting up.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#1.2",
+   "en": "Washing machine?",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#1.3",
+   "en": "Yes. It's old, so I figured it's about time I replaced it...",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#2.0",
+   "en": "Come to think of it, is that a washing machine catalog in your hand?",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#2.1",
+   "en": "Yes. But they all look the same to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#2.2",
+   "en": "Well, it doesn't make much difference which maker you pick.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#2.3",
+   "en": "If I'd known, I should have asked Maki to come along.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#3.0",
+   "en": "Nishikawa?",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#3.1",
+   "en": "Yes. Maki knows all about machines.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#3.2",
+   "en": "Want me to take a look?",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#3.3",
+   "en": "Oh, Shinjo, do you know about this stuff?",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#3.4",
+   "en": "Well, as much as the average guy. Let's see...",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#3.5",
+   "en": "Fully automatic, with a dryer... maybe I should go all out and get the set.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#3.6",
+   "en": "In that case... this range is about right. How's it look for your budget?",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#3.7",
+   "en": "...It's fine, just within my budget. All right, let's go with this one.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#4.0",
+   "en": "Maki?",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#4.1",
+   "en": "Yes. I have a friend named Maki Nishikawa. She knows all about machines.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#4.2",
+   "en": "Want me to take a look?",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#4.3",
+   "en": "Oh, Shinjo, do you know about this stuff?",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#4.4",
+   "en": "Well, as much as the average guy. Let's see...",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#4.5",
+   "en": "Fully automatic, with a dryer... maybe I should go all out and get the set.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#4.6",
+   "en": "In that case... this range is about right. How's it look for your budget?",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#4.7",
+   "en": "...It's fine, just within my budget. All right, let's go with this one.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#5.0",
+   "en": "Well, this one should be no problem.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#5.1",
+   "en": "Thank you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#6.0",
+   "en": "Speaking of washing machines, there's an electronics store at the back of the mall. Going there?",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#6.1",
+   "en": "Yes, that's the plan...",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#6.2",
+   "en": "Let me give you a tip. At that store, there are letters lined up under the price tags... and if you convert them to numbers like that, it tells you roughly how far they'll knock the price down.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#6.3",
+   "en": "Oh, is that so? Got it.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#6.4",
+   "en": "I think you can bargain hard. You'll nail it.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#6.5",
+   "en": "Yes, I'll give it a try.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#7.0",
+   "en": "Good luck.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#7.1",
+   "en": "Yes. Thank you.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#8.0",
+   "en": "Well, I'm off.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032A.MSG#8.1",
+   "en": "Yes. Well then, Shinjo, see you...",
+   "status": "edited"
+  }
+ ]
+}

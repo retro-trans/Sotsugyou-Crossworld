@@ -1,0 +1,206 @@
+{
+ "file": "SD025D.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD025D.MSG#0.0",
+   "en": "Huh? Isn't that Yurika?",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#1.0",
+   "en": "Yurika is standing in front of Jurassic Parlor.",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#1.1",
+   "en": "She hasn't spotted me yet.",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#2.0",
+   "en": "For now, there's nobody around.",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#3.0",
+   "en": "Jurassic Parlor... What an amazing sign, every time.",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#3.1",
+   "en": "If they were going to do that, they should've made it 3D.",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#3.2",
+   "en": "Then they could've given Chinatown a real run for its money.",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#4.0",
+   "en": "Yurika is looking into the shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#4.1",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#4.2",
+   "en": "Did she notice me?",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#5.0",
+   "en": "Oh, she's looking this way.",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#5.1",
+   "en": "What's up? Do you need something?",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#5.2",
+   "en": "Busted?",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#5.3",
+   "en": "Even if you hide behind a utility pole, you can't hide your shadow.",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#5.4",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#6.0",
+   "en": "Yurika isn't going inside... which means...",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#6.1",
+   "en": "...Is she on a diet?",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#7.0",
+   "en": "That's not like you, Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#7.1",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#7.2",
+   "en": "Why aren't you going into the shop?",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#7.3",
+   "en": "It's a secret.",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#8.0",
+   "en": "Aren't you going to eat today?",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#8.1",
+   "en": "Tee-hee, Yurika isn't always eating, you know.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SD025D.MSG#8.2",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#8.3",
+   "en": "What?! Is that how you see Yurika, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#8.4",
+   "en": "Geez. Yurika's definitely not stopping in today.",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#9.0",
+   "en": "I'm definitely not stopping in!",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#9.1",
+   "en": "Yeah, yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#9.2",
+   "en": "Hey, you're treating me like a kid!",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#9.3",
+   "en": "No, I was worried you might have no appetite...",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#9.4",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#10.0",
+   "en": "Yep.",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#11.0",
+   "en": "Sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#11.1",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#11.2",
+   "en": "Yurika didn't notice you were watching over me with that kind of feeling.",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#11.3",
+   "en": "Don't worry about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#11.4",
+   "en": "But, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#11.5",
+   "en": "Don't make that face. You look lovelier smiling, Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#12.0",
+   "en": "Ahaha... what a smooth line.",
+   "status": "edited"
+  },
+  {
+   "id": "SD025D.MSG#13.0",
+   "en": "See you.",
+   "status": "edited"
+  }
+ ]
+}

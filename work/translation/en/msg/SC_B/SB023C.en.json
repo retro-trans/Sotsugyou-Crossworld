@@ -1,0 +1,246 @@
+{
+ "file": "SB023C.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB023C.MSG#0.0",
+   "en": "Hey, Shizuka. Morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#0.1",
+   "en": "Good morning, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#1.0",
+   "en": "There's a faint 60s atmosphere hanging around the place.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#1.1",
+   "en": "Right now it's just salarymen heading to work.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#2.0",
+   "en": "They say this station building will be torn down soon for renovations.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#3.0",
+   "en": "So this is the last year for a station that makes me feel so nostalgic...",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#3.1",
+   "en": "I don't think newer is always better, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#4.0",
+   "en": "A shabby ramen shop, the kind every station front has.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#5.0",
+   "en": "Places like this are either insanely good or terrible. There's no in-between.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#6.0",
+   "en": "Maybe this ramen shop will get torn down too when they renovate the station building?) Hayato (Okay, that's enough ramen shop-watching for now",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#7.0",
+   "en": "Nice weather again today. It's going to be a hot one.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#7.1",
+   "en": "It's already 26 degrees Celsius.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#7.2",
+   "en": "No wonder it's so hot.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#8.0",
+   "en": "There's no sky in Tokyo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#8.1",
+   "en": "To be exact, it's \"Tokyo has no real sky.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#9.0",
+   "en": "Do you like the sky that much?",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#9.1",
+   "en": "Yeah, I love it. The sky has infinite possibilities.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#9.2",
+   "en": "You're a romantic, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#10.0",
+   "en": "I wonder if she's meeting someone.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#10.1",
+   "en": "Or maybe she's about to go out somewhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#10.2",
+   "en": "Maybe I should ask her.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#11.0",
+   "en": "She's dressed so properly.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#11.1",
+   "en": "Isn't she hot?",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#12.0",
+   "en": "Is she waiting for someone?",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#12.1",
+   "en": "If she is, it'd be rude to interrupt.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#13.0",
+   "en": "Going out somewhere?",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#13.1",
+   "en": "No.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#13.2",
+   "en": "Then are you meeting someone?",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#13.3",
+   "en": "Not exactly.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#13.4",
+   "en": "Got it. You're seeing someone off.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#13.5",
+   "en": "Yes. I came to see my father off.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#13.6",
+   "en": "If a girl like you sees him off, your dad must find his job really worthwhile.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#14.0",
+   "en": "Hee hee, I hope so.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#15.0",
+   "en": "Are you meeting someone, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#15.1",
+   "en": "No.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#15.2",
+   "en": "Then are you going out somewhere?",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#15.3",
+   "en": "No.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#15.4",
+   "en": "Hmm...",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#15.5",
+   "en": "I came here because I spotted you, Shizuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#15.6",
+   "en": "No... You're joking.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#15.7",
+   "en": "I'm not lying.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#15.8",
+   "en": "Thank you, Shinjo. I'll gladly accept the thought, at least.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#16.0",
+   "en": "Well, I'll be going. Say hi to your dad.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#16.1",
+   "en": "...Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#16.2",
+   "en": "Hm?",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#16.3",
+   "en": "Thank you.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#16.4",
+   "en": "...You're making me blush.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023C.MSG#17.0",
+   "en": "Now then, where should I go?",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "file": "SF095A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF095A.MSG#0.0",
+   "en": "...Graduation, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SF095A.MSG#0.1",
+   "en": "It's finally here. The effort to make my dream come true begins.",
+   "status": "edited"
+  },
+  {
+   "id": "SF095A.MSG#0.2",
+   "en": "Japan's first female F1 driver...",
+   "status": "edited"
+  },
+  {
+   "id": "SF095A.MSG#0.3",
+   "en": "Osamu, thank you for giving me the chance. I will absolutely seize it. My very own dream...!",
+   "status": "edited"
+  },
+  {
+   "id": "SF095A.MSG#1.0",
+   "en": "Nishikawa disappeared without warning.",
+   "status": "edited"
+  },
+  {
+   "id": "SF095A.MSG#1.1",
+   "en": "It seems Nishikawa doesn't live in this house, either.",
+   "status": "edited"
+  },
+  {
+   "id": "SF095A.MSG#1.2",
+   "en": "Rumor has it that Nishikawa is now traveling around the world in training, aiming to become an F1 driver.",
+   "status": "edited"
+  },
+  {
+   "id": "SF095A.MSG#1.3",
+   "en": "...Do your best, Nishikawa. Let's race: will I make my dream come true first, or will you?",
+   "status": "edited"
+  }
+ ]
+}

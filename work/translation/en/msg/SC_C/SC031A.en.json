@@ -1,0 +1,326 @@
+{
+ "file": "SC031A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC031A.MSG#0.0",
+   "en": "Oh! Shin-chan!",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#0.1",
+   "en": "Hey, out shopping?",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#0.2",
+   "en": "Yep. A late-night snack! Mami may not look it, but she's studying for entrance exams.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#1.0",
+   "en": "The shopping street around here is known as a tourist spot, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#1.1",
+   "en": "It's even in the travel guides.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#1.2",
+   "en": "\"A shopping street that keeps the charm of old Yokohama,\" they say.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#2.0",
+   "en": "At this hour, a lot of the shops are closed.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#2.1",
+   "en": "But if you go around to the back a little, there are some that are still open.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#3.0",
+   "en": "Most of the shops around here are closed.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#4.0",
+   "en": "A pretty sturdy tree.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#4.1",
+   "en": "The replanting seems to have gone well, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#5.0",
+   "en": "Plenty of greenery is a good thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#5.1",
+   "en": "Above all, it calms the heart.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#6.0",
+   "en": "Why don't roadside trees ever grow fruit?",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#6.1",
+   "en": "Simple.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#6.2",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#6.3",
+   "en": "Because you'd eat all of it, Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#6.4",
+   "en": "Aw, that's so mean! Mami doesn't eat that much!",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#7.0",
+   "en": "What a beautiful night sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#7.1",
+   "en": "Tomorrow's gonna be hot, too... Mami can't stand the heat",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#8.0",
+   "en": "The stars are so pretty, aren't they?",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#8.1",
+   "en": "Do you know why they're pretty?",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#8.2",
+   "en": "Because they sparkle!",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#8.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#8.4",
+   "en": "Was I wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#8.5",
+   "en": "Ugh... I was going to say that...",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#8.6",
+   "en": "Hey, was I wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#8.7",
+   "en": "You're right.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#8.8",
+   "en": "Yaaay!",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#9.0",
+   "en": "Shin-chan, what have you been looking at this whole time?",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#9.1",
+   "en": "The starry sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#9.2",
+   "en": "Jeez, Shin-chan, you're such a fairy-tale dreamer!",
+   "status": "reviewed"
+  },
+  {
+   "id": "SC031A.MSG#9.3",
+   "en": "Call me a bard of the heart.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#9.4",
+   "en": "Hahaha... Honestly, it's all jokes with you.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#10.0",
+   "en": "msg",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#11.0",
+   "en": "Maybe she came to do some shopping... at this hour?",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#12.0",
+   "en": "Her outfit is covered in frills...",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#12.1",
+   "en": "She looks just like a doll.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#12.2",
+   "en": "...It might actually suit Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#13.0",
+   "en": "Why are you staring at me like that?",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#13.1",
+   "en": "Well, I was thinking that's a cute outfit.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#13.2",
+   "en": "Is it only the clothes that are cute?",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#14.0",
+   "en": "...Well... um...",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#14.1",
+   "en": "Shin-chan's so cute when he's embarrassed.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#14.2",
+   "en": "............Look, about that.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#15.0",
+   "en": "Are you shopping too, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#15.1",
+   "en": "What about you, Mami?",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#15.2",
+   "en": "Shopping, of course!",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#15.3",
+   "en": "At this hour?",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#15.4",
+   "en": "Because when I study late at night, I get hungry!",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#15.5",
+   "en": "Studying?",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#15.6",
+   "en": "Mami may not look it, but she's studying for entrance exams.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#15.7",
+   "en": "............She doesn't look the type...",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#16.0",
+   "en": "That's a huge amount for a late-night snack.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#16.1",
+   "en": "You need at least this much, or it's not enough.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#16.2",
+   "en": "...You'll get fat.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#16.3",
+   "en": "Hey! Mami won't get fat from this much!",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#17.0",
+   "en": "Wait, do you always eat that much?",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#17.1",
+   "en": "I do!",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#17.2",
+   "en": "You eat all that and still have that figure... Mami might actually make a good model.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#18.0",
+   "en": "Are you serious?",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#18.1",
+   "en": "Dead serious.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#18.2",
+   "en": "Nobody's ever said that to Mami before.",
+   "status": "edited"
+  },
+  {
+   "id": "SC031A.MSG#18.3",
+   "en": "That's just because everybody else has no eye for it.",
+   "status": "edited"
+  }
+ ]
+}

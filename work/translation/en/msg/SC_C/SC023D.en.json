@@ -1,0 +1,346 @@
+{
+ "file": "SC023D.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC023D.MSG#0.0",
+   "en": "Oh, Shin-chan. Good evening.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#0.1",
+   "en": "Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#1.0",
+   "en": "There's a faint 60s atmosphere hanging around the place.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#1.1",
+   "en": "In the middle of the rotary in front of the station there's a small park, often used by couples as a meeting spot.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#1.2",
+   "en": "At this hour, office ladies on their way home from work are meeting people here.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#2.0",
+   "en": "They say this station building will be torn down soon for renovations. That means even if I come here next year, I'll never see this view again.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#3.0",
+   "en": "So this is the last year for a station that makes me feel so nostalgic...",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#3.1",
+   "en": "Shin-chan, what are you looking at?",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#3.2",
+   "en": "Anything but Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#4.0",
+   "en": "Oh, Shin-chan, honestly.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#4.1",
+   "en": "I'm kidding.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#4.2",
+   "en": "Mami doesn't know you anymore.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#4.3",
+   "en": "Sorry, sorry. I'll treat you to a meal later.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#5.0",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#5.1",
+   "en": "As long as it doesn't bankrupt me...",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#6.0",
+   "en": "A shabby ramen shop, the kind every station front has.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#7.0",
+   "en": "Places like this are always either amazingly good or terrible, nothing in between.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#7.1",
+   "en": "I'm praying it's good.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#7.2",
+   "en": "Mami would know which place is good... surely.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#7.3",
+   "en": "Maybe I'll ask her about it later.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#8.0",
+   "en": "When the station gets renovated, will this ramen shop get torn down too? That's kind of a shame.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#8.1",
+   "en": "That's enough ramen-shop gazing.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#8.2",
+   "en": "It's not like I'm going to eat here.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#9.0",
+   "en": "What's up? She looks really happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#9.1",
+   "en": "And she's in her uniform, too?",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#9.2",
+   "en": "Did something happen at school?",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#9.3",
+   "en": "Let's ask her.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#10.0",
+   "en": "Mami's uniform has obviously been altered.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#10.1",
+   "en": "Especially the skirt, which is way short.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#11.0",
+   "en": "Is she waiting for someone?",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#11.1",
+   "en": "If so, it'd be rude to interrupt.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#12.0",
+   "en": "Hey, Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#12.1",
+   "en": "Good evening, Shin-chan!",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#12.2",
+   "en": "Heading out somewhere?",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#12.3",
+   "en": "Nope, I'm not going out.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#12.4",
+   "en": "Ouch, how cold.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#13.0",
+   "en": "Come on, you're being so dramatic!",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#14.0",
+   "en": "Today Mami isn't out for fun, she's meeting someone.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#14.1",
+   "en": "Meeting someone? Who?",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#14.2",
+   "en": "With Daddy.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#14.3",
+   "en": "Daddy?",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#14.4",
+   "en": "Yeah. My real daddy, the proper kind of dad.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#14.5",
+   "en": "Phew.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#15.0",
+   "en": "What other kind of daddy did you think Mami meant?",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#15.1",
+   "en": "Oh, uh... ha ha ha.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#15.2",
+   "en": "Laughing won't get you off the hook.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#15.3",
+   "en": "...You're different from usual today.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#15.4",
+   "en": "Even Mami isn't always a total airhead, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#15.5",
+   "en": "So this is the serious version.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#15.6",
+   "en": "So Mami isn't feeling very generous.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#15.7",
+   "en": "Okay, okay, so please calm down.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#16.0",
+   "en": "Then don't make me mad.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#16.1",
+   "en": "I didn't make you mad on purpose.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#16.2",
+   "en": "If you did, Mami would get even madder.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#17.0",
+   "en": "Well, I shouldn't interrupt her meeting.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#17.1",
+   "en": "Well, Mami, I'll leave you to it.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#17.2",
+   "en": "Hey, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#17.3",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#17.4",
+   "en": "Is Mami cute?",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#17.5",
+   "en": "Yeah, you're cute.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#17.6",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#17.7",
+   "en": "I'm not lying.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#18.0",
+   "en": "...Okay. Mami will believe what you said, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#18.1",
+   "en": "Well, I'm off, then.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#18.2",
+   "en": "Yeah. Thanks, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#18.3",
+   "en": "Have some confidence. You're cute, Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#18.4",
+   "en": "Okay.",
+   "status": "edited"
+  },
+  {
+   "id": "SC023D.MSG#19.0",
+   "en": "Well, where should I go now?",
+   "status": "edited"
+  }
+ ]
+}

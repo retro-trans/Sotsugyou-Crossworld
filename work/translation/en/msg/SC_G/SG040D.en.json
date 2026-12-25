@@ -1,0 +1,146 @@
+{
+ "file": "SG040D.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG040D.MSG#0.0",
+   "en": "...Huh, is that Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SG040D.MSG#1.0",
+   "en": "Oh, Shinjo. Hello.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040D.MSG#1.1",
+   "en": "Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040D.MSG#2.0",
+   "en": "In front of the library.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040D.MSG#2.1",
+   "en": "Do you have business at the library, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SG040D.MSG#3.0",
+   "en": "You've got a bag and everything... Doing research?",
+   "status": "edited"
+  },
+  {
+   "id": "SG040D.MSG#3.1",
+   "en": "Yes. I was doing my homework.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040D.MSG#3.2",
+   "en": "Homework... what an awful word.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040D.MSG#4.0",
+   "en": "Since you came out, did you get what you needed?",
+   "status": "edited"
+  },
+  {
+   "id": "SG040D.MSG#4.1",
+   "en": "Yes. I'm all done.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040D.MSG#5.0",
+   "en": "What were you looking up?",
+   "status": "edited"
+  },
+  {
+   "id": "SG040D.MSG#5.1",
+   "en": "Oh, just something for my homework...",
+   "status": "edited"
+  },
+  {
+   "id": "SG040D.MSG#5.2",
+   "en": "Oh yeah? What?",
+   "status": "edited"
+  },
+  {
+   "id": "SG040D.MSG#5.3",
+   "en": "World history. I was researching the Vietnam War.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040D.MSG#5.4",
+   "en": "Huh, but there are movies about that and stuff. Wouldn't watching those do the job?",
+   "status": "edited"
+  },
+  {
+   "id": "SG040D.MSG#5.5",
+   "en": "Movies won't work, because they have fiction mixed in.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040D.MSG#5.6",
+   "en": "Right, now that you say it...",
+   "status": "edited"
+  },
+  {
+   "id": "SG040D.MSG#6.0",
+   "en": "Still, the Vietnam War in world history class, that's an interesting thing to teach.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040D.MSG#6.1",
+   "en": "Oh, haven't you learned it, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SG040D.MSG#6.2",
+   "en": "...Well, if you ask me whether I have, I'm not so sure. World history is the best nap time there is.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040D.MSG#6.3",
+   "en": "Oh my, if you don't take it seriously, you won't be able to graduate.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040D.MSG#6.4",
+   "en": "It's fine. I've got the bare minimum covered.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040D.MSG#7.0",
+   "en": "Well, I've got some business at the library.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040D.MSG#7.1",
+   "en": "I see. I'm going home.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040D.MSG#7.2",
+   "en": "Good luck with your homework.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040D.MSG#7.3",
+   "en": "Thank you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040D.MSG#8.0",
+   "en": "Well, I'm off.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040D.MSG#8.1",
+   "en": "Yes. See you...",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "file": "SD028D.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD028D.MSG#0.0",
+   "en": "Oh, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#0.1",
+   "en": "Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#1.0",
+   "en": "Yurika is on the grounds of Samidare Shrine.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#1.1",
+   "en": "It looks like she's been praying or something.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#2.0",
+   "en": "The old geezer of a priest doesn't seem to be around.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#2.1",
+   "en": "Not that I wouldn't bolt the second I saw the old geezer.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#3.0",
+   "en": "Yurika noticed me and is looking this way.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#4.0",
+   "en": "For someone who's smiling, she looks kind of awkward.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#4.1",
+   "en": "I get the feeling she's trying to hide something.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#5.0",
+   "en": "What's wrong, Hayato? Is there something weird about Yurika?",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#5.1",
+   "en": "You're hiding something, aren't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#5.2",
+   "en": "Gulp!",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#5.3",
+   "en": "Looks like I hit the nail on the head.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#5.4",
+   "en": "Oh, nooo!",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#6.0",
+   "en": "Anyway, I should talk to her.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#7.0",
+   "en": "A girl at a shrine. The answer this situation points to is...",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#8.0",
+   "en": "Praying... at this time of year?",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#8.1",
+   "en": "A hundred-time prayer... would be at midnight, so no.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#8.2",
+   "en": "What would she even be praying for?",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#8.3",
+   "en": "Even if it's college entrance exams, Yurika is only a second-year.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#9.0",
+   "en": "What's wrong, Hayato? You look so serious.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#9.1",
+   "en": "Thinking like this isn't getting me anywhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#10.0",
+   "en": "Hey, Yurika...",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#10.1",
+   "en": "What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#10.2",
+   "en": "What were you doing here?",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#10.3",
+   "en": "Ah! Out of nowhere, a line straight to the heart of it!",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#10.4",
+   "en": "Well, I'm no good with roundabout stuff.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#10.5",
+   "en": "Anyway, it's a secret.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#10.6",
+   "en": "No secrets!",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#10.7",
+   "en": "......Do I have to tell you?",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#10.8",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#10.9",
+   "en": "Boo-hoo. Hayato, you're so pushy.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#10.10",
+   "en": "Love is forceful.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#10.11",
+   "en": "You're such a liar.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#11.0",
+   "en": "So, what were you doing?",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#11.1",
+   "en": "Do I have to tell you?",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#11.2",
+   "en": "Absolutely.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#11.3",
+   "en": "Geez. Hayato, you're so pushy.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#11.4",
+   "en": "Heh heh heh, come now, come now.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#11.5",
+   "en": "\"Stoooop!\"... This isn't a samurai drama, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#11.6",
+   "en": "Now, tell me what you were doing.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#11.7",
+   "en": "Praying that you'll be able to fly tomorrow. The rest is a secret.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#11.8",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#11.9",
+   "en": "Satisfied?",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#11.10",
+   "en": "Mm. We are most pleased.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SD028D.MSG#11.11",
+   "en": "Thanks, Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#12.0",
+   "en": "Well, I'm heading out.",
+   "status": "edited"
+  },
+  {
+   "id": "SD028D.MSG#12.1",
+   "en": "Yeah. Do your best!",
+   "status": "edited"
+  }
+ ]
+}

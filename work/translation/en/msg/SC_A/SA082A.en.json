@@ -1,0 +1,256 @@
+{
+ "file": "SA082A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA082A.MSG#0.0",
+   "en": "It's the fitness club a lot of Seika Girls' students use.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#0.1",
+   "en": "Being on the first floor of the building totally gives off a \"members only, of course\" vibe.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#1.0",
+   "en": "At first glance, it could almost pass for the entrance to a love hotel.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#1.1",
+   "en": "On the left is the entrance to the underground parking.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#2.0",
+   "en": "State-of-the-art training, and you too can have an amazing body... huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#2.1",
+   "en": "I'd probably turn into a total muscle-head.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#3.0",
+   "en": "Huh? Isn't that Kiyomi?",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#3.1",
+   "en": "I wonder what's up. Why would she be here in her uniform?",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#4.0",
+   "en": "The road is wide and well maintained.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#4.1",
+   "en": "I guess they're expecting customers to drive here.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#4.2",
+   "en": "Parking is one of this fitness club's selling points, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#5.0",
+   "en": "They probably repaved it to match the building.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#5.1",
+   "en": "It's neatly paved with fine-grained asphalt.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#6.0",
+   "en": "Not a scrap of trash.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#6.1",
+   "en": "Since it's in front of a store, the contractors must be careful.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#7.0",
+   "en": "A little way down the street, you come out in front of Honmotomachi Station.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#8.0",
+   "en": "This area was redeveloped recently.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#8.1",
+   "en": "Look around, and what you see isn't the old Motomachi but a cluster of brand-new office buildings.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#8.2",
+   "en": "It's far from having any charm.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#9.0",
+   "en": "Huh? Isn't that Kiyomi?",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#9.1",
+   "en": "I wonder what's up. Why would she be here in her uniform?",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#10.0",
+   "en": "Oh...",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#11.0",
+   "en": "Kiyomi went into the fitness club!",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#12.0",
+   "en": "No point in standing around here.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#13.0",
+   "en": "Wow...",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#14.0",
+   "en": "...Phew.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#14.1",
+   "en": "Hey, you look happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#14.2",
+   "en": "...What, you're here too?",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#14.3",
+   "en": "Is that a problem?",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#14.4",
+   "en": "Didn't say it was. But you ought to do something about that short temper of yours.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#14.5",
+   "en": "Didn't think I'd hear that from you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#14.6",
+   "en": "What's that supposed to mean? You saying I've got a short temper?",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#14.7",
+   "en": "See? You're mad already.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#14.8",
+   "en": "...Hmph. Anyway, what are you doing in a place like this? You don't look like you came to work out.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#14.9",
+   "en": "I saw you come in here. It was a real treat for the eyes.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#14.10",
+   "en": "What's that supposed to mean... Don't tell me you...",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#14.11",
+   "en": "Bingo. I was watching you do aerobics.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#14.12",
+   "en": "...Pervert.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#14.13",
+   "en": "Hmm, can't deny that. So why did you come here and do aerobics, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#14.14",
+   "en": "Haah... You really wanna know?",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#14.15",
+   "en": "Yeah. I wanna know.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#14.16",
+   "en": "Well, see... I can't really say this too loud, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#14.17",
+   "en": "Uh-huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#14.18",
+   "en": "I skipped gym class, and now my credits are in trouble...",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#14.19",
+   "en": "So you got stuck taking an extracurricular class here.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#14.20",
+   "en": "You're pretty sharp.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#14.21",
+   "en": "Of course. It's one of my twenty-six talents.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#14.22",
+   "en": "What the heck is that? ...Whatever. This gets me my credit. I'm heading home.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#15.0",
+   "en": "Guess I'll head home too. There's not much point staying here any longer.",
+   "status": "edited"
+  },
+  {
+   "id": "SA082A.MSG#15.1",
+   "en": "Besides, I've been here quite a while.",
+   "status": "edited"
+  }
+ ]
+}

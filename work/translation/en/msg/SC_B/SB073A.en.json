@@ -1,0 +1,36 @@
+{
+ "file": "SB073A.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB073A.MSG#0.0",
+   "en": "...Healthy people just can't understand how a sick person feels.",
+   "status": "edited"
+  },
+  {
+   "id": "SB073A.MSG#0.1",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SB073A.MSG#0.2",
+   "en": "...I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SB073A.MSG#0.3",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SB073A.MSG#0.4",
+   "en": "Goodbye...",
+   "status": "edited"
+  },
+  {
+   "id": "SB073A.MSG#1.0",
+   "en": "She just left. What was that all about?",
+   "status": "edited"
+  }
+ ]
+}

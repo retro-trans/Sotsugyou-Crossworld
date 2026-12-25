@@ -1,0 +1,431 @@
+{
+ "file": "SA001D.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA001D.MSG#0.0",
+   "en": "Hey, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#0.1",
+   "en": "Oh, getting ready for a ride?",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#0.2",
+   "en": "Not quite. It's something else.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#0.3",
+   "en": "Don't tell me you're minding the shop?",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#0.4",
+   "en": "Sort of. Well, it's closer to house-sitting.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#1.0",
+   "en": "Replacement parts are lined up.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#1.1",
+   "en": "Honestly, I can't tell what any of these parts are.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#1.2",
+   "en": "Bikes have so many parts, after all...",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#2.0",
+   "en": "Motorcycle oil, motorcycle brake fluid...",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#2.1",
+   "en": "A specialty shop really is different.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#2.2",
+   "en": "It's all bike stuff and nothing else.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#3.0",
+   "en": "A grimy shelf...",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#3.1",
+   "en": "But strangely, it doesn't leave a bad impression.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#3.2",
+   "en": "A dirty work shelf is probably proof of years of work.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#3.3",
+   "en": "In other words, this shelf is kind of the shop's signboard.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#4.0",
+   "en": "It's pitch black with oil stains.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#5.0",
+   "en": "There are small holes here and there.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#5.1",
+   "en": "Apparently they were drilled to attach stands.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#5.2",
+   "en": "They got creative to hold the bikes steady.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#6.0",
+   "en": "It's dirty, but there isn't a scrap of trash lying around.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#6.1",
+   "en": "A workspace really ought to be kept tidy.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#7.0",
+   "en": "The wrenches they use are American-made.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#8.0",
+   "en": "This pressure gauge is German-made.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#8.1",
+   "en": "A pressure gauge is a tool for measuring tire pressure.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#8.2",
+   "en": "For precision instruments, it's got to be German-made.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#8.3",
+   "en": "Not many shops have this much equipment, do they?",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#9.0",
+   "en": "What are you looking around for?",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#9.1",
+   "en": "I'm looking at you, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#10.0",
+   "en": "Where do you see me in a hex wrench?!",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#10.1",
+   "en": "Don't get mad.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#10.2",
+   "en": "I'm not mad. I'm just fed up.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#10.3",
+   "en": "Oh, I figured.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#11.0",
+   "en": "Where's the bike Kiyomi rides around on, I wonder?",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#11.1",
+   "en": "All that's lined up in front are scooters...",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#12.0",
+   "en": "You don't carry big bikes, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#12.1",
+   "en": "We don't stock anything nobody's ordered.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#12.2",
+   "en": "What about scooters?",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#12.3",
+   "en": "Those sell without us doing anything, so we keep them around. And you don't have to tinker with them.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#12.4",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#12.5",
+   "en": "We don't sell to customers who can't even take care of their own machine.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#12.6",
+   "en": "Hmm. A hardcore shop, these days.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#13.0",
+   "en": "No matter how hard you look, there's nothing but mopeds on the floor.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#13.1",
+   "en": "But aren't the parts here for mid-size and bigger bikes?",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#13.2",
+   "en": "Only bikes that are really in bad shape come to our shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#13.3",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#13.4",
+   "en": "If all our customers could actually fix their own bikes, we'd be out of business, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#14.0",
+   "en": "She looks kind of sleepy.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#14.1",
+   "en": "Maybe she didn't get enough sleep?",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#14.2",
+   "en": "She does stay at the Honmoku circuit till late at night, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#15.0",
+   "en": "Depending on how you look at it, a riding suit is really sexy.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#15.1",
+   "en": "It shows off the wearer's figure perfectly, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#15.2",
+   "en": "...Well, not as much as a leotard, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#16.0",
+   "en": "What's up? Staring at people's faces like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#16.1",
+   "en": "Oh, nothing... I just think you look cute every time I see you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#17.0",
+   "en": "Seriously... Nobody falls for pickup lines like that anymore.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#17.1",
+   "en": "Oh, figured as much.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#17.2",
+   "en": "But weirdly, with you, I kinda don't mind.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#18.0",
+   "en": "So, did you want something from us?",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#18.1",
+   "en": "Do I need a reason to come by?",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#18.2",
+   "en": "Of course not! We're a motorcycle shop!",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#19.0",
+   "en": "I'm interested in bikes, but if anything, I came to see you, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#19.1",
+   "en": "Seriously...",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#19.2",
+   "en": "Ha ha, don't be embarrassed.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#19.3",
+   "en": "I'm not embarrassed.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#20.0",
+   "en": "Come to think of it, you've got a license, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#20.1",
+   "en": "Yeah, just for a moped, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#20.2",
+   "en": "Not thinking of getting a mid-size license?",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#20.3",
+   "en": "I'd rather go for the big-bike license.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#21.0",
+   "en": "That's tough.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#21.1",
+   "en": "Thanks for the warning.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#21.2",
+   "en": "Seriously... Can't you do something about those weird reactions of yours?",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#21.3",
+   "en": "I don't think I can?",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#22.0",
+   "en": "Heh, what a weirdo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#22.1",
+   "en": "When I get my license, let's go touring together.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#22.2",
+   "en": "Sure.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#23.0",
+   "en": "Hey, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#23.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#23.2",
+   "en": "If you don't have business at the shop, you should go home.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#23.3",
+   "en": "Is it a problem or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#23.4",
+   "en": "Do I have to spell it out?",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#23.5",
+   "en": "Okay, okay. Man, you're so shy.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#23.6",
+   "en": "Seriously...",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#24.0",
+   "en": "You can go home now.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#25.0",
+   "en": "Okay, I'll come back another time.",
+   "status": "edited"
+  },
+  {
+   "id": "SA001D.MSG#25.1",
+   "en": "I'm not gonna waste my time chatting with you.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,636 @@
+{
+ "file": "SM020.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM020.MSG#0.0",
+   "en": "There are a lot of abandoned-warehouse-looking places in Honmoku. But this one's red brick, so it looks nice.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#0.1",
+   "en": "Yeah, red brick is great, isn't it? I love it too.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#0.2",
+   "en": "Wh-who's there?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#1.0",
+   "en": "You're... the mayor of Yokohama...",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#1.1",
+   "en": "Seiichi Hoshina. Nice to meet you, paper-airplane boy.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#1.2",
+   "en": "You know who I am?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#1.3",
+   "en": "My daughter goes to Seika. They say you're the talk of the school, too. The paper-airplane boy who showed up in Naka Ward along with summer vacation. Hayato Shinjo, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#2.0",
+   "en": "Hello there, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#3.0",
+   "en": "You're Mr. Hoshina, the mayor of Yokohama! Why are you here? And how do you know who I am?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#3.1",
+   "en": "Ha ha, Mr. Kamijo told me you're entering the city's hot-air balloon race, so I came to see how things are going. Your dream of flying through the sky is finally coming true.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#3.2",
+   "en": "Yeah...",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#4.0",
+   "en": "There are a bunch of warehouses that look just alike.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#4.1",
+   "en": "This area has been a warehouse district for a long time. There are a lot of old brick warehouses.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#5.0",
+   "en": "Looking at it like this, nobody would ever guess they're building a balloon in there. It's no different from the other warehouses.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#5.1",
+   "en": "Ha ha, true. But it's not like making a balloon is a secret, so it doesn't matter much, does it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#6.0",
+   "en": "I wonder if there are any abandoned warehouses that aren't being used.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#6.1",
+   "en": "The one right in front of us is one. I hear it belongs to the Takagi Group, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#6.2",
+   "en": "The Takagi Group...",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#7.0",
+   "en": "I really have to thank Reiko. Not only did she get us this warehouse, she's even minding the Fieldscape shop for us.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#7.1",
+   "en": "Minding the shop? A rich heiress? Ha ha, now that's great!",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#8.0",
+   "en": "At night, this place probably turns into a hangout for... you know, those types, doesn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#8.1",
+   "en": "A hangout for what types?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#8.2",
+   "en": "Biker gangs...",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#8.3",
+   "en": "Ha ha ha, there are no biker gangs these days. Sure, Honmoku has a lot of amateur riders, but there's a racing circuit. There really aren't many guys who'd go raising hell in a warehouse district.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#8.4",
+   "en": "Are you sure it's really okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#8.5",
+   "en": "About what?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#8.6",
+   "en": "No, I mean, the biker gangs and stuff...",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#8.7",
+   "en": "What are you worried about? Just because you're building a balloon, it's not like anyone would hold a grudge against you. Or what, are you telling me someone's after you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#8.8",
+   "en": "That's right. The truth is, I'm a double agent, with a price on my head from both East and West. A man with a tragic fate, who can't even see his beloved family...",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#8.9",
+   "en": "Could you maybe stop retreating into your own little world now?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#8.10",
+   "en": "You're no fun, Mr. Hoshina.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#9.0",
+   "en": "But there's nothing around here. If we stay overnight, even getting food would be...",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#9.1",
+   "en": "Why not have your girlfriend bring you some?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#9.2",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#9.3",
+   "en": "When I was young, I used to stay overnight at the office all the time. Every time, my girlfriend... my wife now, that is... would bring me a late-night meal. Ah, the taste of those lunches... Just remembering it makes my mouth water. That's it! Tonight I'll have her make me one of those lunches again, for old times' sake!",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#9.4",
+   "en": "Keep dreaming...",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#9.5",
+   "en": "Hm?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#10.0",
+   "en": "Red brick, huh... It makes you feel nostalgic.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#10.1",
+   "en": "Where are you from, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#10.2",
+   "en": "Florence, my good sir!",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#10.3",
+   "en": "I see, then brick would certainly feel nostalgic.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#10.4",
+   "en": "No, I don't want you to just accept that!",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#11.0",
+   "en": "There's a hot-air balloon in there! The Sylphide, which my uncle poured his heart into!",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#11.1",
+   "en": "Sylphide... Is that named after the fairies of the wind? I hope it rides the wind high into the sky, just like its name.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#12.0",
+   "en": "Huh? Isn't that part falling apart over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#12.1",
+   "en": "You're right. It's an old warehouse, so it can't be helped if it's a little damaged.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#12.2",
+   "en": "No, \"can't be helped\"...",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#12.3",
+   "en": "Hmm, the warehouse itself isn't going to collapse. It's fine, it's fine. Ha ha ha.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#12.4",
+   "en": "That dry laugh feels like it says everything...",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#12.5",
+   "en": "I don't think anyone's using this one. If we check and find someone is, the city will pay for the repairs.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#13.0",
+   "en": "Does the Takagi Group own anything else besides this warehouse?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#13.1",
+   "en": "In this area, they own seven warehouses, plus about 15 hectares of land for condos. They also hold the usage rights to the pier.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#13.2",
+   "en": "As expected of the mayor.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#13.3",
+   "en": "I'm joking. I'm not a memorization machine.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#13.4",
+   "en": "J-joking? ...Seriously.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#14.0",
+   "en": "Places like this, converted warehouses, were popular for a while. Clubs and bars and such.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#14.1",
+   "en": "Yes, indeed. Those places have a nice atmosphere and they're fun, aren't they?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#14.2",
+   "en": "Huh? That's a surprise. I thought the government would see them as places with a lot of problems...",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#14.3",
+   "en": "True, there are often legal problems. But if the citizens enjoy them, I definitely want to keep them.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#14.4",
+   "en": "Hmm, I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#15.0",
+   "en": "Hey, part of it is crumbling. Better get it repaired. But I've never done any brick repair.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#15.1",
+   "en": "Shall I take care of it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#15.2",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#15.3",
+   "en": "Yes, since it's a city-sponsored race. We're supposed to give participants a subsidy. I'm sure we can manage the cost of repairing a warehouse.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#15.4",
+   "en": "Th-thank you! Please do!",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#15.5",
+   "en": "Leave it to me. It's an honor to help with your dream.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#16.0",
+   "en": "H-huh? Aren't these skid marks from hard braking?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#16.1",
+   "en": "They are, aren't they.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#16.2",
+   "en": "\"They are, aren't they\"? These are obviously from a motorcycle!",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#16.3",
+   "en": "They are, aren't they.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#16.4",
+   "en": "I'm saying, they're from a motorcycle! Aren't there biker gangs around here or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#16.5",
+   "en": "I wonder.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#16.6",
+   "en": "This old geezer...",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#17.0",
+   "en": "Huh? There are skid marks.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#17.1",
+   "en": "There sure are. I hear some militant gang has been roaming around this area lately, so maybe it was them.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#17.2",
+   "en": "Whaaat?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#17.3",
+   "en": "No, it's fine. It's only a rumor. A ru-mor.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#17.4",
+   "en": "Wagging your finger and acting cute won't work! You're the mayor, right? Do something about it!",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#17.5",
+   "en": "They won't do anything unless you start something.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#17.6",
+   "en": "Even so...",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#17.7",
+   "en": "As a countermeasure, you could just not work on the balloon at night.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#17.8",
+   "en": "I feel like that doesn't fix anything fundamentally...",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#18.0",
+   "en": "Please do something about it. If there are biker gangs, it's too dangerous to come here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#18.1",
+   "en": "They are, aren't they.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#18.2",
+   "en": "No, I mean, Mr. Hoshina...",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#18.3",
+   "en": "Ha ha, just kidding. It's fine, these are the skid marks from my own bike.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#18.4",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#19.0",
+   "en": "Anyway, I need a fundamental solution! What will I do if they show up while I'm working?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#19.1",
+   "en": "Ha ha, there's no use tormenting you any further. I'll confess, I made these myself.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#19.2",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#20.0",
+   "en": "What do you mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#20.1",
+   "en": "I came here by bike today. I got carried away and tried doing a wheelie.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#20.2",
+   "en": "Y-you scared the daylights out of me!",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#20.3",
+   "en": "Sorry, sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#21.0",
+   "en": "What's going on? Depending on the explanation...",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#21.1",
+   "en": "Please don't be so angry, Shinjo. I got a new bike, and I got a little carried away.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#21.2",
+   "en": "You, Mr. Hoshina? On a motorcycle?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#21.3",
+   "en": "Is that not allowed?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#21.4",
+   "en": "No, it's not that it's not allowed. Oh, whatever.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#21.5",
+   "en": "I appreciate you saying so. ...Heh, that was easy.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#21.6",
+   "en": "I can hear you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#21.7",
+   "en": "Oh, no, no, I have absolutely no intention of buttering you up. None at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#21.8",
+   "en": "Mr. Hoshina!",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#21.9",
+   "en": "Sorry. The truth is, I tried doing a wheelie. It's embarrassing to admit... So keep it a secret, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#21.10",
+   "en": "Seriously, man.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#22.0",
+   "en": "How old is this guy, really?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#23.0",
+   "en": "Mr. Hoshina really is hard to pin down. Well, he's a mayor who genuinely thinks about the citizens, so I guess he's someone to rely on. But talking to him always leaves me a little uneasy.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#24.0",
+   "en": "Mr. Hoshina.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#24.1",
+   "en": "What is it, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#24.2",
+   "en": "I'll ask you straight out...",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#24.3",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#24.4",
+   "en": "Mr. Hoshina, how old are you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#24.5",
+   "en": "I'm over 45.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#24.6",
+   "en": "No way!",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#25.0",
+   "en": "Changing the subject, Mr. Hoshina, your dream of building the ideal city for the citizens must have a lot of obstacles, doesn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#25.1",
+   "en": "It does. But my own resolve doesn't waver. I'll just keep overcoming the obstacles.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#25.2",
+   "en": "My dream is to fly through the sky. But I... can't handle heights!",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#25.3",
+   "en": "Shinjo, aren't you trying to solve your worries all by yourself?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#25.4",
+   "en": "Who could I possibly tell about this? A guy who wants to fly, and he's secretly afraid of heights?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#25.5",
+   "en": "Carrying a worry alone won't solve it. You should find a partner who will worry with you, think with you, and look for solutions with you. For me, my wife has always played that role.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#25.6",
+   "en": "A partner, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#26.0",
+   "en": "Come to think of it, you have a daughter, don't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#26.1",
+   "en": "She goes to Seika. She takes after my wife, pretty and sweet and good-natured... Oh, and don't even think about hitting on her, she's very sheltered.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#26.2",
+   "en": "I won't hit on her!",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#27.0",
+   "en": "Good luck, Mr. Hoshina. See you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM020.MSG#28.0",
+   "en": "So this is where the balloon Kamijo was talking about is.",
+   "status": "edited"
+  }
+ ]
+}

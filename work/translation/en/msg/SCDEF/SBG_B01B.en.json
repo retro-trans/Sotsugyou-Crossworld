@@ -1,0 +1,51 @@
+{
+ "file": "SBG_B01B.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_B01B.MSG#0.0",
+   "en": "At night, the foot traffic really does drop off.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01B.MSG#1.0",
+   "en": "It must get pretty lively in the daytime.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01B.MSG#2.0",
+   "en": "Wow, there's stuff I want everywhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01B.MSG#3.0",
+   "en": "Oh, that bandana over there looks good. Maybe I'll come back in the daytime.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01B.MSG#4.0",
+   "en": "They look a little pricey, but there seem to be some pretty good clothes. I'll come back in the daytime.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01B.MSG#5.0",
+   "en": "It's surprisingly bright thanks to the streetlights.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01B.MSG#6.0",
+   "en": "But it's pretty dark under those street trees. Could be a dangerous spot.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01B.MSG#7.0",
+   "en": "There's hardly anyone around at this hour. In the daytime there'd be people to talk to, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01B.MSG#8.0",
+   "en": "msg",
+   "status": "edited"
+  }
+ ]
+}

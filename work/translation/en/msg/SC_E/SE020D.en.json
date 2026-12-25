@@ -1,0 +1,216 @@
+{
+ "file": "SE020D.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE020D.MSG#0.0",
+   "en": "Huh? Maina?",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#0.1",
+   "en": "Oh, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#1.0",
+   "en": "It's an old wooden shrine.",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#1.1",
+   "en": "I'll save the shrine description for another time.",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#2.0",
+   "en": "Looking closely, there's graffiti on it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#3.0",
+   "en": "The grounds are small, but neatly kept.",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#3.1",
+   "en": "I bet it gets packed during the New Year's visit season.",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#4.0",
+   "en": "It's a big stone torii gate.",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#4.1",
+   "en": "Isn't it maybe more impressive than the main hall?",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#5.0",
+   "en": "Looking really closely, there are marks where a talisman was peeled off.",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#6.0",
+   "en": "What are you looking at?",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#6.1",
+   "en": "The torii...",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#6.2",
+   "en": "Did you know that a torii was originally a perch where the gods' messengers rested?",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#6.3",
+   "en": "Wow, you know a lot, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#6.4",
+   "en": "It's just trivia.",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#7.0",
+   "en": "Behind me is an impressive stone staircase.",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#7.1",
+   "en": "Just climbing it is pretty exhausting.",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#8.0",
+   "en": "Turn toward the stairs and you can see all of Naka Ward's cityscape.",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#8.1",
+   "en": "Even among the hilltop Yamanote area, this is an especially high spot.",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#9.0",
+   "en": "A fall from here would hurt.",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#9.1",
+   "en": "Way worse than the classic stair tumble in an Ikedaya Incident drama.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SE020D.MSG#10.0",
+   "en": "What was she doing at a shrine?",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#10.1",
+   "en": "Praying?",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#11.0",
+   "en": "Was she looking at something here?",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#12.0",
+   "en": "What's wrong? You're looking all over the place.",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#12.1",
+   "en": "Nothing, really...",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#12.2",
+   "en": "You're so funny, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#12.3",
+   "en": "Ha ha ha.",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#12.4",
+   "en": "But that's what's good about you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#13.0",
+   "en": "What were you looking at here?",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#13.1",
+   "en": "I was remembering the past.",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#13.2",
+   "en": "Nostalgia, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#13.3",
+   "en": "I suppose so... Maina used to love the sunset you can see from here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#13.4",
+   "en": "I can't see any sunset.",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#14.0",
+   "en": "Even if you can't see it now, it's still clear in Maina's heart!",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#14.1",
+   "en": "Uh-oh! I made her mad.",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#15.0",
+   "en": "You're mean, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#15.1",
+   "en": "No, look...",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#15.2",
+   "en": "I never thought you were that kind of person, Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#16.0",
+   "en": "Dang, did I say something stupid?",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#17.0",
+   "en": "Well, I've got somewhere to be.",
+   "status": "edited"
+  },
+  {
+   "id": "SE020D.MSG#18.0",
+   "en": "Right, maybe I'll check around back.",
+   "status": "edited"
+  }
+ ]
+}

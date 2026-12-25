@@ -1,0 +1,91 @@
+{
+ "file": "SBG_E03A.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_E03A.MSG#0.0",
+   "en": "Wow, that's a pretty formal-looking mansion.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03A.MSG#1.0",
+   "en": "It's all overgrown.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03A.MSG#2.0",
+   "en": "Still, it's better kept than I expected.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03A.MSG#3.0",
+   "en": "It looks like a ghost could show up at any moment.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03A.MSG#4.0",
+   "en": "So this is where Maki Nishikawa lives. Hmm, she's as mysterious as ever. Maybe this Western-style house is an evil secret society, and she's the boss...?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03A.MSG#4.1",
+   "en": "Forget it. That kind of theory is getting a little stale.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03A.MSG#5.0",
+   "en": "The door's shut. Is nobody home?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03A.MSG#6.0",
+   "en": "\"Secret garden\" sounds nice, but this looks more like a jungle.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03A.MSG#7.0",
+   "en": "It's got an imposing feel, though. The gate is a designer piece, but something about it still bugs me.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03A.MSG#8.0",
+   "en": "Maki Nishikawa, huh. With a house like this, she gets even more mysterious.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03A.MSG#9.0",
+   "en": "Still, is it really okay to set foot in a place like this? A Tasmanian tiger won't come out, will it?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03A.MSG#10.0",
+   "en": "There's an intercom. Let's push it.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03A.MSG#11.0",
+   "en": "Ding-dong.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03A.MSG#11.1",
+   "en": "...No answer.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03A.MSG#12.0",
+   "en": "Hello, is anybody there?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03A.MSG#12.1",
+   "en": "...Yeah, still no answer.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03A.MSG#13.0",
+   "en": "I'll wait a while and try again.",
+   "status": "edited"
+  }
+ ]
+}

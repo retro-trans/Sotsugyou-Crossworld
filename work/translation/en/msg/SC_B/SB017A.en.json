@@ -1,0 +1,221 @@
+{
+ "file": "SB017A.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB017A.MSG#0.0",
+   "en": "Good evening, Nakamoto.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#0.1",
+   "en": "Oh, Shinjo. Good evening.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#1.0",
+   "en": "There's a faint 60s atmosphere hanging around the place.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#1.1",
+   "en": "In the middle of the rotary in front of the station there's a small park, often used by couples as a meeting spot.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#1.2",
+   "en": "At this time of day, there's nobody waiting for anyone, of course.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#1.3",
+   "en": "The only people around are salarymen on their way home from work.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#2.0",
+   "en": "They say this station building will be torn down soon for renovations.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#2.1",
+   "en": "Even if I come here next year, I'll never see this view again.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#3.0",
+   "en": "So this is the last year for a station that makes me feel so nostalgic...",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#3.1",
+   "en": "I don't think newer is always better, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#4.0",
+   "en": "There's a ramen shop, as every station front has.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#5.0",
+   "en": "Places like this are always either amazingly good or terrible, nothing in between.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#5.1",
+   "en": "I'm praying it's good.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#5.2",
+   "en": "When the station gets renovated, will this ramen shop get torn down too? That's kind of a shame.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#6.0",
+   "en": "That's enough ramen-shop gazing.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#7.0",
+   "en": "I wonder if she's meeting someone.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#7.1",
+   "en": "Or maybe she's about to go out somewhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#7.2",
+   "en": "I'll ask her.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#8.0",
+   "en": "Nakamoto is dressed neatly and properly.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#8.1",
+   "en": "Isn't she hot?",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#9.0",
+   "en": "Is she waiting for someone?",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#9.1",
+   "en": "If she is, it'd be rude to interrupt.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#10.0",
+   "en": "Going out somewhere?",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#10.1",
+   "en": "No.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#10.2",
+   "en": "Then are you meeting someone?",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#10.3",
+   "en": "Yes. I'm meeting my father.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#10.4",
+   "en": "If a girl like you is waiting for him, Nakamoto, your dad must look forward to coming home.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#11.0",
+   "en": "Hee hee, I hope so.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#12.0",
+   "en": "Are you meeting someone, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#12.1",
+   "en": "No.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#12.2",
+   "en": "Then are you going out somewhere?",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#12.3",
+   "en": "No.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#12.4",
+   "en": "Hmm...",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#12.5",
+   "en": "I came here because I spotted you, Nakamoto.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#12.6",
+   "en": "No... You're joking.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#12.7",
+   "en": "I'm not lying.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#12.8",
+   "en": "Thank you, Shinjo. I'll gladly accept the thought, at least.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#13.0",
+   "en": "Well, I'll be going. Say hi to your dad.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#13.1",
+   "en": "...Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#13.2",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#13.3",
+   "en": "Thank you.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#13.4",
+   "en": "That's embarrassing.",
+   "status": "edited"
+  },
+  {
+   "id": "SB017A.MSG#14.0",
+   "en": "Well, where should I go now?",
+   "status": "edited"
+  }
+ ]
+}

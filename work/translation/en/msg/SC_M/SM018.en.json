@@ -1,0 +1,291 @@
+{
+ "file": "SM018.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM018.MSG#0.0",
+   "en": "Golden Alley is also a pretty narrow, dangerous-feeling place.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#0.1",
+   "en": "Thanks for the meal.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#0.2",
+   "en": "Huh? Isn't the guy who just came out of the bar Yokohama's mayor, Seiichi Hoshina?",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#1.0",
+   "en": "Hey there, young man. What are you doing standing around there?",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#1.1",
+   "en": "Oh, I'm Hayato Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#1.2",
+   "en": "Ah, I see. So you're the paper-airplane kid they talk about at Seika Girls'.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#2.0",
+   "en": "Lots of bars, as you'd expect.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#2.1",
+   "en": "Yes. There are many individually owned bars here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#2.2",
+   "en": "So it's an old-time bar district.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#2.3",
+   "en": "I suppose you could say that.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#3.0",
+   "en": "Mayor Hoshina, why did you come out of a bar at this hour?",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#3.1",
+   "en": "Oops, you saw that? How awkward.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#3.2",
+   "en": "No, I didn't mean it that way. I just thought it was curious.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#3.3",
+   "en": "Right. I was at that bar to listen to people over a meal.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#3.4",
+   "en": "Listen? What do you mean, Mayor?",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#3.5",
+   "en": "Please don't call me \"Mayor.\" It's embarrassing.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#3.6",
+   "en": "Excuse me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#3.7",
+   "en": "No need to apologize... What I mean is hearing how people want Golden Alley to be from here on.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#4.0",
+   "en": "Is Golden Alley going to change?",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#4.1",
+   "en": "It's not decided yet. I just want to properly ask whether it should stay as it is, or whether there's somewhere they'd like fixed.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#4.2",
+   "en": "Is it wrong to leave it as it is?",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#4.3",
+   "en": "Many people say what you say. But there are also opinions like \"It's unsafe, so renovate it\" or \"Tidy up the whole thing.\" So I'm going around asking in person like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#5.0",
+   "en": "That place with the red lantern seems to have lots of regulars.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#5.1",
+   "en": "Yes, the bars in Golden Alley are everyone's place to relax. That's exactly why we have to survey carefully.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#6.0",
+   "en": "\"Bar\" covers a lot of ground, huh? Izakaya, small eateries, sushi places, upscale kappo restaurants... Each one has its own customers and its own memories. I bet a lot of dreams got talked about in them, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#6.1",
+   "en": "You're right. That's exactly why we have to make sure we don't destroy those dreams and memories. If we can't preserve them as they are, we should at least prepare another place for them.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#7.0",
+   "en": "So what's the situation with that red-lantern place over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#7.1",
+   "en": "Hmm, well, to put it simply, they like the idea of the area getting safer and cleaner, but they don't want to move from where they are. That's the hardest kind of case.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#7.2",
+   "en": "So what are you going to do about it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#7.3",
+   "en": "Well, it looks like we'll need to rethink this and see if there's a way to make the area safer and cleaner while leaving Golden Alley the way it is.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#7.4",
+   "en": "You really do think about the citizens, don't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#7.5",
+   "en": "Ha ha, well, that's my dream, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#8.0",
+   "en": "That utility pole looks worn out.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#8.1",
+   "en": "It does. Even if it's made of concrete with steel rebar inside, a thing like that is a durable good, not a permanent one.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#8.2",
+   "en": "A durable good?",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#8.3",
+   "en": "It just means that it wears out as time goes by. We'd better replace that pole, or it'll get dangerous.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#9.0",
+   "en": "It looks like ads are being plastered up with no planning at all, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#9.1",
+   "en": "It's hard to keep an eye on the entire city. Posting ads on that pole without permission is prohibited, you know. But the reality is, it's never that simple.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#9.2",
+   "en": "In other words, Golden Alley itself has become something of a lawless zone, to a certain extent?",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#9.3",
+   "en": "Ouch, that's harsh. Well, to be perfectly honest, it may be true.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#10.0",
+   "en": "Are you going to replace the pole?",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#10.1",
+   "en": "Even a single utility pole isn't easy. If the power goes out for even one day, a lot of people will be in trouble. We have to hold proper discussions and work in the direction everyone wants. It may sound idealistic, but I want to build a city that everyone wants. A city where the government and its citizens are truly one.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#10.2",
+   "en": "So that's your dream, Mr. Hoshina.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#11.0",
+   "en": "He doesn't look like much, but he's got to be thinking things through. The fact that he'll go out of his way to visit even a single bar is the best proof.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#12.0",
+   "en": "Seiichi Hoshina, huh? A man who's seriously chasing dreams and ideals. People call him naive, but no way, he's the real deal. With him around, Yokohama might really change.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#13.0",
+   "en": "Your dream is to build the city everyone wants... You're amazing, Mr. Hoshina.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#13.1",
+   "en": "Oh, not at all. I'm just groping my way along and failing over and over. But it's rewarding. What about you, Shinjo? What's your dream?",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#13.2",
+   "en": "My dream?",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#13.3",
+   "en": "Yes. I'd really like to hear it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#13.4",
+   "en": "My dream is... to fly through the sky. In an airplane that I pilot myself.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#13.5",
+   "en": "I see. Did you decide that on your own?",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#13.6",
+   "en": "Yes, I did. But my father told me all sorts of stories when I was little, so I think that probably had an influence on me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#14.0",
+   "en": "My dream of flying is tiny compared to yours, Mr. Hoshina.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#14.1",
+   "en": "Not at all. I think everyone should have their own dreams and goals. For each person, it's got to be the biggest goal in their life... Oh, listen to me, that sounded pretty corny, didn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#15.0",
+   "en": "A dream is the biggest goal in a person's life. You may be right. Me trying to fly and you trying to build a city aren't any different when it comes to being dreams.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#15.1",
+   "en": "That's right. Let's both do our best to make our dreams a reality.",
+   "status": "edited"
+  },
+  {
+   "id": "SM018.MSG#16.0",
+   "en": "Well then, Mr. Hoshina.",
+   "status": "edited"
+  }
+ ]
+}

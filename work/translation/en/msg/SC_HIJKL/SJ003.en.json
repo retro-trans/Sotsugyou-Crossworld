@@ -1,0 +1,631 @@
+{
+ "file": "SJ003.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SJ003.MSG#0.0",
+   "en": "It's packed, as expected. It's close to the time people head home.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#0.1",
+   "en": "Are you scouting for girls in a place like this? Paper-airplane boy, Hayato Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#1.0",
+   "en": "And you are?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#1.1",
+   "en": "I am Misako Ishibashi, vice president of the student council at Seika Girls' High School.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#1.2",
+   "en": "Seika's vice president?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#2.0",
+   "en": "Yes. I serve as vice president of Seika Girls' High School, which prides itself on tradition and prestige.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#2.1",
+   "en": "Pretty grand, huh. You're just a high school student council VP, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#3.0",
+   "en": "Even if I am \"just\" the vice president, I have a duty to protect Seika's students. I cannot leave someone like you alone while you pester them.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#3.1",
+   "en": "I don't mean to, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#3.2",
+   "en": "Even if you say so, others are watching.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#3.3",
+   "en": "...It's sad that nobody understands my real intentions.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#3.4",
+   "en": "Your real intentions?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#3.5",
+   "en": "Yeah, I fly paper airplanes to chase my dream. And people say it's to hit on girls...",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#4.0",
+   "en": "I'm sorry, I didn't mean... I have heard about you from other students, and perhaps a bad impression came first. I apologize.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#4.1",
+   "en": "It's fine as long as you understand.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#5.0",
+   "en": "It is a relief to hear you say that.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#6.0",
+   "en": "Huh? Ishibashi?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#6.1",
+   "en": "Oh? ...Shinjo! Good afternoon.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#6.2",
+   "en": "On your way home from school?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#6.3",
+   "en": "Yes. I was doing student council work.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#6.4",
+   "en": "Thanks for your hard work.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#7.0",
+   "en": "Oh, Ishibashi...",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#8.0",
+   "en": "I have nothing to say to you. Excuse me.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#9.0",
+   "en": "Ishibashi...",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#10.0",
+   "en": "It gets crowded in the evening too, huh. Are there a lot of office workers around here?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#10.1",
+   "en": "No, not so many, compared to Sakuramachi Station. They have the city offices and such over there.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#10.2",
+   "en": "If anything, it's more students, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#11.0",
+   "en": "Still, summer's great. It doesn't get dark at all, even at this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#11.1",
+   "en": "It is. But riding a packed train with sweaty people is a little...",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#11.2",
+   "en": "Huh? But everybody's sweating because they're working, right? Students sweat because they study hard, too. Does that bother you?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#12.0",
+   "en": "That's...",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#12.1",
+   "en": "That's?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#12.2",
+   "en": "Well, you see...",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#12.3",
+   "en": "I see... what?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SJ003.MSG#13.0",
+   "en": "I'm a high school girl too, after all!",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#13.1",
+   "en": "Ha ha, exactly! I get it.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#14.0",
+   "en": "Honestly, were you teasing me?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#14.1",
+   "en": "No, I just thought I'd get Ishibashi good and fired up for once.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#14.2",
+   "en": "Fired up?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#14.3",
+   "en": "Every once in a while, you need to get angry, and to laugh. All the way, too. Don't you feel at least a little refreshed?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#14.4",
+   "en": "Now that you mention it, I do. Thank you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#14.5",
+   "en": "You don't have to thank me. I'd like you to talk to me more casually.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#14.6",
+   "en": "Yes, I'll try.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#15.0",
+   "en": "If I can, I'd like a job without set hours.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#15.1",
+   "en": "Salaryman aversion syndrome, is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#15.2",
+   "en": "Huh? There's such a disease?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#15.3",
+   "en": "It is not quite a disease, but it seems common lately. However, it also seems that people who say so often just want to slack off.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#15.4",
+   "en": "I want to be a pilot. I'm studying for it, and I'm running all kinds of experiments, too. Flying paper airplanes is one of them.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#16.0",
+   "en": "Work hard to make that dream come true, and keep at it. Please don't throw it away by saying you got bored or it's too hard. If you did, you'd be insulting the people who keep working as ordinary salarymen.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#16.1",
+   "en": "I get what you're saying...",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#16.2",
+   "en": "That may sound harsh. But salarymen take pride in their work. You must become a person who can surpass all of that pride, in full. Otherwise, you have no right to say \"I hate jobs with fixed hours.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#16.3",
+   "en": "Yeah, I'll do my best. So that nobody can laugh at me.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#17.0",
+   "en": "The Honmotomachi station building has a charm that doesn't feel like Yokohama at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#17.1",
+   "en": "It does.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#17.2",
+   "en": "How long has it been here, I wonder?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#17.3",
+   "en": "Well, I do not know the details. But...",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#17.4",
+   "en": "What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#17.5",
+   "en": "I believe it was rebuilt recently, modeled on a station somewhere around Kamikochi. Though I think it's been more than ten years.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#18.0",
+   "en": "But the ticket gates are automatic, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#18.1",
+   "en": "Yes, nearly all stations have automatic gates now.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#18.2",
+   "en": "Then that clicking sound...",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#18.3",
+   "en": "You may have imagined it.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#18.4",
+   "en": "It has such a nostalgic ring to it, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#19.0",
+   "en": "Wouldn't girls like a more modern station better than one like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#20.0",
+   "en": "What are you saying?! We feel nothing but affection for this station, and have never once found it a nuisance!",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#20.1",
+   "en": "N-no, you don't have to be so forceful about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#20.2",
+   "en": "No! I will have my say. Listen, to us Seika students, Honmotomachi Station is, to begin with...",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#21.0",
+   "en": "Yes, I understand completely. Thank you very much.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#21.1",
+   "en": "Did you truly understand?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#21.2",
+   "en": "Yes! I really, truly understand now!",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#22.0",
+   "en": "I thought that you, Shinjo, would understand.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#22.1",
+   "en": "...Honestly...",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#22.2",
+   "en": "Did you say something?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#22.3",
+   "en": "N-no... nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#23.0",
+   "en": "I wonder what that statue is of. It has one hand raised high. Does that mean something?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#24.0",
+   "en": "I am sorry, I am not well studied enough to say.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#24.1",
+   "en": "Ha ha, don't worry about it. But Ishibashi, you sure talk stiffly.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#24.2",
+   "en": "Oh? Yes. I know, but I am just straitlaced by nature.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#24.3",
+   "en": "Well, you don't have to be so formal with me.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#24.4",
+   "en": "Oh? ...Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#24.5",
+   "en": "Why so down? Cheer up, Vice President!",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#25.0",
+   "en": "That hurt! But I feel like I have gotten my energy back.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#26.0",
+   "en": "I can't stop wondering about that raised hand.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#26.1",
+   "en": "Does it? I have never paid it much mind.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#26.2",
+   "en": "That won't do! Always keep a wide view, and pursue anything that makes you wonder, thoroughly! Otherwise you'll never become a respectable scholar!",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#26.3",
+   "en": "Y-yes, sir! Huh? Um, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#26.4",
+   "en": "What is it, Ishibashi?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#26.5",
+   "en": "Um, I have not actually decided to become a scholar.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#26.6",
+   "en": "That's exactly why you're no good! Reflect on how you've been before you talk back! Otherwise you could never be my successor! Do you understand? If you do, answer me!",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#27.0",
+   "en": "Yes, Professor Shinjo... Sigh, I seem to have been played along with.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#27.1",
+   "en": "Ha ha, you've still got a long way to go, Ishibashi.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#28.0",
+   "en": "Heh heh. Well, I had fun, so let us call it even. After all, \"all's well that ends well.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#29.0",
+   "en": "By the way, that hand raised to the sky...",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#29.1",
+   "en": "What about it?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#29.2",
+   "en": "What do you think, Ishibashi? About that hand.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#30.0",
+   "en": "I think it expresses the human desire to grasp the heavens. The ambition of seizing in one's hand what one wants.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#30.1",
+   "en": "I see. I think it's a little different, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#30.2",
+   "en": "What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#30.3",
+   "en": "Just hear me out. I think it represents people who can't fly, yearning toward the sky. The longing for the sky that everyone feels at least once.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#30.4",
+   "en": "That's amazing, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#30.5",
+   "en": "Looking at that statue makes me feel like giving my all toward my own dream.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#31.0",
+   "en": "Shinjo...",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#31.1",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#31.2",
+   "en": "I retract what I said before. I think you are right, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#31.3",
+   "en": "Thanks. I'll do my best!",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#32.0",
+   "en": "I, too, shall strive in a spirit of utter self-abnegation, so as not to be outdone by you, Shinjo.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SJ003.MSG#32.1",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#32.2",
+   "en": "She pulled out some heavy vocabulary there.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#33.0",
+   "en": "She comes across as pretty stiff, but that's probably from being vice president. Deep down, she may be lonely.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#34.0",
+   "en": "Honmotomachi Station, huh. If I'd ended up going to school around here, I'd probably be using it too, saying stuff like \"I've got a test tomorrow!\" And then I'd run into a Seika student, and on her way home she'd suddenly glance my way...",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#34.1",
+   "en": "Shinjo? Are you all right?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#34.2",
+   "en": "Huh! Oh, no, it's nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#35.0",
+   "en": "What's your dream, Ishibashi?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#35.1",
+   "en": "My dream... you mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#35.2",
+   "en": "Yeah. Ishibashi's dream.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#35.3",
+   "en": "I haven't decided yet, as of now.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#35.4",
+   "en": "I see. You should find your own dream as soon as you can.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#36.0",
+   "en": "Don't you need to go to school?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#36.1",
+   "en": "Yes, I am still fine. There is no fixed time.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#36.2",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#37.0",
+   "en": "Student council work must be tough, but hang in there.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#37.1",
+   "en": "You needn't tell me, I will do my best. Please rest assured.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#37.2",
+   "en": "Oh? Confident, aren't you.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#37.3",
+   "en": "Yes. After all, \"timidity gets you nowhere.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SJ003.MSG#38.0",
+   "en": "Well, see you around.",
+   "status": "edited"
+  }
+ ]
+}

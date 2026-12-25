@@ -1,0 +1,356 @@
+{
+ "file": "SD019A.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD019A.MSG#0.0",
+   "en": "Now then, let's take a little break...",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#1.0",
+   "en": "Hello, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#1.1",
+   "en": "Hey, if it isn't Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#2.0",
+   "en": "It's a calm, relaxed place.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#3.0",
+   "en": "She doesn't seem to be in today, but I've heard the waitresses here are mostly cute girls.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#3.1",
+   "en": "I once heard some high-school boys walking by talking about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#4.0",
+   "en": "Mixed in with the middle-aged regulars, there are some high-school-age guys, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#4.1",
+   "en": "...Oh, right, I'm a high-schooler too.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#5.0",
+   "en": "The tables are polished clean.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#6.0",
+   "en": "Looking closely, there's some graffiti...",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#6.1",
+   "en": "Nope, I was wrong.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#7.0",
+   "en": "Behind the counter, someone who looks like the owner is polishing glasses.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#7.1",
+   "en": "He seems like a hard-working owner.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#7.2",
+   "en": "I wish my uncle would take a lesson from him.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#8.0",
+   "en": "Speaking of counters, it reminds me of a classic Western scene.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#8.1",
+   "en": "It's the scene where a glass goes sliding down the bar with a whoosh.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#9.0",
+   "en": "The counter seems to be the best seat for cool, tough guys.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#9.1",
+   "en": "You need real guts to talk one-on-one with the Master.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#10.0",
+   "en": "She looks happy, anyone can see that.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#10.1",
+   "en": "She's completely relaxed.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#11.0",
+   "en": "Is she drinking cinnamon tea?",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#11.1",
+   "en": "She's even using a proper cinnamon stick.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#12.0",
+   "en": "She's looking at me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#13.0",
+   "en": "Oh, this song has a really nice mood.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#14.0",
+   "en": "Twilight and jazz...",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#14.1",
+   "en": "...What a good combination.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#15.0",
+   "en": "This year, we're going to make something that tops last year's \"Crossroads of Time\"...",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#15.1",
+   "en": "Apparently the president's faction is aiming for a serious literary film using lots of SFX.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#15.2",
+   "en": "If the joint project with Seika actually happens...",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#15.3",
+   "en": "The Seiryu film club, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#15.4",
+   "en": "Seiryu is Seika's brother school, an all-boys school.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#16.0",
+   "en": "Listen, buy 300 here! Now's the time to buy!",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#16.1",
+   "en": "I wonder what they're talking about.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#16.2",
+   "en": "The Takagi Group is entering the hot-air balloon festival, too... What? Is that true?",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#16.3",
+   "en": "A hot-air balloon festival?",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#16.4",
+   "en": "But apparently there are some worries about the pilot's health...",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#17.0",
+   "en": "I shouldn't eavesdrop.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#18.0",
+   "en": "For a second, I thought I'd walked into the wrong place.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#18.1",
+   "en": "Oh, stop it, you!",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#18.2",
+   "en": "Don't you have to help at the shop today?",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#18.3",
+   "en": "I've been working since morning, so they told me to go take a break.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#18.4",
+   "en": "Your dad's a good guy.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#18.5",
+   "en": "Hey, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#18.6",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#18.7",
+   "en": "Why don't we have tea together?",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#18.8",
+   "en": "Are you hitting on me?",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#18.9",
+   "en": "Oh, stop it, you!",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#19.0",
+   "en": "Then I'll have the pumpkin pie and cinnamon tea set. I'll give you the cinnamon stick, Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#19.1",
+   "en": "A cinnamon stick?",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#19.2",
+   "en": "You don't know? It's a love charm.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#19.3",
+   "en": "Will you teach me?",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#19.4",
+   "en": "Of course.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#19.5",
+   "en": "What kind is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#19.6",
+   "en": "You gently write the name of the person you like on the glass with the cinnamon stick.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#19.7",
+   "en": "I feel like I've heard that somewhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#19.8",
+   "en": "If you think about that, the charm won't work.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#20.0",
+   "en": "Thanks for today.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#20.1",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#20.2",
+   "en": "Thanks to you, I didn't have to drink my tea alone and bored.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#20.3",
+   "en": "Don't mention it.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#20.4",
+   "en": "Well, Hayato, Yurika has to help out at home.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#20.5",
+   "en": "I see. Do your best.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#20.6",
+   "en": "Bye! Bye-bye!",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#21.0",
+   "en": "Well, there's no point in staying here forever.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#22.0",
+   "en": "Sorry, but not right now.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#22.1",
+   "en": "Oh...",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#23.0",
+   "en": "Yurika...",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#23.1",
+   "en": "Oh, don't worry about it. It's Yurika's fault.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#24.0",
+   "en": "Telling me not to worry doesn't really help.",
+   "status": "edited"
+  },
+  {
+   "id": "SD019A.MSG#25.0",
+   "en": "Well, I guess I'll head out of here, too.",
+   "status": "edited"
+  }
+ ]
+}

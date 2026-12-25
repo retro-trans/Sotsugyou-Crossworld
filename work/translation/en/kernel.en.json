@@ -1,0 +1,1854 @@
+{
+ "rows": [
+  {
+   "id": "kernel:06020280",
+   "en": "%d/%d (%s) %02d:%02d",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060206b0",
+   "en": "Sun",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060206b4",
+   "en": "Mon",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060206b8",
+   "en": "Tue",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060206bc",
+   "en": "Wed",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060206c0",
+   "en": "Thu",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060206c4",
+   "en": "Fri",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060206c8",
+   "en": "Sat",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060208bc",
+   "en": "Prologue",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060208c8",
+   "en": "Chapter 1",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060208d0",
+   "en": "Chapter 2",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060208d8",
+   "en": "Chapter 3",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060208e0",
+   "en": "Chapter 4",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060208e8",
+   "en": "Epilogue",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06020954",
+   "en": "New Game",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06020960",
+   "en": "Continue",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:0602096c",
+   "en": "Extras",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06020974",
+   "en": "Special",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06020bc0",
+   "en": "\"You okay with stuff like the smell of oil?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06020be8",
+   "en": "\"Kevin Schwantz retired way too early, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06020c18",
+   "en": "\"If you're going touring, it's gotta be Hokkaido, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06020c40",
+   "en": "\"'Free'... That's a great word, huh?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06020c64",
+   "en": "\"When a girl suddenly cuts her hair short, is it 'cause she got dumped?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06020ca0",
+   "en": "\"Feeling the back wheel slide out on a sharp curve is awesome, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06020cd8",
+   "en": "\"Studying's a joke. Who can be bothered, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06020d0c",
+   "en": "\"So your old man's strict too, huh?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06020d44",
+   "en": "\"Ever been in an accident?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06020d64",
+   "en": "\"With people who don't get it, it's faster to just punch 'em, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06020d98",
+   "en": "\"They should make the Suzuka endurance race ten hours again like the old days, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06020dd4",
+   "en": "\"Mick Doohan was really something, huh?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06020e08",
+   "en": "\"Is going to college and all that really worth it?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06020e3c",
+   "en": "\"Gotta follow the traffic rules, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06020e5c",
+   "en": "\"Same here, but you get sleepy in class too, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06020e8c",
+   "en": "\"Have you ever fallen for a girl with a weak constitution?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06020ec0",
+   "en": "\"A first date should be at a blood drive, don't you think?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06020eec",
+   "en": "\"Is it strange to study at the library?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06020f18",
+   "en": "\"Cats, dogs... Do you like animals?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06020f44",
+   "en": "\"If someone collapsed in front of you, would you help them?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06020f74",
+   "en": "\"Being surrounded by neon lights is kind of fun, don't you think?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06020fb4",
+   "en": "\"Leather... has to be black, doesn't it?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06020fdc",
+   "en": "\"Would you say you're not fond of people who talk loudly?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021010",
+   "en": "\"Have you ever played any sports?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:0602103c",
+   "en": "\"For a concert, do you prefer outdoors to indoors?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021070",
+   "en": "\"Do you dislike it when people come to you for advice?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060210a0",
+   "en": "\"Do you want to do work that helps people in the future?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060210d8",
+   "en": "\"Do you prefer hazy moonlight to sunlight?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021110",
+   "en": "\"Girls should be cheerful and full of energy, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021140",
+   "en": "\"Do you care a lot about how others see you?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021174",
+   "en": "\"After a meal, you want ten pieces of cake, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060211a8",
+   "en": "\"Do you know what the Engel coefficient is?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060211c8",
+   "en": "\"Can't you sleep unless you've had five meals a day?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060211f0",
+   "en": "\"Parfaits under thirty centimeters don't count, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021224",
+   "en": "\"Tempura's gotta be with salt, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021248",
+   "en": "\"Does eating yummy food make you happy?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:0602126c",
+   "en": "\"If I hit every single shop in Chinatown, will you buy me ice cream?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060212ac",
+   "en": "\"Do you think there's wire in Mami's hair?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060212e0",
+   "en": "\"Have you ever... eaten a slipper while half asleep?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021314",
+   "en": "\"Is eating chocolate right after waking up... gross?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:0602134c",
+   "en": "\"Can you eat a hornbill?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021370",
+   "en": "\"Do you hate girls who eat a lot?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021394",
+   "en": "\"Do you hate doctors?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060213b0",
+   "en": "\"Are you, like, hungry right now?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060213d4",
+   "en": "\"Is it true that famous local dishes never taste good?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060213fc",
+   "en": "\"For a girlfriend, you'd want a girl who's a good cook, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021428",
+   "en": "\"Picnic basket... means sandwiches, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021458",
+   "en": "\"Have you ever been to France?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021478",
+   "en": "\"Do you like seeing people's happy faces?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:0602149c",
+   "en": "\"We should help out around the house without being asked, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060214c8",
+   "en": "\"Is a girl who loves cooking old-fashioned?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060214f4",
+   "en": "\"Will you eat my home cooking?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021518",
+   "en": "\"Do you know any good French restaurants?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021544",
+   "en": "\"I want to study cooking in France... Is that impossible for a girl?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021584",
+   "en": "\"For dessert after a meal, it's gotta be Mont Blanc, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060215b4",
+   "en": "\"Silverware feels kind of cold, doesn't it?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060215e8",
+   "en": "\"If your girlfriend cooked for you, would you call it tasty even if it was awful?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:0602161c",
+   "en": "\"An eating tour all around Japan would be fun to try, huh?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021654",
+   "en": "\"Is a girl who makes desserts cuter than one who cooks meals?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:0602168c",
+   "en": "\"Love really is the secret ingredient, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060216b4",
+   "en": "\"Is your aura shining today too?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060216e4",
+   "en": "\"You always check out the newest computers, don't you?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021718",
+   "en": "\"Don't you dislike people who talk like a machine gun?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021754",
+   "en": "\"Don't you think one should always keep a generous heart?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021788",
+   "en": "\"Even when humanity perishes, please keep a peaceful heart, all right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060217c0",
+   "en": "\"Are you happy right now?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060217dc",
+   "en": "\"There is a universe in a single tea bowl, isn't there?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021808",
+   "en": "\"The 486 CPU is already out of date, isn't it?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021840",
+   "en": "\"Don't you ever enjoy a morning walk so much that you end up late?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021880",
+   "en": "\"Does looking up at a blue sky ever make you sad?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060218b4",
+   "en": "\"One simply must sing the Ninth in German on New Year's Eve, mustn't one?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060218f4",
+   "en": "\"When you close your eyes, you can see a small light on your forehead, can't you?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:0602192c",
+   "en": "\"Do you know the word 'abduct'?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:0602194c",
+   "en": "\"The one standing behind you... is that your guardian spirit?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021984",
+   "en": "\"Do you dislike dreamy girls?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060219ac",
+   "en": "\"Have you ever been to a racing circuit?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060219d0",
+   "en": "\"Don't tell me... you actually like pickled radish?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060219f8",
+   "en": "\"Could you stand it if your partner had a dangerous job?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021a28",
+   "en": "\"Miles Davis is great, isn't he?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021a50",
+   "en": "\"Don't you wish you'd seen Hoshino run the F1 at Fuji Speedway?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021a90",
+   "en": "\"American-made tools are really tough, huh?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021ab8",
+   "en": "\"Is it weird to live in a mansion in a dark forest?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021ae8",
+   "en": "\"When you stare at the sea at night, don't you want to jump in?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021b1c",
+   "en": "\"Real fans say 'Tie-rell' instead of 'Tyrrell,' right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021b54",
+   "en": "\"Do you ever want to be the best in the world at something, anything?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021b88",
+   "en": "\"When the light turns yellow, do you hit the brakes?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021bb4",
+   "en": "\"When the light turns yellow, do you floor the gas?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021bec",
+   "en": "\"Tires gotta be at least 215/90 or so, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021c1c",
+   "en": "\"It's a bit embarrassing to say, but people with dreams are great, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021c58",
+   "en": "\"Talking to someone you just met makes you nervous, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021c88",
+   "en": "\"Have you ever fallen for a girl with a ponytail?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021cc0",
+   "en": "\"Do you care about tradition and formality?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021ce4",
+   "en": "\"Are you ever late when meeting someone?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021d0c",
+   "en": "\"Do you have a younger brother or sister?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021d38",
+   "en": "\"Do you tend to notice things like a woman's hairstyle?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021d68",
+   "en": "\"Can't one find happiness just by waiting quietly?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021da0",
+   "en": "\"Would it embarrass you to go grocery shopping for dinner with a girl?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021ddc",
+   "en": "\"Trying to solve everything with violence is wrong, isn't it?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021e18",
+   "en": "\"Do you worry about omens?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021e38",
+   "en": "\"Is this an unlucky year for you?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021e58",
+   "en": "\"As a child, did you ever secretly drink the sake offered at the household shrine?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021e94",
+   "en": "\"Do you never miss your first shrine visit of the New Year?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021eb4",
+   "en": "\"Are you the type who isn't satisfied with a purification unless it uses sakaki?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021ee8",
+   "en": "\"You end up talking to yourself without meaning to, don't you?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021f18",
+   "en": "\"Y-you're possessed by an evil spirit!\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021f44",
+   "en": "\"Your family's assets naturally exceed five hundred million yen, I presume?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021f80",
+   "en": "\"Are you confident in your table manners?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021fa8",
+   "en": "\"Do you know what the word 'escort' means?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06021fd0",
+   "en": "\"Rolls-Royces and Mercedes are so terribly dull, aren't they?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022000",
+   "en": "\"One does tire of caviar, truffles, and foie gras, doesn't one?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:0602203c",
+   "en": "\"Did you know the rough diamond of the British Crown was found lying by the roadside?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:0602207c",
+   "en": "\"The more expensive a jewel, the better, wouldn't you agree?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060220b4",
+   "en": "\"What is that outfit? Would you mind changing this instant?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060220f0",
+   "en": "\"I suspect you prefer a set meal to French cuisine?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022124",
+   "en": "\"Do you know the phrase 'ladies first'?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022150",
+   "en": "\"If one were to travel now, Patagonia would be the place, wouldn't it?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:0602217c",
+   "en": "\"Have you ever turned down a lady's request?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060221a8",
+   "en": "\"You do possess at least a basic common sense, I trust?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060221dc",
+   "en": "\"Aren't you the type who frets about the time wherever you go?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022220",
+   "en": "\"Wouldn't you rather do housework than work outside the home?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022260",
+   "en": "\"Ever think about becoming a soba chef?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:0602227c",
+   "en": "\"Is the human limit really a 9-something hundred meters?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060222ac",
+   "en": "\"Do you like girls with long hair?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060222cc",
+   "en": "\"Should I own some formal clothes too?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022300",
+   "en": "\"If it's new-season soba, two hundred plates is nothing, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022320",
+   "en": "\"I think you'd be good at running your own business, though?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022348",
+   "en": "\"Working up a sweat feels great, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022370",
+   "en": "\"Think the men's marathon record will drop under two hours by 1999?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060223b0",
+   "en": "\"If you ran in the Hakone Ekiden, it'd have to be the star second leg, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060223e4",
+   "en": "\"Bubka's not just a birdman, he's a superman, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022410",
+   "en": "\"Do you get frustrated when you lose to a girl at sports?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022444",
+   "en": "\"Do you like ladylike girls better than tomboys?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:0602247c",
+   "en": "\"Wanna go for a quick run right now?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060224a4",
+   "en": "\"Being full of energy is the best, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060224c4",
+   "en": "\"My dream is to become an instructor. Think I can make it?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060224fc",
+   "en": "\"Do girls with glasses look cheeky?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022528",
+   "en": "\"As a matter of common sense, you can recite pi to 256 digits, yes?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:0602255c",
+   "en": "\"Can you say no to things you don't want to do?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:0602257c",
+   "en": "\"It seems you can't rest unless you do everything yourself?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060225b0",
+   "en": "\"Do you admire the word 'leader'?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060225d8",
+   "en": "\"Being late is a crime, isn't it?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060225f0",
+   "en": "\"Are contacts more attractive than glasses, I wonder?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022624",
+   "en": "\"You understand the difference between 'survival of the fittest' and a grilled-meat set meal, I trust?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022654",
+   "en": "\"Is 'bassi' an Indian milk drink?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:0602267c",
+   "en": "\"Reading before bed is impossible to give up, isn't it?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060226a8",
+   "en": "\"Naturally, you get up at six in the morning?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060226d0",
+   "en": "\"You naturally know the name of the hero of Lesotho's independence?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022708",
+   "en": "\"You can define every word in the Kojien dictionary, yes?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022740",
+   "en": "\"Is it not good to point out every little detail, I wonder?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022778",
+   "en": "\"You're thinking you'd like me to take off my glasses, aren't you?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060227ac",
+   "en": "\"Big Three Dragons beats Thirteen Orphans any day, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060227cc",
+   "en": "\"Ya ever had real takoyaki?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060227fc",
+   "en": "\"Bet you're a lousy son, huh?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022814",
+   "en": "\"Ya ever played mahjong?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022838",
+   "en": "\"Speakin' of Mejiro, it's gotta be Ardan, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022858",
+   "en": "\"Tokai Teio at the Derby, wasn't he just gorgeous?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022890",
+   "en": "\"Ya gotta take care of your folks. Don'tcha think?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060228bc",
+   "en": "\"Nothin' beats the rush of hittin' ura-dora, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060228e8",
+   "en": "\"Gamblin's no good. By the way, how 'bout we hit the bike races?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022924",
+   "en": "\"Mahjong with just two people ain't much fun, is it?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022958",
+   "en": "\"Akashiyaki ain't the same as takoyaki. Didja know that?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022994",
+   "en": "\"Fried tofu on udon's gotta be sliced thin, right?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060229cc",
+   "en": "\"Tokyo folks act all cool even in an earthquake. Annoyin', ain't it?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022a08",
+   "en": "\"Nobody uses 'Wanna go whack some tea?' as a pickup line these days, huh?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022a48",
+   "en": "\"Come visit Osaka sometime, 'kay?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022a6c",
+   "en": "\"Would you like to join the Rio Carnival?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022a94",
+   "en": "\"Of course you speak two languages or more, ne?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022ab8",
+   "en": "\"Do you dream of living alone?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022adc",
+   "en": "\"Do you like looking down on the world from high places?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022b08",
+   "en": "\"Do you know about Native Americans?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022b34",
+   "en": "\"When you're sad, it's best to dance and forget everything, ne?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022b68",
+   "en": "\"The Caspian Sea is bigger than Lake Baikal, ne?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022b9c",
+   "en": "\"The roots of dance are in Africa, ne?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022bc8",
+   "en": "\"Drinking under twenty is against the law, ne. But... are you curious?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022c04",
+   "en": "\"Is it true Japanese guys are weak for blondes?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022c30",
+   "en": "\"The next Olympics are in Atlanta, ne?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022c60",
+   "en": "\"Would you say you like the sea in summer more than skiing in winter?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022c9c",
+   "en": "\"Have you ever partied in a hotel room?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022cc8",
+   "en": "\"Did you know the Landmark where me lives is a hotel?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022d04",
+   "en": "\"Would you hate to leave Japan?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022d20",
+   "en": "Yes",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022d28",
+   "en": "No",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06022dd0",
+   "en": "Location: %s",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060231d4",
+   "en": "\"%d/%d (%s) %d:%02d\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060231f0",
+   "en": "CROSSWORLD",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:06023244",
+   "en": "File 1",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023250",
+   "en": "File 2",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:0602325c",
+   "en": "File 3",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023268",
+   "en": "File 4",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023274",
+   "en": "File 5",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023280",
+   "en": "Yes",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023288",
+   "en": "No",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023290",
+   "en": "Internal",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023298",
+   "en": "Cartridge",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:0602357c",
+   "en": "Music",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023584",
+   "en": "Voice",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:0602358c",
+   "en": "Text speed",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023598",
+   "en": "Opacity",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060235a4",
+   "en": "Back",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060235ac",
+   "en": "Music ON",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060235b8",
+   "en": "Music OFF",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060235c4",
+   "en": "Voice ON",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060235d0",
+   "en": "Voice OFF",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060235dc",
+   "en": "Fast",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060235e4",
+   "en": "Normal",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060235ec",
+   "en": "Slow",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060235f4",
+   "en": "Level 1",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060235fc",
+   "en": "Level 2",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023604",
+   "en": "Level 3",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023618",
+   "en": "          Bonus Messages",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023640",
+   "en": "Mika's Dad\u0001\"If you stop here, you'll never get to eat our soba.\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:0602367c",
+   "en": "Kiyomi's Dad\u0001\"What, it ended here? Well, give it another shot.\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060236cc",
+   "en": "Kamijo\u0001\"You slacked off on chasing your dream, Hayato! I'm very disappointed.\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023718",
+   "en": "Sadakane\u0001\"As I thought, young folk these days just don't have the grit.\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023750",
+   "en": "Ryu\u0001\"What, it's over already? Man, that's pathetic.\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023790",
+   "en": "Hoshina\u0001\"Well, that's what they call game over. Don't let it get you down. Try again.\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060237d8",
+   "en": "Fred\u0001\"Too bad, Japanese boy! That's game over for you!\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023824",
+   "en": "Hamada\u0001\"Oh my, not quite enough experience to win a lady's heart?\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:0602386c",
+   "en": "Shiba\u0001\"Don't waste your youth, Hayato.\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060238a0",
+   "en": "Inoue\u0001\"This time, please help me look for Ms. Yasuda. I'm begging you.\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:060238e8",
+   "en": "Akagi\u0001\"Relationships must be wholesome. Start with an exchange diary... Old-fashioned, you say? How rude!\"",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023ab4",
+   "en": "Honmotomachi",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023abc",
+   "en": "Shin-Motomachi",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023ac4",
+   "en": "Yamanoshita",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023ad0",
+   "en": "Sakaemachi",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023ad8",
+   "en": "Yamanote",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023ae4",
+   "en": "Sakuramachi",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023aec",
+   "en": "Honmoku",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023af4",
+   "en": "Bay Bridge",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:06023b00",
+   "en": "Seika Girls'",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023b0c",
+   "en": "Entrance",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023b14",
+   "en": "Courtyard",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023b1c",
+   "en": "Inside School",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023b24",
+   "en": "Cinema Rouge",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:06023b30",
+   "en": "Honmotomachi Sta",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023b3c",
+   "en": "Jurassic Parlor",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:06023b4c",
+   "en": "Inside",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023b54",
+   "en": "Sports Graphics",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:06023b64",
+   "en": "Komarusaka",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023b6c",
+   "en": "Choju-an",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023b74",
+   "en": "Inside Choju-an",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023b80",
+   "en": "Shopping Street",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023b90",
+   "en": "Fieldscape",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:06023b9c",
+   "en": "My Room",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023ba8",
+   "en": "Chinatown",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023bbc",
+   "en": "Arai Motors",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023bc8",
+   "en": "Blues Alley",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023bd4",
+   "en": "Golden Alley",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023be0",
+   "en": "Blue Label",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:06023bec",
+   "en": "Sakuratei",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023bf4",
+   "en": "Inside Sakuratei",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023c00",
+   "en": "Samidare Shrine",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023c0c",
+   "en": "Behind the Shrine",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023c1c",
+   "en": "Nishikawa Home",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023c28",
+   "en": "Upscale District",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023c34",
+   "en": "Yasuda Home",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023c40",
+   "en": "Twilight",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023c48",
+   "en": "Inside Twilight",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023c54",
+   "en": "Shopping Mall",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:06023c60",
+   "en": "Shiba Clinic",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023c6c",
+   "en": "Exam Room",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023c74",
+   "en": "Hospital Room",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023c7c",
+   "en": "Library",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023c84",
+   "en": "Inside Library",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023c90",
+   "en": "Warehouse",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023c98",
+   "en": "Inside Warehouse",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023ca4",
+   "en": "Wharf",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023cac",
+   "en": "Circuit",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023cb4",
+   "en": "Beach",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023cbc",
+   "en": "Cave",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023cc4",
+   "en": "Festival Grounds",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023cd0",
+   "en": "In the Balloon",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023cdc",
+   "en": "To Map",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023ce4",
+   "en": "Cinema Rouge Motomachi",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023cf8",
+   "en": "Jurassic Parlor",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023d10",
+   "en": "Inside Jurassic Parlor",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023d28",
+   "en": "Sports Graphics",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023d40",
+   "en": "Fieldscape",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023d54",
+   "en": "Inside Fieldscape",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023d6c",
+   "en": "Inside the Restaurant",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023d7c",
+   "en": "Think 1215",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023d90",
+   "en": "Inside Think 1215",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023da8",
+   "en": "Arai Motors",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023db8",
+   "en": "Inside Arai Motors",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023dcc",
+   "en": "Blues Alley",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023ddc",
+   "en": "Blue Label",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023dec",
+   "en": "Inside Blue Label",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023e00",
+   "en": "Sakuramachi Mall",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023e18",
+   "en": "Shiba Clinic",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023e28",
+   "en": "Circuit",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023e38",
+   "en": "Bay Bridge",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023e48",
+   "en": "Balloon Festival",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023e58",
+   "en": "Balloon in Flight",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023e68",
+   "en": "Back to Map",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023e78",
+   "en": "Music No:%02d",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023e84",
+   "en": "SE No:%02d",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023e9c",
+   "en": "Voice No:%03d",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023ea8",
+   "en": "BG No:%02d",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023eb4",
+   "en": "Char No:%03d",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:06023ecc",
+   "en": "Music",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023ed4",
+   "en": "SE",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023edc",
+   "en": "Voice",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023ee4",
+   "en": "Backgrounds",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023eec",
+   "en": "Characters",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023ef8",
+   "en": "Events",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023f04",
+   "en": "Kiyomi",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023f10",
+   "en": "Shizuka",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023f18",
+   "en": "Mami",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023f24",
+   "en": "Yurika",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023f30",
+   "en": "Maina",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023f3c",
+   "en": "Maki",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023f48",
+   "en": "Megumi",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023f54",
+   "en": "Reiko",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023f60",
+   "en": "Mika",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023f6c",
+   "en": "Misako",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023f78",
+   "en": "Saori",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023f84",
+   "en": "Cindy",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023f90",
+   "en": "Play",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023f98",
+   "en": "Stop",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023fa0",
+   "en": "Show",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06023fa8",
+   "en": "Clear",
+   "status": "draft"
+  },
+  {
+   "id": "kernel:06029a10",
+   "en": "Internal memory isn't ready (not initialized). All data in internal memory will be erased (initialized). Is that OK?",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:06029a91",
+   "en": "Cartridge memory isn't ready (not initialized). All data in cartridge memory will be erased (initialized). Is that OK?",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:06029b2c",
+   "en": "All data in internal memory has been erased (initialized).",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:06029b65",
+   "en": "All data in cartridge memory has been erased (initialized).",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:06029ba8",
+   "en": "Couldn't erase internal memory (not initialized). Please erase all data (initialize) from the Saturn's memory screen.",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:06029c51",
+   "en": "Couldn't erase cartridge memory (not initialized). Please erase all data (initialize) from the Saturn's memory screen.",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:06029d0c",
+   "en": "If you start the game now, you won't be able to save.",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:06029d4f",
+   "en": "This game needs 17 free blocks to save. If you start the game now, you won't be able to save.",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:06029dd4",
+   "en": "The data couldn't be loaded correctly. This data can't be used.",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:06029e1d",
+   "en": "The data couldn't be saved correctly. Please try again.",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:06029e68",
+   "en": "You need 16 more free blocks to save your game.",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:06029eb3",
+   "en": "Game saved.",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:06029ed4",
+   "en": "Choose which backup memory to use.",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:06029f85",
+   "en": "You need 16 more free blocks to make a new save.",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:06029fd6",
+   "en": "Data can't be saved.",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:06029ffb",
+   "en": "Checking save data.",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:0602a01c",
+   "en": "Save data checked.",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:0602a03f",
+   "en": "There's no saved data.",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:0602a056",
+   "en": "Saved data can't be used.",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:0602a07b",
+   "en": "This data can't be used.",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:0602ac90",
+   "en": "Change the game settings.",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:0602acab",
+   "en": "Music: currently ON.",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:0602acc2",
+   "en": "Music: currently OFF.",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:0602ace4",
+   "en": "Voice: currently ON.",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:0602acfb",
+   "en": "Voice: currently OFF.",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:0602ad1c",
+   "en": "Text speed: currently Fast.",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:0602ad3f",
+   "en": "Text speed: currently Normal.",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:0602ad62",
+   "en": "Text speed: currently Slow.",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:0602ad94",
+   "en": "Opacity: currently Level 1.",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:0602adb7",
+   "en": "Opacity: currently Level 2.",
+   "status": "edited"
+  },
+  {
+   "id": "kernel:0602adda",
+   "en": "Opacity: currently Level 3.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "file": "SM036.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM036.MSG#0.0",
+   "en": "The Bay Bridge...",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#1.0",
+   "en": "Hey, what are you doing in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#1.1",
+   "en": "Oh, Ryu.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#2.0",
+   "en": "It's a little cooler by the water.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#2.1",
+   "en": "With heat like this, I almost feel like going for a swim.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#2.2",
+   "en": "I won't stop you. Swim or whatever, go ahead.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#2.3",
+   "en": "Here? You've got to be kidding me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#3.0",
+   "en": "Well, it's not exactly a fun place in the daytime.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#3.1",
+   "en": "Is it fun if you come at night?",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#3.2",
+   "en": "Yeah. You can razz the couples.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#3.3",
+   "en": "...Isn't that kind of pathetic?",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#4.0",
+   "en": "I'm looking out at the sea.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#4.1",
+   "en": "If you long for the sky, then for me it's the sea. I want to sail out across the endless ocean and see foreign lands.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#4.2",
+   "en": "Huh, you're kind of a romantic.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#4.3",
+   "en": "I can't hold a candle to you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#4.4",
+   "en": "Still, you never know what's out in the sea. Giant sea serpents, krakens... What was that movie where they run into aliens or something at the bottom of the ocean?",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#4.5",
+   "en": "That's just fiction. If you're going there, then there are things in the sky too. Gremlins!",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#4.6",
+   "en": "You mean \"Me Rambo!\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#4.7",
+   "en": "That's Gizmo.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#5.0",
+   "en": "Well, mine hasn't even become a dream yet. But even just looking at the sea like this makes me feel good.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#5.1",
+   "en": "...You're right.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#6.0",
+   "en": "Man, I'm bored.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#6.1",
+   "en": "You've got that much free time?",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#6.2",
+   "en": "Yeah. There's nobody with any backbone in Akaishi. They act tough, but give them a little beating and they surrender right away.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#6.3",
+   "en": "Your \"little\" is way too much.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#6.4",
+   "en": "Is it? You came right back at me even after I broke your arm.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#6.5",
+   "en": "Oh, you mean back in middle school.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#6.6",
+   "en": "Guys like that just don't exist anymore. The ones who act tough all have something fake about them. It's all for show.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#6.7",
+   "en": "Heh heh heh...",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#6.8",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#6.9",
+   "en": "Nothing, sorry. I just thought, even in high school, you're still full of energy.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#6.10",
+   "en": "Ha ha, why are you talking like an old man? That's not like you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#6.11",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#7.0",
+   "en": "I retired from that stuff in middle school.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#7.1",
+   "en": "Wanna make a comeback?",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#7.2",
+   "en": "Nah, I'll pass. I'm having plenty of fun as it is.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#7.3",
+   "en": "I see. Too bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#8.0",
+   "en": "Well, I'm off.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#8.1",
+   "en": "Okay. I think I'll look at the sea a little longer.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#8.2",
+   "en": "Okay. See you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#9.0",
+   "en": "...Tch. Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#9.1",
+   "en": "Hey, Ryu, hear me out.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#10.0",
+   "en": "This is no time to be looking around!",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#11.0",
+   "en": "He's glaring at me like I killed his parents.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#11.1",
+   "en": "...Pretty much the same thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#12.0",
+   "en": "Man, I have to make him understand somehow.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#13.0",
+   "en": "Hey, Ryu, listen. Megumi and I...",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#13.1",
+   "en": "Shut up! You want me to kill you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#13.2",
+   "en": "...It's no use. It's hopeless.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#14.0",
+   "en": "Stay away from my sister. For old times' sake, since we used to be buddies, promise me right now and I'll let it slide.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#14.1",
+   "en": "I already told you before. No.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#14.2",
+   "en": "...Is that so. I'll let you walk this time, but one day we're settling this.",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#15.0",
+   "en": "Get lost before I pound you into the ground. You're making me sick!",
+   "status": "edited"
+  },
+  {
+   "id": "SM036.MSG#15.1",
+   "en": "...I'd better leave for now.",
+   "status": "edited"
+  }
+ ]
+}

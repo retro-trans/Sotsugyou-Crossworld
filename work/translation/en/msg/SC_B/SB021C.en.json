@@ -1,0 +1,201 @@
+{
+ "file": "SB021C.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB021C.MSG#0.0",
+   "en": "At this hour, the drunks start wandering around.",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#1.0",
+   "en": "Golden Alley is one of Naka Ward's top old-guy towns.",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#1.1",
+   "en": "The area is packed with izakaya, snack bars, and the like.",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#1.2",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#1.3",
+   "en": "Isn't that Shizuka over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#2.0",
+   "en": "What's she doing in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#2.1",
+   "en": "She looks kind of sad.",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#3.0",
+   "en": "Isn't there a ramen place around here?",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#3.1",
+   "en": "Seedy ramen shops like these are usually pretty good.",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#4.0",
+   "en": "It really does feel like a seedy neighborhood.",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#4.1",
+   "en": "This area's livelier at night, which fits the vibe perfectly...",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#5.0",
+   "en": "If I keep looking around, I feel like I'll get dragged into something weird.",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#6.0",
+   "en": "It's a narrow, filthy street.",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#6.1",
+   "en": "Around the drain are the remains of what used to be food...",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#6.2",
+   "en": "I'm not a big fan of places like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#7.0",
+   "en": "If I collapsed here, I'd get pretty grimy.",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#8.0",
+   "en": "Do you really like roads that much?",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#8.1",
+   "en": "I'm sick of looking at roads.",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#9.0",
+   "en": "Club Man's World...",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#9.1",
+   "en": "...What kind of club is that, exactly?",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#9.2",
+   "en": "...There's no Japanese on it besides that.",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#10.0",
+   "en": "Karaoke Snack \"Boxer,\" written in tough-guy kanji... Why do bars always put their names on their signs in kanji like that?",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#10.1",
+   "en": "Maybe it's a favorite of that kind of crowd...",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#11.0",
+   "en": "Staring at signs isn't getting me anywhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#12.0",
+   "en": "This isn't a place for healthy boys and girls to be wandering around at night.",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#13.0",
+   "en": "Why would she be in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#13.1",
+   "en": "Don't tell me she's hanging out with some shady crowd.",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#14.0",
+   "en": "She didn't have to vanish like she was running away...",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#14.1",
+   "en": "Or maybe she has some secret she can't tell anyone.",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#15.0",
+   "en": "Heeey.",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#15.1",
+   "en": "...Oh.",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#16.0",
+   "en": "It's unusual to see you in a place like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#16.1",
+   "en": "S-Shinjo...",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#16.2",
+   "en": "This isn't a time for a girl like you to be out.",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#16.3",
+   "en": "...............",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#16.4",
+   "en": "I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#17.0",
+   "en": "She's not here anymore.",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#18.0",
+   "en": "Let's try somewhere else.",
+   "status": "edited"
+  },
+  {
+   "id": "SB021C.MSG#19.0",
+   "en": "No matter how much I look, there's no sign of Shizuka.",
+   "status": "edited"
+  }
+ ]
+}

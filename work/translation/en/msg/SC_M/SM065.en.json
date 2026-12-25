@@ -1,0 +1,251 @@
+{
+ "file": "SM065.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM065.MSG#0.0",
+   "en": "Unc!",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#0.1",
+   "en": "...H-Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#0.2",
+   "en": "What happened? Are you sick or something? Or did a burglar get you?!",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#0.3",
+   "en": "...Calm... down... It's just...",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#0.4",
+   "en": "Just?",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#0.5",
+   "en": "Just... a stomachache...",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#0.6",
+   "en": "Liar! A plain stomachache wouldn't put you in this state! I'm calling an ambulance right now, so hang in there!",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#0.7",
+   "en": "Ngh... gguuh...",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#0.8",
+   "en": "Unc! Hang in there!",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#1.0",
+   "en": "You don't need to worry about your uncle. It's just overwork.",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#1.1",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#1.2",
+   "en": "Trust your doctor.",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#1.3",
+   "en": "You're right. Doctor, I'm sorry about that.",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#1.4",
+   "en": "Soichi would be happy if you were always this agreeable.",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#1.5",
+   "en": "That's harsh.",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#1.6",
+   "en": "Would you like to look in on his room?",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#1.7",
+   "en": "Yes. I'll talk to him before I go home.",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#2.0",
+   "en": "Unc...",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#2.1",
+   "en": "Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#2.2",
+   "en": "Are you okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#2.3",
+   "en": "Oh, no need to worry.",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#2.4",
+   "en": "If there's anything I can do, tell me anything. I can't keep letting you take care of me for nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#2.5",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#2.6",
+   "en": "I wouldn't lie at a time like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#2.7",
+   "en": "I see. Then do me one favor.",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#2.8",
+   "en": "What is it? Just say it straight.",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#2.9",
+   "en": "Fly in my place.",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#2.10",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#3.0",
+   "en": "You're the only one I can ask something like this, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#3.1",
+   "en": "But...",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#3.2",
+   "en": "Please...",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#4.0",
+   "en": "Okay, Unc.",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#4.1",
+   "en": "Sorry about this, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#4.2",
+   "en": "I'll fly in your place, Unc. So...",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#4.3",
+   "en": "So?",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#4.4",
+   "en": "Rest easy and get better.",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#4.5",
+   "en": "Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#5.0",
+   "en": "My uncle was building a hot-air balloon. Flying in a hot-air balloon he built himself was his lifelong dream... and he's entrusted that dream to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#5.1",
+   "en": "The contest is one week away... I have to finish the balloon by then.",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#5.2",
+   "en": "According to my uncle, the balloon under construction is at a point where even an amateur could finish it in about thirty more hours. At least it doesn't sound like I'll have to work through the whole week without sleep. Whew.",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#6.0",
+   "en": "Are you sure, Soichi?",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#6.1",
+   "en": "About what?",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#6.2",
+   "en": "Handing over the balloon... That was your dream, wasn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#6.3",
+   "en": "Yes, it was. That's exactly why I left it to Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#6.4",
+   "en": "Soichi...",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#6.5",
+   "en": "Judgment, a sense of balance, and the intuition to respond to a crisis... To send Sylphide soaring into the sky, Hayato is better suited than I am.",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#6.6",
+   "en": "...I wonder if Hayato can really fly.",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#6.7",
+   "en": "He'll be fine. That kid will fly, I'm sure of it. The goddess of victory wants it, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SM065.MSG#6.8",
+   "en": "...Soichi, the goddess may want nothing more than for you to recover.",
+   "status": "edited"
+  }
+ ]
+}

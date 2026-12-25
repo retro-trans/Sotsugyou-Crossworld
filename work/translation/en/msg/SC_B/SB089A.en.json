@@ -1,0 +1,196 @@
+{
+ "file": "SB089A.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB089A.MSG#0.0",
+   "en": "Hello, Fieldscape.",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#0.1",
+   "en": "Hello, is this Shinjo? It's Nakamoto.",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#0.2",
+   "en": "Shizuka?",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#0.3",
+   "en": "Can you tell who it is?",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#0.4",
+   "en": "Sure I can.",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#0.5",
+   "en": "Heh.",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#0.6",
+   "en": "Are you feeling better?",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#0.7",
+   "en": "I'm completely fine now. Actually, I have a favor to ask you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#0.8",
+   "en": "Me?",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#0.9",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#0.10",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#0.11",
+   "en": "Actually, it's about Sunday the 18th... Are you free?",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#0.12",
+   "en": "Hold on, let me check my schedule.",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#1.0",
+   "en": "Sorry, that day doesn't work for me...",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#1.1",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#1.2",
+   "en": "If another day is okay, I can make time.",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#1.3",
+   "en": "That's all right. I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#1.4",
+   "en": "*Click!*",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#1.5",
+   "en": "...Did I do something wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#2.0",
+   "en": "OK, I don't have any plans that day.",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#2.1",
+   "en": "Great.",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#2.2",
+   "en": "You sound happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#2.3",
+   "en": "I didn't think you'd really say yes, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#2.4",
+   "en": "I'd never turn down an invitation from you, Shizuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#2.5",
+   "en": "Hee hee, you're good at getting girls' hopes up.",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#2.6",
+   "en": "I'm not a playboy.",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#2.7",
+   "en": "Well then, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#2.8",
+   "en": "Yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#2.9",
+   "en": "About where to meet.",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#2.10",
+   "en": "Go ahead. I've got my notepad ready.",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#2.11",
+   "en": "I'll be waiting in front of the library at ten on the 18th.",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#2.12",
+   "en": "OK, the library at ten.",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#2.13",
+   "en": "Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#2.14",
+   "en": "Yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#2.15",
+   "en": "I'll call you that morning, so you won't be late, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#2.16",
+   "en": "I'm looking forward to it.",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#2.17",
+   "en": "Yes. Then, the 18th.",
+   "status": "edited"
+  },
+  {
+   "id": "SB089A.MSG#2.18",
+   "en": "*Click!*",
+   "status": "edited"
+  }
+ ]
+}

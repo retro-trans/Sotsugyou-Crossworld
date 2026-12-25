@@ -1,0 +1,291 @@
+{
+ "file": "SE011A.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE011A.MSG#0.0",
+   "en": "Huh? Maina?",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#0.1",
+   "en": "Oh, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#0.2",
+   "en": "What are you doing out here in the middle of the night?",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#0.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#1.0",
+   "en": "It's an old wooden shrine.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#1.1",
+   "en": "At this hour, I really can feel a different kind of presence.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#1.2",
+   "en": "It's a presence I can't quite describe.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#2.0",
+   "en": "Things you can't see from the front show up when you look from behind.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#2.1",
+   "en": "Whoa! There's a clue to the hidden treasure of the Oshu Fujiwara clan right here!",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#2.2",
+   "en": "There's no way that's true...",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#3.0",
+   "en": "Staring at it intently isn't any fun.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#4.0",
+   "en": "It looks like it's over a hundred years old.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#4.1",
+   "en": "These days it seems like no kids climb trees.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#4.2",
+   "en": "The bark isn't peeling at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#5.0",
+   "en": "Looking at this tree, I sense an eerie presence...",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#5.1",
+   "en": "Not a suspicious presence. An eerie one. There's a difference.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#5.2",
+   "en": "There's a story that spirits dwell in old trees like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#5.3",
+   "en": "And on top of that, it's a shrine.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#5.4",
+   "en": "...Remembering silly stuff like that just made it scarier.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#6.0",
+   "en": "Standing here, what has this tree seen...",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#6.1",
+   "en": "...............",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#6.2",
+   "en": "Let's stop. Nothing but dumb ideas will come out of this.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#7.0",
+   "en": "What is she doing behind the shrine?",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#7.1",
+   "en": "Don't tell me, an ox-hour curse ritual?",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#7.2",
+   "en": "But she's in a school uniform for that.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#7.3",
+   "en": "Wait... a school uniform?",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#8.0",
+   "en": "She can't hide her anxiety... that's the impression I get.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#8.1",
+   "en": "But why is she in her uniform in the middle of the night...?",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#8.2",
+   "en": "Maybe she'd feel better if I talked to her...",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#9.0",
+   "en": "Okay, I'll stop watching in silence and talk to her.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#10.0",
+   "en": "What's wrong? Out here in the middle of the night...",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#10.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#10.2",
+   "en": "I can't tell if you don't say anything. Or is it something you can't tell anyone?",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#10.3",
+   "en": "...Actually.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#10.4",
+   "en": "I have an awful, uneasy feeling... and I didn't know what to do...",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#10.5",
+   "en": "And before you knew it, you'd ended up here, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#10.6",
+   "en": "...Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#11.0",
+   "en": "I thought that maybe something had happened to my mother, who's traveling abroad.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#11.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#11.2",
+   "en": "When I thought that...",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#11.3",
+   "en": "...She'll be fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#11.4",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#11.5",
+   "en": "If you believe it'll be fine, it tends to turn out fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#11.6",
+   "en": "...Hee hee.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#12.0",
+   "en": "Believe it. Believe your family is safe.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#12.1",
+   "en": "You pray every day properly, right, Maina?",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#12.2",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#12.3",
+   "en": "Then you'll be fine. Even God will protect you.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#12.4",
+   "en": "And if you're still anxious, just call me.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#12.5",
+   "en": "May I?",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#12.6",
+   "en": "A call from you is welcome anytime, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#13.0",
+   "en": "Come on, you'd better head home.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#13.1",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#14.0",
+   "en": "Want me to see you home?",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#14.1",
+   "en": "I can get home by myself, so I'll be fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#14.2",
+   "en": "I see. Then be careful.",
+   "status": "edited"
+  },
+  {
+   "id": "SE011A.MSG#15.0",
+   "en": "For her sake, I think I'll say a prayer here before I head home.",
+   "status": "edited"
+  }
+ ]
+}

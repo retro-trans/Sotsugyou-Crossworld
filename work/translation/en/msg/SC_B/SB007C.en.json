@@ -1,0 +1,246 @@
+{
+ "file": "SB007C.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB007C.MSG#0.0",
+   "en": "Hello, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#0.1",
+   "en": "Shizuka?",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#0.2",
+   "en": "Hee hee. Were you surprised that I was the one to call out to you in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#0.3",
+   "en": "You startled me.",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#1.0",
+   "en": "Isn't there a ramen place around here?",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#1.1",
+   "en": "I think there is one a little way from here, if I remember right.",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#1.2",
+   "en": "Do you know where it is?",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#1.3",
+   "en": "I'm sorry. I only vaguely remember, so I'm not sure.",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#2.0",
+   "en": "It totally feels like the seedy side of town.",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#2.1",
+   "en": "This area's livelier at night, which fits the vibe perfectly...",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#3.0",
+   "en": "If I keep looking around, I feel like I'll get dragged into something weird.",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#3.1",
+   "en": "Maybe I already have been...",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#4.0",
+   "en": "It's a narrow, filthy street.",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#4.1",
+   "en": "Around the drain are the remains of what used to be food...",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#4.2",
+   "en": "Frankly, it has a danger-zone vibe.",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#5.0",
+   "en": "If I collapsed here, I'd get pretty grimy.",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#5.1",
+   "en": "There's not even a sign that anyone has ever cleaned this street.",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#6.0",
+   "en": "Do you really like roads that much?",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#7.0",
+   "en": "There aren't any fun signs around here...",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#8.0",
+   "en": "If I want flashy signs, I should go to Chinatown.",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#9.0",
+   "en": "Staring at signs won't get me anywhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#10.0",
+   "en": "She's bundled up even though it's summer. Is she worried about sunburn?",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#10.1",
+   "en": "She's even wearing a hat.",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#11.0",
+   "en": "It'd be terrible if she got mixed up in something dangerous walking alone through an entertainment district.",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#11.1",
+   "en": "...But still.",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#11.2",
+   "en": "Then again, she might handle it better than I'd expect...",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#12.0",
+   "en": "Maybe I'll just stare at her for a bit.",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#13.0",
+   "en": "W-what is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#13.1",
+   "en": "I was wondering what you were up to.",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#14.0",
+   "en": "Honestly. You're more playful than I thought, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#15.0",
+   "en": "What were you doing in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#15.1",
+   "en": "Could it be... a secret?",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#15.2",
+   "en": "A secret?",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#15.3",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#15.4",
+   "en": "Well, okay.",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#15.5",
+   "en": "Thank you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#16.0",
+   "en": "Isn't that outfit hot?",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#16.1",
+   "en": "Oh, this? It's actually cool. The fabric is thin.",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#16.2",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#16.3",
+   "en": "Just pinch the hem of my clothes and you'll see.",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#16.4",
+   "en": "You're right.",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#17.0",
+   "en": "By the way, why are you in a place like this, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#17.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#17.2",
+   "en": "You don't have to say if you don't want to. I'll keep it just between the two of us.",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#17.3",
+   "en": "Ahahahahaha!",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#17.4",
+   "en": "Hee hee.",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#18.0",
+   "en": "Well, I've got somewhere to be.",
+   "status": "edited"
+  },
+  {
+   "id": "SB007C.MSG#18.1",
+   "en": "Okay. I'll keep it a secret that we met here.",
+   "status": "edited"
+  }
+ ]
+}

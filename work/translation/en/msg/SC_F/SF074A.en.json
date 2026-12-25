@@ -1,0 +1,26 @@
+{
+ "file": "SF074A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF074A.MSG#0.0",
+   "en": "Oh, what brings you here?",
+   "status": "edited"
+  },
+  {
+   "id": "SF074A.MSG#0.1",
+   "en": "Oh, nothing, I just came to watch the race.",
+   "status": "edited"
+  },
+  {
+   "id": "SF074A.MSG#0.2",
+   "en": "I see. I'm heading home now, but take your time.",
+   "status": "edited"
+  },
+  {
+   "id": "SF074A.MSG#0.3",
+   "en": "Yeah. See you.",
+   "status": "edited"
+  }
+ ]
+}

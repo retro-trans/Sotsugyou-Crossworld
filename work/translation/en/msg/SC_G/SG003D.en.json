@@ -1,0 +1,221 @@
+{
+ "file": "SG003D.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG003D.MSG#0.0",
+   "en": "Oh, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#0.1",
+   "en": "Hey, if it isn't Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#0.2",
+   "en": "Hello.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#1.0",
+   "en": "A mother with her kids is chatting with someone.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#1.1",
+   "en": "Hayato, do you like children?",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#1.2",
+   "en": "Hmm... I've never thought about it, but if I had to say, I guess I like them.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#1.3",
+   "en": "I'm glad. I love children too.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#1.4",
+   "en": "You're so kind, Megumi, I bet kids love you.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#1.5",
+   "en": "Hee hee, thank you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#2.0",
+   "en": "Actually, I once thought about becoming a kindergarten teacher.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#2.1",
+   "en": "That's wonderful. I think you'd look great as a kindergarten teacher, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#2.2",
+   "en": "But I have the shrine's work, so I gave up on it...",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#2.3",
+   "en": "I don't think you have to give up.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#2.4",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#2.5",
+   "en": "It's a wonderful thing. It'd be a waste to give up.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#3.0",
+   "en": "But... it's all right for me.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#3.1",
+   "en": "There may be all sorts of circumstances, but once you give up on a dream, that's the end of it. Don't say a lonely thing like \"it's fine anymore.\" Don't throw away your dream of becoming a kindergarten teacher.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#4.0",
+   "en": "...Thank you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#5.0",
+   "en": "Out shopping?",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#5.1",
+   "en": "Yes, I am.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#5.2",
+   "en": "What's for dinner today?",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#5.3",
+   "en": "Today I'm thinking of making nikujaga, or maybe mackerel simmered in miso.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#5.4",
+   "en": "Sounds delicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#5.5",
+   "en": "I think it will be delicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#5.6",
+   "en": "Oh, confident, aren't you, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#5.7",
+   "en": "I'm confident about my cooking. Even Grandfather, who's so picky about taste, always finishes everything.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#5.8",
+   "en": "I really want to try it...",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#5.9",
+   "en": "Yes. If you get the chance, please do.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#6.0",
+   "en": "I'd like to see you in an apron too, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#6.1",
+   "en": "Hee hee, would you?",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#7.0",
+   "en": "Did something good happen?",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#7.1",
+   "en": "Why do you ask?",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#7.2",
+   "en": "You just look really happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#7.3",
+   "en": "Oh, it's because I got to meet you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#7.4",
+   "en": "Me?",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#7.5",
+   "en": "Yes. I'm so happy to meet you and talk with you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#7.6",
+   "en": "Wow, I get why I'm happy to meet you, Megumi, but you feel the same way?",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#7.7",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#8.0",
+   "en": "If I could, I'd like to keep talking like this forever, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#8.1",
+   "en": "You've got shopping to do... right?",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#8.2",
+   "en": "Yes. What a shame.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#9.0",
+   "en": "Well, I'll be going now.",
+   "status": "edited"
+  },
+  {
+   "id": "SG003D.MSG#9.1",
+   "en": "Goodbye, Shinjo.",
+   "status": "edited"
+  }
+ ]
+}

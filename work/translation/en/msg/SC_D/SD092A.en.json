@@ -1,0 +1,31 @@
+{
+ "file": "SD092A.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD092A.MSG#0.0",
+   "en": "The rescue team found us three days after the day we crashed.",
+   "status": "edited"
+  },
+  {
+   "id": "SD092A.MSG#0.1",
+   "en": "Between the rest of our preserved food and Yurika's cooking skills, we had no trouble with meals, and we even got to enjoy a little camping.",
+   "status": "edited"
+  },
+  {
+   "id": "SD092A.MSG#0.2",
+   "en": "Apparently, though, we were being reported as missing the whole time.",
+   "status": "edited"
+  },
+  {
+   "id": "SD092A.MSG#0.3",
+   "en": "The search party said, 'We never imagined you were camping this close.'",
+   "status": "edited"
+  },
+  {
+   "id": "SD092A.MSG#0.4",
+   "en": "...Well, we made it back safely, so I guess that's what matters.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "file": "SF075A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF075A.MSG#0.0",
+   "en": "Hey, heading home?",
+   "status": "edited"
+  },
+  {
+   "id": "SF075A.MSG#0.1",
+   "en": "...You're not going home yet?",
+   "status": "edited"
+  },
+  {
+   "id": "SF075A.MSG#0.2",
+   "en": "Hmm, I just got here.",
+   "status": "edited"
+  },
+  {
+   "id": "SF075A.MSG#0.3",
+   "en": "Did you need something from me?",
+   "status": "edited"
+  },
+  {
+   "id": "SF075A.MSG#0.4",
+   "en": "No, nothing in particular.",
+   "status": "edited"
+  },
+  {
+   "id": "SF075A.MSG#0.5",
+   "en": "Then I'm going into my house, okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SF075A.MSG#0.6",
+   "en": "Yeah, see you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF075A.MSG#0.7",
+   "en": "...Weird.",
+   "status": "edited"
+  },
+  {
+   "id": "SF075A.MSG#1.0",
+   "en": "...Why did I even come here?",
+   "status": "edited"
+  }
+ ]
+}

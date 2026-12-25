@@ -1,0 +1,261 @@
+{
+ "file": "SM013.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM013.MSG#0.0",
+   "en": "So this is Choju-an. They say the soba here is great...",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#0.1",
+   "en": "Welcome!",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#0.2",
+   "en": "Hey there.",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#1.0",
+   "en": "Huh? You're Mika's...",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#1.1",
+   "en": "Oh, yes. Hayato Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#1.2",
+   "en": "I hear you've been looking after my daughter. All right! Today's on me. Dig in!",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#1.3",
+   "en": "Oh, thanks for the treat!",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#2.0",
+   "en": "Is this cypress? A tree thousands of years old...",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#2.1",
+   "en": "Dunno. Who cares about that. A soba shop is about taste, taste.",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#2.2",
+   "en": "I see. But atmosphere matters too, doesn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#2.3",
+   "en": "Well, I leave that part to the missus.",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#3.0",
+   "en": "It's lacquered and beautiful. I can see my face in it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#3.1",
+   "en": "Yeah, my daughter does the polishing. But even though it's summer vacation, that girl does nothing but run around playing... I don't know what she sees in a guy like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#3.2",
+   "en": "Huh...?",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#4.0",
+   "en": "Huh? There's a scratch on the pillar.",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#4.1",
+   "en": "Oh, that's from when Mika was in elementary school.",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#4.2",
+   "en": "Your daughter did that?",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#4.3",
+   "en": "She howled that she wanted to go to the amusement park and ran around the shop. Flipped a table over then.",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#4.4",
+   "en": "A beautiful memory, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#4.5",
+   "en": "Yeah. Back then, Mika was just a snot-nosed brat.",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#5.0",
+   "en": "So many items on the menu. I can't decide which to order.",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#6.0",
+   "en": "Hm? Duck nanban mayonnaise soba? W-what's that?",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#6.1",
+   "en": "Oh yeah, that's our pride and joy. It's delicious!",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#6.2",
+   "en": "Really? Well, for 1,200 yen it'd better be...",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#6.3",
+   "en": "Are you eating it or not? Make up your mind!",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#6.4",
+   "en": "I-I'll have it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#7.0",
+   "en": "There are so many other items on the menu too.",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#7.1",
+   "en": "We've got a big menu, but it's not to cover up the taste. Best taste, big menu. Perfect, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#7.2",
+   "en": "Well, yeah, that's true.",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#8.0",
+   "en": "He's a good old guy. Perfect for this shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#9.0",
+   "en": "Does mayonnaise really go with duck nanban?",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#9.1",
+   "en": "You doubt me? Eat it and you'll change your tune.",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#10.0",
+   "en": "Ugh, the smell of mayonnaise...",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#10.1",
+   "en": "Smells great, doesn't it? Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#10.2",
+   "en": "Huh? Oh, yes. It does.",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#10.3",
+   "en": "Wait right there, I'll bring you something good in no time.",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#11.0",
+   "en": "Um, may I ask you something?",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#11.1",
+   "en": "What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#11.2",
+   "en": "Besides the duck nanban mayonnaise, do you have other original dishes?",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#11.3",
+   "en": "Well, I've tried all sorts. I'm researching a new one to put out next.",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#12.0",
+   "en": "What a place. I've never even heard of duck nanban mayonnaise soba. Maybe next up is assorted-toppings wasabi-sauce soba, or ketchup zaru soba?",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#13.0",
+   "en": "Here you go. Sorry for the wait.",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#13.1",
+   "en": "S-so this is the duck nanban mayonnaise...",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#13.2",
+   "en": "How's that? A magnificent finish, isn't it? Jet-black hand-cut soba swimming in mayonnaise! Well, enough fancy talk. Dig in!",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#13.3",
+   "en": "...Thanks for the food.",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#14.0",
+   "en": "D-d-d-delicious!",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#14.1",
+   "en": "The mellow, rich taste of the mayonnaise and the natural soba weave a harmony that turns out surprisingly exquisite... This is truly the Renaissance of Japanese soba!",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#14.2",
+   "en": "Just say it's good, plain and simple.",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#14.3",
+   "en": "Yeah, you're exactly right.",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#15.0",
+   "en": "Thanks for the meal.",
+   "status": "edited"
+  },
+  {
+   "id": "SM013.MSG#15.1",
+   "en": "Come again!",
+   "status": "edited"
+  }
+ ]
+}

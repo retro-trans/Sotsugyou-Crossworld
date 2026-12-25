@@ -1,0 +1,311 @@
+{
+ "file": "SC029A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC029A.MSG#0.0",
+   "en": "Morning, Shin-chan!",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#0.1",
+   "en": "Hey! What's wrong? You seem down.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#1.0",
+   "en": "Why are hospital walls almost always white, I wonder?",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#1.1",
+   "en": "It looks like the white of a boiled egg. It'd be cute if it were pink.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#1.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#2.0",
+   "en": "They say the director here is young but really sharp.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#2.1",
+   "en": "Mami doesn't know anything about that...",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#2.2",
+   "en": "Mami almost never goes to the hospital.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#3.0",
+   "en": "I hate shots.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#3.1",
+   "en": "Mami too! Is there anyone who actually likes them?",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#4.0",
+   "en": "It's a big double door.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#4.1",
+   "en": "I can't see it from here, but there's a red emergency light.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#5.0",
+   "en": "It's wide. You could probably play table tennis in there.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#5.1",
+   "en": "Is Shin-chan good at table tennis?",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#5.2",
+   "en": "Back in junior high they called me the Ping-Pong Demon King.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#5.3",
+   "en": "Then you must be good.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#5.4",
+   "en": "I never said I was good.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#6.0",
+   "en": "Not a speck of trash.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#6.1",
+   "en": "A hospital has to be clean all the time.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#7.0",
+   "en": "What a refreshing blue sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#7.1",
+   "en": "The weather's nice today.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#8.0",
+   "en": "That blue is so typical of a summer sky, easy on the eyes.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#8.1",
+   "en": "What have you been looking at this whole time?",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#8.2",
+   "en": "The sk--",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#8.3",
+   "en": "--ewers... I want some skewers.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#8.4",
+   "en": "...Listen.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#9.0",
+   "en": "Oh, a UFO!",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#9.1",
+   "en": "Where?! Where?!",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#9.2",
+   "en": "Just kidding.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#9.3",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#9.4",
+   "en": "Only a dummy looks at a pig's butt!",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#9.5",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#9.6",
+   "en": "Aww, it was just a little prank.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#10.0",
+   "en": "Does even Mami get sick sometimes?",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#11.0",
+   "en": "It's always the usually energetic ones who come down with something serious.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#11.1",
+   "en": "I hope Mami never has to go through that.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#12.0",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#12.1",
+   "en": "I just thought it's unusual to run into you in a place like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#12.2",
+   "en": "Mami almost never comes to the hospital.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#12.3",
+   "en": "You're always full of energy, Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#13.0",
+   "en": "What's wrong? Did you catch a cold?",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#13.1",
+   "en": "Mami's too healthy to catch a cold.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#13.2",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#13.3",
+   "en": "Because Mami is the healthiest kid under heaven.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#14.0",
+   "en": "You're the one who must have had business at the hospital, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#14.1",
+   "en": "I don't think it was anything major.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#14.2",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#14.3",
+   "en": "Let's just leave it at that.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#14.4",
+   "en": "Okay.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#15.0",
+   "en": "Well, Mami's going to go now.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#15.1",
+   "en": "Take care of your health.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#15.2",
+   "en": "Same to you.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#15.3",
+   "en": "We sound like a couple of old people.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#15.4",
+   "en": "Mami is simulating how it'll be about sixty years from now.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#15.5",
+   "en": "Do you know what \"simulation\" means?",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#15.6",
+   "en": "Nope.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#15.7",
+   "en": "But it sounds right, doesn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#16.0",
+   "en": "Well, I've got somewhere to be.",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#16.1",
+   "en": "Okay. Bye-bye!",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#17.0",
+   "en": "Shin-chan, you really are feeling sick, aren't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SC029A.MSG#17.1",
+   "en": "I'm fine. I'm just dropping by.",
+   "status": "reviewed"
+  }
+ ]
+}

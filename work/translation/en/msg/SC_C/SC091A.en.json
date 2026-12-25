@@ -1,0 +1,241 @@
+{
+ "file": "SC091A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC091A.MSG#0.0",
+   "en": "Hey, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.2",
+   "en": "Hey, it feels like we've been going up this whole time. Is it just me?",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.3",
+   "en": "I don't think it's just you...",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.4",
+   "en": "Is that why it's cold even though it's summer?",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.5",
+   "en": "I... think so.",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.6",
+   "en": "Why? Why do we keep going up?",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.7",
+   "en": "...There are three possible causes.",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.8",
+   "en": "A three-choice quiz! Mami loves those!",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.9",
+   "en": "One: the burner output is too strong. Two: the weight control failed. Three: we rode too strong an updraft. Now, which is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.10",
+   "en": "Hmm. Mami doesn't understand any of them!",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.11",
+   "en": "Hint. I adjusted the burner output right after takeoff, and we're currently flying at minimum output. Mami was the one who did the weight control, so Shin-chan can't say. And even if we caught an updraft, we wouldn't climb at this speed. Now, what's the answer?",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.12",
+   "en": "Okay! Number two!",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.13",
+   "en": "Ding-dong!",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.14",
+   "en": "Waaah! I knew it was Mami's fault! Waaah!",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.15",
+   "en": "Don't cry! Crying won't improve the situation! Worse, what if my fear of heights comes back in a situation like this?!",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.16",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.17",
+   "en": "All right, let's think calmly. First, the altimeter...",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.18",
+   "en": "What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.19",
+   "en": "We've descended fifty meters since a moment ago.",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.20",
+   "en": "Now that you mention it, I feel like we're falling this time...",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.21",
+   "en": "Should a test-taker be saying that?",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.22",
+   "en": "For test-takers, \"fall\" and \"slip\" only become forbidden words after New Year's!",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.23",
+   "en": "Well, if that's so, fine...",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.24",
+   "en": "Wait, are you a test-taker too, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.25",
+   "en": "Yeah, I'm a high school senior, remember?",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.26",
+   "en": "Yay! Same as Mami!",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.27",
+   "en": "Yay, we're the same... no wait, this is no time to get cozy... Aaah! We've already dropped five hundred meters!",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.28",
+   "en": "Shin-chan! Don't panic! This is exactly when you have to stay calm and deal with it!",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.29",
+   "en": "By the way, Mami?",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.30",
+   "en": "What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.31",
+   "en": "That wire you're holding... do you know what it is?",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.32",
+   "en": "No, I don't.",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.33",
+   "en": "Did you, by any chance, pull on it?",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.34",
+   "en": "Yeah. Just now, I gave it a little tug...",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.35",
+   "en": "That's what caused the crash...",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#0.36",
+   "en": "No way!",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#1.0",
+   "en": "Somebody help meeee!",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#1.1",
+   "en": "Aaaaaaaaah!",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#2.0",
+   "en": "We just have to drop something heavy!",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#2.1",
+   "en": "Yeah, let's do that...",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#3.0",
+   "en": "We won't stop falling!",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#3.1",
+   "en": "Damn, forget the race, this is bad!",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#3.2",
+   "en": "We're done for!",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#3.3",
+   "en": "Damn, here goes nothing!",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#4.0",
+   "en": "Aaaaaaaah!",
+   "status": "edited"
+  },
+  {
+   "id": "SC091A.MSG#4.1",
+   "en": "Waaaah!!",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "file": "SC018A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC018A.MSG#0.0",
+   "en": "Shin-chan, morning!",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#0.1",
+   "en": "Good morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#1.0",
+   "en": "This place has an amazing interior every time I come.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#1.1",
+   "en": "The ceiling is so high, too...",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#2.0",
+   "en": "The ceiling is painted blue to look like a blue sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#2.1",
+   "en": "Maybe it just opened, since there are fewer customers than usual.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#3.0",
+   "en": "It's a little cooler inside the shop than outside.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#4.0",
+   "en": "True to the name Jurassic Parlor, ferns are placed around to evoke the Jurassic age, when dinosaurs walked the earth.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#5.0",
+   "en": "They must put in tremendous effort after closing to keep this many plants from dying.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#5.1",
+   "en": "Even if it's set mild, air conditioning can't be good for plants.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#6.0",
+   "en": "How about letting chameleons roam free among the plants?",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#6.1",
+   "en": "Reptiles seem to be popular as pets lately, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#6.2",
+   "en": "...But would it drive away female customers?",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#7.0",
+   "en": "Well, let's take a look at the menu.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#7.1",
+   "en": "The recommendation is the Tyranno Parfait.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#7.2",
+   "en": "A parfait in the morning?",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#7.3",
+   "en": "Then let's get pudding. The kind that jiggles.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#8.0",
+   "en": "Then I guess I'll have pudding.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#8.1",
+   "en": "If you make this choice next, you'll end up eating pudding.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#8.2",
+   "en": "And that's not all. It'll probably take about an hour, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#9.0",
+   "en": "One pudding, please!",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#10.0",
+   "en": "Yay! A two-shot with Shin-chan!",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#11.0",
+   "en": "She's happily eating a giant parfait.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#11.1",
+   "en": "The big parfait is the Tyrano Parfait, the house specialty.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#11.2",
+   "en": "She's got a healthy appetite, every time I see her.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#12.0",
+   "en": "Beside her is an empty cake saucer.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#12.1",
+   "en": "How much has she eaten since this morning?",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#12.2",
+   "en": "Seeing this makes me want to believe the rumor that her lunch box is a multi-tiered picnic box.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#13.0",
+   "en": "Mami looks so happy when she's eating.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#13.1",
+   "en": "When else does she make a happy face besides when she's eating?",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#14.0",
+   "en": "Do you like cake too, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#14.1",
+   "en": "Sure. What do you like, Mami?",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#14.2",
+   "en": "Mami loves strawberry shortcake.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#14.3",
+   "en": "The classic.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#14.4",
+   "en": "The basics matter in everything.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#15.0",
+   "en": "Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#15.1",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#15.2",
+   "en": "Did you know you can have a light meal here, too?",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#15.3",
+   "en": "First I've heard of it.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#15.4",
+   "en": "If you eat more than ten cheesecakes, it counts as a proper light meal.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#15.5",
+   "en": "Blech...",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#15.6",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#15.7",
+   "en": "It's nothing...",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#16.0",
+   "en": "Mami, you really love sweets, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#16.1",
+   "en": "Mami likes other things besides sweets, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#16.2",
+   "en": "Oh yeah? Like what?",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#16.3",
+   "en": "Cool guys, for one.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#16.4",
+   "en": "What about me?",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#16.5",
+   "en": "I think you're not bad. You're popular, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#16.6",
+   "en": "Unfortunately, my high school is all boys.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#16.7",
+   "en": "Even more unfortunately, none of its sister schools are girls' schools.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#16.8",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#17.0",
+   "en": "Well, I'm heading out ahead of you.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#17.1",
+   "en": "Oh, Shin-chan...",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#17.2",
+   "en": "I'll cover everything you've eaten so far.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#17.3",
+   "en": "But...",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#17.4",
+   "en": "It's fine. This much won't bankrupt me.",
+   "status": "edited"
+  },
+  {
+   "id": "SC018A.MSG#17.5",
+   "en": "Thank you... Shin-chan.",
+   "status": "edited"
+  }
+ ]
+}

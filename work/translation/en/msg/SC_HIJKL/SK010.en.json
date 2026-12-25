@@ -1,0 +1,486 @@
+{
+ "file": "SK010.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SK010.MSG#0.0",
+   "en": "The evening crowd is really different. Mornings might be better, less crowded.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#1.0",
+   "en": "Those guys from before were total pushovers.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#1.1",
+   "en": "A Seika student, at this hour?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#2.0",
+   "en": "What's with you? How do you know I'm a Seika student?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#2.1",
+   "en": "Well, you're wearing the uniform...",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#3.0",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#4.0",
+   "en": "Oh, sorry! I totally forgot I was wearing my uniform. Ahahaha.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#4.1",
+   "en": "Laughing doesn't really help...",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#4.2",
+   "en": "Sorry, sorry. As you can see, I'm a Seika second-year, Saori Inuzuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#4.3",
+   "en": "I'm Hayato Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#4.4",
+   "en": "Hayato Shinjo? Could you be that paper airplane boy?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#4.5",
+   "en": "Glad you know me.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#5.0",
+   "en": "Inuzuka? Inuzuka, is that you?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#5.1",
+   "en": "Aw, man, caught at a bad time.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#5.2",
+   "en": "What were you doing?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#5.3",
+   "en": "Well, just earning a little.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#5.4",
+   "en": "Earning? In Chinatown? From action stars, even?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#5.5",
+   "en": "Who's an action star!",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#6.0",
+   "en": "Man, this place is packed.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#6.1",
+   "en": "Plenty of customers, as always. Chinatown doesn't turn anybody away.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#6.2",
+   "en": "Doesn't turn anybody away?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#6.3",
+   "en": "That's right. The past doesn't matter here. Once you walk in, everybody's just a person. It's a place where you can start from zero.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#6.4",
+   "en": "The past doesn't matter, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#7.0",
+   "en": "Maybe Chinatown is a place where anybody can chase a dream?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#7.1",
+   "en": "It's where you carve out your own life with a cleaver and a wok.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#7.2",
+   "en": "All you can count on is your own skill, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#7.3",
+   "en": "Yup. It's rewarding, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#8.0",
+   "en": "I wonder if all this energy comes from knowing that talent alone can take you anywhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#8.1",
+   "en": "I don't know the details. But there's one thing...",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#8.2",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#8.3",
+   "en": "Everybody's enjoying themselves. Enjoying being alive, I mean.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#8.4",
+   "en": "That's a nice way to put it.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#9.0",
+   "en": "They say the little family-run places in the back alleys are better than the big restaurants on the main street. Is that actually true?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#9.1",
+   "en": "It's not entirely wrong.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#9.2",
+   "en": "Not entirely wrong? What do you mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#9.3",
+   "en": "Sure, some of the places on the main street serve sloppy stuff, and some of the tiny places in the back alleys serve delicious food for dirt cheap.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#9.4",
+   "en": "But the opposite is true too, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#9.5",
+   "en": "Yup. In the end, you've got to go out and find the good ones with your own two feet.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#10.0",
+   "en": "Anyway, let's get something to eat.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#10.1",
+   "en": "Shinjo, do you even have any money?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#10.2",
+   "en": "Yep! About 3,000 yen.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#10.3",
+   "en": "3,000 yen? Well then, I've got more cash than you. All right, leave it to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#10.4",
+   "en": "Are you sure?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#10.5",
+   "en": "Of course. Leave it to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#10.6",
+   "en": "So what are you going to feed me? Peking duck? Bird's nest soup?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#10.7",
+   "en": "Hmm, let's see. How about grasshoppers, scorpions, moth pupae, and gaza tea to finish?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#10.8",
+   "en": "Bleh! Spare me. By the way, what's that gaza tea you mentioned at the end?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#10.9",
+   "en": "Tea made by boiling cockroaches.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#10.10",
+   "en": "Blegh! Gross!",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#10.11",
+   "en": "Ha ha, I'm kidding. As if I'd really feed you that stuff.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#11.0",
+   "en": "Phew, Chinese food is terrifying. Let's go home.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#11.1",
+   "en": "If you're bored, wanna go somewhere fun?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#11.2",
+   "en": "Somewhere fun?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#11.3",
+   "en": "Yeah. It's a blast. If you play it badly, it might even turn into a matter of life and death.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#11.4",
+   "en": "Whaat?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#12.0",
+   "en": "What, you scared?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#12.1",
+   "en": "Well, if you're talking life and death...",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#13.0",
+   "en": "Okay, okay. I won't say any more.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#14.0",
+   "en": "What are you gripping there?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#15.0",
+   "en": "Don't worry about it! It's got nothing to do with you, Shinjo!",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#15.1",
+   "en": "O-oh, okay.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#16.0",
+   "en": "Sorry for the harsh tone, but it's not something you should see, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#16.1",
+   "en": "Got it.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#17.0",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#17.1",
+   "en": "What? Why are you so quiet?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#17.2",
+   "en": "No, nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#18.0",
+   "en": "This... right? Are you that curious?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#18.1",
+   "en": "Ah... no...",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#19.0",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#19.1",
+   "en": "Fine, fine! I'll show you. I'll show you.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#19.2",
+   "en": "......!",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#20.0",
+   "en": "See? It wasn't something to look at. It was too much for you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#20.1",
+   "en": "Y-yeah. That really wasn't something to see. A pygmy marmoset coming out of a current high school girl's hand.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#20.2",
+   "en": "Who's a pygmy marmoset?! This is a good-luck charm shaped like a monkey!",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#20.3",
+   "en": "Oh, is that so. I was sure it was some kind of magical life form...",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#20.4",
+   "en": "Cut it out!",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#21.0",
+   "en": "Funny or scary, I can't tell... Anyway, she's a girl with a lot of mysteries. Well, she doesn't exactly come across as mysterious.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#22.0",
+   "en": "Still, the crowds in Chinatown in the evening... I could use some jasmine tea to calm down.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#23.0",
+   "en": "By the way, Inuzuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#23.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#23.2",
+   "en": "Um, what exactly is that poking out of your pocket?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#23.3",
+   "en": "A maiden's secret.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#23.4",
+   "en": "Oho. Then I'll just leave it at that.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#23.5",
+   "en": "Right! What are you babbling about, honestly.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#24.0",
+   "en": "By the way, who do you think is going to win the autumn races?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#24.1",
+   "en": "Listen, Shinjo. This is strictly a hobby, got it? I just like watching the horses.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#24.2",
+   "en": "Yeah, I know.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#24.3",
+   "en": "Hmm. I don't know about this autumn, but when it comes to the autumn Tenno Sho, it's gotta be 1994.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SK010.MSG#24.4",
+   "en": "'94?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SK010.MSG#24.5",
+   "en": "Yup. Nehai Caesar and Sekitei Ryuo, an unbelievable 80-to-1 payout. That was Biwa Hayahide's last race.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SK010.MSG#24.6",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#25.0",
+   "en": "Out of all the races you've watched, which horse is your favorite?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#25.1",
+   "en": "I've got tons of favorites. Too many to pick just one.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#25.2",
+   "en": "Like who?",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#25.3",
+   "en": "Tokai Teio in the Derby, Mejiro Ardan, Trot Thunder in the Mile Championship, and so on.",
+   "status": "edited"
+  },
+  {
+   "id": "SK010.MSG#26.0",
+   "en": "Well, see ya... huh, did I just catch her way of talking?",
+   "status": "edited"
+  }
+ ]
+}

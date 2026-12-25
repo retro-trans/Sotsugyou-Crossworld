@@ -1,0 +1,571 @@
+{
+ "file": "SL001.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SL001.MSG#0.0",
+   "en": "The Sakuramachi Shopping Mall is lined with stylish shops.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#0.1",
+   "en": "Hey, boy! What you mumbling about?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#1.0",
+   "en": "Wh-what the? What language was that?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#1.1",
+   "en": "Oh, how rude. Cindy is speaking perfectly good Japanese!",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#1.2",
+   "en": "Hnn? Who are you, huh? ...Aaah, now I'm doing it too!",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#1.3",
+   "en": "Me, I'm Cindy Sakurai. And you, what's your name?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#1.4",
+   "en": "I'm Hayato Shinjo. I work part-time at a shop called Fieldscape.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#1.5",
+   "en": "Hayato Shinjo? I can call you Hayato, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#1.6",
+   "en": "Well, sure, I guess...",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#1.7",
+   "en": "By the way, Hayato? Cindy is in big trouble right now.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#1.8",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#1.9",
+   "en": "The things I ordered have come in, but Cindy ordered some other things too, so I can't carry it all. Hayato, I want you to help!",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#1.10",
+   "en": "Well, I guess it's fate. Okay, I got it.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#1.11",
+   "en": "Thank you! Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#2.0",
+   "en": "Cindy? What are you doing in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#2.1",
+   "en": "Hayato! Cindy is in big trouble!",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#2.2",
+   "en": "What is it? Tell me about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#2.3",
+   "en": "This might be pushy, but I want to ask Hayato to carry my bags. OK?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#2.4",
+   "en": "Ha, that's easy.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#2.5",
+   "en": "Thank you! Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#3.0",
+   "en": "Man, there are a lot of people here. Is it always like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#3.1",
+   "en": "No, in the morning it's way emptier. But Cindy is not good at mornings. So it always ends up being evening.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#3.2",
+   "en": "Low blood pressure?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#3.3",
+   "en": "Maybe so. Anyway, mornings are no good.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#4.0",
+   "en": "Even if it gets crowded in the evening, it's not like housewives are out shopping here. So why is it so crowded?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#4.1",
+   "en": "I don't know. But there's one thing Cindy thinks it might be.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#4.2",
+   "en": "What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#4.3",
+   "en": "Everybody must be bad at mornings, same as Cindy.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#4.4",
+   "en": "No way that's it!",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#5.0",
+   "en": "Don't be so mad. Cindy thought really hard to come up with that conclusion.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#5.1",
+   "en": "Okay, okay. I bet it's crowded because people on their way home from work stop by. And it's close to the station, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#6.0",
+   "en": "Hayato has a point. But I still think everybody is just bad at mornings...",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#6.1",
+   "en": "I said enough already!",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#7.0",
+   "en": "By the way, which shop did you order from?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#7.1",
+   "en": "The shop right in front of you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#7.2",
+   "en": "Right in front of me... that one?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#7.3",
+   "en": "Yes! Endo Furniture... What I ordered is a sideboard!",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#7.4",
+   "en": "A-a-a-a sideboard?! Cindy, where do you even live?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#7.5",
+   "en": "The Landmark in Minato Mirai.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#7.6",
+   "en": "Hey, hey, hey! That's a hotel! Is it okay to bring a huge personal item like a sideboard into a place like that?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#7.7",
+   "en": "I got permission. Also, it's the assemble-it-yourself kind, so it's not so bulky.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#7.8",
+   "en": "Ah, then I guess it's fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#8.0",
+   "en": "Whoa! What an outfit. Looks like something from a future police force.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#8.1",
+   "en": "But Hayato, that is women's clothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#8.2",
+   "en": "Huh? Those bulges around the shoulders, that's armor no matter how you look at it.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#8.3",
+   "en": "But this is a women's clothing specialty shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#8.4",
+   "en": "Wow. The cutting edge of fashion has come this far.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#8.5",
+   "en": "Nobody wears it out walking. It's just decoration to attract customers.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#9.0",
+   "en": "There are bags. Cindy, you're not into accessories?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#9.1",
+   "en": "I'm not not interested... but the truth is, money doesn't stretch that far.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#9.2",
+   "en": "I see. Even a famous Landmark resident can't do anything about a lack of cash.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#9.3",
+   "en": "I can buy things, though. With this.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#9.4",
+   "en": "Whoa! That's the almighty gold card! I bow before you, Lord Magistrate!",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#9.5",
+   "en": "Magistrate? What is that?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#9.6",
+   "en": "Never mind.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#10.0",
+   "en": "Huh? This window's pretty bare.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#11.0",
+   "en": "Oh, shit! The clothes I wanted are gone!",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#11.1",
+   "en": "Clothes you wanted? They were here?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#11.2",
+   "en": "Yes! The clothes that were here, I've been eyeing them for two months already!",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#11.3",
+   "en": "Can't be helped. Give up.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#12.0",
+   "en": "So frustrating. I want them no matter what! Cindy is going to go order them now.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#12.1",
+   "en": "Hey, hey, you serious?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#13.0",
+   "en": "Wow, she really went. Isn't this the kind of thing that creates huge hauls like today's?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#14.0",
+   "en": "Phew, I ordered it.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#14.1",
+   "en": "Yeah, yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#15.0",
+   "en": "What are those things in both your hands?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#15.1",
+   "en": "Hm? Luggage. Do they look like something else?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#15.2",
+   "en": "No, they don't, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#15.3",
+   "en": "OK. Shall I explain in more detail? Paper bags... In Japanese, it's kamibukuro.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#15.4",
+   "en": "Yeah, I understood just fine...",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#16.0",
+   "en": "By the way, Cindy, about the sideboard...",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#16.1",
+   "en": "Hm?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#16.2",
+   "en": "How far do I have to carry it?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#16.3",
+   "en": "I'll catch a taxi downstairs, so just that far is fine. I'm not telling you to carry it all the way to the Landmark.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#16.4",
+   "en": "That's a relief to hear... Ugh, I'm talking funny again. She really throws me off.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#17.0",
+   "en": "All right, let's go get that sideboard.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#17.1",
+   "en": "It's the one leaning over there. It's already paid for, so you just have to carry it.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#17.2",
+   "en": "That one? It looks pretty heavy.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#17.3",
+   "en": "No problem. Hayato is strong, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#17.4",
+   "en": "How do you know that?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#17.5",
+   "en": "Japanese men are all sumo wrestlers. Strong.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#17.6",
+   "en": "Y-you! You live in Japan and you still think that?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#17.7",
+   "en": "Just kidding. Hayato, you believe things so fast...",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#17.8",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#17.9",
+   "en": "Okay, please.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#17.10",
+   "en": "Hup... h-h-heavyyy!",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#17.11",
+   "en": "As expected of a strong man. Do your best, Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#17.12",
+   "en": "Carrying this all the way down... Uwaaah!",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#18.0",
+   "en": "No good, I'll die like this!",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#18.1",
+   "en": "Die? You're going to die? Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#18.2",
+   "en": "Anyway, it's impossible to carry this as is. Let's borrow a dolly or ask someone for help.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#18.3",
+   "en": "Oh, even Hayato's power is no good. OK, I'll ask the shop people. Excuse me.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#19.0",
+   "en": "Maybe that was a little pathetic. But it's better than forcing it and breaking something.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#20.0",
+   "en": "The shop people were surprised. They said it's amazing you moved it by yourself. Hayato's power is really something!",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#20.1",
+   "en": "...She was trying to make me carry something like that?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#21.0",
+   "en": "Her hair doesn't look dyed. Maybe she's half?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#22.0",
+   "en": "What are you staring at? Even if it's Hayato, if you keep looking at my bust like that, I get embarrassed.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#22.1",
+   "en": "N-no, that's not what I...",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#23.0",
+   "en": "Hehe, Hayato turned red. You're surprisingly cute.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#23.1",
+   "en": "Ugh, urgh.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#24.0",
+   "en": "Cindy Sakurai, huh... What a ridiculous girl... but I guess that cheerfulness is her charm.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#25.0",
+   "en": "Where do you usually go to have fun, Cindy?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#25.1",
+   "en": "I dance a lot at a club called \"Think 1215.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#25.2",
+   "en": "At night?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#25.3",
+   "en": "Of course, until morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#26.0",
+   "en": "You dance until morning. So you wake up late.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#26.1",
+   "en": "Right. I always get up around lunchtime.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#26.2",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#26.3",
+   "en": "Cindy has low blood pressure and is weak in the morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#26.4",
+   "en": "Do you really believe that?",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#27.0",
+   "en": "Then I'll come dancing sometime.",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#27.1",
+   "en": "OK! Cindy will be waiting!",
+   "status": "edited"
+  },
+  {
+   "id": "SL001.MSG#28.0",
+   "en": "Well, see you.",
+   "status": "edited"
+  }
+ ]
+}

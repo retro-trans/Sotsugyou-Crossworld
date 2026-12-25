@@ -1,0 +1,146 @@
+{
+ "file": "SBG_F01B.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_F01B.MSG#0.0",
+   "en": "This is the hospital my uncle's senior runs.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01B.MSG#0.1",
+   "en": "It's mainly surgery, but it's also set up for internal medicine and pediatrics, and it takes emergency patients, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01B.MSG#1.0",
+   "en": "A hospital at night has an eerie feel.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01B.MSG#2.0",
+   "en": "The lights are on.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01B.MSG#2.1",
+   "en": "...Well, obviously.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01B.MSG#3.0",
+   "en": "That area over there is probably the nurses' station.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01B.MSG#3.1",
+   "en": "The nurses fight to save patients from illness around the clock, day after day.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01B.MSG#3.2",
+   "en": "That's why you've got to listen to what nurses and doctors tell you.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01B.MSG#4.0",
+   "en": "Looking from outside, nothing's going to happen.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01B.MSG#5.0",
+   "en": "The entrance light is on.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01B.MSG#5.1",
+   "en": "Probably to be ready for emergency patients.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01B.MSG#5.2",
+   "en": "Just knowing a hospital like this is here lets you live with peace of mind.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01B.MSG#5.3",
+   "en": "Even if you're healthy now, you never know when you'll get sick.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01B.MSG#6.0",
+   "en": "The room with the curtains drawn is the exam room.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01B.MSG#6.1",
+   "en": "If the light's on even at this hour, did an emergency patient just rush in?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01B.MSG#6.2",
+   "en": "...Or maybe someone just forgot to turn it off...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01B.MSG#6.3",
+   "en": "You've got to conserve electricity.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01B.MSG#7.0",
+   "en": "Staring at a hospital at night any longer is a bit much...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01B.MSG#8.0",
+   "en": "Who are you talking to in the middle of the night like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01B.MSG#9.0",
+   "en": "There's nobody here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01B.MSG#10.0",
+   "en": "If you don't cut it out, people will hate you.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01B.MSG#11.0",
+   "en": "He's a handsome guy. I'd like to age like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01B.MSG#11.1",
+   "en": "Compared to my uncle, he's about as cool as it gets.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01B.MSG#11.2",
+   "en": "Running a hospital this size at his age is amazing enough, but what's even more amazing is that he's a mountain climber, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01B.MSG#11.3",
+   "en": "Well, he is my uncle's senior, so maybe that's only natural.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01B.MSG#12.0",
+   "en": "He's so handsome it's a waste to keep him as a doctor.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01B.MSG#13.0",
+   "en": "Yeah, I've got no business at a hospital in the middle of the night.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01B.MSG#14.0",
+   "en": "It's outside clinic hours and outside visiting hours. If I'm going in, I'll do it during the day.",
+   "status": "edited"
+  }
+ ]
+}

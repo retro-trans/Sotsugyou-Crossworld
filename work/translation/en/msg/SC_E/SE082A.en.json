@@ -1,0 +1,461 @@
+{
+ "file": "SE082A.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE082A.MSG#0.0",
+   "en": "I just wandered over here without really thinking.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#0.1",
+   "en": "This place has nothing going for it except a great view of the sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#1.0",
+   "en": "Even in the middle of the day, there's no sign of anyone.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#2.0",
+   "en": "Why is it that I can't feel any sign of people...?",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#2.1",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#2.2",
+   "en": "I get it!",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#2.3",
+   "en": "It's because I can't see a single garbage collection spot.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#3.0",
+   "en": "A road as straight as a runway.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#3.1",
+   "en": "A light plane could probably take off and land here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#4.0",
+   "en": "In this heat, the asphalt along the edges might even be melting.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#5.0",
+   "en": "What a dazzling summer sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#6.0",
+   "en": "No matter how wide I open my eyes, there's no UFO in the sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#7.0",
+   "en": "Eeeeeek!",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#7.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#8.0",
+   "en": "Somebody, help!",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#8.1",
+   "en": "No doubt about it, that's Maina's voice.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#9.0",
+   "en": "Well, no point hanging around.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#10.0",
+   "en": "Maybe I'll go see Maina's house.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#11.0",
+   "en": "Eeeeeek!",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#11.1",
+   "en": "What? What happened?",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#11.2",
+   "en": "It's terrible! Just terrible!",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#11.3",
+   "en": "What on earth is going on?",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#11.4",
+   "en": "A cat... a kitten is being swept away!",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#11.5",
+   "en": "What, where?!",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#11.6",
+   "en": "Over there! Look, by the bridge pier!",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#11.7",
+   "en": "You're right.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#11.8",
+   "en": "If we don't save it quickly, it'll drown! Oh, what should I do?",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#11.9",
+   "en": "Calm down. Screaming here won't save the kitten.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#11.10",
+   "en": "But, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#11.11",
+   "en": "It's okay. Leave this to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#11.12",
+   "en": "What are you going to do?",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#11.13",
+   "en": "Jump in and save it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#11.14",
+   "en": "But swimming is prohibited in this river!",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#11.15",
+   "en": "There's no other way, is there?",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#11.16",
+   "en": "But if you were to drown, I wouldn't be able to save you!",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#11.17",
+   "en": "Don't worryyy!",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#12.0",
+   "en": "Are you all right?!",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#12.1",
+   "en": "Yeah. Look, the cat's safe.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#12.2",
+   "en": "Thank goodness! Please hurry and come up.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#13.0",
+   "en": "Thank you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#13.1",
+   "en": "Just doing what any passing hero of justice would do.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#13.2",
+   "en": "That was truly admirable. But...",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#13.3",
+   "en": "Huh? Oh, you mean my clothes? Don't worry about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#13.4",
+   "en": "But I can't just send you home without thanking you somehow...",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#13.5",
+   "en": "It's really no big deal.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#13.6",
+   "en": "But, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#13.7",
+   "en": "All right. Do whatever you like, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#13.8",
+   "en": "Um, I really would like to thank you.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#13.9",
+   "en": "Thank me?",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#13.10",
+   "en": "At the very least, let me wash your clothes. My house is close by, too...",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#13.11",
+   "en": "That actually feels like more trouble for you.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#14.0",
+   "en": "How's the water temperature?",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#14.1",
+   "en": "Just right. But are you sure about this?",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#14.2",
+   "en": "About what?",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#14.3",
+   "en": "Won't your parents say something?",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#14.4",
+   "en": "Yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#14.5",
+   "en": "If they got the wrong idea...",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#14.6",
+   "en": "What kind of wrong idea would they get?",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#14.7",
+   "en": "She really doesn't get it... She's defenseless, completely unguarded...",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#14.8",
+   "en": "By the way, I can't find your underwear. Could it be that you're practicing that no-underwear health method that's so popular these days?",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#14.9",
+   "en": "What?!",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#14.10",
+   "en": "I only found something like a pair of shorts, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#15.0",
+   "en": "That... is it...",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#15.1",
+   "en": "Oh my! So this is a gentleman's un, un, underpants!",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#15.2",
+   "en": "Whatever, just throw them in the washing machine. It's embarrassing!",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#15.3",
+   "en": "Yes. I'll do that.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#15.4",
+   "en": "Is this maybe your first time washing men's underwear?",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#15.5",
+   "en": "Yes. The housekeeper usually does it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#15.6",
+   "en": "What about today?",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#15.7",
+   "en": "She's on summer vacation right now.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#15.8",
+   "en": "Which means...!",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#15.9",
+   "en": "...It's just Shinjo and me, alone together, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#15.10",
+   "en": "A-alone together?!",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#16.0",
+   "en": "Let me wash your back.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#16.1",
+   "en": "Y-you can't, Maina! I never thought you were the kind of girl who'd do this...",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#16.2",
+   "en": "Do you dislike girls who do this kind of thing?",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#16.3",
+   "en": "...I don't... dislike it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#16.4",
+   "en": "Then it's fine, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#16.5",
+   "en": "But we're minors, so...",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#16.6",
+   "en": "I don't see why that matters. Right now, it's just you and me...",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#16.7",
+   "en": "Pbwaaah!",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#17.0",
+   "en": "Hayato? Is something wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#17.1",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#17.2",
+   "en": "Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#17.3",
+   "en": "...It was a dream...",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#17.4",
+   "en": "Hayatooo. Is something the matter?",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#17.5",
+   "en": "Nothing's wrong!",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#17.6",
+   "en": "Are you really all right?",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#17.7",
+   "en": "I'm fine, so don't come in here!",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#18.0",
+   "en": "Man, what a disaster.",
+   "status": "edited"
+  },
+  {
+   "id": "SE082A.MSG#18.1",
+   "en": "Still, Maina really is a sheltered young lady.",
+   "status": "edited"
+  }
+ ]
+}

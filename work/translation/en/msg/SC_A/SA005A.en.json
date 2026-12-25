@@ -1,0 +1,371 @@
+{
+ "file": "SA005A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA005A.MSG#0.0",
+   "en": "Yo, if it isn't Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#0.1",
+   "en": "Well, you calling out to me first is rare.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#0.2",
+   "en": "Is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#1.0",
+   "en": "The shopping street around here is known as a tourist spot, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#1.1",
+   "en": "It's in the travel guides, so you see the occasional tourist.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#2.0",
+   "en": "At this hour, a lot of the shops start getting ready to close.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#2.1",
+   "en": "But if you go around the back a bit, some shops stay open until late at night.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#3.0",
+   "en": "Most of the shops around here are closed.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#4.0",
+   "en": "A pretty sturdy tree.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#4.1",
+   "en": "Apparently quite a few street trees die.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#4.2",
+   "en": "Seeing a withered street tree in the middle of summer is somehow sad.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#5.0",
+   "en": "I like all the greenery.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#5.1",
+   "en": "Above all, it calms the heart.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#5.2",
+   "en": "Even so, Japan is on the low side for tree planting in urban areas.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#6.0",
+   "en": "What have you been looking at?",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#6.1",
+   "en": "There's a squirrel over there.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#6.2",
+   "en": "Oh, a Formosan squirrel. Apparently some that bred around Kamakura have spread their territory out this far.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#6.3",
+   "en": "You know surprisingly a lot about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#6.4",
+   "en": "When it comes to surprising, you've got me beat, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#6.5",
+   "en": "You're okay with conceding that easily?",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#6.6",
+   "en": "On this one, yeah. You're definitely the weirder one.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#6.7",
+   "en": "That's harsh.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#7.0",
+   "en": "What a beautiful night sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#7.1",
+   "en": "What's with you all of a sudden?",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#7.2",
+   "en": "Nothing, it's just that a starry sky has romance, you know?",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#7.3",
+   "en": "...Are you an idiot?",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#8.0",
+   "en": "Well, I don't mind a beautiful night sky myself.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#8.1",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#8.2",
+   "en": "I don't think I'll ever forget the stars I saw in Hokkaido.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#8.3",
+   "en": "I'd like to see them once.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#9.0",
+   "en": "When you get your motorcycle license, Hayato, I might go touring with you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#9.1",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#9.2",
+   "en": "Yeah, really.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#10.0",
+   "en": "I'll have to thank the stars.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#10.1",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#10.2",
+   "en": "Looks like I can get through today without fighting with you, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#10.3",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#11.0",
+   "en": "Maybe she came shopping...",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#11.1",
+   "en": "A shopping bag hangs from Kiyomi's right hand.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#12.0",
+   "en": "Kiyomi's uniform is a modified version of the standard sailor uniform.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#12.1",
+   "en": "The skirt is long, and she's gotten rid of the front bib entirely.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#13.0",
+   "en": "There's fish in the shopping bag.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#13.1",
+   "en": "What are you looking at?",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#13.2",
+   "en": "Oh, I was just wondering what you bought...",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#13.3",
+   "en": "Sea bass. It's in season right now.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#13.4",
+   "en": "Oh, you can cook fish?",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#13.5",
+   "en": "What? Got a problem with that?",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#13.6",
+   "en": "I never said that.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#14.0",
+   "en": "You shopping too, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#14.1",
+   "en": "What about you, Kiyomi?",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#14.2",
+   "en": "Shopping, obviously.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#14.3",
+   "en": "In your uniform?",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#14.4",
+   "en": "Can't be helped! It's all I've got to wear right now!",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#14.5",
+   "en": "...Seriously?",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#14.6",
+   "en": "The rest are unfortunately in the wash.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#14.7",
+   "en": "Don't people do laundry every day?",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#15.0",
+   "en": "Do you shop every day?",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#15.1",
+   "en": "Not every day.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#15.2",
+   "en": "Figures, just once in a while...",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#15.3",
+   "en": "Usually I get it done in the neighborhood.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#15.4",
+   "en": "So today's special.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#15.5",
+   "en": "My usual fish shop just happened to be closed.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#16.0",
+   "en": "Sorry, but I've got no time to waste chatting with you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#16.1",
+   "en": "Is that so.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#17.0",
+   "en": "Well, see you later, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#17.1",
+   "en": "Yeah, see you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#18.0",
+   "en": "What a beautiful sunset.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#18.1",
+   "en": "What's with you all of a sudden?",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#18.2",
+   "en": "No, don't you think the sky has romance?",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#18.3",
+   "en": "...Are you an idiot?",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#19.0",
+   "en": "Well, I don't mind a beautiful sky myself.",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#19.1",
+   "en": "Oh?",
+   "status": "edited"
+  },
+  {
+   "id": "SA005A.MSG#19.2",
+   "en": "I don't think I'll ever forget the stars I saw in Hokkaido.",
+   "status": "edited"
+  }
+ ]
+}

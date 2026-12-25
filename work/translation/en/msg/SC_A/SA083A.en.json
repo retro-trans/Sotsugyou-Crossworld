@@ -1,0 +1,621 @@
+{
+ "file": "SA083A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA083A.MSG#0.0",
+   "en": "Well, well, they're really going at it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#1.0",
+   "en": "Heh, they're here already.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#1.1",
+   "en": "......Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#1.2",
+   "en": "Kiyomi?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.0",
+   "en": "Hey, how's it going?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.1",
+   "en": "What, you came?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.2",
+   "en": "I came all this way to cheer you on, and that's how you treat me? Harsh.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.3",
+   "en": "I don't remember asking you to cheer for me.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.4",
+   "en": "Man, you're cold.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.5",
+   "en": "What did you say?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.6",
+   "en": "Hey now, if you stay this wound up, you'll wipe out somewhere you normally never would.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.7",
+   "en": "Sorry to disappoint. My skills aren't so bad that I'd wipe out over that.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.8",
+   "en": "Well, with your skill it shouldn't be a problem.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.9",
+   "en": "If you're just riding normally, nobody wipes out.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.10",
+   "en": "Which means you're not riding normally this time.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.11",
+   "en": "Obviously. A rider's always thinking about going faster.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.12",
+   "en": "Hmm. Is that how it works?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.13",
+   "en": "Today I've got a proper goal.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.14",
+   "en": "A goal?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.15",
+   "en": "You know the Hell Corner around here, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.16",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.17",
+   "en": "Last week, somebody took that corner at 80 km/h.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.18",
+   "en": "Impressive.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.19",
+   "en": "Word is, it was a black Trans Am.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.20",
+   "en": "Huh. A four-wheeler can't turn as tight as a bike, so for it to make that corner...",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.21",
+   "en": "...means the driver's got serious skill. The woman driving that Trans Am.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.22",
+   "en": "A woman?!",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.23",
+   "en": "What are you so surprised about?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.24",
+   "en": "No, I just wonder if this town has nothing but crazy women...",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.25",
+   "en": "What's that supposed to mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.26",
+   "en": "Never mind. So what are you going to do?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.27",
+   "en": "Heh.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#2.28",
+   "en": "Don't tell me you...?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#3.0",
+   "en": "You guessed it. The conditions are better for me. I'll clear it easy.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#3.1",
+   "en": "Be careful.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#3.2",
+   "en": "My bike skills are the best in Yokohama. No way I'm wiping out. If the Trans Am did 80, I'll take it at 90.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#4.0",
+   "en": "And there she goes.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#5.0",
+   "en": "What should I do?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#5.1",
+   "en": "Should I go after her?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#6.0",
+   "en": "Kiyomi!",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#7.0",
+   "en": "Hey! Are you okay?!",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#7.1",
+   "en": "Hahaha... Pathetic. After talking so big...",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#7.2",
+   "en": "Never mind that, don't talk. I'm calling an ambulance.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#7.3",
+   "en": "Don't... bother...",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#7.4",
+   "en": "Why are you being so stubborn?!",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#7.5",
+   "en": "I said no, didn't I!",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#7.6",
+   "en": "Come on, even so, that's no way to talk.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#7.7",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#7.8",
+   "en": "Hey!",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#7.9",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#7.10",
+   "en": "Does something hurt?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#7.11",
+   "en": "Hey, my bike... what shape is it in?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#7.12",
+   "en": "You're worried about the bike even now?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#7.13",
+   "en": "Hey, how is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#7.14",
+   "en": "Relax. I think it went down the right way. It's not that badly wrecked.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#7.15",
+   "en": "Good...",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#7.16",
+   "en": "You're pretty calm, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#7.17",
+   "en": "It's not... my first wipeout... But...",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#7.18",
+   "en": "But?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#7.19",
+   "en": "This one really hit me hard. I set my own goal, went all in... and in the end, I lost.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#7.20",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#7.21",
+   "en": "The conditions were in my favor.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#7.22",
+   "en": "What are you talking about?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#7.23",
+   "en": "A bike's got to be way better than a car at handling corners. And yet... and yet...",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#7.24",
+   "en": "That's enough. You haven't lost yet...",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#8.0",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#8.1",
+   "en": "The one you were racing isn't even here, and your bike isn't broken.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#8.2",
+   "en": "...Yeah, maybe you're right...",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#8.3",
+   "en": "Exactly. As long as you don't lose to yourself, your dream will definitely come true.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#8.4",
+   "en": "That's a corny line.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#8.5",
+   "en": "Why, you...!",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#8.6",
+   "en": "But thanks. I think I can pick myself back up.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#9.0",
+   "en": "Kiyomi looks like she'll be okay.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#9.1",
+   "en": "Still, maybe I should see her home?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.0",
+   "en": "Sorry...",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.1",
+   "en": "Don't be so gloomy. Honestly, I kind of like this situation.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.2",
+   "en": "You do?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.3",
+   "en": "Sure do. Carrying a girl on my back isn't so bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.4",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.5",
+   "en": "Yep.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.6",
+   "en": "Aren't you embarrassed?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.7",
+   "en": "Your chest pressing against my back feels nice.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.8",
+   "en": "...Put me down.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.9",
+   "en": "No. I can't just dump an injured person.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.10",
+   "en": "...When I'm better, you'd better remember this.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.11",
+   "en": "I will. I'm not embarrassed, anyway.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.12",
+   "en": "I'm the one who's embarrassed!",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.13",
+   "en": "Embarrassed?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.14",
+   "en": "Well... see... At school, I've got a reputation for being a tough one. And then this...",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.15",
+   "en": "Not a good look, being carried through town by a guy?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.16",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.17",
+   "en": "Don't sweat it. If anyone says anything, just tell them \"That guy's my underling.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.18",
+   "en": "But...",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.19",
+   "en": "Don't sweat it. That's not like you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.20",
+   "en": "...You think?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.21",
+   "en": "Yeah. You've got to be more bold, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.22",
+   "en": "Bold, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.23",
+   "en": "Remember when we first met.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.24",
+   "en": "When we first met?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.25",
+   "en": "You yelled at me out of nowhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.26",
+   "en": "Yeah, that happened... Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.27",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.28",
+   "en": "Mind if I ask something out of the blue?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.29",
+   "en": "That's creepy.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.30",
+   "en": "...Is there something you wanna do in the future?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.31",
+   "en": "What's with that? Where'd that come from?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#10.32",
+   "en": "Just tell me.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#11.0",
+   "en": "You probably already know... but my dream is to fly. High, far, endlessly... anywhere in the blue sky...",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#11.1",
+   "en": "Flying... That's a good dream.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#11.2",
+   "en": "You've got a dream of your own too, right, Kiyomi?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#11.3",
+   "en": "Looking like this, I'm too embarrassed to say it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#11.4",
+   "en": "Hey, you make me say mine and then you keep quiet?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#11.5",
+   "en": "...Actually, I wanna enter a rally.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#11.6",
+   "en": "Oh? I figured you were an on-road type.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#11.7",
+   "en": "There's just no dirt around here, so I don't ride off-road.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#11.8",
+   "en": "Rally on a bike means the Paris-Dakar, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#11.9",
+   "en": "Of course. I'll enter the motorcycle division as a privateer.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#11.10",
+   "en": "...That's a good dream. You'll make it, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#11.11",
+   "en": "Not as I am now, though. I've got to sharpen my skills and learn to ride faster... But I'll definitely do it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#11.12",
+   "en": "That's the spirit. Let's both do our best, okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#11.13",
+   "en": "...Yeah. Thanks, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#12.0",
+   "en": "Kiyomi's going to be fine now.",
+   "status": "edited"
+  },
+  {
+   "id": "SA083A.MSG#12.1",
+   "en": "I've done my knight duty. Where should I go next?",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "file": "SG071A.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG071A.MSG#0.0",
+   "en": "Oh, Shinjo. Hello.",
+   "status": "edited"
+  },
+  {
+   "id": "SG071A.MSG#0.1",
+   "en": "Going to a movie?",
+   "status": "edited"
+  },
+  {
+   "id": "SG071A.MSG#0.2",
+   "en": "Yes. I'm about to... oh, it's starting soon!",
+   "status": "edited"
+  },
+  {
+   "id": "SG071A.MSG#0.3",
+   "en": "Don't mind me, go ahead.",
+   "status": "edited"
+  },
+  {
+   "id": "SG071A.MSG#0.4",
+   "en": "Then, if you'll excuse me.",
+   "status": "edited"
+  },
+  {
+   "id": "SG071A.MSG#1.0",
+   "en": "A movie, huh... Maybe I'll see something, too.",
+   "status": "edited"
+  }
+ ]
+}

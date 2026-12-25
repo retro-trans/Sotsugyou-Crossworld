@@ -1,0 +1,211 @@
+{
+ "file": "SE023A.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE023A.MSG#0.0",
+   "en": "Hey, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#0.1",
+   "en": "Good morning, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#0.2",
+   "en": "Out for a walk?",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#0.3",
+   "en": "Yes, strictly a walk. I was absolutely not lured here this early by the smell of okonomiyaki.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#0.4",
+   "en": "Shall we say that's how it is?",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#0.5",
+   "en": "Yes, please do.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#1.0",
+   "en": "As expected, not many stalls are open at this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#2.0",
+   "en": "The open stalls: takoyaki, yakisoba, okonomiyaki...",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#2.1",
+   "en": "...Looks about the same as always.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#3.0",
+   "en": "No point in just staring at the stalls.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#4.0",
+   "en": "Beside Komarusaka, there's a small park.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#4.1",
+   "en": "A rusty swing, with nobody on it, sways in the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#5.0",
+   "en": "A big zelkova tree casts a pleasant shade.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#6.0",
+   "en": "As for the customers...",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#6.1",
+   "en": "...there are hardly any.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#7.0",
+   "en": "The only ones around are Seiryu students who slipped out of club practice.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#7.1",
+   "en": "They're all showing off hearty appetites.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#8.0",
+   "en": "This messy but lively atmosphere must be unique to a stall village.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#9.0",
+   "en": "Looking around all the time gets boring.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#10.0",
+   "en": "She said that earlier, but she probably came here because of the smell.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#10.1",
+   "en": "Her slightly embarrassed gestures are cute.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#11.0",
+   "en": "Maina gives off more of a cute vibe than a pretty one.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#12.0",
+   "en": "Come to think of it, why is she always out walking?",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#12.1",
+   "en": "Maybe it's a kind of health regimen.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#13.0",
+   "en": "Are you perhaps doubting me?",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#14.0",
+   "en": "Not at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#14.1",
+   "en": "But... you think Maina is a girl with a big appetite, don't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#14.2",
+   "en": "Yeah, I do. But...",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#14.3",
+   "en": "But... what?",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#14.4",
+   "en": "I like that side of you too, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#15.0",
+   "en": "Oh, stop it. Honestly, Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#15.1",
+   "en": "No need to put on airs around me, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#15.2",
+   "en": "...Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#15.3",
+   "en": "I guess we're friends for now.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#16.0",
+   "en": "Okay, then tell me which stall you recommend, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#16.1",
+   "en": "Yes. I'll show you the way.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#17.0",
+   "en": "Man, that was delicious. Want to try a different stall next?",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#17.1",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#18.0",
+   "en": "Well, I've got somewhere else to be.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#18.1",
+   "en": "Yes, take care.",
+   "status": "edited"
+  },
+  {
+   "id": "SE023A.MSG#18.2",
+   "en": "Don't take any detours on your way home, Maina.",
+   "status": "edited"
+  }
+ ]
+}

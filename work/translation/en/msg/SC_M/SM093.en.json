@@ -1,0 +1,31 @@
+{
+ "file": "SM093.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM093.MSG#0.0",
+   "en": "Huh? There's a message on the answering machine.",
+   "status": "edited"
+  },
+  {
+   "id": "SM093.MSG#1.0",
+   "en": "Hayato... I am very sorry. Actually, last night my grandma got sick, and I suddenly have to go back to Brazil.",
+   "status": "edited"
+  },
+  {
+   "id": "SM093.MSG#1.1",
+   "en": "Cindy?",
+   "status": "edited"
+  },
+  {
+   "id": "SM093.MSG#1.2",
+   "en": "I am late to contact Hayato, and Cindy is full of feeling very sorry. I can come back to Japan in September, so then let's have a proper date. Okay, Hayato. See you again!",
+   "status": "edited"
+  },
+  {
+   "id": "SM093.MSG#2.0",
+   "en": "By then, I won't be here...",
+   "status": "edited"
+  }
+ ]
+}

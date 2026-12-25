@@ -1,0 +1,21 @@
+{
+ "file": "SE092A.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE092A.MSG#0.0",
+   "en": "Hayato\u0001(The rescue team found us the next morning.)",
+   "status": "edited"
+  },
+  {
+   "id": "SE092A.MSG#0.1",
+   "en": "Hayato\u0001(It made me laugh that Maina mistook the people who came to rescue us for fellow castaways, though...)",
+   "status": "edited"
+  },
+  {
+   "id": "SE092A.MSG#0.2",
+   "en": "Hayato\u0001(...Well, we made it back alive, so all's well.)",
+   "status": "edited"
+  }
+ ]
+}

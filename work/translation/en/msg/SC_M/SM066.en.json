@@ -1,0 +1,706 @@
+{
+ "file": "SM066.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM066.MSG#0.0",
+   "en": "Hayato, what are you doing in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#0.1",
+   "en": "What am I doing? Well... um.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#0.2",
+   "en": "You've got a date with Shizuka tomorrow, right? Being late would be no joke.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#0.3",
+   "en": "Wait, how do you know about that, Mika?",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#0.4",
+   "en": "Shizuka asked me. She told me to make sure you don't show up late.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#0.5",
+   "en": "Aw, man...",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#0.6",
+   "en": "Okay, we're going home.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#1.0",
+   "en": "Alarm set, teeth brushed, homework... I'll do it later.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#1.1",
+   "en": "Good night, Yokohama.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#2.0",
+   "en": "Oh right, I've got a date with Shizuka tomorrow.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#2.1",
+   "en": "Better stop staying up late and head back.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#3.0",
+   "en": "Alarm set, teeth brushed, homework... I'll do it later.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#3.1",
+   "en": "Good night, Yokohama.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#4.0",
+   "en": "Oh, so this is where you were hiding, lover boy.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#4.1",
+   "en": "What is this about?",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#4.2",
+   "en": "I hear you're going on a \"date\" tomorrow.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#4.3",
+   "en": "What are you talking about?",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#4.4",
+   "en": "Playing dumb won't work. Don't underestimate my information network. And I hear your date is that boss lady Arai, no less.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#4.5",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#4.6",
+   "en": "Well, here's some friendly advice for you, Shinjo. You know what happens if you show up late that day, don't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#4.7",
+   "en": "Maybe I should head home...",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#4.8",
+   "en": "That's for your own good. A bike ramming you would hurt a lot.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#4.9",
+   "en": "W-well then, time to go home and sleep.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#5.0",
+   "en": "Alarm set, teeth brushed, homework... I'll do it later.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#5.1",
+   "en": "Good night, Yokohama.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#6.0",
+   "en": "Oh right, I've got a date with Kiyomi tomorrow.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#6.1",
+   "en": "Better stop staying up late and head back.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#7.0",
+   "en": "Alarm set, teeth brushed, homework... I'll do it later.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#7.1",
+   "en": "Good night, Yokohama.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#8.0",
+   "en": "Oh, Hayato, what are you doing in a place like this, ne?",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#8.1",
+   "en": "What am I doing? Well, um...",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#8.2",
+   "en": "Come on, you go back to Fieldscape with Cindy, ne!",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#8.3",
+   "en": "Why?!",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#8.4",
+   "en": "Hayato, you have a date with Senpai Shimura tomorrow, ne. So no playing out late, strictly forbidden. Cash is king, and Cindy is cashing in, ne!",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM066.MSG#8.5",
+   "en": "That joke wasn't funny.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#8.6",
+   "en": "Anyway, you go home with Cindy, ne. That way, Cindy gets free hair styling. I made that promise with Senpai!",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#8.7",
+   "en": "...Maybe nobody trusts me...",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#9.0",
+   "en": "Alarm set, teeth brushed, homework... I'll do it later.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#9.1",
+   "en": "Good night, Yokohama.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#10.0",
+   "en": "Oh right, I've got a date with Mami tomorrow.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#10.1",
+   "en": "Better stop staying up late and head back.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#11.0",
+   "en": "Alarm set, teeth brushed, homework... I'll do it later.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#11.1",
+   "en": "Good night, Yokohama.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#12.0",
+   "en": "Shinjo, I heard about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#12.1",
+   "en": "What? Where did you come from all of a sudden?",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#12.2",
+   "en": "Pardon me. I understand that you and Yurika are holding a training session tomorrow to overcome your weakness, are you not?",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#12.3",
+   "en": "So what if we are?",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#12.4",
+   "en": "I think you ought to get sufficient rest before training, and since running into you here must be fate, allow me to see you to Fieldscape...",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#12.5",
+   "en": "No, that's not necessary.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#12.6",
+   "en": "Is that so? But if something were to happen to you on the way home, Yurika would hold it against me, so I really think I should...",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#12.7",
+   "en": "It's fine. I can get home by myself.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#12.8",
+   "en": "Well, if you insist, I won't force you...",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#12.9",
+   "en": "See you. Another time.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#12.10",
+   "en": "I headed home as if running away.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#13.0",
+   "en": "Alarm set, teeth brushed, homework... I'll do it later.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#13.1",
+   "en": "Good night, Yokohama.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#14.0",
+   "en": "Oh right, tomorrow I'm training with Yurika to get over my fear of heights.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#14.1",
+   "en": "Better stop staying up late and head back.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#15.0",
+   "en": "Alarm set, teeth brushed, homework... I'll do it later.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#15.1",
+   "en": "Good night, Yokohama.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#16.0",
+   "en": "Well, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#16.1",
+   "en": "Hey, Reiko.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#16.2",
+   "en": "I heard about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#16.3",
+   "en": "Heard what?",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#16.4",
+   "en": "I hear you're going on a date tomorrow with the young lady of the Yasuda family.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#16.5",
+   "en": "W-what's it to you, Reiko?",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#16.6",
+   "en": "You needn't hide it. As you say, it has nothing to do with me. It's only that...",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#16.7",
+   "en": "But?",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#16.8",
+   "en": "Wouldn't it be better to go home tonight, for tomorrow's sake?",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#16.9",
+   "en": "That's awfully kind of you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#16.10",
+   "en": "Being stood up on a date is a very sad thing for a girl. All the more so if she was the one who arranged it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#16.11",
+   "en": "Reiko... has that happened to you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#16.12",
+   "en": "If you keep saying silly things, I'll put you in my car and send you home by force.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#16.13",
+   "en": "...............",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#16.14",
+   "en": "If you don't want that, go back to Fieldscape. Make tomorrow a happy day.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#16.15",
+   "en": "I'd better do as she says.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#17.0",
+   "en": "Alarm set, teeth brushed, homework... I'll do it later.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#17.1",
+   "en": "Good night, Yokohama.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#18.0",
+   "en": "What are you doing in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#18.1",
+   "en": "W-where did you come from all of a sudden?!",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#18.2",
+   "en": "You've got a date with Megumi tomorrow, don't you? Then hurry up and go home.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#18.3",
+   "en": "How do you know about that?",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#18.4",
+   "en": "Megumi is my friend.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#18.5",
+   "en": "That's not a reason.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#18.6",
+   "en": "Anyway, I don't want Megumi to feel sad. And besides...",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#18.7",
+   "en": "And besides?",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#18.8",
+   "en": "If Megumi's sad, then I get sad too.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#18.9",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#18.10",
+   "en": "If you make Megumi sad, I won't go easy on you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#18.11",
+   "en": "Got it. I'll go home now.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#18.12",
+   "en": "Good. If you hadn't listened, I was going to take you home by force in my Trans Am.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#18.13",
+   "en": "...I'll get home on my own, thanks.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#19.0",
+   "en": "Oh right, I've got a date with Megumi tomorrow.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#19.1",
+   "en": "Better stop staying up late and head back.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#20.0",
+   "en": "Alarm set, teeth brushed, homework... I'll do it later.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#20.1",
+   "en": "Good night, Yokohama.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#21.0",
+   "en": "Oh right, I've got a date tomorrow.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#21.1",
+   "en": "Better stop staying up late and get to bed.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#22.0",
+   "en": "Right, today's the date.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#22.1",
+   "en": "I've still got time.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#22.2",
+   "en": "Nothing else to do, so I'll sleep. Good things come to those who sleep and wait.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#23.0",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#23.1",
+   "en": "Huh, what's up at this hour?",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#23.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#23.3",
+   "en": "I can't tell what's going on if you just stay quiet.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#23.4",
+   "en": "I have a favor to ask...",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#23.5",
+   "en": "W-what is it? You're so formal all of a sudden.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#23.6",
+   "en": "Please, tonight I want you to go back to Fieldscape.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#23.7",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#23.8",
+   "en": "Don't say anything. Just tonight, please do as I ask.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#23.9",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#23.10",
+   "en": "Please...",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#23.11",
+   "en": "O-okay, I get it...",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#24.0",
+   "en": "I came back like she asked, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#24.1",
+   "en": "What could possibly be going on?",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#24.2",
+   "en": "Hmm. I'm really curious...",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#24.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#25.0",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#25.1",
+   "en": "...Nothing's happening.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#25.2",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#25.3",
+   "en": "What was she trying to say...",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#25.4",
+   "en": "...Damn it! How long do I have to stay here?!",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#26.0",
+   "en": "Hayato! So this is where you were!",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#26.1",
+   "en": "W-what's the matter, Unc?",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#26.2",
+   "en": "Don't \"what's the matter\" me! You plan to goof off all summer long?",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#26.3",
+   "en": "It's summer vacation. A little goofing off is fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#26.4",
+   "en": "You fool! Give a thought to my position, will you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#26.5",
+   "en": "...You were a hellraiser when you were young, too, Unc.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#26.6",
+   "en": "That's a different matter! And you, you're always...",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#26.7",
+   "en": "Okay. Okay, I get it. I'll go home, all right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#26.8",
+   "en": "Good, let's go home together.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#26.9",
+   "en": "Yeah, yeah...",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#27.0",
+   "en": "Come to think of it, I've been staying out too late lately.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#27.1",
+   "en": "...No wonder Unc is mad.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#27.2",
+   "en": "Anyway, I'll be good and get to bed tonight...",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#28.0",
+   "en": "Haaaah.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#28.1",
+   "en": "Such a long yawn isn't like me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#28.2",
+   "en": "...Am I tired?",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#28.3",
+   "en": "I've been staying out too late lately.",
+   "status": "edited"
+  },
+  {
+   "id": "SM066.MSG#28.4",
+   "en": "I'll be good and go to sleep.",
+   "status": "edited"
+  }
+ ]
+}

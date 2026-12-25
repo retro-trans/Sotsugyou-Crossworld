@@ -1,0 +1,636 @@
+{
+ "file": "SF008A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF008A.MSG#0.0",
+   "en": "...Whoa.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#0.1",
+   "en": "It's all foreigners.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#0.2",
+   "en": "They're all in uniform... Looks like American Navy sailors.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#0.3",
+   "en": "...Oh!",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#0.4",
+   "en": "Hm?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#1.0",
+   "en": "Well, if it isn't Nishikawa.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#1.1",
+   "en": "...What are you here for?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#2.0",
+   "en": "The whole place is packed with American soldiers.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#2.1",
+   "en": "But everyone's speaking English, so I can't tell what they're saying.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#2.2",
+   "en": "Don't you think so too, Nishikawa?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#2.3",
+   "en": "...Not at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#3.0",
+   "en": "At the back of the shop there's a small stage, and a band is playing.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#4.0",
+   "en": "I can't believe I'm in Japan. This looks like America, no matter how you see it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#4.1",
+   "en": "Hey Nishikawa, staying in a place like this is going to be a repeat of the Pacific War.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#4.2",
+   "en": "...What's that supposed to mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#4.3",
+   "en": "It means Japan has no chance. Shouldn't we beat a quick retreat before we're forced into unconditional surrender?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#4.4",
+   "en": "It's got nothing to do with me. If you want to go home, go home.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#4.5",
+   "en": "No, if you're here, I'm here. Leaving a lady behind would disgrace the name of the samurai.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#4.6",
+   "en": "...Huh, you don't look like one.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#4.7",
+   "en": "I bet. Apparently my ancestors were big-time merchants.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#4.8",
+   "en": "...Are you stupid?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#5.0",
+   "en": "Oooh, Maki! Blah blah blah blah blah!",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#6.0",
+   "en": "Blah blah blah blah blah blah.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#6.1",
+   "en": "HA! HA! HA!",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#6.2",
+   "en": "...A few of the soldiers have been chatting with Nishikawa in a friendly way for a while now.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#6.3",
+   "en": "...And Nishikawa is responding with a smile.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#6.4",
+   "en": "In English, no less.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#6.5",
+   "en": "I have no idea what's going on.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#6.6",
+   "en": "...Hey Nishikawa, mind translating for me?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#7.0",
+   "en": "Shut up. It's none of your business!",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#7.1",
+   "en": "...Haaah.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#8.0",
+   "en": "A row of big backs in uniforms lines the room.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#9.0",
+   "en": "The Master is talking with the soldiers.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#9.1",
+   "en": "Wow, looks like they're speaking English.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#9.2",
+   "en": "For the record, I can't speak English at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#10.0",
+   "en": "The Master is an older man with a calm air.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#11.0",
+   "en": "Besides the counter, the place has a few tables.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#11.1",
+   "en": "Round tables with four chairs each. Kind of like a saloon in a Western.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#11.2",
+   "en": "Every table is full. Instead of cowboys, servicemen have taken them over.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#12.0",
+   "en": "Seriously, it's just like some movie...",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#13.0",
+   "en": "There are three waiters in all, hustling to carry drinks and food.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#14.0",
+   "en": "They're all Japanese, naturally.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#15.0",
+   "en": "U.S. soldiers. I don't know much about it, but they must come from around the Yokosuka base.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#16.0",
+   "en": "Come to think of it, what kind of carrier-based planes does the U.S. Navy use, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#16.1",
+   "en": "...F-14?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#17.0",
+   "en": "Nishikawa... -san is sitting right in front of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#17.1",
+   "en": "By the way, the \"-san\" is just because of the mood in this place.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#17.2",
+   "en": "...It goes like this, see? Hey, Nishikawa.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#17.3",
+   "en": "The instant he says it, the eyes of every soldier in the bar turn on Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#17.4",
+   "en": "...-san.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#17.5",
+   "en": "The atmosphere in the bar goes back to normal.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#17.6",
+   "en": "...Looks like I can't just yell her name out loud in here.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#18.0",
+   "en": "But why is Nishikawa so cold to me, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#18.1",
+   "en": "When she talks to the other soldiers...",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#19.0",
+   "en": "...She's like this, and...",
+   "status": "reviewed"
+  },
+  {
+   "id": "SF008A.MSG#20.0",
+   "en": "...like this. But when she talks to me...",
+   "status": "reviewed"
+  },
+  {
+   "id": "SF008A.MSG#21.0",
+   "en": "...That's how it is, so why is that, Nishikawa... -san?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#21.1",
+   "en": "That's got nothing to do with you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#21.2",
+   "en": "If you don't like me, I'd appreciate it if you'd just say so.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#22.0",
+   "en": "...It's none of your business.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#22.1",
+   "en": "That's not an answer.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#23.0",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#23.1",
+   "en": "Mmm, I don't know how to deal with this...",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#24.0",
+   "en": "...I'd appreciate it if you'd stop staring at me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#25.0",
+   "en": "Is this place always packed with American soldiers at night?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#25.1",
+   "en": "...Pretty much.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#25.2",
+   "en": "\"Pretty much\" means you're here all the time, Nishikawa?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#25.3",
+   "en": "...That's got nothing to do with you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#26.0",
+   "en": "But you look right at home in a place like this, Nishikawa.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#26.1",
+   "en": "...What's that supposed to mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#26.2",
+   "en": "No, I don't mean it in a bad way. You just look great here. Cool, I guess you'd say...",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#27.0",
+   "en": "...Most of the guys in here are Navy pilots.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#27.1",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#27.2",
+   "en": "You're the one who dreams of flying, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#27.3",
+   "en": "Yeah, that's me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#27.4",
+   "en": "Instead of hanging around me, why don't you go talk to the soldiers? You might learn something useful.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#28.0",
+   "en": "...Not that it'd do you any good if you can't speak English.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#28.1",
+   "en": "Thanks for the advice. Could you interpret for me, maybe?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#29.0",
+   "en": "...Don't be so needy.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#30.0",
+   "en": "Master, one acerola juice!",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#30.1",
+   "en": "...Coming right up.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#30.2",
+   "en": "...What are you, a kid?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#30.3",
+   "en": "Say what you want, but I have my reasons.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#31.0",
+   "en": "Oh right, I meant to give you this.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#31.1",
+   "en": "...Matches?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#31.2",
+   "en": "Yeah. Matches from this place. You dropped them when we first met.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#31.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#31.4",
+   "en": "Thanks to that, I came here and got to see Nishikawa again. That's how it happened.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#31.5",
+   "en": "...Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#31.6",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#31.7",
+   "en": "...Why did you come looking for me?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#31.8",
+   "en": "No particular reason.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#31.9",
+   "en": "...What kind of answer is that?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#31.10",
+   "en": "You showed up out of nowhere and left just as suddenly. I wondered what kind of girl you were.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#31.11",
+   "en": "...That's got nothing to do with you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#31.12",
+   "en": "But you found my paper airplane and brought it back to me... You helped with my dream, so...",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#31.13",
+   "en": "Dream?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#31.14",
+   "en": "Didn't I tell you? My dream. It's to fly in the sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#31.15",
+   "en": "To fly... in the sky, you say?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#31.16",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#32.0",
+   "en": "I want to follow in the footsteps of my father, who was a pilot.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#33.0",
+   "en": "I want to see what my dad saw, what he kept chasing.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#34.0",
+   "en": "That's my dream...",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#35.0",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#35.1",
+   "en": "Flying paper airplanes is one of the steps toward making that dream come true.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#35.2",
+   "en": "I write my name and address on every paper airplane so I can find out where it flew and who picked it up.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#35.3",
+   "en": "And you were the one who returned a paper airplane to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#35.4",
+   "en": "You were a little blunt about it back then, but you returned it. Why did you?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#36.0",
+   "en": "Didn't I say so back then? I just wanted to see the face of the idiot who writes his own name on a paper airplane and flies it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#36.1",
+   "en": "Is that all?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#36.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#36.3",
+   "en": "I have a feeling you're going to get deeply involved in my dream.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#36.4",
+   "en": "...Are you stupid?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#36.5",
+   "en": "Well, don't say that. Whether what I'm saying is stupid or not, time will tell.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#36.6",
+   "en": "...Hmph. It's got... nothing to do with me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#37.0",
+   "en": "Time to head home, I guess. Nishikawa... -san, sorry to bother you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#37.1",
+   "en": "...Hmph.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#38.0",
+   "en": "You're the girl from the other day...",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#38.1",
+   "en": "...What are you here for?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#38.2",
+   "en": "Not that I came for anything in particular. By the way, you, the other day...",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#38.3",
+   "en": "...Maki Nishikawa.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#38.4",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#38.5",
+   "en": "That's my name. I don't like being called \"you.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#38.6",
+   "en": "OK, got it. Is \"Nishikawa\" fine?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#38.7",
+   "en": "Whatever. Anything's fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008A.MSG#38.8",
+   "en": "Got it. Then I'll call you Nishikawa-san.",
+   "status": "edited"
+  }
+ ]
+}

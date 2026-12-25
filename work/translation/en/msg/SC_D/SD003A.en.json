@@ -1,0 +1,231 @@
+{
+ "file": "SD003A.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD003A.MSG#0.0",
+   "en": "Yurika, in casual clothes, is chatting with the street-stall guy.",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#1.0",
+   "en": "She looks like she's having fun.",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#2.0",
+   "en": "Oh, looks like she noticed me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#3.0",
+   "en": "Hello, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#3.1",
+   "en": "Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#4.0",
+   "en": "If I keep looking around when she's right in front of me...",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#4.1",
+   "en": "Yurika's going to say \"Eeek, stop it!\"",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#5.0",
+   "en": "What was she talking about with the stall guy?",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#5.1",
+   "en": "Maybe I'll ask.",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#6.0",
+   "en": "It all starts with conversation.",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#6.1",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#6.2",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#6.3",
+   "en": "It sounded like you were talking to yourself.",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#6.4",
+   "en": "Ugh. She saw me at an embarrassing moment.",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#7.0",
+   "en": "What's up, Hayato? Coming to a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#7.1",
+   "en": "Is that strange?",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#7.2",
+   "en": "Well, I can't picture you eating takoyaki, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#7.3",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#7.4",
+   "en": "Because if you had green seaweed stuck on your teeth, it would ruin the image...",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#7.5",
+   "en": "You're picturing it plenty.",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#7.6",
+   "en": "Sorry!",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#8.0",
+   "en": "The takoyaki here is delicious. It's got Saori-chan's seal of approval, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#8.1",
+   "en": "Saori-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#8.2",
+   "en": "She's Yurika's classmate.",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#9.0",
+   "en": "By the way, what were you talking about with the stall guy?",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#9.1",
+   "en": "I was asking about Saori-chan, the one I just mentioned. I heard she works part-time here, so I came to see how she's doing...",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#9.2",
+   "en": "But?",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#9.3",
+   "en": "He said she didn't come in today...",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#10.0",
+   "en": "Did you want to see her that badly?",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#10.1",
+   "en": "Not really. I was just a little disappointed.",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#10.2",
+   "en": "Then don't mope. Moping never did anyone any good, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#11.0",
+   "en": "Hehe, you're right, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#12.0",
+   "en": "By the way, is it okay for you to skip helping at the restaurant?",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#12.1",
+   "en": "Today's a break. Want to join me, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#13.0",
+   "en": "Yay! Then I'll introduce you to a good place right away.",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#13.1",
+   "en": "Even if it's good, if you eat too much you'll get fat.",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#13.2",
+   "en": "It's okay, Yurika has the kind of body that doesn't gain weight.",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#14.0",
+   "en": "Sorry. Guess I was a bother...",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#15.0",
+   "en": "Ah...",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#15.1",
+   "en": "Why did I say something like that?",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#16.0",
+   "en": "Well, see you.",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#17.0",
+   "en": "Right, Yurika's gone somewhere too...",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#18.0",
+   "en": "How is it, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#18.1",
+   "en": "Yeah, it's delicious. As expected of Yurika's recommendation.",
+   "status": "edited"
+  },
+  {
+   "id": "SD003A.MSG#18.2",
+   "en": "Hehe. Right, right?",
+   "status": "edited"
+  }
+ ]
+}

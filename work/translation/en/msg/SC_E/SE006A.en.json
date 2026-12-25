@@ -1,0 +1,231 @@
+{
+ "file": "SE006A.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE006A.MSG#0.0",
+   "en": "Hey, isn't that Maina?",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#0.1",
+   "en": "O-oh my, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#1.0",
+   "en": "Blue Label... the place rumored to be packed lately with American soldiers who come all the way from Yokosuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#1.1",
+   "en": "Isn't this the wrong sort of place for a girl like Maina?",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#2.0",
+   "en": "If I remember right, I heard a rumor that a Seika girl hangs out at this place...",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#2.1",
+   "en": "...No way.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#2.2",
+   "en": "There's no way Maina is that girl, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#3.0",
+   "en": "For now, I'll keep my eyes on Maina instead of the shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#4.0",
+   "en": "It's a narrow, filthy street.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#4.1",
+   "en": "There's a slightly dangerous feel to it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#5.0",
+   "en": "There's not even a sign anyone has ever cleaned this road.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#5.1",
+   "en": "Could it be that this place is seriously filthy...?",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#6.0",
+   "en": "A road. Or simply, a \"street.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#7.0",
+   "en": "The people loitering around here are punks in loud-colored slacks, or ladies in heavy, gaudy makeup, and that's about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#7.1",
+   "en": "Then there are the ones who chase after the American soldiers. Incidentally, those chasers are called \"groupies.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#8.0",
+   "en": "There's a stale smell in the air. It feels like blues or jazz might come drifting out any moment.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#8.1",
+   "en": "And it's \"blooz,\" with a Z sound, not \"bloose.\"",
+   "status": "reviewed"
+  },
+  {
+   "id": "SE006A.MSG#8.2",
+   "en": "There's a subtle difference in nuance there.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#9.0",
+   "en": "If I keep looking around, scary guys might pick a fight with me.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#10.0",
+   "en": "What's the matter?",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#10.1",
+   "en": "No, nothing...",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#10.2",
+   "en": "Being stared at like that makes me blush.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#10.3",
+   "en": "I don't think this is the time to be blushing.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#11.0",
+   "en": "Even if she's out for a walk, this is way too far from Maina's house.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#12.0",
+   "en": "Why is Maina in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#12.1",
+   "en": "Frankly, this isn't a place for her.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#12.2",
+   "en": "This place is way too dangerous for a girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#13.0",
+   "en": "What brings you here, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#13.1",
+   "en": "I was out for a walk and somehow ended up here...",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#13.2",
+   "en": "...Um, where is this, exactly...",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#13.3",
+   "en": "...Listen.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#14.0",
+   "en": "This is Blue Label, a jazz cafe. Frankly, it's not a place for a girl like you.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#14.1",
+   "en": "Why not?",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#14.2",
+   "en": "A lot of scary old guys go in and out of here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#14.3",
+   "en": "And it'll be night soon, and then it gets even worse.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#14.4",
+   "en": "So that means I should clear out while I still can.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#14.5",
+   "en": "Exactly.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#14.6",
+   "en": "Could it be that you came all the way here for that?",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#14.7",
+   "en": "Well, something like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#15.0",
+   "en": "Then Maina will head home now.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#15.1",
+   "en": "Yeah. Be careful.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#15.2",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#16.0",
+   "en": "Well, I guess I'll get going too.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#17.0",
+   "en": "Feels like a little adventure.",
+   "status": "edited"
+  },
+  {
+   "id": "SE006A.MSG#17.1",
+   "en": "Demon or snake, who knows what'll jump out at me...",
+   "status": "reviewed"
+  }
+ ]
+}

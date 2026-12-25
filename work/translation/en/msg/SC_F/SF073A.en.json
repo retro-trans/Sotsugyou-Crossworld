@@ -1,0 +1,56 @@
+{
+ "file": "SF073A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF073A.MSG#0.0",
+   "en": "Huh, what are you doing in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SF073A.MSG#0.1",
+   "en": "...What?",
+   "status": "edited"
+  },
+  {
+   "id": "SF073A.MSG#0.2",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF073A.MSG#0.3",
+   "en": "...Need something?",
+   "status": "edited"
+  },
+  {
+   "id": "SF073A.MSG#0.4",
+   "en": "No, I don't need anything?",
+   "status": "edited"
+  },
+  {
+   "id": "SF073A.MSG#0.5",
+   "en": "...Then I'd like to be left alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SF073A.MSG#0.6",
+   "en": "What's wrong, did something happen?",
+   "status": "edited"
+  },
+  {
+   "id": "SF073A.MSG#0.7",
+   "en": "...Never mind, I'll go. See you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF073A.MSG#0.8",
+   "en": "H-hey...",
+   "status": "edited"
+  },
+  {
+   "id": "SF073A.MSG#1.0",
+   "en": "...?",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,311 @@
+{
+ "file": "SE003D.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE003D.MSG#0.0",
+   "en": "Well, time to take a break...",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#0.1",
+   "en": "Good afternoon, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#0.2",
+   "en": "Oh, Maina!",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#1.0",
+   "en": "A calm atmosphere fills the shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#1.1",
+   "en": "Looks like I can spend a nice time here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#2.0",
+   "en": "None of them seem to be around today, but apparently the waitresses here are mostly cute.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#2.1",
+   "en": "Some high school boys passing by were talking about it once.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#3.0",
+   "en": "Mixed in with the regular old guys are some kids around high school age.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#4.0",
+   "en": "The tables are polished clean.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#4.1",
+   "en": "Attention to even the small details is the mark of a good place.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#5.0",
+   "en": "Looking closely, there's graffiti...",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#5.1",
+   "en": "Nope, I was wrong.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#6.0",
+   "en": "Behind the counter, someone who looks like the manager is polishing glasses.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#6.1",
+   "en": "A hardworking manager, it seems.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#7.0",
+   "en": "Speaking of counters, I'm reminded of a classic Western scene.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#7.1",
+   "en": "Right, the scene where the glass slides along with a whoosh.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#8.0",
+   "en": "The counter seems to be the best seat for cool, tough guys.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#8.1",
+   "en": "Apparently it's because you need real character to talk one-on-one with the Master.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#9.0",
+   "en": "Maina's in an awfully good mood.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#10.0",
+   "en": "I wonder if she's drinking soda.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#10.1",
+   "en": "Like the bubbles in soda, a little romance that's born and then vanishes... Just kidding.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#11.0",
+   "en": "She's smiling and looking my way.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#12.0",
+   "en": "It's a song with a grown-up atmosphere.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#13.0",
+   "en": "Twilight and jazz...",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#13.1",
+   "en": "...What a good combination.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#14.0",
+   "en": "This year we're finally going to beat last year's \"Legend of the Baboon King\"...",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#14.1",
+   "en": "I hear the vice-president faction is going for a wild gag direction.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#14.2",
+   "en": "If the joint project with Seika actually happens...",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#14.3",
+   "en": "The Seiryu film club, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#14.4",
+   "en": "Incidentally, Seiryu is a boys' school, also here in Naka Ward, and apparently a sister school to Seika.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#15.0",
+   "en": "Listen, buy 300 here! Now's the time to buy!",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#15.1",
+   "en": "I wonder what they're talking about.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#15.2",
+   "en": "So the Takagi Group is entering the hot-air balloon competition too...? Is that true?",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#15.3",
+   "en": "A hot-air balloon festival?",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#16.0",
+   "en": "I'll stop eavesdropping.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#17.0",
+   "en": "You look happy. Did something good happen?",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#17.1",
+   "en": "You can tell?",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#17.2",
+   "en": "Yeah, I can tell.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#17.3",
+   "en": "If you can tell, then please try guessing.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#17.4",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#18.0",
+   "en": "Got it. It's because the pumpkin pie was delicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#18.1",
+   "en": "Sorry, wrong. The right answer is that the Master praised the cake Maina baked.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#18.2",
+   "en": "Well, that's great. I'd love to try some next time.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#18.3",
+   "en": "Not yet.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#18.4",
+   "en": "Why not?",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#18.5",
+   "en": "Because he only praised it. I haven't gotten a passing grade.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#18.6",
+   "en": "If you pass, will you let me eat it?",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#18.7",
+   "en": "I'll let you eat it second.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#18.8",
+   "en": "Who's first?",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#18.9",
+   "en": "I've decided it's Father.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#18.10",
+   "en": "I'm a little jealous.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#18.11",
+   "en": "But you'll be the first person outside my family to try it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#19.0",
+   "en": "Are you a regular at this place too, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#19.1",
+   "en": "Something like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#19.2",
+   "en": "Maina comes to this shop quite often.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#19.3",
+   "en": "Then if I come here, I'll get to see you, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#19.4",
+   "en": "That's right.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#19.5",
+   "en": "Then maybe I'll come every day.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#19.6",
+   "en": "If you'll be here, Hayato, I'll try to come as often as I can.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#20.0",
+   "en": "Well, see you.",
+   "status": "edited"
+  },
+  {
+   "id": "SE003D.MSG#20.1",
+   "en": "Yes.",
+   "status": "edited"
+  }
+ ]
+}

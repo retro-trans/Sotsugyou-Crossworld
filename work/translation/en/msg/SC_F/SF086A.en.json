@@ -1,0 +1,471 @@
+{
+ "file": "SF086A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF086A.MSG#0.0",
+   "en": "...All right, I'll give it everything until the balloon is done!",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#1.0",
+   "en": "There's nobody here but me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#2.0",
+   "en": "Still, no matter how many materials I use, they're always neatly restocked by the next time I come. Impressive.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#3.0",
+   "en": "But I can't shake the feeling that it doesn't look like I'm getting anywhere. Or is that just me?",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#3.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#3.2",
+   "en": "Just my imagination. There are more completed-work checkmarks on the blueprints, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#4.0",
+   "en": "This is going to fly in the sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#4.1",
+   "en": "With me aboard... heh heh heh heh heh.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#4.2",
+   "en": "...N-no good. I almost slipped into a dangerous world.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#5.0",
+   "en": "Okay. Shall I get to it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#6.0",
+   "en": "So, how many hours should I work?",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#7.0",
+   "en": "...Mmm, that's about right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#8.0",
+   "en": "All right, that's enough for today. Time to head home.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#9.0",
+   "en": "...Yo, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#9.1",
+   "en": "...Hm?",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#10.0",
+   "en": "Hey, if it isn't Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#10.1",
+   "en": "Hard at work, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#10.2",
+   "en": "Hey, I'm here too, Japanese!",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#11.0",
+   "en": "V-v-v-Verhoeven!",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#11.1",
+   "en": "I figured you might need some muscle after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#11.2",
+   "en": "I can't say no when Maki asks. Come on, tell me anything, Japanese!",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#11.3",
+   "en": "Y-yeah. Then help me sew the balloon... can you use a sewing machine?",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#11.4",
+   "en": "Tsk, tsk, tsk. A serviceman has to be able to do everything by himself, or he'd never survive. You understand?",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#11.5",
+   "en": "Th-then I'll count on you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#11.6",
+   "en": "OK, OK! Feel like you're on the Enterprise!",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#12.0",
+   "en": "...He's always full of energy, that guy.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#12.1",
+   "en": "Hey, Hayato. If it's sewing, I can help too, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#12.2",
+   "en": "...............................",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#13.0",
+   "en": "...What's that silence for?",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#13.1",
+   "en": "N-no, it's nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#13.2",
+   "en": "For your information, I can cook and do laundry as well as anyone. Even Grandpa has praised me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#13.3",
+   "en": "Maki in an apron... no good, I just can't picture it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#14.0",
+   "en": "...With you, showing might work better than getting angry. Next time, I'll treat you to a home-cooked meal.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#14.1",
+   "en": "Oh, I'm looking forward to it. Don't let me down.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#15.0",
+   "en": "Verhoeven is fired up all by himself.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#16.0",
+   "en": "It definitely feels better than working alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#16.1",
+   "en": "Looks like I was a help.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#16.2",
+   "en": "Yeah. Thanks, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#17.0",
+   "en": "How much longer until it's done?",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#17.1",
+   "en": "Once the balloon is finished, all that's left is adjustments. But...",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#17.2",
+   "en": "But?",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#17.3",
+   "en": "Those adjustments are tricky. If you make even one little mistake, it won't fly.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#17.4",
+   "en": "Wow, flying is tough, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#17.5",
+   "en": "Well, that's what makes it fun.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#18.0",
+   "en": "I hope it flies properly, the balloon.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#18.1",
+   "en": "I'll make it fly properly.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#19.0",
+   "en": "You look fascinated by the balloon... Is this your first time seeing a hot-air balloon?",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#19.1",
+   "en": "It's my first time seeing the real thing. It's big, isn't it...",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#19.2",
+   "en": "You fill this with heated air, and it floats up because of the temperature difference with the air outside.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#19.3",
+   "en": "Hmm...",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#20.0",
+   "en": "...But hey, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#20.1",
+   "en": "What is it, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#20.2",
+   "en": "Why are you in your school uniform?",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#20.3",
+   "en": "Oh, this...?",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#20.4",
+   "en": "Once in a while is nice, right, Japanese! I told her you'd probably be happy, and she gladly changed and came over!",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#21.0",
+   "en": "F-Fred! What are you saying, idiot!",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#21.1",
+   "en": "But I think it's nice, don't you think?",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#21.2",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#21.3",
+   "en": "I said Maki looks good in her school uniform too.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#22.0",
+   "en": "R-really?",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#22.1",
+   "en": "What are you blushing about?",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#23.0",
+   "en": "Man, he sure is doing this with gusto.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#23.1",
+   "en": "He seems to like this kind of thing. On his days off, he's always building plastic models or something.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#23.2",
+   "en": "Huh, so he's a modeler?",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#23.3",
+   "en": "Yes. He only builds kits of robots from manga. He claims to hate Japan, and yet... I don't get it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#23.4",
+   "en": "...I feel like I just heard something incredible.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#24.0",
+   "en": "That's some pace, though... Hey, Verhoeven, sew it properly!",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#24.1",
+   "en": "Don't worry, Japanese! Anywhere I sewed won't tear even if a missile hits it!",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#24.2",
+   "en": "...Hmm, that kind of worries me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#25.0",
+   "en": "Okay. Shall I get to it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#25.1",
+   "en": "I'll help where I can, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#25.2",
+   "en": "Thanks... Now then, how many hours should we work?",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#26.0",
+   "en": "...Mmm, that's about right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#26.1",
+   "en": "I don't really get it, but I think you did a good job?",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#27.0",
+   "en": "All right, let's call it a day.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#27.1",
+   "en": "Good work, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#27.2",
+   "en": "Thanks. Well, let's head home...",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#27.3",
+   "en": "Right. Fred, we're going home!",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#27.4",
+   "en": "Oh, shit! Already done?",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#27.5",
+   "en": "Heh, it looks like Fred's useful after all, so I'll bring him again.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#27.6",
+   "en": "Yeah... Sure.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#28.0",
+   "en": "I parted ways with Maki and the others in front of the warehouse and went back to my room.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#29.0",
+   "en": "...It's finished.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#29.1",
+   "en": "It's finished!",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#29.2",
+   "en": "...You did it, Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#29.3",
+   "en": "Yeah. Balloon's OK, burner and gondola are OK, and the connections and balance are all checked!",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#29.4",
+   "en": "...But Japanese, it doesn't look finished at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#29.5",
+   "en": "...That's because each part is taken apart. This is how we carry it to the venue.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#29.6",
+   "en": "All that's left is to wait for the tournament, Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#29.7",
+   "en": "Yeah. Right...",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#30.0",
+   "en": "I went straight to the hospital and told my uncle the balloon was finished.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#30.1",
+   "en": "That bearded lump had tears in his eyes, he was so happy. Totally out of character for him.",
+   "status": "edited"
+  },
+  {
+   "id": "SF086A.MSG#30.2",
+   "en": "And then, at last, the day I'd fulfill my dream arrived: the day of the balloon tournament.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "file": "SK072.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SK072.MSG#0.0",
+   "en": "Thud!",
+   "status": "edited"
+  },
+  {
+   "id": "SK072.MSG#1.0",
+   "en": "Ah!",
+   "status": "edited"
+  },
+  {
+   "id": "SK072.MSG#1.1",
+   "en": "What's the matter?",
+   "status": "edited"
+  },
+  {
+   "id": "SK072.MSG#2.0",
+   "en": "My takoyaki fell!",
+   "status": "edited"
+  },
+  {
+   "id": "SK072.MSG#2.1",
+   "en": "Sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SK072.MSG#2.2",
+   "en": "What are you gonna do about it... Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SK072.MSG#2.3",
+   "en": "My bad. I'll buy you another one, so...",
+   "status": "edited"
+  },
+  {
+   "id": "SK072.MSG#3.0",
+   "en": "You mean it?",
+   "status": "edited"
+  },
+  {
+   "id": "SK072.MSG#3.1",
+   "en": "Of course I do, ya know.",
+   "status": "edited"
+  },
+  {
+   "id": "SK072.MSG#3.2",
+   "en": "Don't use weird words.",
+   "status": "edited"
+  },
+  {
+   "id": "SK072.MSG#3.3",
+   "en": "Then, 1,000 yen.",
+   "status": "edited"
+  },
+  {
+   "id": "SK072.MSG#3.4",
+   "en": "Well, thanks a lot.",
+   "status": "edited"
+  },
+  {
+   "id": "SK072.MSG#3.5",
+   "en": "What about my change?",
+   "status": "edited"
+  },
+  {
+   "id": "SK072.MSG#3.6",
+   "en": "What are you saying, being so stingy?",
+   "status": "edited"
+  },
+  {
+   "id": "SK072.MSG#3.7",
+   "en": "But 1,000 yen for takoyaki?",
+   "status": "edited"
+  },
+  {
+   "id": "SK072.MSG#3.8",
+   "en": "That price includes compensation for my trouble. I'm not gouging you.",
+   "status": "edited"
+  },
+  {
+   "id": "SK072.MSG#3.9",
+   "en": "But still...",
+   "status": "edited"
+  },
+  {
+   "id": "SK072.MSG#3.10",
+   "en": "Whining about it isn't manly.",
+   "status": "edited"
+  },
+  {
+   "id": "SK072.MSG#3.11",
+   "en": "Ugh!",
+   "status": "edited"
+  },
+  {
+   "id": "SK072.MSG#3.12",
+   "en": "Well, bye, Shinjo. Thanks a bunch!",
+   "status": "edited"
+  },
+  {
+   "id": "SK072.MSG#4.0",
+   "en": "Huh? Hey, wait...",
+   "status": "edited"
+  },
+  {
+   "id": "SK072.MSG#4.1",
+   "en": "There's no takoyaki on the ground anywhere...",
+   "status": "edited"
+  },
+  {
+   "id": "SK072.MSG#4.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SK072.MSG#4.3",
+   "en": "Oh well.",
+   "status": "edited"
+  }
+ ]
+}

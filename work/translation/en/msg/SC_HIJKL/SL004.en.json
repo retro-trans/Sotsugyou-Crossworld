@@ -1,0 +1,526 @@
+{
+ "file": "SL004.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SL004.MSG#0.0",
+   "en": "It's as crowded as ever, even in the evening.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#0.1",
+   "en": "Oops! Hey, you! When you bump into somebody, apologizing is etiquette!",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#0.2",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#1.0",
+   "en": "Honestly. Young people these days are hopeless! That's why people get the wrong idea that Japan is no good!",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#1.1",
+   "en": "Exactly right. It's lamentable.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#1.2",
+   "en": "Hm? Who are you?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#1.3",
+   "en": "I'm Hayato Shinjo. Just like you, I'm a good citizen worried about the young people of modern Japan.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#2.0",
+   "en": "Ha ha, you say funny things. I'm Cindy Sakurai. A second-year at Seika Girls' High School.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#2.1",
+   "en": "Nice to meet you, Cindy.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#2.2",
+   "en": "Nice to meet you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#3.0",
+   "en": "Cindy! What happened?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#3.1",
+   "en": "Oh, Hayato. A man stepped on my foot, then crashed into another person! Cindy is not at fault. But he didn't apologize. So I gave him one smack, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#3.2",
+   "en": "I-I see. That's so like you.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#4.0",
+   "en": "Even in the evening, Chinatown is the same as ever. Can't something be done about how crowded it gets?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#4.1",
+   "en": "Energetic is good, isn't it? Cindy doesn't dislike it.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#4.2",
+   "en": "Doesn't dislike it... Are you saying it's like Carnival in Rio?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#4.3",
+   "en": "Hmm, not exactly, but it's the same in being energetic.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#5.0",
+   "en": "Looking at it like this, there are all sorts of people in Chinatown.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#5.1",
+   "en": "Really? Cindy doesn't understand very well.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#5.2",
+   "en": "You think? Like that one over there, she'd be Japanese... no, I might not be able to tell either.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#6.0",
+   "en": "Cindy stands out even in a crowd like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#6.1",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#6.2",
+   "en": "Well, that golden hair. And, you know, Cindy's cuteness is outstanding, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#7.0",
+   "en": "Ha ha. Thank you, Hayato. Even flattery makes Cindy happy. But isn't it a little bit cheesy?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#7.1",
+   "en": "N-n-no, no way!",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#8.0",
+   "en": "Getting all worked up is Hayato's cute point.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#8.1",
+   "en": "Ugh.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#9.0",
+   "en": "Hm? Somebody's filleting something.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#9.1",
+   "en": "Fish?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#9.2",
+   "en": "Looks like a carp. Carp in Chinese cooking... That's pretty tricky.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#9.3",
+   "en": "Is it that hard?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#9.4",
+   "en": "Yeah. Even among river fish, the muddy smell is top class. And if you overcook it, it falls apart. If you try to keep the texture of the flesh, the smell doesn't go away.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#9.5",
+   "en": "Hayato knows a lot.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#9.6",
+   "en": "I used to be a wandering chef, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#9.7",
+   "en": "Hochonin? What is that?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#9.8",
+   "en": "Never mind... My bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#10.0",
+   "en": "There's a shop selling Chinese dresses.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#11.0",
+   "en": "Hayato... why have you been giving Cindy hot looks this whole time?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#11.1",
+   "en": "Oh, no. It's not that they were hot looks, exactly. I was just wondering what Cindy would look like in a Chinese dress.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#12.0",
+   "en": "Want to see?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#12.1",
+   "en": "Definitely!",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#12.2",
+   "en": "If you come to the Carnival in Rio, Cindy will show you her costume. It's much cooler than a Chinese dress!",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#12.3",
+   "en": "G-going to the other side of the planet...",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#13.0",
+   "en": "Chinese cooking really will turn anything into a dish.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#13.1",
+   "en": "Is that so?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#13.2",
+   "en": "They say they'll eat anything with four legs except tables and chairs.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#13.3",
+   "en": "Really? Cats too?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#13.4",
+   "en": "They eat them.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#13.5",
+   "en": "Dogs?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#13.6",
+   "en": "Of course.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#13.7",
+   "en": "Tigers?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#13.8",
+   "en": "I think they'd eat those?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#13.9",
+   "en": "Monkeys?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#13.10",
+   "en": "Naturally.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#13.11",
+   "en": "Aliens?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#13.12",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#13.13",
+   "en": "Androids? Cyborgs?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#13.14",
+   "en": "No, that's a bit...",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#13.15",
+   "en": "Oh well. In Brazil they eat them.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#13.16",
+   "en": "Liar!",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#14.0",
+   "en": "Food sold like this, in an open-air stall style, has something indescribably nice about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#14.1",
+   "en": "Is there no problem with hygiene?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#14.2",
+   "en": "That's not something to ask, Mama.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#14.3",
+   "en": "Mama? I've seen street stalls in Singapore and Busan, but... what place name is that?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#14.4",
+   "en": "Never mind, forget it.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#15.0",
+   "en": "How about some meat buns?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#15.1",
+   "en": "Good idea!",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#15.2",
+   "en": "My treat.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#15.3",
+   "en": "Thanks, Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#16.0",
+   "en": "Please don't stare so hard. It's embarrassing.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#16.1",
+   "en": "Hey, Cindy.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#16.2",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#16.3",
+   "en": "No, it's nothing...",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#16.4",
+   "en": "Munch, munch.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#17.0",
+   "en": "I'm going to ask after all! Why do you speak English, Cindy?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#17.1",
+   "en": "Huh? Didn't I tell you before? OK! Cindy's grandma taught me because ordinary English is more useful than Spanish.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#17.2",
+   "en": "Cindy.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#17.3",
+   "en": "Hm? What is it, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#17.4",
+   "en": "Isn't Brazil a Portuguese-speaking country?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#18.0",
+   "en": "That's a small thing, Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#18.1",
+   "en": "I-I guess so...",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#19.0",
+   "en": "If you worry about small things, you can't grow up to be a big adult.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#20.0",
+   "en": "Hmm, she's quite the mystery. But still, being with her is definitely fun.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#21.0",
+   "en": "I'm hungry...",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#22.0",
+   "en": "Cindy...",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#23.0",
+   "en": "Hayato, why so formal all of a sudden?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#23.1",
+   "en": "I...",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#23.2",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#23.3",
+   "en": "I...!",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#23.4",
+   "en": "!",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#23.5",
+   "en": "I'm hungry.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#24.0",
+   "en": "All that formality, and this is what it was?... Here, eat this!",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#24.1",
+   "en": "Mmph!",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#25.0",
+   "en": "How is it, Hayato? A stone-cold meat bun, very nice, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#25.1",
+   "en": "Hungry...",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#26.0",
+   "en": "It got a little cooler.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#26.1",
+   "en": "Hayato, want to go dancing?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#26.2",
+   "en": "Dancing? Is there some kind of Yokohama folk dance festival or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#26.3",
+   "en": "NO! We're going to a disco!",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#26.4",
+   "en": "A disco?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#27.0",
+   "en": "Where is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#27.1",
+   "en": "If you go a little toward the sea from here, there's a disco called \"Think 1215.\" At night, I dance there.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#27.2",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SL004.MSG#28.0",
+   "en": "Well, see you, Cindy.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,346 @@
+{
+ "file": "SC006D.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC006D.MSG#0.0",
+   "en": "Hm! This theme song...",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#1.0",
+   "en": "Yahoo! Shin-chan. Good evening!",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#1.1",
+   "en": "I figured...",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#1.2",
+   "en": "What do you mean, \"I knew it\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#2.0",
+   "en": "Isn't there a ramen place around here?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#2.1",
+   "en": "You mean Daikotei, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#2.2",
+   "en": "I wonder if anyone's ever finished that Ultra Super Jumbo there.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#2.3",
+   "en": "Mami's right in front of you, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#2.4",
+   "en": "Oh. It was you, Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#2.5",
+   "en": "What do you mean, \"oh\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#2.6",
+   "en": "Nothing, it's just the answer I expected.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#2.7",
+   "en": "Mami would never betray expectations.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#3.0",
+   "en": "It totally feels like the seedy side of town.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#3.1",
+   "en": "This area's livelier at night, which fits the vibe perfectly...",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#4.0",
+   "en": "If I keep looking around, I feel like I'll get dragged into something weird.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#5.0",
+   "en": "It's a narrow, filthy street.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#5.1",
+   "en": "Around the drain are the remains of what used to be food...",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#6.0",
+   "en": "If I collapsed here, I'd get pretty grimy.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#6.1",
+   "en": "There's not even a sign that anyone has ever cleaned this street.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#7.0",
+   "en": "Do you really like roads that much?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#8.0",
+   "en": "Club Love...",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#8.1",
+   "en": "...What kind of club is that, exactly?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#8.2",
+   "en": "...There's no Japanese on it besides that.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#9.0",
+   "en": "Karaoke Corner Raycock... Why is it written in kanji?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#10.0",
+   "en": "Staring at signs won't get me anywhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#11.0",
+   "en": "She's standing in the neon glow in a frilly outfit like a doll's.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#11.1",
+   "en": "It'd be terrible if she got mixed up in something dangerous.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#12.0",
+   "en": "Come to think of it, how does she style that hair?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#12.1",
+   "en": "If she let it down straight, it'd easily reach her waist.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#13.0",
+   "en": "Don't stare at me so much!",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#13.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#13.2",
+   "en": "Wasn't that sexy?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#13.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#13.4",
+   "en": "Don't go blank on me!",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#13.5",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#14.0",
+   "en": "What are you doing in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#14.1",
+   "en": "Karaoke with friends.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#14.2",
+   "en": "Oh?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#14.3",
+   "en": "A little ways from here there's a karaoke room called No Reply. It's super big.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#14.4",
+   "en": "That place opened recently, didn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#14.5",
+   "en": "Yup. About two years ago, maybe.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#15.0",
+   "en": "By the way, how do you style that hair?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#15.1",
+   "en": "That's one of Mami's 24 secrets.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#15.2",
+   "en": "A secret, huh. Well, if it's a secret, it can't be helped.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#16.0",
+   "en": "Right? Kyahahaha!",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#16.1",
+   "en": "Wahahaha!",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#16.2",
+   "en": "Nyahahaha!",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#16.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#16.4",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#16.5",
+   "en": "Tell me.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#17.0",
+   "en": "If we're ever alone together and the chance comes up.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#17.1",
+   "en": "Feels like that's not going to happen.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#18.0",
+   "en": "Anyway, I think you'd better head home soon.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#18.1",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#18.2",
+   "en": "I saw a teacher from your school wandering around.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#18.3",
+   "en": "True. It's this late, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#18.4",
+   "en": "You might get hassled by drunks.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#18.5",
+   "en": "Nope. Mami doesn't like drunks.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#18.6",
+   "en": "Besides, it's not a time for a girl to be out walking around.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#18.7",
+   "en": "Are you worried about me?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#18.8",
+   "en": "Of course.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#18.9",
+   "en": "Mami's so happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#18.10",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#19.0",
+   "en": "Shin-chan worrying about Mami -- Mami's so moved!",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#19.1",
+   "en": "Okay, okay. Anyway, you'd better go home early tonight.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#20.0",
+   "en": "Well, I've got somewhere to be.",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#20.1",
+   "en": "See ya!",
+   "status": "edited"
+  },
+  {
+   "id": "SC006D.MSG#20.2",
+   "en": "Go home early.",
+   "status": "edited"
+  }
+ ]
+}

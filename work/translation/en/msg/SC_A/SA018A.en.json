@@ -1,0 +1,446 @@
+{
+ "file": "SA018A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA018A.MSG#0.0",
+   "en": "Hey! If it isn't Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#0.1",
+   "en": "Hey, Kiyomi. Shopping?",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#0.2",
+   "en": "Yeah, sort of.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#1.0",
+   "en": "From comics to history books, PBC Shopping Mall Store",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#1.1",
+   "en": "A bookstore. Come to think of it, I haven't read that novel I bought recently.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#1.2",
+   "en": "Does Kiyomi even read books?",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#2.0",
+   "en": "I'd skip this bookstore.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#2.1",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#2.2",
+   "en": "They won't order back issues.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#2.3",
+   "en": "Then it's not worthy of the name bookstore.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#2.4",
+   "en": "Right?",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#3.0",
+   "en": "I've heard sign design fees can be pretty expensive.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#3.1",
+   "en": "The really fancy ones apparently have no ceiling.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#3.2",
+   "en": "Incidentally, Fieldscape's sign was handmade by my uncle, so it was free.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#4.0",
+   "en": "No point staring at signs.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#5.0",
+   "en": "It's summer vacation, so the place is packed with people enjoying some window-shopping.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#5.1",
+   "en": "\"Window-shopping\" sounds nice, but basically it just means looking.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#5.2",
+   "en": "Maybe that's fine if you're having fun.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#5.3",
+   "en": "See something interesting?",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#5.4",
+   "en": "A girl who's sweeter and cuter than you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#6.0",
+   "en": "You...",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#6.1",
+   "en": "Don't get mad so easily. You're like an instant water heater... seriously.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#7.0",
+   "en": "I don't want to hear that from someone whose moods are all over the place.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#7.1",
+   "en": "Damn it, what's with that smug pose with your right hand?",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#7.2",
+   "en": "One step short of a victory V sign.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#7.3",
+   "en": "Something's off.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#7.4",
+   "en": "Is it? I'm just matching you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#7.5",
+   "en": "...You just wait.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#8.0",
+   "en": "With the huge open atrium in the middle, the view is great.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#8.1",
+   "en": "Supposedly the light coming in is 100% natural.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#8.2",
+   "en": "They can apparently make artificial snow fall, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#9.0",
+   "en": "Better to look at Kiyomi in front of me than at what's next door.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#10.0",
+   "en": "Did she come to buy something?",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#10.1",
+   "en": "Yet she's empty-handed...",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#10.2",
+   "en": "Maybe Kiyomi's a window-shopping type too.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#10.3",
+   "en": "Where did she park her bike, I wonder.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#11.0",
+   "en": "Come to think of it, what are Kiyomi's hobbies besides bikes?",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#11.1",
+   "en": "She can't be all bikes, all the time.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#11.2",
+   "en": "Need something?",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#11.3",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#11.4",
+   "en": "You've been staring at me for a while now.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#11.5",
+   "en": "Is there anyone who dislikes beautiful things?",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#11.6",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#11.7",
+   "en": "...She doesn't get it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#12.0",
+   "en": "Kiyomi's like some kind of wild cat.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#12.1",
+   "en": "Call me the She-Panther of Hama.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#12.2",
+   "en": "You're really in the groove this time.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#12.3",
+   "en": "I'm just matching you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#13.0",
+   "en": "What did you come to buy?",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#14.0",
+   "en": "Shut up, it's none of your business, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#14.1",
+   "en": "Aww, how cold.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#14.2",
+   "en": "Why do I have to be nice to you?",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#14.3",
+   "en": "Because you're cuter when you smile.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#14.4",
+   "en": "Seriously...",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#15.0",
+   "en": "Oh? Your attitude changed.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#15.1",
+   "en": "I'm appalled!",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#16.0",
+   "en": "What about you, Shinjo? What are you doing here?",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#16.1",
+   "en": "Strolling the Ginza.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#16.2",
+   "en": "Isn't that a word from the '70s?",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#16.3",
+   "en": "Oh! That's the first time you've gotten what I meant!",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#16.4",
+   "en": "Are you an idiot?!",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#16.5",
+   "en": "Smack!",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#17.0",
+   "en": "Ow... A comeback that leaves no room for argument.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#17.1",
+   "en": "What did I do to deserve doing a comedy routine with you in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#17.2",
+   "en": "Because the two of us are a duo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#17.3",
+   "en": "Keep spouting nonsense and I'll really clobber you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#17.4",
+   "en": "Geez, you can't take a joke...",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#18.0",
+   "en": "By the way, where did you park your bike?",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#18.1",
+   "en": "The mall's underground parking. It's free with a receipt.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#18.2",
+   "en": "Underground parking, as in the one with a secret entrance that you can't get into without a secret ID... I had no idea Kiyomi was an agent of a supranational organization...",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#19.0",
+   "en": "Seriously...",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#19.1",
+   "en": "I know! Say no more. Now that I know the organization's secret, you have to dispose of me, right? Go on, finish me off in one blow.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#19.2",
+   "en": "Like hell.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#19.3",
+   "en": "Tch, no sense of fun.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#19.4",
+   "en": "I'd like to see the face of anyone who can keep up with your crazy energy, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#19.5",
+   "en": "I thought Kiyomi would get it...",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#20.0",
+   "en": "I'll play along if it's a different gag.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#20.1",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#20.2",
+   "en": "Yeah. Shinjo's a weirdo, but he's not boring.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#20.3",
+   "en": "Ugh, you think that much of me... Thanks, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#20.4",
+   "en": "Such a drama queen. Don't get all emotional over this little thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#20.5",
+   "en": "I'm deeply moved right now!",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#20.6",
+   "en": "Kiyomi acknowledged me!",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#20.7",
+   "en": "Did I?",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#20.8",
+   "en": "Yep. I'll never forget this day as long as I live.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#21.0",
+   "en": "Well, I think I'll go somewhere else.",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#21.1",
+   "en": "Not shopping?",
+   "status": "edited"
+  },
+  {
+   "id": "SA018A.MSG#21.2",
+   "en": "I'll do it another time.",
+   "status": "edited"
+  }
+ ]
+}

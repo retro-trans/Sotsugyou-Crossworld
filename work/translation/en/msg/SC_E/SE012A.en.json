@@ -1,0 +1,221 @@
+{
+ "file": "SE012A.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE012A.MSG#0.0",
+   "en": "Good afternoon, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#0.1",
+   "en": "Hey!",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#1.0",
+   "en": "Why are hospital walls almost always white, I wonder?",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#1.1",
+   "en": "...Wouldn't marble be lovely?",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#1.2",
+   "en": "I'd rather not, kind of.",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#2.0",
+   "en": "They say the director here is young but really sharp, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#2.1",
+   "en": "Is that so?",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#2.2",
+   "en": "It's only a rumor.",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#3.0",
+   "en": "Some people really hate shots, don't they?",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#3.1",
+   "en": "Maina does too.",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#4.0",
+   "en": "It's a big double door.",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#4.1",
+   "en": "I can't see it from here, but there's a red emergency light.",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#5.0",
+   "en": "It's wide. You could probably play table tennis in there.",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#5.1",
+   "en": "Table tennis at a hospital entrance?",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#6.0",
+   "en": "Not a speck of trash.",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#6.1",
+   "en": "A hospital should always be kept clean.",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#7.0",
+   "en": "What a refreshing blue sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#7.1",
+   "en": "It's lovely weather today, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#8.0",
+   "en": "The thoroughly summery blue of the sky is soothing to the eyes.",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#8.1",
+   "en": "What have you been looking at all this time?",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#8.2",
+   "en": "...The sky...",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#9.0",
+   "en": "Can you see a UFO or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#9.1",
+   "en": "There's nothing like that flying.",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#9.2",
+   "en": "I've never seen a UFO flying yet.",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#10.0",
+   "en": "Does Maina ever get sick too, I wonder?",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#11.0",
+   "en": "She's looking at me with a smile.",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#11.1",
+   "en": "Girls look better when they're smiling.",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#12.0",
+   "en": "What's the matter?",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#12.1",
+   "en": "Oh, I was just thinking how cute you are...",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#12.2",
+   "en": "Oh... stop it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#13.0",
+   "en": "What's wrong, Maina? Did you catch a cold or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#13.1",
+   "en": "I haven't caught a cold yet this year.",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#13.2",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#13.3",
+   "en": "Believe it or not, Maina is a model picture of health.",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#14.0",
+   "en": "What about you, Hayato? Didn't you have some business at the hospital?",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#14.1",
+   "en": "I don't think it was anything major.",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#15.0",
+   "en": "I like this neighborhood. It's so calm.",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#15.1",
+   "en": "Yeah, it has a nice feel to it somehow.",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#15.2",
+   "en": "Yes, Maina loves this atmosphere.",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#16.0",
+   "en": "Well, I've got somewhere to be.",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#16.1",
+   "en": "Please take care!",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#17.0",
+   "en": "So you really aren't feeling well...",
+   "status": "edited"
+  },
+  {
+   "id": "SE012A.MSG#17.1",
+   "en": "I'm fine, I'm just stopping by.",
+   "status": "edited"
+  }
+ ]
+}

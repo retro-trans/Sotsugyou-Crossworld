@@ -1,0 +1,221 @@
+{
+ "file": "SM081.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM081.MSG#0.0",
+   "en": "Haaah, what should I do now... Unc's in the hospital...",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#1.0",
+   "en": "Huh? What's that car sound?",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#1.1",
+   "en": "It sounds familiar.",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#1.2",
+   "en": "Maybe I'll go take a look.",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#2.0",
+   "en": "I heard about Kamijo. You needn't worry about anything while he is hospitalized. I will take responsibility for looking after him.",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#2.1",
+   "en": "You don't have to go that far.",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#2.2",
+   "en": "Don't concern yourself. I am merely doing what an employer ought to do.",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#2.3",
+   "en": "B-but...",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#2.4",
+   "en": "Please don't make me say the same thing twice.",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#2.5",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#2.6",
+   "en": "Well, if it truly bothers you, there is one thing I would like you to do... Would that be all right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#2.7",
+   "en": "What exactly do you want me to do?",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#2.8",
+   "en": "Fly in Kamijo's place. In the balloon that Kamijo designed.",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#2.9",
+   "en": "Why are you the one saying that, Reiko?",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#2.10",
+   "en": "I've heard about you from Kamijo. Your dream, and your flaw as well. Knowing all of that, I will give you this.",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#2.11",
+   "en": "This is... a key?",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#2.12",
+   "en": "Indeed.",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#2.13",
+   "en": "What is it a key to?",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#3.0",
+   "en": "It is the key to turning your dream into reality. Whether you take it or not is up to you. Now, what will you do?",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#3.1",
+   "en": "My uncle believed in me as a man and entrusted me with his dream. I've got no reason not to take the key to making it come true.",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#3.2",
+   "en": "That's exactly the boy Kamijo believed in.",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#3.3",
+   "en": "Hey, hey, don't treat me like a kid. I'm at least as old as you are, Miss Reiko.",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#3.4",
+   "en": "Heh... Very well, Shinjo. Sylphide is in the warehouse at the port.",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#3.5",
+   "en": "Sylphide?",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#3.6",
+   "en": "That's the name of the hot-air balloon Kamijo was building. The final touches to make it fly will be yours to complete. That key is for the Sylphide warehouse.",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#3.7",
+   "en": "Sylphide... I'll finish it... so I can fly...",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#3.8",
+   "en": "Oh my, you haven't lost your nerve, have you, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#3.9",
+   "en": "Don't be silly. I've gotten closer to my dream in a way like this. I'm a little stunned, but I'm so happy I can't stand it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#3.10",
+   "en": "Good. I'll remember those words. I'm counting on you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#3.11",
+   "en": "You don't have to tell me. I'll see it through, no matter what.",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#4.0",
+   "en": "She said her piece and just took off.",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#5.0",
+   "en": "Well, I'll go to my room and think.",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#6.0",
+   "en": "Well, I guess I'll go check on the warehouse.",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#6.1",
+   "en": "The key to a dream... Reiko is a bigger romantic than I thought.",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#7.0",
+   "en": "Reiko is minding the shop, isn't she?",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#8.0",
+   "en": "Who exactly \"took off,\" Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#8.1",
+   "en": "Huh? Reiko, you're still here?",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#8.2",
+   "en": "I can hardly leave Fieldscape unattended with no shopkeeper, can I?",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#8.3",
+   "en": "Does that mean...",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#8.4",
+   "en": "You're quick, Shinjo. I will look after the shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#8.5",
+   "en": "In other words...",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#8.6",
+   "en": "It means you should concentrate on building the balloon at the Honmoku warehouse, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SM081.MSG#8.7",
+   "en": "Okay. Got it.",
+   "status": "edited"
+  }
+ ]
+}

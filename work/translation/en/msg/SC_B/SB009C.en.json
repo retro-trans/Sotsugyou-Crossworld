@@ -1,0 +1,346 @@
+{
+ "file": "SB009C.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB009C.MSG#0.0",
+   "en": "I ended up at the hospital without thinking.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#0.1",
+   "en": "It's not like anything's wrong with me...",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#0.2",
+   "en": "Strangely, neither Dr. Shiba nor the nurse is here. I wonder what happened.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#0.3",
+   "en": "They can't be closed today, surely.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#1.0",
+   "en": "It's an exam room, just as it looks. Nobody seems to be around, so let me take a look around.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#1.1",
+   "en": "First, the chair in front is where the director sits during exams.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#1.2",
+   "en": "And across from it is the exam bed. Honestly, the springs are shot, and it's as hard as a tatami mat.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#1.3",
+   "en": "I guess it's fine since it's not meant for sleeping, but it could be a little softer.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#2.0",
+   "en": "The light panel in front of the desk is for viewing X-rays.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#2.1",
+   "en": "Put an X-ray up here and make a grim face, and the patient gets worried.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#2.2",
+   "en": "By the way, the clock on the wall still has a dead battery.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#2.3",
+   "en": "Dr. Shiba is surprisingly careless about odd things.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#2.4",
+   "en": "Hee hee.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#2.5",
+   "en": "What was that? That laugh just now.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#3.0",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#3.1",
+   "en": "Isn't that Shizuka over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#3.2",
+   "en": "Which means that laugh earlier was...",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#4.0",
+   "en": "She seems to have been resting behind that screen until just now.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#4.1",
+   "en": "That means she's been listening to my muttering this whole time.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#5.0",
+   "en": "Her hand is on her chest... She looks like she's in pain.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#5.1",
+   "en": "I really shouldn't be here.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#6.0",
+   "en": "It's a sailor uniform done in calm shades of green.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#6.1",
+   "en": "The Seika Girls' High School uniform is apparently popular with the students themselves.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#6.2",
+   "en": "Otherwise nobody would wear a uniform during summer break.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#7.0",
+   "en": "Shizuka's uniform is completely unmodified.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#7.1",
+   "en": "It suits her pure, neat image.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#8.0",
+   "en": "She looks like she's really suffering...",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#8.1",
+   "en": "Maybe I shouldn't talk to her.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#9.0",
+   "en": "Girls with glasses are nice, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#9.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#9.2",
+   "en": "Aaaaaah, what am I thinking?!",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#10.0",
+   "en": "She looks like she's in pain.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#10.1",
+   "en": "What's Dr. Shiba doing? Leaving a patient alone like this!",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#11.0",
+   "en": "What's wrong with her, I wonder?",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#11.1",
+   "en": "She looks unwell. A summer cold?",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#12.0",
+   "en": "Is it really a summer cold?",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#12.1",
+   "en": "They say it's hard to shake once it gets worse...",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#13.0",
+   "en": "A sickness that makes a girl visit the clinic so often...",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#13.1",
+   "en": "Shiba Clinic has an obstet... Forget it. My mind's not wholesome.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#14.0",
+   "en": "You look unwell. Are you okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#14.1",
+   "en": "...I'm fine... It's just my usual anemia...",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#14.2",
+   "en": "You look like you're in a lot of pain for that.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#14.3",
+   "en": "......I'm fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#14.4",
+   "en": "Is she really okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#15.0",
+   "en": "Always...? You always feel that bad?",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#15.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#15.2",
+   "en": "I'm just feeling a little off... I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#15.3",
+   "en": "Sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#15.4",
+   "en": "You have no reason to apologize.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#15.5",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#15.6",
+   "en": "Why are you in a place like this, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#15.7",
+   "en": "Because I'm worried about you.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#16.0",
+   "en": "...Though that sounds pretty fake, doesn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#16.1",
+   "en": "Even if it's fake, it makes me happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#17.0",
+   "en": "It'd be bad if someone showed up. Let's stop talking here.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#17.1",
+   "en": "Do you think so?",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#17.2",
+   "en": "Plus, it might cause trouble for you, Shizuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#17.3",
+   "en": "Heh...",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#17.4",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#17.5",
+   "en": "You're right. Someone who isn't a patient being in the exam room while the doctor is out might be a problem.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#17.6",
+   "en": "Dr. Shiba might laugh and forgive me, but you're a girl, Shizuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#17.7",
+   "en": "So?",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#17.8",
+   "en": "I thought it'd be a problem if weird rumors started.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#17.9",
+   "en": "Hee hee. Then you'd better clear out quickly.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#18.0",
+   "en": "She said so herself, so I'd better clear out.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#19.0",
+   "en": "Maybe I'll take a look around while I'm at it.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#20.0",
+   "en": "I think you should go home soon.",
+   "status": "edited"
+  },
+  {
+   "id": "SB009C.MSG#20.1",
+   "en": "Dr. Shiba is scary when angry.",
+   "status": "edited"
+  }
+ ]
+}

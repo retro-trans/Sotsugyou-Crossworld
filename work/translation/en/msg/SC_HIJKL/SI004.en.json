@@ -1,0 +1,516 @@
+{
+ "file": "SI004.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SI004.MSG#0.0",
+   "en": "Of course, at this hour, most of the shops are closed.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#1.0",
+   "en": "Hm? What was that?",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#2.0",
+   "en": "Hey, did somebody just run past?",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#2.1",
+   "en": "N-no.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#2.2",
+   "en": "Tch, he got away.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#2.3",
+   "en": "What happened? Was it a thief or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#2.4",
+   "en": "A drunk ran off with our noren! And he got away...",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#3.0",
+   "en": "What? Is your shop around here? If there's anything I can help with... Oh, I'm Hayato Shinjo. I work part-time at an outdoor shop called Fieldscape.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#3.1",
+   "en": "I'm Mika Kato. My family runs a soba shop called Choju-an. I appreciate the offer to help, but never mind. I've been searching for over an hour. I'm giving up.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#3.2",
+   "en": "Hmm...",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#4.0",
+   "en": "It's pitch dark. Still, there's no sign of any drunk carrying a noren anywhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#4.1",
+   "en": "Forget it. We've searched this much and haven't found it, so it can't be helped.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#4.2",
+   "en": "But a noren is the face of a shop!",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#5.0",
+   "en": "I know that. But if we can't find it, we can't find it.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#5.1",
+   "en": "Don't give up. Let's at least take another look around this area.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#6.0",
+   "en": "You're right, let's try looking one more time. Will you help?",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#6.1",
+   "en": "Sure thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#7.0",
+   "en": "Well, it doesn't seem to be lying in the road.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#7.1",
+   "en": "Right. How about the trash cans?",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#7.2",
+   "en": "...Doesn't look like it's here.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#7.3",
+   "en": "Eek! S-Shinjo, your head!",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#7.4",
+   "en": "Yuck, who dumped konnyaku noodles in the trash?!",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#7.5",
+   "en": "That's shirataki.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#7.6",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#8.0",
+   "en": "It's not on the sidewalk either.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#8.1",
+   "en": "Oh! What's that lying over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#8.2",
+   "en": "Let's see... No, that's not it.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#8.3",
+   "en": "What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#8.4",
+   "en": "You want me to say it?",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#8.5",
+   "en": "Don't be so dramatic.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#8.6",
+   "en": "You really want me to say it?",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#8.7",
+   "en": "Skip the buildup!",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#8.8",
+   "en": "...That's a Refairo, a thinking single-celled lifeform that fell from Alpha Tauri.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SI004.MSG#8.9",
+   "en": "What... is that from?",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#8.10",
+   "en": "Sorry, I just made it up.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#8.11",
+   "en": "That's not very funny.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#8.12",
+   "en": "Ugh.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#9.0",
+   "en": "Where did that drunk go, I wonder.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#10.0",
+   "en": "It's fine already...",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#10.1",
+   "en": "It's not fine! A noren is the face of a shop!",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#10.2",
+   "en": "That's true, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#10.3",
+   "en": "Let's look a little more. I'll help.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#11.0",
+   "en": "Okay, all right.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#11.1",
+   "en": "That's the spirit.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#12.0",
+   "en": "All the shutters are down.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#12.1",
+   "en": "The only places open at this hour are Blues Alley and Golden Alley in Sakaemachi.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#12.2",
+   "en": "The entertainment district... right?",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#12.3",
+   "en": "Yeah, exactly.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#12.4",
+   "en": "Want to check it out?",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#12.5",
+   "en": "N-no, I'm not interested.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#12.6",
+   "en": "O-okay.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#13.0",
+   "en": "I thought it might be between the shops or something, but it doesn't look like it.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#13.1",
+   "en": "Yeah. There's tons of newspapers and empty cans, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#13.2",
+   "en": "Honestly, that \"it's just me\" attitude is what makes Japan dirty. There's an old saying for it, too: \"To err is human.\"",
+   "status": "reviewed"
+  },
+  {
+   "id": "SI004.MSG#13.3",
+   "en": "Wouldn't that kind of let them off the hook, though?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SI004.MSG#13.4",
+   "en": "T-true...",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#14.0",
+   "en": "Where could it be? If the wind blew it away, fine, but if somebody took it, it's not going to be stuck in a tree or something.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#15.0",
+   "en": "It's fine already. Even if we don't find it, my dad will forgive me.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#15.1",
+   "en": "That's not the point. Can you forgive whoever stole it?",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#16.0",
+   "en": "Of course I can't forgive them! But we've searched this much and still haven't found it!",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#16.1",
+   "en": "Taking it home wouldn't do him any good anyway. Well, unless he's a noren maniac, that is.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#17.0",
+   "en": "A noren maniac? What's that?",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#17.1",
+   "en": "Someone who collects nothing but noren.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#17.2",
+   "en": "Ha ha, I've never heard of anyone like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#17.3",
+   "en": "Yeah, me neither. So it might just be lying around somewhere nearby. The drunk probably did it on a drunken whim. Let's look a little more.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#17.4",
+   "en": "True enough. If you'll keep me company, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#17.5",
+   "en": "OK. And just call me Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#17.6",
+   "en": "Then, Hayato. I'm counting on you!",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#17.7",
+   "en": "Leave it to me!",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#18.0",
+   "en": "Ah!",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#18.1",
+   "en": "What, what?",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#18.2",
+   "en": "Did that tree over there just move?",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#19.0",
+   "en": "Wait, no way. I can't deal with that kind of story.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#19.1",
+   "en": "No, I'm saying something like a noren might have been swaying in the wind!",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#20.0",
+   "en": "Oh, is that all? You should've just said so.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#20.1",
+   "en": "Nobody was talking about ghosts in the first place, I tell you!",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#21.0",
+   "en": "Look, here!",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#22.0",
+   "en": "It's our noren!",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#22.1",
+   "en": "I'm glad we found it.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#22.2",
+   "en": "Thank you!",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#22.3",
+   "en": "N-no, it was nothing...",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#23.0",
+   "en": "What an energetic girl. It'd be fun to hang out with a girl like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#24.0",
+   "en": "Still, stealing a noren... No matter how drunk he was, that's unforgivable. I'd better watch out myself... Wait, I'm underage. I don't have to worry about getting drunk. Forgot about that.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#25.0",
+   "en": "By the way, changing the subject?",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#25.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#25.2",
+   "en": "After all that running around, you haven't broken a sweat.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#25.3",
+   "en": "Oh, this is nothing compared to club practice.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#25.4",
+   "en": "What club are you in?",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#25.5",
+   "en": "Track and field. I'm doing pretty well, actually.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#26.0",
+   "en": "Choju-an is always packed, so it's hard to go in.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#26.1",
+   "en": "Ha ha, I'm grateful to our customers. It means they like our flavor. My dad's soba is the best in the land.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#26.2",
+   "en": "No doubt.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#27.0",
+   "en": "Have you ever been to our shop?",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#27.1",
+   "en": "Fieldscape? Yeah. There's a hat I like, but outdoor stuff is pretty expensive, isn't it? I can't quite afford it.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#27.2",
+   "en": "I see. Then I'll tell Unc to hold a sale.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#27.3",
+   "en": "Really! Then I'll treat you to soba!",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#27.4",
+   "en": "I get it, a black-market deal.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#27.5",
+   "en": "Heh heh heh, Echigoya. You're a wicked one too.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#27.6",
+   "en": "...I-I never expected you to come back with that.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#27.7",
+   "en": "Was that too standard?",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#28.0",
+   "en": "If there's anything else I can help with, just say so.",
+   "status": "edited"
+  },
+  {
+   "id": "SI004.MSG#28.1",
+   "en": "Thank you so much, really. Well, goodbye.",
+   "status": "edited"
+  }
+ ]
+}

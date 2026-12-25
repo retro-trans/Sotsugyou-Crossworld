@@ -1,0 +1,236 @@
+{
+ "file": "SE017D.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE017D.MSG#0.0",
+   "en": "Good afternoon, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#0.1",
+   "en": "Hey, Maina. Hot again today, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#1.0",
+   "en": "Sakuratei was apparently converted from a mansion where a foreign diplomat once lived.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#1.1",
+   "en": "No wonder it has such a nice atmosphere.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#2.0",
+   "en": "A spacious garden, an entrance leading to the front door...",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#2.1",
+   "en": "Everything seems designed for relaxing.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#3.0",
+   "en": "This restaurant is the home of one of Maina's classmates.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#3.1",
+   "en": "Is that so? I didn't know that.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#3.2",
+   "en": "It's very delicious, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#4.0",
+   "en": "It looks like harmony with the garden was the top priority.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#5.0",
+   "en": "As expected of Yamanote, it's kept spotlessly clean.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#6.0",
+   "en": "Not a scrap of trash.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#6.1",
+   "en": "I bet everyone here keeps an eye on it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#7.0",
+   "en": "I wonder what kind of trees are in Sakuratei's garden?",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#7.1",
+   "en": "It's a cherry tree.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#7.2",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#7.3",
+   "en": "In spring, you can eat in the garden.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#7.4",
+   "en": "While looking at the cherry blossoms, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#7.5",
+   "en": "Lovely, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#8.0",
+   "en": "It's a relatively open spot, even for Yamanote.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#8.1",
+   "en": "Naturally, the breeze is good too.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#9.0",
+   "en": "Looking around all the time isn't great either.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#10.0",
+   "en": "The summer sun casts Maina's silhouette onto the asphalt.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#10.1",
+   "en": "The sun's brilliance burns the girl named Maina in vivid color onto the photographic paper called \"the city\"... or something like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#11.0",
+   "en": "I wonder if she's okay about sunburn?",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#11.1",
+   "en": "The sunlight is a bit worrying.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#12.0",
+   "en": "If I stare too much, she might say \"Please don't look.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#13.0",
+   "en": "What brings you here, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#13.1",
+   "en": "Hee hee, this restaurant is the home of one of Maina's classmates.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#13.2",
+   "en": "I see, so you came to visit a friend's house.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#13.3",
+   "en": "Well, that's more or less it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#13.4",
+   "en": "That sounds like there's more to it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#13.5",
+   "en": "It's a secret from you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#14.0",
+   "en": "By the way, Hayato, do you know where the name \"Sakuratei\" comes from?",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#14.1",
+   "en": "No, I don't.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#14.2",
+   "en": "It comes from the cherry tree blooming in the garden.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#14.3",
+   "en": "When spring comes, the petals scattering in the air are so very beautiful.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#14.4",
+   "en": "Now that I look forward to.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#15.0",
+   "en": "Are you going to have a meal now, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#15.1",
+   "en": "I haven't decided yet.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#15.2",
+   "en": "Sakuratei's lunch set is light and delicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#15.3",
+   "en": "If you eat French food at lunch, don't you get sleepy and want a nap?",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#15.4",
+   "en": "Don't you mean Italian food?",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#15.5",
+   "en": "Ha ha, I can't win against you, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#16.0",
+   "en": "Well, I've got somewhere else to be.",
+   "status": "edited"
+  },
+  {
+   "id": "SE017D.MSG#17.0",
+   "en": "Shall I treat myself to a fancy meal?",
+   "status": "edited"
+  }
+ ]
+}

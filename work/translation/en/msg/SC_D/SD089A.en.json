@@ -1,0 +1,156 @@
+{
+ "file": "SD089A.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD089A.MSG#0.0",
+   "en": "Hello, Fieldscape.",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#0.1",
+   "en": "Hello, Hayato? It's Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#0.2",
+   "en": "Oh, hi. What's up?",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#0.3",
+   "en": "It's about that training we talked about the other day.",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#0.4",
+   "en": "Training?",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#0.5",
+   "en": "The training to cure your fear of heights.",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#0.6",
+   "en": "Yeah!",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#0.7",
+   "en": "Don't tell me you forgot?",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#0.8",
+   "en": "Of course not. So, when is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#0.9",
+   "en": "Are you free on Sunday the 18th?",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#0.10",
+   "en": "Hmmm...",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#1.0",
+   "en": "Sorry, I'm busy that day. My bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#1.1",
+   "en": "No, don't worry about it. Yurika didn't think about your schedule.",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#1.2",
+   "en": "Then some other time.",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#1.3",
+   "en": "Yeah. Okay.",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#1.4",
+   "en": "*Click!*",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#1.5",
+   "en": "...Did I do something bad?",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#2.0",
+   "en": "Okay, I've got nothing planned that day, so I'm free.",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#2.1",
+   "en": "Yay!",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#2.2",
+   "en": "Where should we meet?",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#2.3",
+   "en": "How about ten o'clock at Sakuramachi Shopping Mall?",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#2.4",
+   "en": "The shopping mall, huh. Sure.",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#2.5",
+   "en": "Then I'll be waiting at the mall at ten on the 18th.",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#2.6",
+   "en": "I'll definitely be there.",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#2.7",
+   "en": "Be sure to come!",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#2.8",
+   "en": "I can't wait to see what kind of special training it is.",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#2.9",
+   "en": "Look forward to it. On the morning of, I'll call you so you don't show up late.",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#2.10",
+   "en": "A wake-up call, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#2.11",
+   "en": "Exactly. Bye!",
+   "status": "edited"
+  },
+  {
+   "id": "SD089A.MSG#2.12",
+   "en": "*Click!*",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "file": "SE091A.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE091A.MSG#0.0",
+   "en": "Eek, w-what, what happened?",
+   "status": "edited"
+  },
+  {
+   "id": "SE091A.MSG#0.1",
+   "en": "The burner's acting up...",
+   "status": "edited"
+  },
+  {
+   "id": "SE091A.MSG#0.2",
+   "en": "No way, the burner balance is...",
+   "status": "edited"
+  },
+  {
+   "id": "SE091A.MSG#0.3",
+   "en": "I know. Your adjustment was perfect, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE091A.MSG#0.4",
+   "en": "Then what else could it be...",
+   "status": "edited"
+  },
+  {
+   "id": "SE091A.MSG#0.5",
+   "en": "I've got to do something before we crash...",
+   "status": "edited"
+  },
+  {
+   "id": "SE091A.MSG#1.0",
+   "en": "I know! What if we drop the weights?",
+   "status": "edited"
+  },
+  {
+   "id": "SE091A.MSG#1.1",
+   "en": "Yeah, let's do that...",
+   "status": "edited"
+  },
+  {
+   "id": "SE091A.MSG#2.0",
+   "en": "It's no good. We're not rising at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SE091A.MSG#2.1",
+   "en": "Damn, forget the race, this is bad!",
+   "status": "edited"
+  },
+  {
+   "id": "SE091A.MSG#2.2",
+   "en": "No, please, God, make the balloon go up!",
+   "status": "edited"
+  },
+  {
+   "id": "SE091A.MSG#2.3",
+   "en": "Maina! Hold on tight!",
+   "status": "edited"
+  },
+  {
+   "id": "SE091A.MSG#3.0",
+   "en": "Eeeek!",
+   "status": "edited"
+  },
+  {
+   "id": "SE091A.MSG#3.1",
+   "en": "Waaaah!!",
+   "status": "edited"
+  }
+ ]
+}

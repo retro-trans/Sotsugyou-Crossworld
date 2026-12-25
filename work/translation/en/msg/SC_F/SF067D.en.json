@@ -1,0 +1,176 @@
+{
+ "file": "SF067D.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF067D.MSG#0.0",
+   "en": "Hey, isn't that Nishikawa?",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#0.1",
+   "en": "Oh, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#0.2",
+   "en": "What's up, are you feeling sick somewhere?",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#0.3",
+   "en": "No, it's nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#1.0",
+   "en": "I'm in front of Shiba Clinic.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#1.1",
+   "en": "Is something wrong with you, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#1.2",
+   "en": "My head's bad, but the rest of me is fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#1.3",
+   "en": "...That's not very funny.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#2.0",
+   "en": "You look perfectly healthy. So why the hospital?",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#2.1",
+   "en": "A regular checkup. With my job, I always have to keep an eye on my condition.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#2.2",
+   "en": "Hmm, I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#3.0",
+   "en": "...So, what were the results?",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#3.1",
+   "en": "No problems. They said I'm healthy.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#3.2",
+   "en": "Good to hear.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#3.3",
+   "en": "...Were you maybe worried about me?",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#3.4",
+   "en": "Of course I was.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#3.5",
+   "en": "Thanks. That makes me happy, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#4.0",
+   "en": "Hayato, did you come to the hospital?",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#4.1",
+   "en": "Hmm, well, I guess so.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#4.2",
+   "en": "Is something wrong with you?",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#4.3",
+   "en": "No, nothing in particular.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#4.4",
+   "en": "Then why did you come?",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#4.5",
+   "en": "Well... why did I, I wonder?",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#4.6",
+   "en": "Hayato, maybe you should get yourself looked at once.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#5.0",
+   "en": "Are you done here, Maki?",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#5.1",
+   "en": "Yes. I'm finished.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#6.0",
+   "en": "I'm going into the hospital. Care to join me?",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#6.1",
+   "en": "Come on, you're not a kid. Go in by yourself.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#6.2",
+   "en": "Boo hoo, thanks for the harsh words.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#6.3",
+   "en": "Heh, see you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#7.0",
+   "en": "Well, I'll be going now.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#7.1",
+   "en": "Oh, you're not going into the hospital?",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#7.2",
+   "en": "Yeah. There's nothing in particular to get checked. See you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067D.MSG#7.3",
+   "en": "Weird Hayato...",
+   "status": "edited"
+  }
+ ]
+}

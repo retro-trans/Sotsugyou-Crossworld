@@ -1,0 +1,36 @@
+{
+ "file": "SG072A.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG072A.MSG#0.0",
+   "en": "Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SG072A.MSG#0.1",
+   "en": "Oh, Shinjo, hello.",
+   "status": "edited"
+  },
+  {
+   "id": "SG072A.MSG#0.2",
+   "en": "Heeey, Megumi, come help me out!",
+   "status": "edited"
+  },
+  {
+   "id": "SG072A.MSG#0.3",
+   "en": "Oh, coming! ...Sorry, excuse me for a moment.",
+   "status": "edited"
+  },
+  {
+   "id": "SG072A.MSG#0.4",
+   "en": "Yeah, see you.",
+   "status": "edited"
+  },
+  {
+   "id": "SG072A.MSG#1.0",
+   "en": "Shrine maidens are busy, huh.",
+   "status": "edited"
+  }
+ ]
+}

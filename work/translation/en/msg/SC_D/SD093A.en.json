@@ -1,0 +1,221 @@
+{
+ "file": "SD093A.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD093A.MSG#0.0",
+   "en": "Hey, what is this about, anyway? Calling me out to a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#0.1",
+   "en": "I've got something important to tell you.",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#0.2",
+   "en": "To Yurika?",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#0.3",
+   "en": "Yeah, it has to be you, Yurika. Listen carefully.",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#0.4",
+   "en": "You're more serious than usual.",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#0.5",
+   "en": "When we first met, I thought of you as a little sister.",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#0.6",
+   "en": "Somewhere along the way, you became someone irreplaceable to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#0.7",
+   "en": "I have to leave this town soon.",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#0.8",
+   "en": "That's exactly why I want to tell you how I feel before I go.",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#0.9",
+   "en": "If I do, I'm sure I'll be able to come back to this town.",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#0.10",
+   "en": "Does that mean you like Yurika?",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#0.11",
+   "en": "That's right. I want us to be more than friends.",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#0.12",
+   "en": "Could you tell me how you really feel, Yurika?",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#1.0",
+   "en": "Yurika loves you sooo much too!",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#2.0",
+   "en": "Yeah. Yurika likes you too, Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#3.0",
+   "en": "I'm sorry. Yurika only ever saw you as a friend... Can't we just be friends?",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#4.0",
+   "en": "I'm sorry. You're not Yurika's type...",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#5.0",
+   "en": "Do I have to give my answer here?",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#5.1",
+   "en": "Not necessarily... but why?",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#5.2",
+   "en": "It's too embarrassing in a place like this...",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#5.3",
+   "en": "In that case, somewhere else is fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#5.4",
+   "en": "Then come to Sakuratei later.",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#6.0",
+   "en": "If she's embarrassed... maybe I have a chance.",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#7.0",
+   "en": "All right, I'm here.",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#7.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#7.2",
+   "en": "Why the long face? Don't tell me...",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#7.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#7.4",
+   "en": "But then why did you say \"Come to Sakuratei\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#7.5",
+   "en": "Sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#7.6",
+   "en": "I see, so that's how it is... I was the clown all along.",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#7.7",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#7.8",
+   "en": "I was just carrying a torch for you all by myself.",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#7.9",
+   "en": "...That's not true.",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#7.10",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#8.0",
+   "en": "Because the truth is, Yurika really, really loves you too.",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#8.1",
+   "en": "Then why that look on your face...",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#8.2",
+   "en": "I'm sorry. Actually...",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#8.3",
+   "en": "Actually?",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#8.4",
+   "en": "The food I was making for you to eat... I messed it up.",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#8.5",
+   "en": "Thank goodness. I thought you hated me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#8.6",
+   "en": "Hee.",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#8.7",
+   "en": "While we're on a roll, could you give me your answer?",
+   "status": "edited"
+  },
+  {
+   "id": "SD093A.MSG#8.8",
+   "en": "Okay. Then I'll say it properly this time, so listen up.",
+   "status": "edited"
+  }
+ ]
+}

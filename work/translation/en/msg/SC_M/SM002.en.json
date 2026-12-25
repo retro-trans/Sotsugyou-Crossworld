@@ -1,0 +1,271 @@
+{
+ "file": "SM002.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM002.MSG#0.0",
+   "en": "Oh, from the Kamijo place... What's the matter? Office hours are about to end.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#0.1",
+   "en": "Huh? Oh, they are? Sorry, I'll come back another time.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#0.2",
+   "en": "No, no, you don't have to be so considerate. So, what did you come for?",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#1.0",
+   "en": "It's neatly organized, but there are a lot of things I've never seen before.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#2.0",
+   "en": "Is that a medical chart? Whose is it? I'm curious.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#2.1",
+   "en": "What are you looking at?",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#2.2",
+   "en": "Oh, nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#2.3",
+   "en": "Well, if that's all, fine. Even after the sun goes down, summer stays hot, so the mind tends to wander. You should be careful.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#3.0",
+   "en": "Hmm, it's a bit far to read the writing.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#3.1",
+   "en": "Hayato! Are you all right? Don't fall asleep!",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#3.2",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#3.3",
+   "en": "The way you were straining your eyes closely resembles the symptoms of Spring Drowsiness Irresistible Sleepiness Syndrome.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#3.4",
+   "en": "Spring... what?",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#3.5",
+   "en": "Spring Drowsiness Irresistible Sleepiness Syndrome. When the warm spring weather comes, you can't control your desire to sleep and you conk out. It's a terrifying disease. Even modern medicine can't treat it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#3.6",
+   "en": "In short, isn't it just that you get sleepy because it's warm...",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#3.7",
+   "en": "Yes, you could put it that way.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#4.0",
+   "en": "A skull... Or you could call it a death's-head.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#5.0",
+   "en": "Ugh, that's kind of creepy.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#5.1",
+   "en": "You seem to be looking at the X-rays. Is it interesting?",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#5.2",
+   "en": "No, it's not really interesting. It's just a novelty.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#5.3",
+   "en": "You shouldn't be surprised at this much. In three or four more hours, once the sun goes down, this skull will start cackling, kekeke.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#5.4",
+   "en": "W-w-what are you saying?",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#5.5",
+   "en": "No, no. That's not all. From the operating room you can hear resentful screams. \"It hurts, it hurts!\"",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#5.6",
+   "en": "D-Director... Please don't scare me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#5.7",
+   "en": "I'm not scaring you. I'm just stating facts. Look! Behind you!",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#5.8",
+   "en": "Eeeeeek!",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#6.0",
+   "en": "Now that you mention it, I've been a little feverish lately. My heartbeat seems faster, too. Is it a cold?",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#6.1",
+   "en": "Yes, I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#6.2",
+   "en": "Is it some kind of illness?",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#6.3",
+   "en": "Well, they say neither doctors nor the hot springs at Kusatsu can cure it. Even I can do nothing about this one.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#6.4",
+   "en": "Huh? But it's a cold, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#6.5",
+   "en": "No, no. That's love. Love.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#6.6",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#7.0",
+   "en": "The Director looks surprisingly young, but how old are they really?",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#7.1",
+   "en": "Hm? What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#7.2",
+   "en": "Oh, no. I was just thinking how cool you are, Director.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#7.3",
+   "en": "Ha ha, flattery will get you nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#8.0",
+   "en": "It seems you've been looking after my uncle.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#8.1",
+   "en": "Hm? Oh, Kamijo and I go way back.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#8.2",
+   "en": "Is it that long?",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#8.3",
+   "en": "It started when I joined his climbing outings as a university alumnus, so it must be more than ten years by now.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#8.4",
+   "en": "Oh, you did mountain climbing too?",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#8.5",
+   "en": "I did sea kayaking too.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#8.6",
+   "en": "You've got quite a few hobbies.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#8.7",
+   "en": "I can't beat Kamijo.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#8.8",
+   "en": "Well, my uncle risks his life for his hobbies.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#9.0",
+   "en": "I shouldn't pry too much about Unc.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#10.0",
+   "en": "I'll make sure to tell my uncle.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#10.1",
+   "en": "Yes, please do. By the way, Hayato, weren't you feeling unwell somewhere?",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#10.2",
+   "en": "Oh! Uh, no. Somehow I got better.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#11.0",
+   "en": "Surprisingly good doctor.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#12.0",
+   "en": "I don't need to go for now... I think.",
+   "status": "edited"
+  },
+  {
+   "id": "SM002.MSG#13.0",
+   "en": "There's no point staying in a hospital if I'm not sick.",
+   "status": "edited"
+  }
+ ]
+}

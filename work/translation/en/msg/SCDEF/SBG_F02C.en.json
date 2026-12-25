@@ -1,0 +1,146 @@
+{
+ "file": "SBG_F02C.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_F02C.MSG#0.0",
+   "en": "Weirdly enough, neither Dr. Shiba nor the nurses are here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F02C.MSG#1.0",
+   "en": "An exam room with nobody in it.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F02C.MSG#2.0",
+   "en": "This is the exam desk Dr. Shiba uses.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F02C.MSG#2.1",
+   "en": "Exam desk or not, it's just an ordinary office desk, but doesn't it feel kind of \"special\" when it's in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F02C.MSG#3.0",
+   "en": "The desktop is neatly organized.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F02C.MSG#3.1",
+   "en": "The desk of the doctor I knew was a mess. I guess that's the difference between a skilled doctor and a quack.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F02C.MSG#3.2",
+   "en": "Come to think of it, I heard there's something even worse than a quack... a \"duckling doctor,\" was it?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SBG_F02C.MSG#4.0",
+   "en": "No point in just staring at the desk.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F02C.MSG#5.0",
+   "en": "It's the bed you lie on during exams.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F02C.MSG#5.1",
+   "en": "The springs are a little firm. It's more like a long bench than a bed.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F02C.MSG#6.0",
+   "en": "The way it's hidden behind a screen reminds me a bit of the nurse's office at school.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F02C.MSG#7.0",
+   "en": "It's a simple pipe bed for exams.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F02C.MSG#8.0",
+   "en": "The clock hands aren't moving...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F02C.MSG#8.1",
+   "en": "Maybe it's just decoration?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F02C.MSG#9.0",
+   "en": "What's the point of a clock that doesn't move?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F02C.MSG#10.0",
+   "en": "Looking at a stopped clock is a waste of time.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F02C.MSG#11.0",
+   "en": "This is the kind of thing that defies the premise that nobody's here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F02C.MSG#12.0",
+   "en": "Muttering to myself in an empty exam room...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F02C.MSG#12.1",
+   "en": "Dangerous! Way too dangerous. This is giving off psycho-horror vibes.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F02C.MSG#13.0",
+   "en": "Let's stop talking. It'd be bad if someone came in.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F02C.MSG#13.1",
+   "en": "Dr. Shiba might laugh it off, but anyone else wouldn't.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F02C.MSG#14.0",
+   "en": "No need to talk, so let's keep quiet.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F02C.MSG#15.0",
+   "en": "Whenever I come to a place like this, I end up thinking dumb stuff.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F02C.MSG#15.1",
+   "en": "Like, why are the doctors in TV dramas always either saints or villains?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F02C.MSG#15.2",
+   "en": "I guess it's because doctors are a profession high above the clouds.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F02C.MSG#16.0",
+   "en": "Enough of these pointless thoughts.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F02C.MSG#17.0",
+   "en": "Now, maybe I'll peek into the patient rooms.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F02C.MSG#18.0",
+   "en": "Okay, let's go outside.",
+   "status": "edited"
+  }
+ ]
+}

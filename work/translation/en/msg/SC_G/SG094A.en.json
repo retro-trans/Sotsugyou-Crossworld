@@ -1,0 +1,306 @@
+{
+ "file": "SG094A.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG094A.MSG#0.0",
+   "en": "...Have you been waiting long?",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#0.1",
+   "en": "No.",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#0.2",
+   "en": "Good. Well then, shall we go?",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#0.3",
+   "en": "You'll meet Grandfather and talk with him, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#0.4",
+   "en": "If he says something like \"Absolutely not, you're still young!\", I'll snatch you up on the spot and run.",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#0.5",
+   "en": "Hehe, in that case, I'm counting on you.",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#1.0",
+   "en": "But before that, there's one more hurdle...",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#1.1",
+   "en": "You mean Ryu...",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#1.2",
+   "en": "It's fine. He was my best friend. If I talk to him, he'll surely understand.",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#1.3",
+   "en": "But...",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#1.4",
+   "en": "Anyway, like I promised, you don't have to worry about anything, Megumi. I'll settle this.",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#2.0",
+   "en": "...I'll give you credit for one thing, you didn't run away. Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#2.1",
+   "en": "Did you think I'd run away?",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#2.2",
+   "en": "Nope. You've always been like that. No matter the situation, you never ran. But this time, I kind of wished you would have.",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#2.3",
+   "en": "That's not something I can do. I don't want to leave a lump in my best friend's heart.",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#2.4",
+   "en": "Best friend... huh. What a nostalgic sound.",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#2.5",
+   "en": "You're the one who made it nostalgic.",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#2.6",
+   "en": "Is that so? But, Hayato, you took my treasure. You knew how much I cared about my sister, and you took her anyway... Can you understand how I feel?!",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#2.7",
+   "en": "...That's why I came here. To settle things in your heart.",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#3.0",
+   "en": "Ugh!",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#3.1",
+   "en": "What's wrong, Hayato? You came to settle this, didn't you? Come at me!",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#3.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#3.3",
+   "en": "Y-you bastard, are you still going to play at nonresistance?!",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#4.0",
+   "en": "...What's wrong? Go ahead, hit me all you want. Do whatever it takes to make you feel better.",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#4.1",
+   "en": "W-what did you say?! Fine, I'll do it!",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#5.0",
+   "en": "Sis...!",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#5.1",
+   "en": "M-Megumi...",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#5.2",
+   "en": "That's enough. Please, don't hurt Hayato any more!",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#5.3",
+   "en": "Why? Why are you stopping me?!",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#5.4",
+   "en": "Ryu...",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#5.5",
+   "en": "Ryu... Hayato is the person I chose.",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#5.6",
+   "en": "Sis chose Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#6.0",
+   "en": "Yes. He's not someone who picked me, like all the others until now. He's the first person I've fallen for of my own free will. So...",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#6.1",
+   "en": "Ryu, please understand. I'm serious about Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#6.2",
+   "en": "...Heh heh heh... Ha ha ha ha ha...",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#6.3",
+   "en": "Ryu?",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#6.4",
+   "en": "What the hell, so it was all a one-man show on my part.",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#6.5",
+   "en": "I'm sorry, Ryu...",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#6.6",
+   "en": "Hey, Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#6.7",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#6.8",
+   "en": "From now on I'll have to call you \"big brother\" in another sense, too...",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#6.9",
+   "en": "Ryu!",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#6.10",
+   "en": "Thanks... Ryu...",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#6.11",
+   "en": "But remember this. If you ever make my sister cry, that's when I'll finish you off.",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#6.12",
+   "en": "Yeah. I'll never do that. I promise.",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#7.0",
+   "en": "Look, Hayato! It's the start!",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#7.1",
+   "en": "Go get 'em! Don't lose!",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#7.2",
+   "en": "Maki, do your best!",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#7.3",
+   "en": "...Still, an F1 debut at nineteen.",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#7.4",
+   "en": "It was Maki's dream, after all. You have to make your own dream come true too, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#7.5",
+   "en": "Right. Actually, I wanted to talk to you about that...",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#7.6",
+   "en": "What is it, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#7.7",
+   "en": "Next year, I'm thinking of going to America. To get my pilot's license.",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#7.8",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#7.9",
+   "en": "Would you come with me?",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#7.10",
+   "en": "...Do you think I'd say no?",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#7.11",
+   "en": "So, you'll come?",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#7.12",
+   "en": "I'll go with you... because your dream is my dream.",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#8.0",
+   "en": "Stop it!",
+   "status": "edited"
+  },
+  {
+   "id": "SG094A.MSG#9.0",
+   "en": "Six months later",
+   "status": "edited"
+  }
+ ]
+}

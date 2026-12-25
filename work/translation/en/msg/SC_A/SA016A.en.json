@@ -1,0 +1,246 @@
+{
+ "file": "SA016A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA016A.MSG#0.0",
+   "en": "Huh, isn't that Kiyomi?",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#0.1",
+   "en": "Yo, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#1.0",
+   "en": "Blue Label... the place rumored to be packed lately with American soldiers who come all the way from Yokosuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#1.1",
+   "en": "Me aside, what on earth is Kiyomi doing at a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#2.0",
+   "en": "If I remember right, I heard a rumor that a Seika girl hangs out at this place...",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#2.1",
+   "en": "...No way.",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#2.2",
+   "en": "It can't be Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#3.0",
+   "en": "Right now Kiyomi worries me more than the shop does.",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#4.0",
+   "en": "It's a narrow, filthy street.",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#5.0",
+   "en": "Wouldn't it be pretty filthy to collapse here?",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#6.0",
+   "en": "The roads around the Sakaemachi restaurants and nightlife district are, frankly, hard to call clean.",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#6.1",
+   "en": "Maybe that's why the area always gets singled out when redevelopment comes up?",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#7.0",
+   "en": "The people loitering around here are punks in loud-colored slacks, or ladies in heavy, gaudy makeup, and that's about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#7.1",
+   "en": "And the soldiers' groupies... the ones who chase them around, I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#8.0",
+   "en": "It smells kind of stale.",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#9.0",
+   "en": "Come to think of it, I heard someone saw a black Trans Am around here.",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#9.1",
+   "en": "Who the heck drives it?",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#10.0",
+   "en": "Come to think of it, the place Nishikawa hangs out is around here, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#11.0",
+   "en": "Kiyomi is wearing her riding suit.",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#11.1",
+   "en": "What is she up to?",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#12.0",
+   "en": "What is she planning to do in a place like this in the dead of night?",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#13.0",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#13.1",
+   "en": "A worried gaze...",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#13.2",
+   "en": "That's the kind of thing you do secretly from behind a telephone pole.",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#13.3",
+   "en": "Well, that's the tradition.",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#13.4",
+   "en": "Standing right in front of the person you're worried about and giving a \"worried gaze\"? That's not a thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#13.5",
+   "en": "Fair enough.",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#14.0",
+   "en": "What's up, Shinjo? Out at this hour?",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#14.1",
+   "en": "Nothing, really...",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#14.2",
+   "en": "Hey, I'm nice enough to ask, and that's the attitude I get?",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#14.3",
+   "en": "I was just copying you, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#15.0",
+   "en": "Seriously...",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#15.1",
+   "en": "Don't get mad. You'll get wrinkles.",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#15.2",
+   "en": "Bam!",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#16.0",
+   "en": "You just punched me with a closed fist...",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#17.0",
+   "en": "msg",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#18.0",
+   "en": "This is Blue Label, a jazz cafe. Honestly, it's not a place girls should be hanging around.",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#19.0",
+   "en": "Aw, I'm glad. You're treating me like a girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#19.1",
+   "en": "Even I can't fight American soldiers.",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#19.2",
+   "en": "It's fine. I'm not planning to start any trouble.",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#19.3",
+   "en": "But still...",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#19.4",
+   "en": "Worry too much and you'll go bald.",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#20.0",
+   "en": "I'm gonna stay here a little longer.",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#20.1",
+   "en": "What are you doing?",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#20.2",
+   "en": "It's a secret. But it's not what you're thinking, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#20.3",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#20.4",
+   "en": "It's Kiyomi, so no need to worry.",
+   "status": "edited"
+  },
+  {
+   "id": "SA016A.MSG#21.0",
+   "en": "Well, time for me to get going too.",
+   "status": "edited"
+  }
+ ]
+}

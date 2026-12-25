@@ -1,0 +1,66 @@
+{
+ "file": "SBG_A04B.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_A04B.MSG#0.0",
+   "en": "A preview for a new release... \"Lovely Harmony.\" Looks like a slapstick movie set in a school.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A04B.MSG#1.0",
+   "en": "But it doesn't look like they're open at night.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A04B.MSG#1.1",
+   "en": "Can they even make money like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A04B.MSG#2.0",
+   "en": "I'll come back in the daytime.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A04B.MSG#3.0",
+   "en": "\"Rider's Heaven,\" an action movie, and \"Melting Heart,\" a pure-love story. Hmm, neither really interests me.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A04B.MSG#4.0",
+   "en": "Some days they even do double features. \"Love, and Muscles\" and \"Boomerang Syndrome,\" both action movies. What were they thinking, pairing those two?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A04B.MSG#5.0",
+   "en": "It's already closed. If I want a ticket, I'll have to come in the daytime.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A04B.MSG#6.0",
+   "en": "But it's not like there's any movie I especially want to see.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A04B.MSG#7.0",
+   "en": "1,300 yen really hurts. If the movie turns out to be bad, I'd be too miserable to even cry. I'll pass this time.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A04B.MSG#8.0",
+   "en": "To see, or not to see, that is the question.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A04B.MSG#9.0",
+   "en": "Nobody's here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A04B.MSG#10.0",
+   "en": "I'll come back in the daytime.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,391 @@
+{
+ "file": "SG001A.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG001A.MSG#0.0",
+   "en": "I wonder if Megumi's around... Oh, there she is.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#0.1",
+   "en": "Hey, Megumi!",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#1.0",
+   "en": "Oh, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#1.1",
+   "en": "Megumi, are you free right now?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#1.2",
+   "en": "Yes, I'm fine, but is something the matter?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#1.3",
+   "en": "Well, I can't exactly make you skip your shrine maiden duties just to keep me company while I kill time, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#2.0",
+   "en": "Hee hee, you don't have to be so considerate. It's fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#3.0",
+   "en": "This area is a little higher up than its surroundings, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#3.1",
+   "en": "It's halfway up a mountain, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#4.0",
+   "en": "Lots of greenery. It's a nice place.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#4.1",
+   "en": "Yes. I think it's one of the greenest places in all of Yokohama.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#5.0",
+   "en": "It's a small shrine, but a pretty one.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#5.1",
+   "en": "Yes. It's small, but it's actually a shrine with quite a bit of history.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#5.2",
+   "en": "...Oh, you heard me say it's small? Sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#6.0",
+   "en": "I don't mind. It's the truth.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#7.0",
+   "en": "As far as I can see, the grounds have been swept clean down to every corner.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#7.1",
+   "en": "Are you the only shrine maiden at this shrine?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#8.0",
+   "en": "Yes. It's embarrassing to say, but we can't really afford any more.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#8.1",
+   "en": "There's nothing to be embarrassed about.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#8.2",
+   "en": "...Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#8.3",
+   "en": "I mean, you keep this whole place clean by yourself, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#8.4",
+   "en": "Y-yes. That's right, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#8.5",
+   "en": "That's hard work. Megumi, you're amazing.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#8.6",
+   "en": "Oh... N-no, it's nothing special...",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#9.0",
+   "en": "A big stone torii gate. It's the shrine's status symbol.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#9.1",
+   "en": "They say this torii was made by the shrine's first chief priest, who carried a huge boulder all the way from Izumo by himself, carved it, and set it up.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#9.2",
+   "en": "...No way.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#9.3",
+   "en": "I know, right? What a silly story. I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#9.4",
+   "en": "N-no, you don't have to apologize, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#10.0",
+   "en": "I think I read in some book that a torii is a gate for welcoming the gods.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#10.1",
+   "en": "But another book said it's a perch where the birds that carry the gods' messages stop to rest...",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#10.2",
+   "en": "What's the truth, I wonder?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#11.0",
+   "en": "I'm sorry, even though I'm a shrine maiden, I'm so ignorant about things like that... I don't know.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#11.1",
+   "en": "N-no, there's no need to take it that seriously, really.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#11.2",
+   "en": "But...",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#11.3",
+   "en": "No, it's fine. It really doesn't matter. Please, don't make that face. I'm begging you.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#12.0",
+   "en": "...Yes. I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#13.0",
+   "en": "She really is a beautiful girl, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#13.1",
+   "en": "Her long hair's in a ponytail, and it suits her so well, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#13.2",
+   "en": "That hairstyle, the ponytail... It really suits you.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#14.0",
+   "en": "R-really? I'm so happy. Thank you very much.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#15.0",
+   "en": "A shrine maiden, huh... These days at any shrine, shrine maidens are part-timers, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#15.1",
+   "en": "Yes, it seems so.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#15.2",
+   "en": "Megumi, are you a part-timer too?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#15.3",
+   "en": "No. I'm not a part-timer.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#15.4",
+   "en": "Oh? Then what?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#15.5",
+   "en": "After I graduated from middle school, my grandfather performed the purification rites for me, and I learned all the proper conduct of a shrine maiden.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#15.6",
+   "en": "Wow, so does that mean you can't get married or anything?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#15.7",
+   "en": "No, it's not that strict. But since it's sacred work serving the gods, I don't take a single yen for it.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#15.8",
+   "en": "Wow, a real shrine maiden. I'm impressed.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#15.9",
+   "en": "Please stop, you're embarrassing me...",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#16.0",
+   "en": "She's turned to face me, smiling.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#16.1",
+   "en": "Nice... So demure. When people talk about a Japanese beauty, they must mean a girl like Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#17.0",
+   "en": "It's hot again today, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#17.1",
+   "en": "Yes, it is.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#17.2",
+   "en": "Isn't the shrine maiden outfit hot?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#17.3",
+   "en": "I'm fine. I'm used to it.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#17.4",
+   "en": "Is it like they say, \"If you can't stand the heat, get out of the kitchen\"?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SG001A.MSG#17.5",
+   "en": "Y-yes... I suppose so.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#17.6",
+   "en": "...Oh, wait, wrong one. I meant \"Clear your mind, and even fire feels cool.\"",
+   "status": "reviewed"
+  },
+  {
+   "id": "SG001A.MSG#17.7",
+   "en": "Yes, that's right.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#17.8",
+   "en": "Megumi, aren't you forcing yourself to go along with me?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#17.9",
+   "en": "W-what? No, that's not true.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#18.0",
+   "en": "Megumi, are you going to be a shrine maiden here all through summer vacation?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#18.1",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#18.2",
+   "en": "Then if I come here, I can see you.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#18.3",
+   "en": "...You'll come to see me?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#18.4",
+   "en": "Yes. If I wouldn't be a bother.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#18.5",
+   "en": "You wouldn't be a bother at all...",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#18.6",
+   "en": "Then I'll come hang out.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#18.7",
+   "en": "Yes, you're welcome here.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#19.0",
+   "en": "Please come play anytime.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#19.1",
+   "en": "I'll take you up on that.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#20.0",
+   "en": "Well, I'll be going now. I'd feel bad staying too long and holding up your work.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#21.0",
+   "en": "I-I see...",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#21.1",
+   "en": "I'll come again, then.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001A.MSG#21.2",
+   "en": "Yes. Goodbye...",
+   "status": "edited"
+  }
+ ]
+}

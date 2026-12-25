@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/TakWolf/fusion-pixel-font",
+  "version": "2026.11.10",
+  "assets": [
+    {
+      "size": 12,
+      "url": "https://github.com/TakWolf/fusion-pixel-font/releases/download/2026.11.10/fusion-pixel-font-12px-proportional-ttf-v2026.11.10.zip",
+      "sha256": "aa6b4da3f80d95af45f41d74b37db0fa3a832d7f428adeb7234b4758d50bbae9",
+      "bytes": 51250684,
+      "font": "fusion-pixel-12px-proportional-latin.ttf",
+      "font_sha256": "ee083e95feeece1db31cb503705f62d70c8c91aee33a4b65bf423112e4b3a25e"
+    }
+  ]
+}

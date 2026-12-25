@@ -1,0 +1,276 @@
+{
+ "file": "SM003.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM003.MSG#0.0",
+   "en": "Hm? Oh, if it isn't Hayato from the Kamijo place.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#0.1",
+   "en": "Oh, hello.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#0.2",
+   "en": "What are you doing here? It shouldn't be visiting hours right now.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#1.0",
+   "en": "Hospital beds are kind of unsettling. They feel so mechanical.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#2.0",
+   "en": "One, two... six in all. It's a six-bed room.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#2.1",
+   "en": "Yes, this is the biggest room. Ideally everything would be private rooms, but it's not easy. There are a lot of problems to clear: money, equipment, staff.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#2.2",
+   "en": "I see. But in a big ward, patients have someone to talk to, so they don't get lonely.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#2.3",
+   "en": "Hearing you say that makes me feel a little less burdened.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#3.0",
+   "en": "There aren't any patients. Is this an empty room?",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#3.1",
+   "en": "No, we have three patients staying here, but they all hate rounds. They've probably gone to the waiting room with the TV.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#3.2",
+   "en": "But then you can't make your rounds.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#3.3",
+   "en": "Ha ha, I always come back to this room last, one more time. The patients know that.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#3.4",
+   "en": "That sounds tough.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#3.5",
+   "en": "It's the job. Besides, forcing things never works out. There's a saying that illness comes from the mind, and a healthy spirit is very important for recovery too.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#3.6",
+   "en": "Spirit?",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#3.7",
+   "en": "Right. It's a doctor's duty to let patients feel at ease and focus on their treatment.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#4.0",
+   "en": "There's a lot of green outside the window. It must be to give a sense of calm.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#5.0",
+   "en": "The patients are out taking walks.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#5.1",
+   "en": "Moderate exercise is necessary.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#5.2",
+   "en": "So, depending on the person, someone might run 100 meters in seven seconds?",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#5.3",
+   "en": "That's right, they overtake 750cc bikes.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#5.4",
+   "en": "Are you making cyborgs here?!",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#5.5",
+   "en": "...That's right. This is the headquarters of the evil secret society, Shibers... Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#5.6",
+   "en": "What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#5.7",
+   "en": "If you don't stop me, it's embarrassing.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#6.0",
+   "en": "On the second floor, it feels pretty high up.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#6.1",
+   "en": "Hm? Heights, are you maybe not good with them?",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#6.2",
+   "en": "Huh? Oh, no... that's not the case.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#6.3",
+   "en": "The way you panic is suspicious. Could it be acrophobia?",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#6.4",
+   "en": "Uh... no... well...",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#7.0",
+   "en": "You're surprisingly tall. Did you play any sports?",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#7.1",
+   "en": "I did a lot of things when I was young.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#7.2",
+   "en": "Like what?",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#7.3",
+   "en": "Marathons, rugby, I raced cars, cruised on the sea, and even did some trolling. Oh, and I have judo experience too.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#7.4",
+   "en": "Sounds like a series of youth movies.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#7.5",
+   "en": "Hayato, how old are you, really?",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#8.0",
+   "en": "I hear you've been looking after my uncle.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#8.1",
+   "en": "I wouldn't go so far as to call it looking after.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#8.2",
+   "en": "But your name comes up often at home.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#8.3",
+   "en": "So that guy's reached an age where he talks about the old days, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#9.0",
+   "en": "Was he different back then?",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#9.1",
+   "en": "Yes, he was just like you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#9.2",
+   "en": "Speaking of my uncle...",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#9.3",
+   "en": "Don't worry, you don't die from hemorrhoids.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#9.4",
+   "en": "Huh? My uncle has hemorrhoids? He told me it was an illness that isn't so easy to cure, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#9.5",
+   "en": "Well, it's true that it doesn't heal easily.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#10.0",
+   "en": "And it's outside your specialty.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#10.1",
+   "en": "Right, proctology is outside my specialty.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#11.0",
+   "en": "Hey, hey, Hayato, you can't lie down without permission.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#12.0",
+   "en": "Maybe I'll get my acne looked at. I wonder if this place has a dermatology department.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#12.1",
+   "en": "We do.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#12.2",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#13.0",
+   "en": "There's no point staying in a hospital if I'm not sick.",
+   "status": "edited"
+  },
+  {
+   "id": "SM003.MSG#13.1",
+   "en": "That's right, Hayato.",
+   "status": "edited"
+  }
+ ]
+}

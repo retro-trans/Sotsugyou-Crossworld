@@ -1,0 +1,431 @@
+{
+ "file": "SL003.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SL003.MSG#0.0",
+   "en": "Hm? A foreigner in the middle of all the housewives shopping.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#0.1",
+   "en": "H-hey, hey, hey?! Look where you're running!",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#1.0",
+   "en": "Oh, sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#1.1",
+   "en": "Ow... Please look where you're running.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#1.2",
+   "en": "Sorry. I'm Cindy Sakurai. I want to apologize, so please tell me your name and telephone number.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#1.3",
+   "en": "No need, an apology is enough. I'm Hayato Shinjo. Call me Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#1.4",
+   "en": "OK! Hayato. Please call me Cindy too.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#2.0",
+   "en": "Cindy? What are you doing in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#2.1",
+   "en": "Shopping.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#2.2",
+   "en": "I can see that. But you live in a hotel, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#2.3",
+   "en": "Hayato, do you know window shopping?",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#2.4",
+   "en": "I see. So basically, you were just strolling around.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#2.5",
+   "en": "Yes, I was strolling around.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#2.6",
+   "en": "I feel like we're saying different things...",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#3.0",
+   "en": "The shopping street in the evening. It's the busiest time of day for the housewives in the neighborhood.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#3.1",
+   "en": "Right. Cindy came and now understands well. Everybody is weak in the morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#3.2",
+   "en": "No, I mean, it's not that they're weak in the morning...",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#3.3",
+   "en": "It's not?",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#4.0",
+   "en": "This time of day, it's full of housewives out shopping.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#4.1",
+   "en": "Housewives? What is shufu?",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#4.2",
+   "en": "A housewife is a person who does the housework and cooks.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#4.3",
+   "en": "That's a chef. Hayato, you are wrong.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#4.4",
+   "en": "No, I mean, hmm, if I say \"wife\" or \"madam,\" would you get it?",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#4.5",
+   "en": "Oh! But a wife is not necessarily a person who makes dinner.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#4.6",
+   "en": "In Japan, she is.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#4.7",
+   "en": "Really? Cindy doesn't want to marry a Japanese man.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#4.8",
+   "en": "No matter how I put it, I get misunderstood.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#5.0",
+   "en": "You said you're window shopping. Did you find anything good?",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#5.1",
+   "en": "I don't plan to buy anything. Just looking at all kinds of things is fun.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#6.0",
+   "en": "Oh! The greengrocer over there has corn on sale today.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#6.1",
+   "en": "Cindy likes corn too.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#6.2",
+   "en": "The smell of corn brushed with soy sauce and grilled until fragrant... Ah, I'm suddenly hungry.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#6.3",
+   "en": "Cindy likes to put sweet corn in soup or mix it into pasta.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#6.4",
+   "en": "Yeah, that's good too. But grilled corn on the beach is the best. Nothing beats that.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#7.0",
+   "en": "That shoe store has a bargain banner up.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#7.1",
+   "en": "Yes, it does.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#7.2",
+   "en": "What? You don't seem interested.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#7.3",
+   "en": "I'm not interested.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#7.4",
+   "en": "Hey, what's with that, Cindy? That's pretty cold.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#8.0",
+   "en": "Hayato, can't you see that sign?",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#8.1",
+   "en": "Sign? Ah!",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#8.2",
+   "en": "Right. That shop is men's only. Hayato, you're making fun of Cindy's big feet!",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#8.3",
+   "en": "No, I didn't mean it like that. Sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#8.4",
+   "en": "That's not enough for me to forgive you.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#8.5",
+   "en": "Then what do I have to do to be forgiven?",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#9.0",
+   "en": "I want you to call Cindy's home. When Cindy is lonely, I'd be happy if Hayato listened to all kinds of stories.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#9.1",
+   "en": "OK! That's easy.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#9.2",
+   "en": "Thank you! Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#10.0",
+   "en": "Oh? A street performer. There's a street performer.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#10.1",
+   "en": "Daidogeinin? Oh, a performer. He's juggling. Is that rare in Japan?",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#10.2",
+   "en": "In Tokyo's Harajuku, Ueno Park, or in front of Shinjuku Station, it's nothing unusual... But I never thought I'd see one here.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#10.3",
+   "en": "Cindy can do juggling too.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#10.4",
+   "en": "Really? Wow! Show me!",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#10.5",
+   "en": "OK! ...Coming, coming. It came, a message from space!",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#10.6",
+   "en": "That's channeling, not juggling!",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#11.0",
+   "en": "There are zelkovas, poplars, all sorts of street trees, but I still like ginkgo trees best.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#11.1",
+   "en": "Ginkgo is called a living fossil. Since the time of the dinosaurs, it's lived on in the same form.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#11.2",
+   "en": "You know a lot. I never thought Cindy would know archaeology stuff.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#11.3",
+   "en": "It's one of my twenty-six abilities.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#11.4",
+   "en": "Ugh! That's my specialty!",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#12.0",
+   "en": "Do you know ginkgo nuts?",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#12.1",
+   "en": "Ginnan? Oh, those super stinky ones?",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#12.2",
+   "en": "Yeah. But the insides are delicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#12.3",
+   "en": "Hayato eats those? Unbelievable. I can't believe it.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#12.4",
+   "en": "Oh, you say that much? Then when fall comes, I'm definitely making you eat them.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#13.0",
+   "en": "Noooo, no thank you!",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#13.1",
+   "en": "No, I'm definitely making you eat them.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#13.2",
+   "en": "Mercy? Please?",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#13.3",
+   "en": "No.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#13.4",
+   "en": "OK. Sorry, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#13.5",
+   "en": "Then I forgive you.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#14.0",
+   "en": "Dead leaves falling... I am alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#14.1",
+   "en": "Even if you act cool, it's summer now. I want you to wait until November.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#15.0",
+   "en": "Still, it's fun being with Cindy. It makes me feel energized.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#16.0",
+   "en": "A half girl alone in the Shin-Motomachi shopping street... A mismatch, but with Cindy, it'd make a nice picture.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#17.0",
+   "en": "Where did you live until now, Cindy?",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#17.1",
+   "en": "I lived in Brazil. I'm a returnee.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#18.0",
+   "en": "A returnee, huh. Wait, but in Brazil, English...",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#18.1",
+   "en": "Grandma taught me that English, which is understood all over the world, is better than Portuguese or Spanish.",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#19.0",
+   "en": "English, huh. I want to go to America someday to get my pilot's license. When that happens, would you teach me English?",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#19.1",
+   "en": "If Hayato takes Cindy up in an airplane. OK?",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#19.2",
+   "en": "OK!",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#19.3",
+   "en": "It's a pro-mise!",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#19.4",
+   "en": "Yeah, it's a promise!",
+   "status": "edited"
+  },
+  {
+   "id": "SL003.MSG#20.0",
+   "en": "See you, Cindy.",
+   "status": "edited"
+  }
+ ]
+}

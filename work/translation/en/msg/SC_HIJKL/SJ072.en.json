@@ -1,0 +1,36 @@
+{
+ "file": "SJ072.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SJ072.MSG#0.0",
+   "en": "Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ072.MSG#0.1",
+   "en": "Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ072.MSG#0.2",
+   "en": "You should keep quiet in the library.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ072.MSG#0.3",
+   "en": "Thanks for the advice.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ072.MSG#0.4",
+   "en": "Well then, excuse me.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ072.MSG#1.0",
+   "en": "So stiff...",
+   "status": "edited"
+  }
+ ]
+}

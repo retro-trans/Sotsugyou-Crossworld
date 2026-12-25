@@ -1,0 +1,201 @@
+{
+ "file": "SM012.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM012.MSG#0.0",
+   "en": "So this is Choju-an. They say the soba here is great...",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#0.1",
+   "en": "Sorry, we're still prepping.",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#0.2",
+   "en": "Hey there.",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#1.0",
+   "en": "Huh? You're Mika's...",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#1.1",
+   "en": "Oh, yes. Hayato Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#1.2",
+   "en": "Thanks for looking after my daughter. Sorry about that.",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#1.3",
+   "en": "Oh, no, not at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#2.0",
+   "en": "It's smaller than I expected. But it has atmosphere.",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#3.0",
+   "en": "How long has this shop been here?",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#3.1",
+   "en": "You can't ask that. This place has a deep, deep history and legend.",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#3.2",
+   "en": "What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#3.3",
+   "en": "It's a long story...",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#3.4",
+   "en": "Then keep it short.",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#3.5",
+   "en": "Well, let's save it for another time.",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#4.0",
+   "en": "Soba places like this are usually good, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#4.1",
+   "en": "Our flavor comes with a guarantee!",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#4.2",
+   "en": "From whom?",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#4.3",
+   "en": "From the three-star French restaurant \"La Mer...\" something? Anyway, some big-shot French chef.",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#4.4",
+   "en": "Wow, good food is good across borders, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#4.5",
+   "en": "Damn right. After all, he told us it had an interesting flavor.",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#4.6",
+   "en": "Isn't that different from tasty...",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#5.0",
+   "en": "Nothing's out yet. They're not open.",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#6.0",
+   "en": "They open once the noren curtain's out, right? What time is that?",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#6.1",
+   "en": "We open at ten.",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#7.0",
+   "en": "Hmm, I'm hungry.",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#7.1",
+   "en": "Come back later. I'll feed you something then.",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#8.0",
+   "en": "This is Yokohama, right? Somehow he feels like a true Edo native.",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#9.0",
+   "en": "Do you run this place by yourself?",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#9.1",
+   "en": "My wife usually helps out, and my daughter too. Still, that Mika, she could at least help all day during summer vacation.",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#10.0",
+   "en": "I guess Mika's the poster girl, then.",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#10.1",
+   "en": "Sort of. But that tomboy's been getting boy-crazy lately.",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#10.2",
+   "en": "Boy-crazy?",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#10.3",
+   "en": "Even today she went out early in the morning, all excited, damn her.",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#11.0",
+   "en": "You open at ten, right? Then I'll come back later.",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#11.1",
+   "en": "Yeah, I'll feed you something good.",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#11.2",
+   "en": "I'm looking forward to it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#11.3",
+   "en": "By then I think Mika'll be back too.",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#12.0",
+   "en": "I see, he's the stubborn craftsman type.",
+   "status": "edited"
+  },
+  {
+   "id": "SM012.MSG#13.0",
+   "en": "I'll be back, damn it! Huh? Did that rub off on me?",
+   "status": "edited"
+  }
+ ]
+}

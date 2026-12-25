@@ -1,0 +1,111 @@
+{
+ "file": "SBG_D01A.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_D01A.MSG#0.0",
+   "en": "The streets are older than I expected. It lives up to the name Blues Alley.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D01A.MSG#1.0",
+   "en": "It's an entertainment district, but it doesn't give off a shady feel. Still, in places like this, if you go one back alley over, there are usually those kinds of shops.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D01A.MSG#2.0",
+   "en": "I heard there's an interesting shop at the back of the alley, but there's a guy in black touting for customers. It's a little scary, so I'll skip it.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D01A.MSG#3.0",
+   "en": "A shady sign.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D01A.MSG#4.0",
+   "en": "A really, truly shady sign.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D01A.MSG#5.0",
+   "en": "There's no way I could read out the words written on it.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D01A.MSG#6.0",
+   "en": "Still, the times are all about online karaoke. Places with only laser discs have gotten rare lately.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D01A.MSG#7.0",
+   "en": "I used to like that whirring sound the laser disc player made.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D01A.MSG#8.0",
+   "en": "Practicing karaoke all by myself would be kind of sad.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SBG_D01A.MSG#9.0",
+   "en": "It's broad daylight, and they've still got red and yellow lights glowing. Huh? Am I sounding a little like an old man?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D01A.MSG#10.0",
+   "en": "That kind of flashy stuff wouldn't fit Fieldscape.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D01A.MSG#11.0",
+   "en": "Hmm, there are lots of shops in this alley I can't figure out. All the signs just have prices and times on them.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D01A.MSG#12.0",
+   "en": "Um, excuse me.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D01A.MSG#12.1",
+   "en": "Huh? What do you want?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D01A.MSG#12.2",
+   "en": "I heard there's an interesting shop at the back of this street.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D01A.MSG#12.3",
+   "en": "Hahahahahaha! Interesting? There is an interesting shop, but aren't you a little too young for it, kid?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D01A.MSG#12.4",
+   "en": "Too young?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D01A.MSG#12.5",
+   "en": "Yeah. Come back again in a couple of years.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D01A.MSG#12.6",
+   "en": "I don't really get it, but it sounds like I'd better stay away.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D01A.MSG#13.0",
+   "en": "I'd better not ask about the shop at the back of the street.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D01A.MSG#14.0",
+   "en": "Maybe I'll come back at night.",
+   "status": "edited"
+  }
+ ]
+}

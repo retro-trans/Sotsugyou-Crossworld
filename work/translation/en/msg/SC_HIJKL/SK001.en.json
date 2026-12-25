@@ -1,0 +1,401 @@
+{
+ "file": "SK001.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SK001.MSG#0.0",
+   "en": "Honmotomachi Station... The closest station for Seika students.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#0.1",
+   "en": "What's your problem, you guys!",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#0.2",
+   "en": "Oh?",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#1.0",
+   "en": "What the heck, you come picking a fight and you're totally weak.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#1.1",
+   "en": "H-hey!",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#2.0",
+   "en": "Thump!",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#3.0",
+   "en": "What the heck! Slamming into me out of nowhere, you've got some nerve!",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#3.1",
+   "en": "No, you're the one who bumped into me.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#3.2",
+   "en": "What... yeah, that's true.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#4.0",
+   "en": "Sorry about that. Some weirdos just picked on me, and I was all worked up.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#4.1",
+   "en": "It's fine. I'm Hayato Shinjo. And you?",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#4.2",
+   "en": "I'm Saori Inuzuka. As you can see, I'm a Seika student.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#5.0",
+   "en": "Hey! If it isn't Inuzuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#5.1",
+   "en": "Shinjo? Hi there.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#5.2",
+   "en": "What are you up to?",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#5.3",
+   "en": "I'm heading over to school to show my face.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#6.0",
+   "en": "It's lunchtime, and there are a surprising number of people.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#6.1",
+   "en": "Mornings are way worse than this. Well, it's summer break now, so it's fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#6.2",
+   "en": "It gets that crowded?",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#6.3",
+   "en": "\"Crowded\" is putting it way too mildly. Man, it's a war.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#6.4",
+   "en": "A-a war, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#7.0",
+   "en": "Whoa? Look at that guy walking over there! Wow!",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#7.1",
+   "en": "Yeah. First time I've seen a pink mohawk with purple leather, myself.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#7.2",
+   "en": "That's not normal. What do people dressed like that even think about?",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#7.3",
+   "en": "Want me to call him over and ask?",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#7.4",
+   "en": "I-Inuzuka!",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#7.5",
+   "en": "Just kidding.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#8.0",
+   "en": "People use it as a meeting spot too. I guess it's the classic place for couples.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#9.0",
+   "en": "Hmph! Makes me sick.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#9.1",
+   "en": "Hm? You don't like that kind of thing?",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#9.2",
+   "en": "I hate it!",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#9.3",
+   "en": "Got it. I won't say any more.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#10.0",
+   "en": "...You're kind, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#10.1",
+   "en": "I'm not kind. It's just, there's no point making someone feel sick, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#11.0",
+   "en": "True enough.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#12.0",
+   "en": "I wonder why the station building was built with this kind of atmosphere.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#12.1",
+   "en": "Who knows? About ten years ago... what was it called? Um, hmm, the velvet boom? You know, the thing about spending the summer in the cool highlands.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#12.2",
+   "en": "Isn't that \"resort,\" not \"velvet\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#12.3",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#12.4",
+   "en": "Resort! You mean places like Kita-Karuizawa, Myoko, Shiga, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#12.5",
+   "en": "Oh, yeah, that. Isn't it related to that?",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#13.0",
+   "en": "The highlands, huh. Sure, it has that image, but the stations near swimming beaches look like this, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#13.1",
+   "en": "Which part, then?",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#13.2",
+   "en": "Well, like how there's a Chinese restaurant right outside the station.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#13.3",
+   "en": "Oh! Yeah, I get it, I get it.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#13.4",
+   "en": "Do you really get it?",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#14.0",
+   "en": "Anyway, it's calm and has a nice atmosphere.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#15.0",
+   "en": "I wonder who made that statue.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#15.1",
+   "en": "Who cares. I'm not into art.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#15.2",
+   "en": "Really... I'm pretty curious about it, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#16.0",
+   "en": "That raised hand really bugs me.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#16.1",
+   "en": "Like I said, I'm not interested.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#16.2",
+   "en": "Come on, though, you need a heart that appreciates art.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#17.0",
+   "en": "I'm not interested.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#17.1",
+   "en": "Okay, got it.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#18.0",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#18.1",
+   "en": "What? What's wrong, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#18.2",
+   "en": "...Nothing, never mind.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#18.3",
+   "en": "That statue, huh... Fine, let's talk about it till you're satisfied. Okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#18.4",
+   "en": "No, it's just... looking at that hand held up toward the sky, I felt like my dream of \"wanting to fly\" was being criticized. Like it was telling me I'll never fly, so give up.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#18.5",
+   "en": "Ha ha, you're a romantic, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#18.6",
+   "en": "???",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#18.7",
+   "en": "I just thought it was cute, you worrying about something like that. No need to fret, right? It's only a statue. It's not like it's you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#18.8",
+   "en": "...Thanks. I feel better now.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#19.0",
+   "en": "She's not wearing her uniform scarf. Kind of a delinquent, huh... but she's a refreshing, good girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#20.0",
+   "en": "The station closest to Seika students, huh. If I hang around here, I might run into a surprising number of them.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#21.0",
+   "en": "Did you have school today?",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#21.1",
+   "en": "Yeah. What of it?",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#21.2",
+   "en": "N-no. I just wondered if it was a school attendance day or something.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#21.3",
+   "en": "Nope. Today I've got a little showdown...",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#21.4",
+   "en": "Showdown?",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#22.0",
+   "en": "A showdown at school... what kind? A club game or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#22.1",
+   "en": "It's a secret.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#22.2",
+   "en": "Are you trying to dodge the question?",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#22.3",
+   "en": "Oh, who cares. A man shouldn't sweat the small stuff.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#23.0",
+   "en": "You're right about that.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#23.1",
+   "en": "Isn't that right?",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#23.2",
+   "en": "A man shouldn't get hung up on small things. That's true.",
+   "status": "edited"
+  },
+  {
+   "id": "SK001.MSG#24.0",
+   "en": "Well, see ya... huh, did I just catch her way of talking?",
+   "status": "edited"
+  }
+ ]
+}

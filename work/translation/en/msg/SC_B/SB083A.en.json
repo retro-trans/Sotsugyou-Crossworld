@@ -1,0 +1,311 @@
+{
+ "file": "SB083A.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB083A.MSG#0.0",
+   "en": "Shizuka's in the hospital?",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#0.1",
+   "en": "Is she okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#0.2",
+   "en": "Either way, I'm worried.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#0.3",
+   "en": "If I remember right, her room is on the second floor here.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#1.0",
+   "en": "Where's Shizuka...",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#1.1",
+   "en": "...There she is.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#2.0",
+   "en": "You came to visit me... Thank you.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#2.1",
+   "en": "You'd have to be crazy not to visit a friend who's been hospitalized.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#2.2",
+   "en": "...Even if that's just flattery, I'm happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#2.3",
+   "en": "It's not flattery.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#2.4",
+   "en": "I'm sorry... Hey, what would you do if I gave up my own dream and said I wanted to help make yours come true?",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#2.5",
+   "en": "...Sorry, but I'd have to turn you down.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#2.6",
+   "en": "Why? Because I'm weak? Because I might hold you back?",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#2.7",
+   "en": "That's not it. You have to think about making your own dream come true, Shizuka. Thinking about other people's dreams comes after that.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#2.8",
+   "en": "...Right. I guess a healthy, energetic girl is better after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#2.9",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#2.10",
+   "en": "Because she has everything I don't...",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#2.11",
+   "en": "...What are you talking about?",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#2.12",
+   "en": "Don't play dumb! I saw you. You and Mika... talking together. Again and again. Whenever you weren't meeting me, you were always with Mika.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#2.13",
+   "en": "Mika... you mean Kato? Wait a second, you've got a serious misunderstanding...",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#2.14",
+   "en": "Don't say anything! I understand. You came here today because Mika asked you to, didn't you? A cheerful girl like Mika is better than a girl who collapses all the time like me... right?",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#2.15",
+   "en": "Geez. Your bad habit, Shizuka, is jumping to the worst conclusion. Isn't that how it is with your health too?",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#2.16",
+   "en": "...I know what you want to say. You're going to say illness comes from the mind, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#2.17",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#2.18",
+   "en": "But some things can't be cured by willpower alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#2.19",
+   "en": "Please, hold back on the \"but,\" \"maybe,\" and \"surely.\" That's exactly what made you misread things between Kato and me.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#2.20",
+   "en": "A misunderstanding... what do you mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#2.21",
+   "en": "A misunderstanding is a misunderstanding.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#2.22",
+   "en": "...So there's nothing between you and Mika, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#2.23",
+   "en": "There's really nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#2.24",
+   "en": "...I'm sorry. Why did I... I'm so embarrassed.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#3.0",
+   "en": "It's fine as long as you understand.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#3.1",
+   "en": "Thank you. Um, may I ask you one thing?",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#3.2",
+   "en": "Sure.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#3.3",
+   "en": "Which do you like more, me or Mika?",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#3.4",
+   "en": "You're still asking that?",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#3.5",
+   "en": "Please. Answer me properly. If I know the answer, I'm sure I'll get better.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#3.6",
+   "en": "You really will get better?",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#3.7",
+   "en": "So no answers like \"both\" or \"either one.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#3.8",
+   "en": "Hmm... You know my dream, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#3.9",
+   "en": "To fly in the sky. High, far, endlessly, beyond the blue sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#3.10",
+   "en": "Exactly. And as for my answer...",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#3.11",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#3.12",
+   "en": "When I fly through the sky, I'd be happy to have you by my side.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#3.13",
+   "en": "...That's your answer?",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#3.14",
+   "en": "So I want you to always stay healthy, Shizuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#3.15",
+   "en": "I feel like you dodged the question, but... now I want to leave the hospital right away.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#3.16",
+   "en": "If you really mean that, get well soon.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#3.17",
+   "en": "You're right. I'm sorry for always making you worry...",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#3.18",
+   "en": "Well, see you. I'm heading out now.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#4.0",
+   "en": "She's in the hospital, but it doesn't look like I need to worry about Shizuka's condition.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#5.0",
+   "en": "No point in staying here.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#5.1",
+   "en": "Now, where should I go?",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#6.0",
+   "en": "This is it. Shizuka's room is on the second floor here.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#6.1",
+   "en": "Bam!",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#6.2",
+   "en": "The door's shut!",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#6.3",
+   "en": "Visiting hours are already over. Great.",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#6.4",
+   "en": "I have to wait until nine tomorrow morning...",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#6.5",
+   "en": "What should I do?",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#6.6",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SB083A.MSG#6.7",
+   "en": "Oh well. I'll come back tomorrow.",
+   "status": "edited"
+  }
+ ]
+}

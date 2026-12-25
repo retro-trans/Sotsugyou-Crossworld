@@ -1,0 +1,51 @@
+{
+ "file": "SA071A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA071A.MSG#0.0",
+   "en": "Hey, if it isn't Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA071A.MSG#0.1",
+   "en": "Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SA071A.MSG#0.2",
+   "en": "Still hanging around with nothing to do? Don't you have anything to do?",
+   "status": "edited"
+  },
+  {
+   "id": "SA071A.MSG#0.3",
+   "en": "What about you? What are you up to?",
+   "status": "edited"
+  },
+  {
+   "id": "SA071A.MSG#0.4",
+   "en": "Me? Helping out at the shop. I'm actually working, unlike you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA071A.MSG#0.5",
+   "en": "Yeah, yeah, my apologies.",
+   "status": "edited"
+  },
+  {
+   "id": "SA071A.MSG#0.6",
+   "en": "So I can't really hang around with you. See you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA071A.MSG#0.7",
+   "en": "Yeah. Be careful.",
+   "status": "edited"
+  },
+  {
+   "id": "SA071A.MSG#1.0",
+   "en": "Helping out at the shop, huh. Maybe I should help out at Fieldscape, too.",
+   "status": "edited"
+  }
+ ]
+}

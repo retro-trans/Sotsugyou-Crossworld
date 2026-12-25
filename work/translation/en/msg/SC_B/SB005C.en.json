@@ -1,0 +1,251 @@
+{
+ "file": "SB005C.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB005C.MSG#0.0",
+   "en": "At this hour, the place really starts to feel sketchy.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#0.1",
+   "en": "Good kids should be heading to bed about now.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#1.0",
+   "en": "Deep in this street is Blue Label... a place rumored to be packed lately with American servicemen who come all the way from Yokosuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#2.0",
+   "en": "It's a bit of a dangerous place.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#2.1",
+   "en": "Better stay away from it while I'm still a student.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#3.0",
+   "en": "A pretty lady is beckoning me over.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#4.0",
+   "en": "It's a narrow, filthy street.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#4.1",
+   "en": "This place has a pretty dangerous vibe.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#5.0",
+   "en": "If I collapsed here, I'd get pretty grimy.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#5.1",
+   "en": "There's not even a sign that anyone has ever cleaned this street.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#6.0",
+   "en": "Do you really like roads that much?",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#7.0",
+   "en": "This corner of Naka Ward with an atmosphere a little different from everywhere else is Blues Alley.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#7.1",
+   "en": "Snack bars and clubs line an alley barely wide enough for one car.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#8.0",
+   "en": "It feels like blues or jazz might come drifting out any second.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#8.1",
+   "en": "That's \"bluez\" with a Z, not \"blues\" with an S.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#8.2",
+   "en": "I'm particular about that kind of thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#8.3",
+   "en": "But the name of this street is probably Blues Alley with an S, isn't it...",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#8.4",
+   "en": "Reality is harsh!",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#9.0",
+   "en": "Huh, isn't that Shizuka over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#10.0",
+   "en": "Come to think of it, I heard a Seika girl works part-time around here...",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#10.1",
+   "en": "Don't tell me Shizuka is...",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#10.2",
+   "en": "No way, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#10.3",
+   "en": "Maybe I should call out to her.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#11.0",
+   "en": "Her outfit doesn't match this place at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#11.1",
+   "en": "...Still better than walking around in her school uniform.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#12.0",
+   "en": "Even if she's out for a walk, it's way too strange.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#12.1",
+   "en": "It's not a time when a girl should be out walking in the first place.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#13.0",
+   "en": "Just watching isn't good.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#13.1",
+   "en": "Let's start by talking to her.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#14.0",
+   "en": "Heeey, Na-ka-moto!",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#14.1",
+   "en": "Oh!",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#15.0",
+   "en": "Where did she go?",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#15.1",
+   "en": "I hope she hasn't gotten mixed up in anything dangerous.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#15.2",
+   "en": "I'm worried.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#16.0",
+   "en": "Where could she have gone...",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#16.1",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#16.2",
+   "en": "It's no good. I can't find her.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#17.0",
+   "en": "If I can't find her after all this searching, she's not on this street anymore.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#18.0",
+   "en": "Why did she disappear the second she saw my face?",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#18.1",
+   "en": "Maybe she hates me...",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#19.0",
+   "en": "No dark thoughts. Think positive. Positive!",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#20.0",
+   "en": "Okay... Thinking positive...",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#20.1",
+   "en": "Hmm...",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#20.2",
+   "en": "It's no good! I've got nothing to be positive about!",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#21.0",
+   "en": "Forget it.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#21.1",
+   "en": "Knowing Shizuka, she probably came looking for her dad and got startled when she ran into me by chance.",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#21.2",
+   "en": "That makes no sense, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#21.3",
+   "en": "But that's what I'm going with!",
+   "status": "edited"
+  },
+  {
+   "id": "SB005C.MSG#22.0",
+   "en": "Well, let's go somewhere else.",
+   "status": "edited"
+  }
+ ]
+}

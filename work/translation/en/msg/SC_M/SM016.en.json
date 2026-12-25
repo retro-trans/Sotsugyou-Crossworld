@@ -1,0 +1,371 @@
+{
+ "file": "SM016.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM016.MSG#0.0",
+   "en": "Hello.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#0.1",
+   "en": "What do you want?",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#0.2",
+   "en": "Well, uh, \"what do I want\" is kind of...",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#0.3",
+   "en": "This is a bike shop. Nobody comes here unless they're buying a bike or getting one repaired.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#0.4",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#1.0",
+   "en": "Um, I'm Hayato Shinjo. I'm an acquaintance of Kiyomi's.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#1.1",
+   "en": "Kiyomi's...? Oh, that paper-airplane kid.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#1.2",
+   "en": "Where's Kiyomi?",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#1.3",
+   "en": "She's not here now. Went out somewhere, it seems.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#2.0",
+   "en": "No, I don't really need anything.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#2.1",
+   "en": "Then go home.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#3.0",
+   "en": "Guess I'll go home...",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#4.0",
+   "en": "I'll go home.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#5.0",
+   "en": "So many parts. I have no idea what any of it is.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#5.1",
+   "en": "Hey, don't touch things carelessly.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#5.2",
+   "en": "It's fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#6.0",
+   "en": "Oh, this one I know. It's part of a two-stroke engine.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#6.1",
+   "en": "Four-stroke...",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#6.2",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#6.3",
+   "en": "You shouldn't talk with half-baked knowledge.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#6.4",
+   "en": "Then teach me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#6.5",
+   "en": "Can't be helped. This part does the compression...",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#7.0",
+   "en": "I like Kawasaki bikes.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#7.1",
+   "en": "Oh? What do you like about them?",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#7.2",
+   "en": "You know, that green one! The one they called the Grasshopper. I rode on the back of one as a kid.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#7.3",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#8.0",
+   "en": "Isn't Kiyomi actually in the back room?",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#8.1",
+   "en": "No, she's not.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#8.2",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#8.3",
+   "en": "I said she's not.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#8.4",
+   "en": "Seriously?",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#8.5",
+   "en": "I'm telling you she's not here, dammit!",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#8.6",
+   "en": "Waaah, sorry!",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#9.0",
+   "en": "Are there bikes or anything in the back room?",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#9.1",
+   "en": "Nope.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#9.2",
+   "en": "Then where are the bikes?",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#9.3",
+   "en": "There were some outside, right? That's pretty much all of them.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#9.4",
+   "en": "I see. So it's order-based?",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#9.5",
+   "en": "Right. Repairs are done in the workshop out back.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#10.0",
+   "en": "So Kiyomi really isn't here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#10.1",
+   "en": "Not here. She'll probably come back late tonight.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#10.2",
+   "en": "Then where is she?",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#10.3",
+   "en": "Who knows? Tonight she's probably showing her face at the Honmoku circuit or something.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#11.0",
+   "en": "Early in the morning she seems to run the Bay Bridge, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#12.0",
+   "en": "He really is the craftsman type. Fits Kiyomi's father.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#12.1",
+   "en": "What are you staring at?",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#12.2",
+   "en": "Nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#13.0",
+   "en": "Is Kiyomi out a lot?",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#13.1",
+   "en": "Yeah. She's hardly ever home. Even when she is, she's just woken up, so she's in a bad mood.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#13.2",
+   "en": "Ugh, that's scary. No telling what she'd do.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#13.3",
+   "en": "I'll tell Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#13.4",
+   "en": "Please, don't!",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#14.0",
+   "en": "Ha, anyway, take care of my Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#14.1",
+   "en": "Y-yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#14.2",
+   "en": "Even a girl like that is my only daughter. You try anything funny with her, and I'll be lighting incense at your funeral, got it?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM016.MSG#14.3",
+   "en": "Mister, did you maybe used to...",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#14.4",
+   "en": "Oh, I can still gather a hundred or two hundred soldiers.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#14.5",
+   "en": "U-understood.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#14.6",
+   "en": "Ha, well, count on you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#15.0",
+   "en": "Maybe I'll get a motorcycle license too.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#15.1",
+   "en": "That's fine, but what about your pilot dream?",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#15.2",
+   "en": "How do you know that?",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#15.3",
+   "en": "Kiyomi told me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#15.4",
+   "en": "I see. Right, it's my dream, so I'll do my best.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#16.0",
+   "en": "When Kiyomi comes home, please say hi for me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#16.1",
+   "en": "Yeah, got it. Come again.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#16.2",
+   "en": "Yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#17.0",
+   "en": "Oh right, I hear you're building a balloon.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#17.1",
+   "en": "Yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#17.2",
+   "en": "I'll send Kiyomi over to help.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#17.3",
+   "en": "Thank you very much.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#18.0",
+   "en": "I thought he was scary at first, but he's a pretty good guy. Well, he is Kiyomi's old man.",
+   "status": "edited"
+  },
+  {
+   "id": "SM016.MSG#19.0",
+   "en": "Well, I'll be back.",
+   "status": "edited"
+  }
+ ]
+}

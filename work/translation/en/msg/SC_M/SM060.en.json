@@ -1,0 +1,211 @@
+{
+ "file": "SM060.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM060.MSG#0.0",
+   "en": "\"...Hayato, the sky is a wonderful thing...\"",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#0.1",
+   "en": "\"Up there, there's none of the petty grudges or contradictions you get on the ground. It just goes on forever.\"",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#1.0",
+   "en": "\"Hurry up and grow up, too. Then follow me...\"",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#2.0",
+   "en": "\"Hayato... Let's fly together. You and me...\"",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#3.0",
+   "en": "...Huh?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#3.1",
+   "en": "...Oh. Just a dream.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#4.0",
+   "en": "My name is Hayato Shinjo. I'm a high school senior.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#4.1",
+   "en": "My dream is to fly. I always looked up to my dad, an aerobatic pilot, and someday I'm going up into that same sky he flew in.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#4.2",
+   "en": "...My dad?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#4.3",
+   "en": "He's dead. An accident during an aerobatic flight.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#4.4",
+   "en": "That was him in my dream just now.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#4.5",
+   "en": "Every now and then he calls out to me in my dreams. Telling me to hurry up and come join him in the sky.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#4.6",
+   "en": "What kind of place is the sky, that Dad threw himself into it like that?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#4.7",
+   "en": "Someday, no matter what, I'm going to see the answer with my own eyes...",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#5.0",
+   "en": "Hey, Hayato, you up?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#5.1",
+   "en": "Y-yeah!",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#5.2",
+   "en": "Then how about getting some breakfast in you?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#5.3",
+   "en": "Will do. Coming down now!",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#6.0",
+   "en": "...That voice was my uncle.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#6.1",
+   "en": "For summer vacation, I'm crashing at his place and working part-time for him.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#6.2",
+   "en": "...You want to meet him? Okay, let's head downstairs.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#7.0",
+   "en": "Mornin', Hayato.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#7.1",
+   "en": "Yeah, morning, Unc.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#7.2",
+   "en": "You eat yet?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#7.3",
+   "en": "Yep.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#7.4",
+   "en": "Gotta have a solid breakfast.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#8.0",
+   "en": "This is my uncle, Soichi Kamijo. He runs an outdoor shop called \"Fieldscape\" here in Naka Ward, Yokohama. Sea, mountains, sky, you name it, he's an adventurer through and through.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#8.1",
+   "en": "...Okay, at first glance he just looks like a big bear of a guy, but in the right circles he's famous as one of Japan's top adventurers.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#9.0",
+   "en": "Sounded like you were having a nasty dream. You all right?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#9.1",
+   "en": "Y-yeah. It's nothing.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#9.2",
+   "en": "If you want, take it easy today. You can start helping out in the shop tomorrow, nice and slow.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#9.3",
+   "en": "Yeah. Thanks.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#9.4",
+   "en": "Hey, you're paid by the hour. No work, no money. Simple as that.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#9.5",
+   "en": "Yeah, yeah. Such a tightwad. That's why you still can't find a wife.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#9.6",
+   "en": "Hmph. Mind your own business.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#9.7",
+   "en": "Well, I'll take you up on that and head out for a bit.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#9.8",
+   "en": "Go on. Paper airplanes again today?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#9.9",
+   "en": "Yeah. I picked up something new.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#9.10",
+   "en": "Oh? Good for you.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#9.11",
+   "en": "Okay, I'm off.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM060.MSG#9.12",
+   "en": "Yeah, get going.",
+   "status": "reviewed"
+  }
+ ]
+}

@@ -1,0 +1,361 @@
+{
+ "file": "SM022.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM022.MSG#0.0",
+   "en": "Whoa, Blues Alley has a totally different vibe at night.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#0.1",
+   "en": "You're the airplane boy, Hayato Shinjo, aren't you? What are you doing in a place like this? Surely you're not teaching our students any improper amusements?",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#1.0",
+   "en": "What's your problem, mister?",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#1.1",
+   "en": "I'm Keijiro Akagi, in charge of student discipline at Seika Girls' High School.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#2.0",
+   "en": "Karaoke boxes, izakaya, there's no end of places to have fun.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#2.1",
+   "en": "I don't care where you go or what you do, but don't drag our students into it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#3.0",
+   "en": "Oh? There are bars, too. But I'm underage, so I'll save that for two years from now.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#3.1",
+   "en": "Hmph, aren't you actually dying to drink?",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#3.2",
+   "en": "Don't force your own feelings on me, Mr. Akagi.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#3.3",
+   "en": "W-wh-what are you saying, boy! How rude!",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#4.0",
+   "en": "Lots of people around. A lot of them are salarymen on their way home from work.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#4.1",
+   "en": "Exactly. This isn't a place for high schoolers like you to come and play.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#4.2",
+   "en": "So it's okay for you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#4.3",
+   "en": "Exactly... What are you making me say! You, boy!",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#4.4",
+   "en": "You're the one who said it on your own.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#5.0",
+   "en": "That's a shady sign.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#5.1",
+   "en": "Yes, I couldn't agree more.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#5.2",
+   "en": "We actually agreed for once.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#5.3",
+   "en": "Not that I'm happy about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#6.0",
+   "en": "That sign is seriously shady. Not something guys like us should be looking at.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#6.1",
+   "en": "Yes, it's poison to the eyes of a high schooler.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#6.2",
+   "en": "Maybe I'll go check it out.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#6.3",
+   "en": "Well, I won't stop you, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#6.4",
+   "en": "Aren't you a discipline teacher?",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#6.5",
+   "en": "What becomes of you, a non-Seika student, is none of my concern.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#6.6",
+   "en": "You sure say some crazy things there, mister, ya know?",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#6.7",
+   "en": "Where on earth are you from?",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#7.0",
+   "en": "There's a price written on it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#7.1",
+   "en": "Well, it'd cost ten times that.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#7.2",
+   "en": "Oh my, you're awfully well-informed, aren't you, Mr. Akagi?",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#7.3",
+   "en": "Oh no, no, no, I'm no match for you, Mr. Shinjo, ha ha ha.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#7.4",
+   "en": "Ugh, what an old-man conversation... I can't keep up.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#7.5",
+   "en": "Heh heh heh, I win.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#8.0",
+   "en": "So pretty... I've never seen such a beautiful view...",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#8.1",
+   "en": "What's the matter, Shinjo? Suddenly talking like a woman... Are you, um, one of those?",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#8.2",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#8.3",
+   "en": "You know, what do you call them? The ones that are popular these days.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#8.4",
+   "en": "Popular these days?",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#8.5",
+   "en": "A... fruit seller?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM022.MSG#8.6",
+   "en": "What would I do selling apples?!",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM022.MSG#8.7",
+   "en": "No, that's not what I meant.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#8.8",
+   "en": "Then what? Selling bananas? Or peaches?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM022.MSG#8.9",
+   "en": "Hmm. Possibly plums.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM022.MSG#8.10",
+   "en": "Just come out and say it. You mean a fru...",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM022.MSG#8.11",
+   "en": "Say no more!",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM022.MSG#9.0",
+   "en": "Seeing neon lights must make your heart dance, Mr. Akagi?",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#9.1",
+   "en": "No, that's not the case...",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#9.2",
+   "en": "Hm? Sounds like you've got some bad memories.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#9.3",
+   "en": "Will you listen?",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#9.4",
+   "en": "All right! Let's drink thoroughly today! Let's drink and talk!",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#9.5",
+   "en": "Yes, all right, let's go! ...Hm? R-r-ridiculous! I can't possibly drink with an underage boy like you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#9.6",
+   "en": "Tch, I almost had him.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#10.0",
+   "en": "Neon. It's the world of enka.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#10.1",
+   "en": "Don't you dare make fun of enka! It's the heart of Japan!",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#10.2",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#11.0",
+   "en": "I can't figure this guy out. Is he really a discipline teacher?",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#12.0",
+   "en": "Hmm, maybe he's actually a good guy. After all, he plays along with my gags.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#13.0",
+   "en": "There's no point in wasting your time on me, right? Why don't you go crack down on students already?",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#13.1",
+   "en": "Hmm, that's a fair point. But I can't just leave you here, can I?",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#14.0",
+   "en": "Forget about me. Isn't it more important to stop wholesome Seika girls, true Japanese beauties, from falling prey to adults?",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#14.1",
+   "en": "Our students would never do anything so indecent!",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#14.2",
+   "en": "Oh, really? The Seika you know isn't all of Seika.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#14.3",
+   "en": "Grrr.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#15.0",
+   "en": "Hurry up and go. Otherwise your discipline is pointless.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#15.1",
+   "en": "Y-yes. Maybe I shouldn't be loitering around a place like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#15.2",
+   "en": "Yeah, that one.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#15.3",
+   "en": "I'll say it again: don't lay a hand on our students.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#15.4",
+   "en": "Fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#16.0",
+   "en": "Geez, he's a handful.",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#16.1",
+   "en": "Who's a handful?",
+   "status": "edited"
+  },
+  {
+   "id": "SM022.MSG#17.0",
+   "en": "Now, where should I go?",
+   "status": "edited"
+  }
+ ]
+}

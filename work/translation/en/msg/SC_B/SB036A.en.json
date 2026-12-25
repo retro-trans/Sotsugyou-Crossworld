@@ -1,0 +1,231 @@
+{
+ "file": "SB036A.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB036A.MSG#0.0",
+   "en": "Good evening, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#0.1",
+   "en": "H-hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#1.0",
+   "en": "Nakamoto is standing with the old school gate behind her.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#2.0",
+   "en": "The cherry trees that bloom so beautifully in spring are swaying in the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#2.1",
+   "en": "If you stare at a girls' school in the middle of the night, people will think you're a suspicious character.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#3.0",
+   "en": "Nakamoto is standing in the faint shadows made by the moonlight.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#4.0",
+   "en": "The school building on the hill overlooking Naka Ward... It's truly imposing.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#4.1",
+   "en": "The view from the roof must be amazing.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#5.0",
+   "en": "They say that clock tower was moved here from the old school building.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#5.1",
+   "en": "As expected, the chime doesn't ring at this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#6.0",
+   "en": "I'd better not look at anything weirder than this.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#7.0",
+   "en": "At least she seems well.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#7.1",
+   "en": "Her eyes behind her glasses are smiling gently.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#7.2",
+   "en": "Is something wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#7.3",
+   "en": "Nothing... really.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#8.0",
+   "en": "She's in her school uniform, not the casual clothes I usually see.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#8.1",
+   "en": "The scarf at her chest is fluttering in the night breeze.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#9.0",
+   "en": "Please don't stare at me like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#9.1",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#9.2",
+   "en": "Because it's embarrassing!",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#10.0",
+   "en": "It's rare to run into you here.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#10.1",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#10.2",
+   "en": "What are you doing at this hour?",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#10.3",
+   "en": "I was looking at the school building.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#10.4",
+   "en": "The building?",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#10.5",
+   "en": "Because this is the last year I'll get to see it like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#10.6",
+   "en": "The last year?",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#10.7",
+   "en": "Right. Because next year I won't be wearing the uniform anymore.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#11.0",
+   "en": "If people saw me out of uniform, some of them might not even realize it's me.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#11.1",
+   "en": "I'd recognize you.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#11.2",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#11.3",
+   "en": "No matter what you're wearing, you're still you, Nakamoto.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#11.4",
+   "en": "Thank you...",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#11.5",
+   "en": "Why are you thanking me?",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#11.6",
+   "en": "Because I've been feeling really anxious.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#11.7",
+   "en": "I don't think you have anything to be anxious about.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#11.8",
+   "en": "It's strange, but talking with you makes me feel like you're right.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#12.0",
+   "en": "Did you find anything this summer that you'll remember, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#12.1",
+   "en": "I found a lot.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#12.2",
+   "en": "That's good.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#12.3",
+   "en": "I'm not old enough to dwell on memories yet, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#12.4",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#12.5",
+   "en": "I'm not so old that I live off my memories.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#12.6",
+   "en": "You're right. That's true.",
+   "status": "edited"
+  },
+  {
+   "id": "SB036A.MSG#13.0",
+   "en": "Well, I'm off. You should head home soon too, Nakamoto.",
+   "status": "edited"
+  }
+ ]
+}

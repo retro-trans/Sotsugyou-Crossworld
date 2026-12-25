@@ -1,0 +1,186 @@
+{
+ "file": "SM084.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM084.MSG#0.0",
+   "en": "Haaah, I'm tired...",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#1.0",
+   "en": "W-what?",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#1.1",
+   "en": "Thump!",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#2.0",
+   "en": "Hayato! It's terrible!",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#2.1",
+   "en": "What the heck, so suddenly?",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#2.2",
+   "en": "Boss, it's terrible, big trouble! ...No wait, this is no time for weird jokes!",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#2.3",
+   "en": "So what's the trouble?",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#2.4",
+   "en": "It's just terrible, okay!",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#2.5",
+   "en": "I get that it's terrible, so calm down. First, deep breath! Okay, breathe in deeeep...",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#2.6",
+   "en": "In... Out... In... Out...",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#2.7",
+   "en": "Next, raise your arms high and stretch it out!",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#2.8",
+   "en": "...No wait, this is no time for radio calisthenics!",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#2.9",
+   "en": "So tell me what the trouble is.",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#2.10",
+   "en": "I'm trying to, but you keep heckling me!",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#3.0",
+   "en": "Sorry. I won't interrupt anymore, so what happened?",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#3.1",
+   "en": "I'll get straight to the point.",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#3.2",
+   "en": "Okay. Lay it on me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#3.3",
+   "en": "Shizuka's been hospitalized!",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#3.4",
+   "en": "...Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#3.5",
+   "en": "I said, Shizuka's been hospitalized!",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#4.0",
+   "en": "...W-whaaat?!",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#5.0",
+   "en": "I don't know the details. Shizuka's mother called just a little while ago.",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#5.1",
+   "en": "So which hospital was she taken to?",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#5.2",
+   "en": "Shiba Clinic in Sakuramachi.",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#5.3",
+   "en": "Got it. I'll go visit her right away.",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#5.4",
+   "en": "Hey, what about the shop?",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#5.5",
+   "en": "We've got one bear of a shopkeeper there, so it's fine. Okay, let's go right now.",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#5.6",
+   "en": "...Sorry, I want to go see her right away too, but I have a delivery.",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#5.7",
+   "en": "Got it. I'll give her your best.",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#5.8",
+   "en": "Please do, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#5.9",
+   "en": "Yeah, leave it to me. But why did you come all this way in person?",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#5.10",
+   "en": "W-well, I didn't know your phone number here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#5.11",
+   "en": "Oh, right. Sorry, I forgot to tell you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#5.12",
+   "en": "Never mind that, hurry and go. Shizuka will be happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#5.13",
+   "en": "Right. Got it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM084.MSG#6.0",
+   "en": "Maybe I'll check on the shop for once.",
+   "status": "edited"
+  }
+ ]
+}

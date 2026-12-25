@@ -1,0 +1,256 @@
+{
+ "file": "SE081A.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE081A.MSG#0.0",
+   "en": "Hello!",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.1",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.2",
+   "en": "This paper airplane... is it yours?",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.3",
+   "en": "I did throw it, yes... Where did you find it?",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.4",
+   "en": "It flew into my room. And I got curious about who threw it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.5",
+   "en": "Where's your house?",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.6",
+   "en": "In Yamanote-cho.",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.7",
+   "en": "Which part? Can you see it from here?",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.8",
+   "en": "Yes, over that way.",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.9",
+   "en": "It flew a long way. Thanks... uh, what's your name?",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.10",
+   "en": "I'm Maina Yasuda.",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.11",
+   "en": "Thanks, Maina. Thanks to you, I might be able to read the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.12",
+   "en": "Read the wind?",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.13",
+   "en": "I'm studying how the wind flows, and where it gets stronger or weaker.",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.14",
+   "en": "You can see the wind?",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.15",
+   "en": "Sure can! I read the wind to fly through the sky!",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.16",
+   "en": "The sky! But... if you fell, you'd die.",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.17",
+   "en": "I won't fall that easily. And did you know the odds of a plane crash are lower than for a car accident?",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.18",
+   "en": "But...",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.19",
+   "en": "Doesn't it seem pointless to worry about crashing before you've even taken off?",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.20",
+   "en": "That's right.",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.21",
+   "en": "Right? By the way, Maina, how did you know I was the owner of this paper airplane?",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.22",
+   "en": "Hee hee, oh, please. You're quite the topic at school, you know. The paper-airplane boy who showed up right when summer vacation started.",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.23",
+   "en": "Paper-airplane boy, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.24",
+   "en": "It was lovely... the sight of the paper airplane dancing in the sky...",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.25",
+   "en": "Rumors at school... that's kind of embarrassing...",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.26",
+   "en": "And it's all preparation for flying in the sky... hee hee. How fairy-tale.",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.27",
+   "en": "...Hold on a second.",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.28",
+   "en": "Flying through the sky with the wind, just like a fairy tale.",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.29",
+   "en": "Hey, Maina...",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.30",
+   "en": "Yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.31",
+   "en": "I don't think we're on the same page here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.32",
+   "en": "You're right. I got carried away in my own little world. I'm sorry... um...",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.33",
+   "en": "My name?",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.34",
+   "en": "Yes. I haven't asked your name yet.",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.35",
+   "en": "Oh, right. I'm Hayato Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.36",
+   "en": "Hayato Shinjo... Shinjo, then.",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.37",
+   "en": "By the way, I'm about to throw it again. Want to watch?",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#0.38",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#1.0",
+   "en": "It flew so beautifully.",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#1.1",
+   "en": "It really does fly well, doesn't it? It's just like a bird.",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#1.2",
+   "en": "If you're free, want to talk about airplanes for a while?",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#1.3",
+   "en": "That sounds lovely, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#1.4",
+   "en": "But?",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#1.5",
+   "en": "I'm sorry. I really must be getting home soon.",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#1.6",
+   "en": "Oh... That's too bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#1.7",
+   "en": "But let's have a nice long talk the next time we meet. Okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#1.8",
+   "en": "Sure. See you next time, then.",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#2.0",
+   "en": "Now, what should I do?",
+   "status": "edited"
+  },
+  {
+   "id": "SE081A.MSG#2.1",
+   "en": "Maybe I'll check out the shop.",
+   "status": "edited"
+  }
+ ]
+}

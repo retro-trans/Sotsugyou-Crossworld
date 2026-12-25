@@ -1,0 +1,281 @@
+{
+ "file": "SD029A.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD029A.MSG#0.0",
+   "en": "Hello, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#0.1",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#1.0",
+   "en": "Bookshelves stretch on endlessly. It really feels like a library.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#2.0",
+   "en": "On the right side of the nearest shelf, there's a sofa where you can take your time reading.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#2.1",
+   "en": "There aren't all that many people here.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#3.0",
+   "en": "Yurika is right in front of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#3.1",
+   "en": "No talking in the library.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#3.2",
+   "en": "Sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#3.3",
+   "en": "Also, I don't think you need to narrate your surroundings while you walk.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#3.4",
+   "en": "Ha ha ha...",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#4.0",
+   "en": "Huge books are packed tightly in rows.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#4.1",
+   "en": "This is right where the reference books are. There are photo books, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#4.2",
+   "en": "Photo books, you mean the swimsuit kind?",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#4.3",
+   "en": "You like those kinds?",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#4.4",
+   "en": "Ha ha ha!",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#5.0",
+   "en": "Is this the historical fiction section?",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#5.1",
+   "en": "It's less historical fiction and more the history section. There's even one called \"Ancient Japan Was the Eurasian Continent.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#5.2",
+   "en": "That's already science fiction territory.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#5.3",
+   "en": "But it'd be amazing if it were true.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#5.4",
+   "en": "Truth is stranger than fiction, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#6.0",
+   "en": "There's something called \"The Complete Poisons of the World.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#6.1",
+   "en": "Cycads are poisonous, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#6.2",
+   "en": "Huh... You know a lot.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#6.3",
+   "en": "They say animals that carry poison taste better.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#6.4",
+   "en": "Like pufferfish?",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#6.5",
+   "en": "Yeah, exactly.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#7.0",
+   "en": "Yurika is here in the library, in the morning when it's still quiet.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#7.1",
+   "en": "A cool chill hangs in the air.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#7.2",
+   "en": "I get the feeling a direct blast from the AC isn't good for your health.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#8.0",
+   "en": "Looking for something?",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#8.1",
+   "en": "No, it's not like that...",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#8.2",
+   "en": "Then you'd better stop looking around. You stand out.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#9.0",
+   "en": "Yurika is looking at me, all smiles.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#9.1",
+   "en": "Since we're in a library, she seems to be keeping the noise down.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#10.0",
+   "en": "Yurika lowered her voice to talk to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#10.1",
+   "en": "She's sticking to the \"quiet in the library\" rule.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#11.0",
+   "en": "Now then? Why is Yurika so happy?",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#12.0",
+   "en": "I should talk to Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#13.0",
+   "en": "Hey, you always seem to be having fun.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#13.1",
+   "en": "Today's special.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#13.2",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#13.3",
+   "en": "Because I found the book I was looking for! I'm just so happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#13.4",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#14.0",
+   "en": "But you don't have a book with you... right?",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#14.1",
+   "en": "Yeah. The book I'm looking for arrives on the 24th.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#14.2",
+   "en": "The 24th, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#14.3",
+   "en": "Hee hee. I should be able to read it before summer vacation ends.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#14.4",
+   "en": "That's great.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#15.0",
+   "en": "Okay, Yurika's going now.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#15.1",
+   "en": "Huh? Isn't that early?",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#15.2",
+   "en": "Because I have to help out at home tonight.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#15.3",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#15.4",
+   "en": "See you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#15.5",
+   "en": "Be careful getting home.",
+   "status": "edited"
+  },
+  {
+   "id": "SD029A.MSG#15.6",
+   "en": "I'll get out of here too.",
+   "status": "edited"
+  }
+ ]
+}

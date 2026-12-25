@@ -1,0 +1,86 @@
+{
+ "file": "SK073.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SK073.MSG#0.0",
+   "en": "Oh, what a rare place to run into you.",
+   "status": "edited"
+  },
+  {
+   "id": "SK073.MSG#0.1",
+   "en": "Is that so.",
+   "status": "edited"
+  },
+  {
+   "id": "SK073.MSG#0.2",
+   "en": "Looks like you've been doing well lately.",
+   "status": "edited"
+  },
+  {
+   "id": "SK073.MSG#0.3",
+   "en": "Yeah, so-so.",
+   "status": "edited"
+  },
+  {
+   "id": "SK073.MSG#0.4",
+   "en": "Hey, you're starting to get the feel of Kansai talk too, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SK073.MSG#0.5",
+   "en": "I guess so.",
+   "status": "edited"
+  },
+  {
+   "id": "SK073.MSG#0.6",
+   "en": "Flatter a Kanto guy and he gets cocky right away. That's their bad habit.",
+   "status": "edited"
+  },
+  {
+   "id": "SK073.MSG#0.7",
+   "en": "Hey, hey. That's harsh.",
+   "status": "edited"
+  },
+  {
+   "id": "SK073.MSG#0.8",
+   "en": "Anyway, if you're eating around here, I recommend the Chinese restaurant.",
+   "status": "edited"
+  },
+  {
+   "id": "SK073.MSG#0.9",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SK073.MSG#0.10",
+   "en": "Trust what I tell you!",
+   "status": "edited"
+  },
+  {
+   "id": "SK073.MSG#0.11",
+   "en": "Got it.",
+   "status": "edited"
+  },
+  {
+   "id": "SK073.MSG#0.12",
+   "en": "Well, I'm off.",
+   "status": "edited"
+  },
+  {
+   "id": "SK073.MSG#0.13",
+   "en": "You're leaving already?",
+   "status": "edited"
+  },
+  {
+   "id": "SK073.MSG#0.14",
+   "en": "I'm busy.",
+   "status": "edited"
+  },
+  {
+   "id": "SK073.MSG#1.0",
+   "en": "I feel like I just got brushed off somehow...",
+   "status": "edited"
+  }
+ ]
+}

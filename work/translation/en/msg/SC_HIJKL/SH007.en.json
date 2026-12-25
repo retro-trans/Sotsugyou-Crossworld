@@ -1,0 +1,361 @@
+{
+ "file": "SH007.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SH007.MSG#0.0",
+   "en": "Well, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#0.1",
+   "en": "Hey, Reiko.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#0.2",
+   "en": "Out for a walk?",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#1.0",
+   "en": "There are a lot of newly built houses.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#1.1",
+   "en": "They were rebuilt recently.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#1.2",
+   "en": "Oh yeah? What about your house, Reiko?",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#1.3",
+   "en": "It was properly designed, so it won't need rebuilding for another hundred years.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#2.0",
+   "en": "Doesn't a row of old mansions feel more like a high-class residential area?",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#2.1",
+   "en": "It can't be helped. The houses around here belong to nouveau riche people who moved in recently.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#2.2",
+   "en": "You don't hold back.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#2.3",
+   "en": "As for the old houses around here, I suppose there's only our Takagi home and the Yasuda home.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#3.0",
+   "en": "I wonder if anyone actually lives in them.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#3.1",
+   "en": "Well, if you're worried, why not press the doorbell over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#3.2",
+   "en": "I'm not at the age to do \"ding-dong ditch\" anymore.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#3.3",
+   "en": "Allow me to explain: \"ding-dong ditch\" is a thrill-packed prank where you ring a stranger's doorbell and run.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#3.4",
+   "en": "Good kids shouldn't copy it.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#4.0",
+   "en": "The asphalt runs on without a single seam.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#4.1",
+   "en": "During construction, the whole road was completely repaved in asphalt.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#5.0",
+   "en": "It's wide enough to play catch.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#5.1",
+   "en": "A road is not a playground.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#6.0",
+   "en": "Not a speck of trash anywhere. It's a clean street.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#6.1",
+   "en": "It's as clean as Singapore.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#6.2",
+   "en": "Wow... What would happen if I spat here?",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#6.3",
+   "en": "It'd probably count as a minor offense, for starters.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#7.0",
+   "en": "What a refreshing blue sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#7.1",
+   "en": "It really looks like it will be another nice day.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#8.0",
+   "en": "That summer-sky blue feels good on the eyes.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#8.1",
+   "en": "You say the most obvious things so calmly.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#8.2",
+   "en": "That's my selling point.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#8.3",
+   "en": "...It's good that you know your own selling point.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#9.0",
+   "en": "...I hope you can fly.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#9.1",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#9.2",
+   "en": "It's nothing. Never mind.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#10.0",
+   "en": "She's a rich young lady with a body no high-schooler should have.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#10.1",
+   "en": "By the way, her measurements are 86-52-88, from top to bottom, apparently.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#10.2",
+   "en": "As for the exact numbers... that's a secret.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#11.0",
+   "en": "She's looking at me with a smile.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#11.1",
+   "en": "Girls look better when they're smiling.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#11.2",
+   "en": "But somehow I feel like she's looking down on me...",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#12.0",
+   "en": "What's the matter, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#12.1",
+   "en": "Oh, I was just wondering why you're in your uniform.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#12.2",
+   "en": "...Ah, this.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#12.3",
+   "en": "Yeah, that.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#12.4",
+   "en": "It's out of consideration, so that my guards can find me easily.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#12.5",
+   "en": "Wow, that sounds rough.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#13.0",
+   "en": "Out for a walk?",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#13.1",
+   "en": "Yes, for a change of pace.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#13.2",
+   "en": "So even you get stressed, Reiko.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#14.0",
+   "en": "I do. For example, when I'm talking with the boy in front of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#14.1",
+   "en": "Ouch.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#14.2",
+   "en": "If you feel that way, then help Kamijo out a little.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#15.0",
+   "en": "At this time of day, walking isn't so bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#15.1",
+   "en": "It's not that hot, either.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#15.2",
+   "en": "And when you walk like this, you start to see things that can't be seen otherwise.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#15.3",
+   "en": "You're more of a romantic than I expected, Reiko.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#16.0",
+   "en": "Well, all girls are mystics, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#16.1",
+   "en": "Oh, I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#17.0",
+   "en": "A pleasant breeze is blowing.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#17.1",
+   "en": "The wind passes through this area well.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#17.2",
+   "en": "You're right, it really is a nice breeze.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#17.3",
+   "en": "Is there such a thing as a good or bad wind?",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#17.4",
+   "en": "Sure there is. For example, the wind that flips up a girl's skirt is a bad wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#17.5",
+   "en": "My!",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#17.6",
+   "en": "A good wind is one like the one blowing now.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#18.0",
+   "en": "I see. I've learned something good.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#18.1",
+   "en": "I never thought I'd earn your thanks, Reiko.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#19.0",
+   "en": "Even I have honest moments.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#19.1",
+   "en": "I wish she were always like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#20.0",
+   "en": "Well, I've got somewhere to be.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#20.1",
+   "en": "Give Kamijo my regards.",
+   "status": "edited"
+  },
+  {
+   "id": "SH007.MSG#21.0",
+   "en": "Maybe I'll go see Maina's house.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "file": "SE016D.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE016D.MSG#0.0",
+   "en": "Morning, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#0.1",
+   "en": "Oh, Hayato. Good morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#1.0",
+   "en": "The library is on the second floor.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#1.1",
+   "en": "Sometimes there are unexpectedly specialized books.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#2.0",
+   "en": "The air conditioning is really strong.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#2.1",
+   "en": "Some people who don't like artificial cold air might find it a bit harsh.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#3.0",
+   "en": "The inside uses an open atrium for a three-dimensional layout, so it's far bigger than it looks.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#4.0",
+   "en": "The wind rushing through this courtyard feels really nice.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#4.1",
+   "en": "The feeling of wind running between my shirt and my skin... I could really refresh here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#5.0",
+   "en": "The blue sky seen from here is a square sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#5.1",
+   "en": "A city sky locked in a frame called concrete... that kind of feeling.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#6.0",
+   "en": "Yep, this courtyard really is a path for the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#7.0",
+   "en": "Come to think of it, this is the first time I've seen Maina at a library.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#7.1",
+   "en": "What kind of books does Maina read, I wonder?",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#8.0",
+   "en": "Her blouse is billowing in the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#8.1",
+   "en": "Wind isn't the only thing that fills a girl's heart. It's hope for tomorrow...",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#8.2",
+   "en": "I'm quite the poet today.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#9.0",
+   "en": "Did she come to read, maybe?",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#10.0",
+   "en": "Did you come to the library on business too, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#10.1",
+   "en": "Nope.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#10.2",
+   "en": "Maina came to return a book.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#10.3",
+   "en": "I came to cool off.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#10.4",
+   "en": "Libraries are nicely air-conditioned, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#10.5",
+   "en": "But I can't stand AC.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#10.6",
+   "en": "So you're a natural-breeze type.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#10.7",
+   "en": "I'm a naturalist.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#10.8",
+   "en": "Maina likes a fan better than air conditioning too.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#10.9",
+   "en": "...That's not quite the same thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#11.0",
+   "en": "But I'm surprised.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#11.1",
+   "en": "By what?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SE016D.MSG#11.2",
+   "en": "Hee hee, so there are things you're bad at too, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#11.3",
+   "en": "Maina is surprised.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#11.4",
+   "en": "Hey, come on.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#11.5",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#11.6",
+   "en": "Even I have things I'm bad at.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#12.0",
+   "en": "Are there other things you're bad at, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#12.1",
+   "en": "Crybaby girls and snooty women.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#12.2",
+   "en": "It's all about girls, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#12.3",
+   "en": "Every guy is a little bit scared of girls.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#12.4",
+   "en": "Is that so?",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#12.5",
+   "en": "So you have to be nice to boys, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#12.6",
+   "en": "Yes. Maina will remember that very well.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#12.7",
+   "en": "I'm counting on you.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#12.8",
+   "en": "Well then, I'm going to return my book, so if you'll excuse me.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#13.0",
+   "en": "Well, I guess I'll go somewhere else.",
+   "status": "edited"
+  },
+  {
+   "id": "SE016D.MSG#14.0",
+   "en": "Maybe I'll read a book.",
+   "status": "edited"
+  }
+ ]
+}

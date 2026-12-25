@@ -1,0 +1,201 @@
+{
+ "file": "SB087A.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB087A.MSG#0.0",
+   "en": "It's finally finished.",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.1",
+   "en": "It's thanks to everyone's help!",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.2",
+   "en": "Are you happy? Your dream of flying in the sky is coming true.",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.3",
+   "en": "Of course I'm happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.4",
+   "en": "...You're lying. Your knees are shaking.",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.5",
+   "en": "That's not true.",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.6",
+   "en": "Liar. I know, you know...",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.7",
+   "en": "What? Know what?",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.8",
+   "en": "That you're afraid of heights.",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.9",
+   "en": "H-how did you know that?!",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.10",
+   "en": "Mr. Kamijo told me.",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.11",
+   "en": "...That bearded lump.",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.12",
+   "en": "Please, think carefully. This balloon race may well be a chance to make your dream come true. But it's too dangerous.",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.13",
+   "en": "It's precisely because the dream is dangerous and difficult that it's worth overcoming and grabbing.",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.14",
+   "en": "But this isn't your dream. Flying a hot-air balloon is Mr. Kamijo's dream!",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.15",
+   "en": "Even so, I can't quit.",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.16",
+   "en": "Why? Why do you work so hard for someone else's dream? You said it yourself once: \"Don't put other people's dreams ahead of your own.\" Sure, making Mr. Kamijo's dream come true might make yours come true too. But... before you fly, you should deal with your fear of heights first!",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.17",
+   "en": "But I can't back out now. Flying this thing is Kamijo's dream. He entrusted his dream to me. If I can't see this through, how can I ever make my own dream come true?",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.18",
+   "en": "That's just hairsplitting!",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.19",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.20",
+   "en": "...I'm not telling you to throw away your dream. It's just that it's dangerous the way you are now... If something happened to you, what would I do?",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.21",
+   "en": "Look at that sky... It's calling me. \"Come all the way up here,\" it says. If I can't go there now, I'll regret it for the rest of my life.",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.22",
+   "en": "...I'm coming too.",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.23",
+   "en": "...What?",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.24",
+   "en": "I'll take part with you. I'm going with you. Take me along. I want to see what you're aiming for, what you've dreamed of so much.",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.25",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.26",
+   "en": "...Would I get in your way? Can't I be with you and your dream?",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.27",
+   "en": "...Of course not.",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.28",
+   "en": "Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.29",
+   "en": "All right, let's go, together!",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#0.30",
+   "en": "...Okay.",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#1.0",
+   "en": "As soon as the opening declaration is made, the hot-air balloons take off in order of entry number.",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#1.1",
+   "en": "I'm next.",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#1.2",
+   "en": "Watch, Unc. This is the moment Sylphide takes off!",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#1.3",
+   "en": "...Shizuka?",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#1.4",
+   "en": "Shinjo!",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#2.0",
+   "en": "Shizuka! You've already been discharged?",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#3.0",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SB087A.MSG#3.1",
+   "en": "Great. Now I can show you, Shizuka, how wonderful the big sky is.",
+   "status": "edited"
+  }
+ ]
+}

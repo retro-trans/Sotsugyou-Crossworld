@@ -1,0 +1,36 @@
+{
+ "file": "SC092A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC092A.MSG#0.0",
+   "en": "The rescue team found us the morning after we crashed.",
+   "status": "edited"
+  },
+  {
+   "id": "SC092A.MSG#0.1",
+   "en": "Apparently, they followed a bag of snacks drifting on the water.",
+   "status": "edited"
+  },
+  {
+   "id": "SC092A.MSG#0.2",
+   "en": "When I heard that, I remembered a folktale from some country.",
+   "status": "edited"
+  },
+  {
+   "id": "SC092A.MSG#0.3",
+   "en": "The one about chasing dropped breadcrumbs.",
+   "status": "edited"
+  },
+  {
+   "id": "SC092A.MSG#0.4",
+   "en": "Though that story was about running away...",
+   "status": "edited"
+  },
+  {
+   "id": "SC092A.MSG#0.5",
+   "en": "...Well, we made it back safely, so I won't say anything about it now.",
+   "status": "edited"
+  }
+ ]
+}

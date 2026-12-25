@@ -1,0 +1,451 @@
+{
+ "file": "SI001.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SI001.MSG#0.0",
+   "en": "Welcome!",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#0.1",
+   "en": "Whoa!",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#0.2",
+   "en": "Customer, you can't say \"Whoa\" like that. \"Whoa\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#0.3",
+   "en": "Sorry, sorry. I just heard a really lively voice out of nowhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#0.4",
+   "en": "Well, fine. Come on, this seat right here!",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#0.5",
+   "en": "Oh, thanks. Hey, you're from Seika...",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#1.0",
+   "en": "How'd you know, mister?",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#1.1",
+   "en": "Well, I thought I'd seen your photo in our customer list.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#1.2",
+   "en": "Which shop do you work at?",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#1.3",
+   "en": "I live in at a place called Fieldscape...",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#1.4",
+   "en": "I see. I'm a regular there, you know. Though I haven't gone once since summer break started.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#2.0",
+   "en": "I'm Mika Kato. And you?",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#2.1",
+   "en": "I'm Hayato Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#2.2",
+   "en": "Oh, you're the paper-airplane boy everyone talks about!",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#2.3",
+   "en": "Huh, you know about me?",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#2.4",
+   "en": "Yep. You're pretty famous, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#2.5",
+   "en": "I see. Oh, just call me Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#3.0",
+   "en": "It's a nice place. You can see the care they put into all sorts of details.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#3.1",
+   "en": "What are you muttering about?",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#3.2",
+   "en": "N-nothing!",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#4.0",
+   "en": "Even the menu on the wall uses bamboo strips so it doesn't ruin the atmosphere. Is the owner just being thoughtful? Or maybe...",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#5.0",
+   "en": "I said, what are you muttering about?",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#5.1",
+   "en": "Uh, no, I just...",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#5.2",
+   "en": "What is it? Spit it out! You're creeping me out.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#5.3",
+   "en": "Who does the furnishings and the layout in here?",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#5.4",
+   "en": "My mom and me. Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#5.5",
+   "en": "No, I just thought it looked great. It really complements the calm feel of a soba shop. It's so relaxing.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#6.0",
+   "en": "R-really? Heh heh, flattery won't get you anything extra.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#6.1",
+   "en": "I didn't mean it that way.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#6.2",
+   "en": "Then what way... Oh, whatever!",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#7.0",
+   "en": "It's got that nicely aged look. That bamboo fence, for example.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#7.1",
+   "en": "Thanks. You really like it that much?",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#7.2",
+   "en": "Yeah, a lot.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#7.3",
+   "en": "Then come every day from now on! I'll give you good service!",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#7.4",
+   "en": "You're a good businesswoman.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#7.5",
+   "en": "I'm the poster girl, after all! Oh, welcome!",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#8.0",
+   "en": "Wow, there's a lot on the menu. Cold soba, hot soba, zaru, tanuki, kitsune, even kenchin. And rice bowls, and even set meals... What should I get?",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#9.0",
+   "en": "The prices are surprisingly reasonable, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#9.1",
+   "en": "\"Reasonable\"? That's a really old-fashioned word. Why not just say it's cheap?",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#9.2",
+   "en": "Good point. But why is it so cheap?",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#9.3",
+   "en": "We get a lot of students. Plenty of my classmates come, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#9.4",
+   "en": "So it's like everybody's hangout?",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#9.5",
+   "en": "Yeah, kind of.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#10.0",
+   "en": "Duck-and-leek mayonnaise soba?! W-w-what kind of food is that?",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#10.1",
+   "en": "It's my dad's pride and joy! The subtle pairing of mayonnaise and soba is indescribably delicious!",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#10.2",
+   "en": "O-oh. Then, I think I'll have the kitsune soba.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#10.3",
+   "en": "...Kitsune? Okay! Dad, one kitsune soba!",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#10.4",
+   "en": "Coming right up!",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#11.0",
+   "en": "Kitsune's up.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#11.1",
+   "en": "Okay!",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#12.0",
+   "en": "Thanks for waiting! Here's your kitsune soba.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#12.1",
+   "en": "Then let's dig in... M-man, that's good!",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#12.2",
+   "en": "Our soba is the best in Japan!",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#12.3",
+   "en": "Got it.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#13.0",
+   "en": "Mmm, so cool and refreshing...",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#13.1",
+   "en": "What are you doing?",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#13.2",
+   "en": "No, it's just this coolness, it's indescribable.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#13.3",
+   "en": "It's that big a deal?",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#14.0",
+   "en": "This is cypress, right? They spent a lot of money on this.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#14.1",
+   "en": "Huh? That's not cypress at all. It looks like it, but it's, like, composite board? Something like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#14.2",
+   "en": "Wow, it doesn't look like it.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#15.0",
+   "en": "There's a stain. But it kind of adds character...",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#15.1",
+   "en": "You think? I scrub it, but it never comes out, and it really bugs me.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#15.2",
+   "en": "Hmm, I guess that's how it looks to the people who work here.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#16.0",
+   "en": "Her boyish look is fresh and nice. She's totally the shop's poster girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#17.0",
+   "en": "What are you staring at?",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#17.1",
+   "en": "Oh, no, I was just thinking you've got a great figure.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#18.0",
+   "en": "Well, sure. I train. I keep up my own workouts even during summer break.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#18.1",
+   "en": "What club are you in?",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#18.2",
+   "en": "Track and field. I've been posting some pretty good times, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#18.3",
+   "en": "Wow, that's amazing.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#18.4",
+   "en": "It's no big deal.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#19.0",
+   "en": "Mika Kato, huh. Cheerful, bright girl. Seems like a straightforward personality.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#20.0",
+   "en": "Do a lot of Seika students come here? It's close to the school, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#20.1",
+   "en": "Yeah. Hmm, quite a few of my friends do. Mami and Shizuka, for example. Kiyomi and Reiko hardly ever come.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#20.2",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#21.0",
+   "en": "Come to think of it, Shizuka hasn't been doing well since summer break started. The heat probably doesn't help, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#22.0",
+   "en": "Did you go visit her?",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#23.0",
+   "en": "I did.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#23.1",
+   "en": "Oh, thanks. Shizuka was happy, wasn't she?",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#23.2",
+   "en": "Yeah...",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#23.3",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#23.4",
+   "en": "N-no, she was happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#24.0",
+   "en": "Not yet. I'll go right away.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#25.0",
+   "en": "Please go. Shizuka must be waiting.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#25.1",
+   "en": "Got it.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#26.0",
+   "en": "I'm counting on you.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#27.0",
+   "en": "Thanks for the meal.",
+   "status": "edited"
+  },
+  {
+   "id": "SI001.MSG#27.1",
+   "en": "Thank you very much!",
+   "status": "edited"
+  }
+ ]
+}

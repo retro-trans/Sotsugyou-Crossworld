@@ -1,0 +1,310 @@
+{
+ "_doc": "Ending staff roll (EDDC.MRG images 0-15, 168x224). Each image is a list of blocks; a block is a list of lines (first line = role). A line [a, b] is a two-column cast line (character, voice actor). 'bottom' blocks are anchored where the original copyright sat. Readings marked uncertain in docs/graphics.md.",
+ "images": [
+  {
+   "blocks": [
+    [
+     "Executive Producer",
+     "Takao Suganuma"
+    ],
+    [
+     "Produced by",
+     "Tamotsu Shirai",
+     "Hidetaka Takayama"
+    ],
+    [
+     "Planning",
+     "Masayoshi Kubota"
+    ]
+   ]
+  },
+  {
+   "blocks": [
+    [
+     "Original Staff"
+    ],
+    [
+     "Director",
+     "Hideyuki Kazuma"
+    ],
+    [
+     "Scenario",
+     "Go Inazuma",
+     "Eiji Oshima"
+    ]
+   ]
+  },
+  {
+   "blocks": [
+    [
+     "Character Design",
+     "Shiki Douji"
+    ]
+   ]
+  },
+  {
+   "blocks": [
+    [
+     "Animation Director",
+     "Toshiro Tsutsugamushi"
+    ],
+    [
+     "Visual Direction",
+     "Akira Koganemushi"
+    ],
+    [
+     "Visual Support",
+     "Yakio Harima"
+    ]
+   ]
+  },
+  {
+   "blocks": [
+    [
+     "Artwork",
+     "Kanji Nishida",
+     "Shinya Hasegawa",
+     "Hiromi Niioka",
+     "Miyuki Yamashita",
+     "Toshiro Tsutsugamushi",
+     "Marcus Art Dept."
+    ],
+    [
+     "Backgrounds",
+     "Kazuo Ebisawa",
+     "Atelier Bouca"
+    ],
+    [
+     "Color Design",
+     "Shiroko Osaka"
+    ],
+    [
+     "Visual Production",
+     "Marcus"
+    ]
+   ]
+  },
+  {
+   "blocks": [
+    [
+     "Graphics Chief",
+     "Haruhide Hosokawa"
+    ],
+    [
+     "Graphics",
+     "Ken Konno"
+    ],
+    [
+     "Map Design",
+     "Kimiaki Ishizaki"
+    ]
+   ]
+  },
+  {
+   "blocks": [
+    [
+     "Voice Cast",
+     [
+      "Maki",
+      "Yuko Mita"
+     ],
+     [
+      "Megumi",
+      "Wakana Yamazaki"
+     ]
+    ]
+   ]
+  },
+  {
+   "blocks": [
+    [
+     "Voice Cast",
+     [
+      "Kiyomi",
+      "Hiromi Tsuru"
+     ],
+     [
+      "Reiko",
+      "Yumi Touma"
+     ],
+     [
+      "Shizuka",
+      "Aya Hisakawa"
+     ],
+     [
+      "Mami",
+      "Hinako Kanamaru"
+     ],
+     [
+      "Mika",
+      "Junko Shimakata"
+     ]
+    ]
+   ]
+  },
+  {
+   "blocks": [
+    [
+     "Voice Cast",
+     [
+      "Cindy",
+      "Megumi Urawa"
+     ],
+     [
+      "Saori",
+      "Junko Hagimori"
+     ],
+     [
+      "Maina",
+      "Chisato Nakajima"
+     ],
+     [
+      "Yurika",
+      "Saori Suzuki"
+     ],
+     [
+      "Misako",
+      "Chieko Nanba"
+     ]
+    ]
+   ]
+  },
+  {
+   "blocks": [
+    [
+     "Sound Director",
+     "Keiichi Yamamoto"
+    ],
+    [
+     "Recording Director",
+     "Jun Ejima"
+    ],
+    [
+     "Recording Studio",
+     "Tabac"
+    ],
+    [
+     "Production Manager",
+     "Taro Kojima",
+     "Nobuaki Masutani"
+    ],
+    [
+     "Assistant Directors",
+     "Toru Tamegai",
+     "Takehide Jinba"
+    ]
+   ]
+  },
+  {
+   "blocks": [
+    [
+     "Technical Director",
+     "Shin Sato"
+    ],
+    [
+     "Programmers",
+     "Shiro Fujitaka",
+     "Akihiko Shibuya"
+    ]
+   ]
+  },
+  {
+   "blocks": [
+    [
+     "Saturn Version Staff"
+    ],
+    [
+     "Producers",
+     "Yuji Takae",
+     "Ryuichi Nishizawa"
+    ],
+    [
+     "Director",
+     "Shinichi Sakamoto"
+    ],
+    [
+     "Assistant Director",
+     "Toru Tamegai"
+    ]
+   ]
+  },
+  {
+   "blocks": [
+    [
+     "Programmer",
+     "Takanori Kurihara"
+    ],
+    [
+     "Special Thanks",
+     "Yuko Kobayashi",
+     "Yoko Yoshida",
+     "Kenichi Miyaji"
+    ],
+    [
+     "CG Conversion",
+     "Masafumi Otsune",
+     "Katsuo Saito",
+     "Maki Ozora"
+    ]
+   ]
+  },
+  {
+   "blocks": [
+    [
+     "Sound Conversion",
+     "Sound Media"
+    ],
+    [
+     "Bonus Track"
+    ],
+    [
+     "Sound Effects",
+     "Mitsuru Kageyama"
+    ],
+    [
+     "Recording",
+     "Masatoshi Aoyama"
+    ],
+    [
+     "Sound Production",
+     "Yoshimi Sugiyama"
+    ],
+    [
+     "Recording Studios",
+     "Tabac",
+     "Takt Studio"
+    ]
+   ]
+  },
+  {
+   "blocks": [
+    [
+     "In Cooperation With",
+     "HEADROOM",
+     "Dome",
+     "Aoni Production",
+     "Weston"
+    ]
+   ]
+  },
+  {
+   "blocks": [
+    [
+     "Planning & Production",
+     "Marcus"
+    ],
+    [
+     "Published by",
+     "Shogakukan Production"
+    ]
+   ],
+   "bottom": [
+    [
+     "©1995,1996 SOFIX/E3 STAFF",
+     "©1996 MARCUS/",
+     "SHOGAKUKAN PRODUCTION"
+    ]
+   ]
+  }
+ ]
+}

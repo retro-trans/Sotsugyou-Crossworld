@@ -1,0 +1,241 @@
+{
+ "file": "SC033A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC033A.MSG#0.0",
+   "en": "Oh, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#0.1",
+   "en": "Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#1.0",
+   "en": "Yokohama's signature exotic spot: Yokohama Chinatown.",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#1.1",
+   "en": "It has a long history.",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#2.0",
+   "en": "The shop-front displays in Chinatown are amazing.",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#2.1",
+   "en": "Dragons and tigers, of course, and lately there are even pandas.",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#2.2",
+   "en": "The primary reds, golds, and greens dazzle the eyes.",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#2.3",
+   "en": "They're like totem poles built out of folk crafts, or something.",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#3.0",
+   "en": "The exotic neon and decorations glitter brilliantly.",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#4.0",
+   "en": "At this hour, salarymen on their way home from work and old guys out entertaining clients really stand out.",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#5.0",
+   "en": "If you listen closely, you can hear languages other than Japanese.",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#5.1",
+   "en": "These days it's all about Asia.",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#5.2",
+   "en": "Maybe I should master at least one foreign language, starting now...",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#6.0",
+   "en": "Being one of Yokohama's top tourist spots, all sorts of languages are flying around.",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#6.1",
+   "en": "Well, these days people come here from all over the world...",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#7.0",
+   "en": "Could tonight's dinner be Chinese?",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#7.1",
+   "en": "I wonder how much she'll eat...",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#7.2",
+   "en": "\"She's a girl, so...\" doesn't apply to Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#8.0",
+   "en": "I don't think eating that much every day and not gaining weight is just a matter of body type...",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#9.0",
+   "en": "What are you looking at?",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#9.1",
+   "en": "Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#9.2",
+   "en": "No matter how cute Mami is, staring too much is bad for your health.",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#9.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#10.0",
+   "en": "Hey, Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#10.1",
+   "en": "Shin-chan. Good evening!",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#10.2",
+   "en": "Heading to dinner?",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#10.3",
+   "en": "Yep. With Daddy.",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#10.4",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#10.5",
+   "en": "Tonight it's a Chinese buffet!",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#10.6",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#10.7",
+   "en": "Yep. Mami's gonna eat tons!",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#11.0",
+   "en": "What did you come to Chinatown for, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#11.1",
+   "en": "To look for a good place to eat.",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#11.2",
+   "en": "Mami recommends the Chinese Restaurant.",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#11.3",
+   "en": "Chinese Restaurant? What a straightforward name.",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#11.4",
+   "en": "It's a really straightforward name, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#12.0",
+   "en": "Well, I'll be going.",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#12.1",
+   "en": "You're leaving already?",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#12.2",
+   "en": "Go enjoy tonight with your dad.",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#12.3",
+   "en": "Where are you going, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#12.4",
+   "en": "Heh, ask the wind...",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#13.0",
+   "en": "Shin-chan, so cool!",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#13.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#14.0",
+   "en": "See you.",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#14.1",
+   "en": "Okay. Bye-bye, Shin-chan!",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#15.0",
+   "en": "Well, where should I go now?",
+   "status": "edited"
+  },
+  {
+   "id": "SC033A.MSG#16.0",
+   "en": "Well, let's give it a try.",
+   "status": "edited"
+  }
+ ]
+}

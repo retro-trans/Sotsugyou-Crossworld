@@ -1,0 +1,526 @@
+{
+ "file": "SK009.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SK009.MSG#0.0",
+   "en": "Morning means Chinese congee, of course. Congee!",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#1.0",
+   "en": "Those guys from before were total pushovers.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#1.1",
+   "en": "Hm? A Seika student?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#2.0",
+   "en": "What's with you? How do you know I'm a Seika student?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#2.1",
+   "en": "Well, you're wearing the uniform...",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#3.0",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#4.0",
+   "en": "Oh, sorry! I totally forgot I was wearing my uniform. Ahahaha.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#4.1",
+   "en": "Laughing doesn't really help...",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#4.2",
+   "en": "Sorry, sorry. As you can see, I'm a Seika second-year, Saori Inuzuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#4.3",
+   "en": "I'm Hayato Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#4.4",
+   "en": "Hayato Shinjo? Could you be that paper airplane boy?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#4.5",
+   "en": "Glad you know me.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#5.0",
+   "en": "Inuzuka? Inuzuka, is that you? Good morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#5.1",
+   "en": "Aw, man, caught at a bad time.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#5.2",
+   "en": "What were you doing?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#5.3",
+   "en": "Well, just earning a little.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#5.4",
+   "en": "Earning? In Chinatown? From the Hong Kong mafia, even?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#6.0",
+   "en": "In the morning, salarymen and such must be having breakfast. Quite a lot of different shops are open.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#6.1",
+   "en": "Salarymen, huh. You really think so?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#6.2",
+   "en": "Huh? They're not?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#6.3",
+   "en": "You can count on one hand the salarymen eating in Chinatown at this hour. The ones here are either workers who pulled an all-nighter or people with shady jobs.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#6.4",
+   "en": "What do you mean, shady jobs?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#6.5",
+   "en": "Shady jobs are jobs that deal with life and death. Like, say, detectives, or hitmen.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#6.6",
+   "en": "H-h-hitmen?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#6.7",
+   "en": "Just kidding. Forget it.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#7.0",
+   "en": "That man walking over there... The way he carries himself is no ordinary person's.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#7.1",
+   "en": "True. Tripping over nothing is not something an ordinary person can do.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#8.0",
+   "en": "Hey, that guy came out from over there, didn't he?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#8.1",
+   "en": "...You're better off not knowing.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#8.2",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#8.3",
+   "en": "You don't want to sink in Yokohama Harbor at your young age, do you, pal?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#8.4",
+   "en": "...Is it that dangerous?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#8.5",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#8.6",
+   "en": "Better not ask about this.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#9.0",
+   "en": "Congee for breakfast, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#9.1",
+   "en": "Hmm. I don't like it that much.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#9.2",
+   "en": "Really? But congee is easy to digest, it's got plenty of energy, and it's a pretty high-quality breakfast food, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#9.3",
+   "en": "Oh? Shinjo, you know more than you look like you do.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#9.4",
+   "en": "Fine, I just don't look like much.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#10.0",
+   "en": "H-hey, look! People aren't about looks! Have some confidence, Shinjo!",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#10.1",
+   "en": "I can't tell whether you're cheering me up or not.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#11.0",
+   "en": "Anyway, let's get something to eat.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#11.1",
+   "en": "Shinjo, do you even have any money?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#11.2",
+   "en": "Yep! About 3,000 yen.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#12.0",
+   "en": "3,000 yen? I see. Then I can't treat you.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#12.1",
+   "en": "Hm?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#12.2",
+   "en": "I'm flat broke right now.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#12.3",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#12.4",
+   "en": "That's a maiden's secret.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#12.5",
+   "en": "What's that supposed to mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#12.6",
+   "en": "Just don't ask, okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#12.7",
+   "en": "Flat broke, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#12.8",
+   "en": "Well, something'll work out.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#12.9",
+   "en": "I can at least treat you to breakfast.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#13.0",
+   "en": "I owe you one, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#14.0",
+   "en": "I've eaten, so I'll head home.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#14.1",
+   "en": "If you're bored, want me to take you somewhere fun as thanks?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#14.2",
+   "en": "Somewhere fun? No dangerous stuff, please.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#14.3",
+   "en": "It's fine, relax.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#15.0",
+   "en": "What are you gripping there?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#16.0",
+   "en": "Don't worry about it! It's got nothing to do with you, Shinjo!",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#16.1",
+   "en": "O-oh, okay.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#17.0",
+   "en": "Sorry for the harsh tone, but it's not something you should see, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#17.1",
+   "en": "Got it.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#18.0",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#18.1",
+   "en": "What? Why are you so quiet?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#18.2",
+   "en": "No, nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#19.0",
+   "en": "This... right? Are you that curious?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#19.1",
+   "en": "Ah... no...",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#20.0",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#20.1",
+   "en": "Fine, fine! I'll show you. I'll show you.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#20.2",
+   "en": "......!",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#21.0",
+   "en": "See? It wasn't something to look at. It was too much for you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#21.1",
+   "en": "Y-yeah. That really wasn't something to see. A pygmy marmoset coming out of a current high school girl's hand.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#21.2",
+   "en": "Who's a pygmy marmoset! It's a charm shaped like a monkey.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#21.3",
+   "en": "Oh, is that so. I was sure it was some kind of green monkey...",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#21.4",
+   "en": "Cut it out!",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#22.0",
+   "en": "She's a pretty mysterious girl. Well, not exactly the mysterious type, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#23.0",
+   "en": "Still, I should count myself lucky just to meet a cute girl. Inuzuka... she might be a surprisingly good girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#24.0",
+   "en": "All night...?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#24.1",
+   "en": "Hm? Oh, I got a little too fired up.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#24.2",
+   "en": "What did you do?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#24.3",
+   "en": "For now, it's a secret from you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#24.4",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#25.0",
+   "en": "Man, that's not like me... I got all heated up without even realizing it.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#25.1",
+   "en": "Well, once in a while. Getting emotional is totally natural for a human. You could even say it makes you more charming.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#26.0",
+   "en": "W-what are you saying! Don't say weird stuff outta nowhere in a place like this!",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#26.1",
+   "en": "I just said what I thought.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#27.0",
+   "en": "Well, when you say it so casually, it doesn't feel bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#28.0",
+   "en": "You're not doing anything dangerous, are you?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#28.1",
+   "en": "Hmph, that tension's irresistible.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#28.2",
+   "en": "Tension, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#29.0",
+   "en": "Oh? Someone's coming.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#29.1",
+   "en": "Aha, I see. Well, I'll pass for today.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#29.2",
+   "en": "Pass on what?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SK009.MSG#29.3",
+   "en": "Shinjo. Sorry, just a sec.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#30.0",
+   "en": "H-hey, what are you gonna do, hiding behind me?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#31.0",
+   "en": "Why did you hide?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#31.1",
+   "en": "Simple. That guy's the type who has contests out on the road. I'm at a disadvantage right now.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#31.2",
+   "en": "I see, so that's why... Well, a wise call.",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#31.3",
+   "en": "I'm so freaking frustrated! Just you wait, next time we meet I'll wipe the floor with you!",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#31.4",
+   "en": "Whoa, scary... What kind of contest are you even having?",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#31.5",
+   "en": "Like I said, it's a secret!",
+   "status": "edited"
+  },
+  {
+   "id": "SK009.MSG#32.0",
+   "en": "Well, see ya... huh, did I just catch her way of talking?",
+   "status": "edited"
+  }
+ ]
+}

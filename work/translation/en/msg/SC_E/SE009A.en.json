@@ -1,0 +1,216 @@
+{
+ "file": "SE009A.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE009A.MSG#0.0",
+   "en": "Good afternoon, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#0.1",
+   "en": "Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#1.0",
+   "en": "Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#1.1",
+   "en": "Were you eating takoyaki again?",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#1.2",
+   "en": "Well, it's so delicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#1.3",
+   "en": "Then you don't have to hide it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#1.4",
+   "en": "...It's sort of a habit.",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#2.0",
+   "en": "Takoyaki, akashiyaki, obanyaki, okonomiyaki... There are all kinds of stalls.",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#3.0",
+   "en": "It's lunchtime, so it's crowded.",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#4.0",
+   "en": "Speaking of food stalls, you think of red lanterns... Is that an old-man way of thinking?",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#5.0",
+   "en": "Beside Komarusaka, there's a small park.",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#5.1",
+   "en": "Apparently it's packed with couples ever since the stall village went up.",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#6.0",
+   "en": "Looks like it's well maintained.",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#7.0",
+   "en": "Shouldn't people clean up their trash properly?",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#7.1",
+   "en": "Eating and leaving the mess behind is no good.",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#8.0",
+   "en": "There are lots of girls on their way home from school.",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#8.1",
+   "en": "...That's odd.",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#8.2",
+   "en": "Isn't it summer vacation right now?",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#9.0",
+   "en": "It's lunchtime, so the guys running the stalls are working at full power.",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#10.0",
+   "en": "Maina is looking this way.",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#11.0",
+   "en": "It's summer vacation... so why is she wearing her uniform?",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#12.0",
+   "en": "I feel like she just hid something in a hurry.",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#13.0",
+   "en": "Is something the matter?",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#13.1",
+   "en": "Didn't you just hide something?",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#13.2",
+   "en": "I-I'm not hiding anything.",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#14.0",
+   "en": "Did something happen at school today?",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#14.1",
+   "en": "Yes, I had career counseling.",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#14.2",
+   "en": "Hmm... Didn't you just hide something, though?",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#14.3",
+   "en": "...I'm not hiding anything...",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#14.4",
+   "en": "Hey, you've got seaweed flakes on your teeth!",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#14.5",
+   "en": "What?!",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#15.0",
+   "en": "You don't have to hide it. I like takoyaki too.",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#15.1",
+   "en": "...I didn't mean to hide it. It's just...",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#15.2",
+   "en": "But?",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#15.3",
+   "en": "I didn't want you to think I was an unladylike girl, Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#15.4",
+   "en": "I'd never think that's unladylike.",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#15.5",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#15.6",
+   "en": "Of course!",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#16.0",
+   "en": "Why don't we eat takoyaki together sometime?",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#16.1",
+   "en": "Yes. Maina will look forward to it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#17.0",
+   "en": "Well, I've got somewhere else to be.",
+   "status": "edited"
+  },
+  {
+   "id": "SE009A.MSG#17.1",
+   "en": "This is a slope, so be careful not to trip on your way down.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,306 @@
+{
+ "file": "SE025A.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE025A.MSG#0.0",
+   "en": "Good afternoon, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#0.1",
+   "en": "Hey, Maina. Out for a stroll?",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#1.0",
+   "en": "This place has a nice feel.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#1.1",
+   "en": "Right? It's one of Maina's favorite places too.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#1.2",
+   "en": "Then you must be a regular.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#2.0",
+   "en": "Why is it called \"Twilight,\" I wonder?",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#2.1",
+   "en": "Maina doesn't know either.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#3.0",
+   "en": "Is it rude to peek in like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#3.1",
+   "en": "Yes, it is.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#4.0",
+   "en": "The sidewalks are wide.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#4.1",
+   "en": "It's built to put pedestrians ahead of cars.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#5.0",
+   "en": "Why are the roads in Yamanote so wide?",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#5.1",
+   "en": "Maina doesn't know. But...",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#5.2",
+   "en": "But?",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#5.3",
+   "en": "Thanks to it, I can stroll leisurely.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#6.0",
+   "en": "Not a speck of trash.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#6.1",
+   "en": "A street-cleaning truck runs through the Yamanote area twice a day.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#6.2",
+   "en": "...Only Yamanote?",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#7.0",
+   "en": "The sky is so blue it feels wide open.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#7.1",
+   "en": "It's lovely weather today, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#7.2",
+   "en": "And hot, on top of that...",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#7.3",
+   "en": "Maina can't stand the heat either.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#8.0",
+   "en": "That summer-sky blue is easy on the eyes.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#8.1",
+   "en": "What have you been looking at all this time?",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#8.2",
+   "en": "...The sky...",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#8.3",
+   "en": "That's a relief.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#8.4",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#8.5",
+   "en": "I started to think you might be seeing something that ordinary people can't.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#8.6",
+   "en": "Come on...",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#9.0",
+   "en": "Can you see a UFO or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#9.1",
+   "en": "No, there's nothing like that flying around.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#9.2",
+   "en": "Maina has never seen a UFO flying yet.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#9.3",
+   "en": "Me neither.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#10.0",
+   "en": "Casual, but properly modest clothes.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#10.1",
+   "en": "Plain, yet the very picture of a rich young lady.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#10.2",
+   "en": "It's always girls like this who get completely taken in by bad guys.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#11.0",
+   "en": "She seems to be in a good mood today.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#11.1",
+   "en": "Did something good happen?",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#12.0",
+   "en": "What's the matter?",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#12.1",
+   "en": "Nothing, really...",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#12.2",
+   "en": "Being stared at like that makes me blush.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#13.0",
+   "en": "Are you here for the cafe too?",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#13.1",
+   "en": "Hee hee, just a stroll today.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#13.2",
+   "en": "Want to join me? For tea or something.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#13.3",
+   "en": "Thank you for the invitation, but I'll take a rain check.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#13.4",
+   "en": "Yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#14.0",
+   "en": "It feels like somebody's calling me from somewhere...",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#14.1",
+   "en": "That's the feeling I have.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#14.2",
+   "en": "Well, well.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#14.3",
+   "en": "Like a \"distant call\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#14.4",
+   "en": "Exactly. You have a nice turn of phrase.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#14.5",
+   "en": "Nah, just a passing thought.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#15.0",
+   "en": "This area is on Maina's walking route.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#15.1",
+   "en": "Normally I'd take a break here...",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#15.2",
+   "en": "but today I just feel like walking on.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#15.3",
+   "en": "I see. Then take care.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#15.4",
+   "en": "Yes. You too, Hayato. Watch out for cars.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#16.0",
+   "en": "Well, I've got somewhere to go too.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#17.0",
+   "en": "Maina's recommendation is the pumpkin pie.",
+   "status": "edited"
+  },
+  {
+   "id": "SE025A.MSG#17.1",
+   "en": "Pumpkin pie, got it. Thanks.",
+   "status": "edited"
+  }
+ ]
+}

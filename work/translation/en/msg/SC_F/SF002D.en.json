@@ -1,0 +1,531 @@
+{
+ "file": "SF002D.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF002D.MSG#0.0",
+   "en": "Welcome, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#0.1",
+   "en": "Hey, Master.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#0.2",
+   "en": "Maki's here too. Are you meeting her?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#0.3",
+   "en": "No, we're not meeting or anything...",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#1.0",
+   "en": "You're not meeting me, but... what, exactly?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#1.1",
+   "en": "Nothiiing.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#2.0",
+   "en": "It's as empty as ever in here.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#2.1",
+   "en": "This place mostly earns its money from the Navy guys at night. It's fine if it's slow in the daytime.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#3.0",
+   "en": "Still, there are so few customers.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#3.1",
+   "en": "Yeah. Maybe people find it hard to come in because of the nighttime image of the American soldiers?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#3.2",
+   "en": "You're right about that.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#3.3",
+   "en": "They're all good guys, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#4.0",
+   "en": "It's polished to an amazing shine. Impressive.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#4.1",
+   "en": "I help out sometimes too, but I can never get it this shiny.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#4.2",
+   "en": "Oh, the Master polishes it himself?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#4.3",
+   "en": "Yeah. But he absolutely won't tell me his secret for polishing it so clean.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#5.0",
+   "en": "There's nobody at the counter.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#6.0",
+   "en": "The Master is polishing glasses. Exactly the same style as always.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#7.0",
+   "en": "By the way, where is the Master from, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#7.1",
+   "en": "I think he said he's from the Dominican Republic?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#7.2",
+   "en": "The Dominican Republic?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#7.3",
+   "en": "Yeah. Apparently he came as a baseball exchange student and just stayed.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#7.4",
+   "en": "But he doesn't look foreign to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#7.5",
+   "en": "He says he's seventh-generation Japanese.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#7.6",
+   "en": "...Hey Maki, that sounds like a total lie to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#8.0",
+   "en": "Most of the tables are still in the setup stage.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#8.1",
+   "en": "Looks like keeping half of them open is plenty.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#9.0",
+   "en": "Huh, is the waiter off today?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#9.1",
+   "en": "Oh, the waiter quit, saying they were going to volunteer for the French Foreign Legion.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#9.2",
+   "en": "T-the Foreign Legion?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#9.3",
+   "en": "Yeah. Apparently it's been their dream since childhood. They saved up enough for the trip to France, so they just disappeared.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#9.4",
+   "en": "Wow, this place sure has ties to the military.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#9.5",
+   "en": "Supposedly the Master saw action in Vietnam back in the day, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#9.6",
+   "en": "...Is that true?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#10.0",
+   "en": "But with the waiter gone, won't they be in a pinch?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#10.1",
+   "en": "They've got proper staff for the night shift, so it seems it's no problem.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#11.0",
+   "en": "Looks like I'm the only customer.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#11.1",
+   "en": "I'm a customer too, technically.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#12.0",
+   "en": "...What?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#12.1",
+   "en": "Oh, nothing. Someone told me to look at the customers.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#12.2",
+   "en": "...Who?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#12.3",
+   "en": "...Who, indeed?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#12.4",
+   "en": "Hayato, you really are strange. Don't you have a screw loose somewhere?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#12.5",
+   "en": "No, I don't think so... probably.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#13.0",
+   "en": "This place suits Maki really well.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#13.1",
+   "en": "Really? That makes me happy. I like this place...",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#14.0",
+   "en": "Please don't do that. If you get her all worked up and it turns into another chicken race... I couldn't take it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#14.1",
+   "en": "Ha ha, that could totally happen, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#15.0",
+   "en": "...What?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#15.1",
+   "en": "No, nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#15.2",
+   "en": "...Don't stare at me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#15.3",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#15.4",
+   "en": "I just... don't know what to do.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#15.5",
+   "en": "You can just smile.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#15.6",
+   "en": "...That, I think I can do.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#16.0",
+   "en": "...Haaah.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#16.1",
+   "en": "Why are you sighing, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#16.2",
+   "en": "Nothing, it's just that all my strength drained out of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#16.3",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#16.4",
+   "en": "It's just that I used to have to stay pretty tense whenever I came here, and now I don't.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#16.5",
+   "en": "...Why did you have to stay so tense?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#16.6",
+   "en": "...No, it's nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#16.7",
+   "en": "Why? I want to know.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#16.8",
+   "en": "...No, it's really not a big deal.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#17.0",
+   "en": "Starting to say it and then backing out is cowardly, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#17.1",
+   "en": "It really isn't a big deal...",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#17.2",
+   "en": "Why can't you say it? Just tell me already.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#17.3",
+   "en": "...Fine. But don't get mad, okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#17.4",
+   "en": "I'll get madder if you don't say it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#17.5",
+   "en": "Actually, there are two reasons. One was the pressure from the American soldiers, like Verhoeven and his buddies.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#17.6",
+   "en": "...And the other?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#17.7",
+   "en": "...You, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#17.8",
+   "en": "Huh, me?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#17.9",
+   "en": "I mean, at first you were pretty prickly, right? And that oddly matched the atmosphere of this place, so it put a lot of pressure on me. Ha ha ha ha ha.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#18.0",
+   "en": "...I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#18.1",
+   "en": "You're not mad?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#18.2",
+   "en": "I have no right to be mad. I was the one making you feel uncomfortable... I really am sorry about that. I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#18.3",
+   "en": "It's fine. It's different now.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#18.4",
+   "en": "...That's true, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#18.5",
+   "en": "I'm really happy about \"now,\" and I want to keep it that way from here on. Of course, only if you don't mind, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#18.6",
+   "en": "Of course I don't mind!",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#18.7",
+   "en": "Then there's no problem at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#18.8",
+   "en": "...So, you forgive me?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#18.9",
+   "en": "Forgive, not forgive... I wasn't mad in the first place.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#19.0",
+   "en": "...I'm sorry. I won't do that again. I promise.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#19.1",
+   "en": "Thanks, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#20.0",
+   "en": "I'm sorry, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#20.1",
+   "en": "It's fine already. Don't worry about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#21.0",
+   "en": "Come to think of it, aren't you going to order something?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#21.1",
+   "en": "Oh, right. Master, one apple juice!",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#21.2",
+   "en": "You really like apple juice, huh, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#21.3",
+   "en": "I guess so.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#22.0",
+   "en": "Oh yeah, you order something too, Maki. My treat.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#22.1",
+   "en": "Really? Then maybe I'll take you up on that?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#22.2",
+   "en": "Go right ahead.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#22.3",
+   "en": "Then... apple juice.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#22.4",
+   "en": "Oh, an unusual order for you, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#22.5",
+   "en": "If it's something Hayato likes, I want to like it too.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#22.6",
+   "en": "...Okay, okay. I've had my fill of you two.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SF002D.MSG#23.0",
+   "en": "Well, I guess I'll head home.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#23.1",
+   "en": "Oh, I'm going to stay a little longer.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#23.2",
+   "en": "See you later, then, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#23.3",
+   "en": "See you, Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#24.0",
+   "en": "I like it too. Especially this place in the daytime, when noisy Verhoeven isn't around.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002D.MSG#24.1",
+   "en": "...Maybe I should tell on you?",
+   "status": "edited"
+  }
+ ]
+}

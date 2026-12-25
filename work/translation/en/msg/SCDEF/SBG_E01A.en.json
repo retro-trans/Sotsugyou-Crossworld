@@ -1,0 +1,101 @@
+{
+ "file": "SBG_E01A.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_E01A.MSG#0.0",
+   "en": "This is the highest spot in Yamanote, with a pretty nice view.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E01A.MSG#1.0",
+   "en": "The shrine is past the torii gate, and the shrine office is next to it.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E01A.MSG#2.0",
+   "en": "Next to the grounds there's a small children's park.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E01A.MSG#3.0",
+   "en": "I've hardly ever seen kids playing there, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E01A.MSG#4.0",
+   "en": "The view's great, but tourists almost never come.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E01A.MSG#5.0",
+   "en": "It's what you'd call a hidden gem.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E01A.MSG#6.0",
+   "en": "Apparently this shrine was built on a hill by the sea to pray for the safety of ships.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E01A.MSG#7.0",
+   "en": "But now it's completely surrounded by land.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E01A.MSG#8.0",
+   "en": "Time sure flies.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E01A.MSG#9.0",
+   "en": "But watch out for the old geezer here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E01A.MSG#10.0",
+   "en": "Frankly, he's no ordinary guy.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E01A.MSG#11.0",
+   "en": "You'll find out soon enough just how far from ordinary he is.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E01A.MSG#12.0",
+   "en": "Megumi works here as a shrine maiden.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E01A.MSG#13.0",
+   "en": "And it's not a part-time job, either.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E01A.MSG#14.0",
+   "en": "She's a real, full-time shrine maiden, which is rare these days.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E01A.MSG#15.0",
+   "en": "Oh, her real job is being a student.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E01A.MSG#16.0",
+   "en": "Anyway, looks like she's not here today.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E01A.MSG#17.0",
+   "en": "Hanging around here is a waste of time. Let's try somewhere else.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E01A.MSG#18.0",
+   "en": "Let's go check around back.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "file": "SM031.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM031.MSG#0.0",
+   "en": "Hey, if it isn't Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#0.1",
+   "en": "Hey!",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#1.0",
+   "en": "What's up, Hayato? Looking for something?",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#1.1",
+   "en": "No, I was just thinking this place is lively no matter when you come.",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#1.2",
+   "en": "Yeah. I like places with lots of people like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#2.0",
+   "en": "Do you come here a lot, Ryu?",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#2.1",
+   "en": "Yeah. I come when I've got nothing to do.",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#2.2",
+   "en": "When you've got nothing to do, huh. You don't come here to shop?",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#2.3",
+   "en": "Not really, I don't have much money anyway...",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#3.0",
+   "en": "He's my best friend.",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#3.1",
+   "en": "Hey, can we drop the \"best friend\" thing? It's just kind of... you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#4.0",
+   "en": "Ryu is a master of iaido and jujutsu. Frankly, he's insanely strong in a fight. ...Are you still keeping up with the iaido and jujutsu?",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#4.1",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#5.0",
+   "en": "So what are you doing here, Hayato? Shopping?",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#5.1",
+   "en": "No, I don't have any particular reason. What about you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#5.2",
+   "en": "I'm just keeping an acquaintance company.",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#5.3",
+   "en": "Oh yeah? Who's this acquaintance? Your girlfriend or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#5.4",
+   "en": "Ha, it's nothing like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#5.5",
+   "en": "Then I'd better not get in the way.",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#5.6",
+   "en": "I said it's nothing like that, didn't I?",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#6.0",
+   "en": "What kind of person is this acquaintance? Introduce us.",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#6.1",
+   "en": "Not someone worth introducing.",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#7.0",
+   "en": "Well, I guess I'll get going.",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#7.1",
+   "en": "Oh, where are you headed?",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#7.2",
+   "en": "Nowhere in particular. I'm just going to wander around.",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#7.3",
+   "en": "I see. Later, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#8.0",
+   "en": "...Tch. Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#8.1",
+   "en": "Hey, Ryu, hear me out.",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#9.0",
+   "en": "This is no time to be looking around!",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#10.0",
+   "en": "He's glaring at me like I killed his parents.",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#10.1",
+   "en": "...Pretty much the same thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#11.0",
+   "en": "Man, I have to make him understand somehow.",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#12.0",
+   "en": "Hey, Ryu, listen. Megumi and I...",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#12.1",
+   "en": "Shut up! You want me to kill you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#12.2",
+   "en": "...It's no use. He won't even listen.",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#13.0",
+   "en": "Stay away from my sister. For old times' sake, since we used to be buddies, promise me right now and I'll let it slide.",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#13.1",
+   "en": "I already told you before. No.",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#13.2",
+   "en": "...Is that so. I'll let you walk this time, but one day we're settling this.",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#14.0",
+   "en": "Get out of my sight. Disappear!",
+   "status": "edited"
+  },
+  {
+   "id": "SM031.MSG#14.1",
+   "en": "...I'd better leave for now.",
+   "status": "edited"
+  }
+ ]
+}

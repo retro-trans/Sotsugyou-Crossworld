@@ -1,0 +1,156 @@
+{
+ "file": "SM062.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM062.MSG#0.0",
+   "en": "Hello, Fieldscape.",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#0.1",
+   "en": "Hello, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#0.2",
+   "en": "Huh? M-Mom?",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#0.3",
+   "en": "So how are things over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#0.4",
+   "en": "Nothing special. Same old days.",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#0.5",
+   "en": "Then why don't you come home? Let's go somewhere together.",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#0.6",
+   "en": "I guess... yeah. Maybe going out somewhere with Mom once in a while wouldn't be bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#0.7",
+   "en": "Okay, I'll come home.",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#0.8",
+   "en": "Good. Then take care on the way.",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#0.9",
+   "en": "Yeah. See you then.",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#1.0",
+   "en": "I went back to my family home the next day.",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#1.1",
+   "en": "And just like that, my summer was over.",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#1.2",
+   "en": "The trip with Mom? It was fun. A lot more fun than my days in Yokohama, anyway.",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#1.3",
+   "en": "Not that life in Yokohama was bad. I even got some data for my airplanes.",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#1.4",
+   "en": "All things considered, it wasn't a bad summer.",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#2.0",
+   "en": "Hayato! So this is where you were!",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#2.1",
+   "en": "W-what's the matter, Unc?",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#2.2",
+   "en": "Don't \"what's the matter\" me! You plan to goof off all summer long?",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#2.3",
+   "en": "It's summer vacation. A little goofing off is fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#2.4",
+   "en": "You fool! Give a thought to my position, will you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#2.5",
+   "en": "...You were a hellraiser when you were young, too, Unc.",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#2.6",
+   "en": "That's a different matter! And you, you're always...",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#2.7",
+   "en": "Okay. Okay, I get it. I'll go home, all right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#2.8",
+   "en": "Good, let's go home together.",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#2.9",
+   "en": "Yeah, yeah...",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#3.0",
+   "en": "Huh, there's a message on the answering machine.",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#4.0",
+   "en": "Hello, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#4.1",
+   "en": "Huh? M-Mom?",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#4.2",
+   "en": "How are you doing? Are you doing well? Summer vacation is almost over, so why don't you come home soon? Let's go somewhere together. Well then, I'll be waiting to hear from you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM062.MSG#5.0",
+   "en": "I guess... yeah. Maybe going out somewhere with Mom once in a while wouldn't be bad.",
+   "status": "edited"
+  }
+ ]
+}

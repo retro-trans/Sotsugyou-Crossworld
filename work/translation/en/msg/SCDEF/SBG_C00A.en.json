@@ -1,0 +1,106 @@
+{
+ "file": "SBG_C00A.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_C00A.MSG#0.0",
+   "en": "As expected of the biggest Chinatown in Japan. What a crowd.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00A.MSG#1.0",
+   "en": "There are all kinds of shops, from tiny ones to outrageously luxurious places.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00A.MSG#2.0",
+   "en": "They even have dim sum specialty shops. With this many choices, I can't decide where to look.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00A.MSG#3.0",
+   "en": "Oh, that's got char siu on it. Looks delicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00A.MSG#4.0",
+   "en": "I love it when food's hanging in the shop front. It just looks so tasty.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00A.MSG#5.0",
+   "en": "When you talk about Chinatown street stalls, you can't leave out pork buns.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00A.MSG#6.0",
+   "en": "Huh? That stall over there is huge. They sell all kinds of things, not just pork buns. Even skewered shumai.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00A.MSG#7.0",
+   "en": "There's a lot I want to eat, but my wallet isn't exactly warm. Gotta hold back here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00A.MSG#8.0",
+   "en": "Okay, think hard, Hayato. Is it really okay to eat skewered shumai here?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00A.MSG#8.1",
+   "en": "Maybe I'll meet a cute girl after this and end up on a date or something. Wouldn't it be better to keep a little cash in reserve?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00A.MSG#9.0",
+   "en": "What am I doing agonizing over a lousy skewer of shumai? At this rate, there's no way I'll ever fly.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00A.MSG#10.0",
+   "en": "Excuse me, one of those skewered shumai, please.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00A.MSG#10.1",
+   "en": "One skewered shumai! Here you go, 500 yen!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00A.MSG#10.2",
+   "en": "500 yen? That's pricier than I thought. Here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00A.MSG#10.3",
+   "en": "Thank you.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00A.MSG#10.4",
+   "en": "...Delicious! I'm glad I bought it after all. But my wallet's lighter again now.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00A.MSG#11.0",
+   "en": "It won't fill me up, but I'll stop eating now.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00A.MSG#12.0",
+   "en": "Maybe I should eat something. But I don't want to spend too much money...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00A.MSG#13.0",
+   "en": "At night, it might show a different face. I'll come again.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00A.MSG#14.0",
+   "en": "It looks kind of expensive, but let's go in.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "file": "SBG_G02B.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_G02B.MSG#0.0",
+   "en": "At night, the number of bikes and cars goes way up.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G02B.MSG#1.0",
+   "en": "There are a lot of spectators. Do some of them have favorite riders?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G02B.MSG#2.0",
+   "en": "There doesn't seem to be a fixed start or finish, but everyone's trying to pass the machine ahead. Running here is the race itself.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G02B.MSG#3.0",
+   "en": "That's a Honda NS400 over there. And in Rothmans colors, no less. They've got some pretty old machines running, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G02B.MSG#4.0",
+   "en": "Cars and bikes running the same course at the same time would never happen normally. I guess that's the beauty of a street race like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G02B.MSG#5.0",
+   "en": "Whoa, they're passing by so close! What a rush! It makes me want to lean out and join in.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G02B.MSG#6.0",
+   "en": "Huh? There's a crack here. Is it okay? You never know, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G02B.MSG#7.0",
+   "en": "Everybody's glued to the action. Oh, some guys are timing the runs. And some have formed teams.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G02B.MSG#8.0",
+   "en": "Lots of couples. But there seem to be all-guy groups and all-girl teams, too. Maybe I'll work up the nerve to talk to somebody?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G02B.MSG#9.0",
+   "en": "Maybe I'll run into someone I know... nah, no way.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G02B.MSG#10.0",
+   "en": "What about crashing the race on a bicycle? With my golden legs, I should be able to hit 80 kph. I think I could put up a decent fight... but that's just a dream.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G02B.MSG#10.1",
+   "en": "Just so you know, the 80 kph thing was a joke.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G02B.MSG#11.0",
+   "en": "Um, excuse me.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G02B.MSG#12.0",
+   "en": "Hey, excuse me!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G02B.MSG#13.0",
+   "en": "They can't hear me.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G02B.MSG#14.0",
+   "en": "It's getting late. Time to head home.",
+   "status": "edited"
+  }
+ ]
+}

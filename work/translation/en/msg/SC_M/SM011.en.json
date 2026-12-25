@@ -1,0 +1,528 @@
+{
+ "file": "SM011.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM011.MSG#0.0",
+   "en": "Wow, they're racing, they're really racing. Night's different, for sure.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#0.1",
+   "en": "......Huh? Isn't that F1 driver Osamu Hamada over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#1.0",
+   "en": "...Excuse me, are you F1 driver Mr. Hamada?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#1.1",
+   "en": "I am. And you are?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#1.2",
+   "en": "Why are you in a place like this? Isn't the German Grand Prix about to start?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#1.3",
+   "en": "It is, but, well, there are various reasons... And you are?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#1.4",
+   "en": "Oh, I'm Hayato Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#1.5",
+   "en": "Hayato, is it? Nice to meet you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#1.6",
+   "en": "If you don't mind, please tell me. Why are you here?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#1.7",
+   "en": "Hmm... Well, why not. Actually, I'm looking for a driver who might be useful.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#1.8",
+   "en": "A driver who might be useful?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#1.9",
+   "en": "My team, Ono Racing, is looking for a test driver. I figured a place like this might have someone hungry.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#1.10",
+   "en": "Wow... But is it okay to blab all that?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#1.11",
+   "en": "It's fine. In return, if you know anyone, let me know.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#1.12",
+   "en": "Okay......",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#2.0",
+   "en": "Wow, they're racing, they're really racing. Night's different, for sure.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#2.1",
+   "en": "......Huh? Isn't that Osamu over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#3.0",
+   "en": "Osamu!",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#3.1",
+   "en": "Hey, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#4.0",
+   "en": "Well, if it isn't Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#4.1",
+   "en": "...Osamu, actually I know a driver in F3000.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#4.2",
+   "en": "Oh? Who?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#4.3",
+   "en": "Nishikawa...",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#4.4",
+   "en": "Could you mean Maki Nishikawa? You know her?!",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#4.5",
+   "en": "Yeah, thanks to her, we've gotten pretty close.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#4.6",
+   "en": "Can you introduce me? I really want to meet her. I hear she's a beauty, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#4.7",
+   "en": "Got it. Leave the arrangements to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#5.0",
+   "en": "Hey, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#5.1",
+   "en": "Oh, hi.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#5.2",
+   "en": "I met Nishikawa.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#5.3",
+   "en": "Oh, you did? So how was she?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#5.4",
+   "en": "As expected of someone trained in F3000. Hard to believe she's a girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#5.5",
+   "en": "So you'll scout her as a test driver?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#5.6",
+   "en": "No, I want her to aim higher than that.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#5.7",
+   "en": "Higher than that... Don't tell me?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#5.8",
+   "en": "I want her to fight in F1 alongside me, as Ono Racing's second driver.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#5.9",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#5.10",
+   "en": "Of course, it's not an immediate hire. I want to make the final decision after seeing her results this season. Management mostly agrees with my opinion.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#5.11",
+   "en": "Wow, you did it, Maki...",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#5.12",
+   "en": "So I still have to look for test driver candidates, though... By the way, is that Nishikawa your girlfriend?",
+   "spk": "Osamu",
+   "note": "source labels this line Hayato, but it is spoken by Osamu; speaker overridden",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#5.13",
+   "en": "Uh, no, well, sort of, ha ha.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#5.14",
+   "en": "She's a good girl. Take care of her.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#5.15",
+   "en": "Uh, yes...",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#5.16",
+   "en": "Oh, right, seeing that look in your eyes reminds me. I promise I won't lay a hand on her. If this works out, I'll see her purely as a driver.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#5.17",
+   "en": "I see, I'm relieved to hear that.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#5.18",
+   "en": "...Your attitude changed so blatantly, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#6.0",
+   "en": "That VF is running nicely...",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#6.1",
+   "en": "Oh, you've got a good eye. But what I'm looking for is the four-wheeled kind.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#6.2",
+   "en": "I figured.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#6.3",
+   "en": "Bikes and cars are quite different, so I can't scout a rider.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#7.0",
+   "en": "What the heck is that? Don't ride a scooter in a place like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#7.1",
+   "en": "A-a-a-watch out!",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#8.0",
+   "en": "Will that rider be okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#8.1",
+   "en": "Well, I don't think it's life-threatening. They plowed into a urethane cushion.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#8.2",
+   "en": "That's all it takes?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#8.3",
+   "en": "Yes, at that speed.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#8.4",
+   "en": "Osamu, you race in a world over 300 kilometers an hour, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#8.5",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#8.6",
+   "en": "Aren't you scared? If you crash, your life's in danger, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#8.7",
+   "en": "I'd be lying if I said I wasn't scared. But beyond that fear lies my dream.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#8.8",
+   "en": "A dream?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#8.9",
+   "en": "Yes. My dreams, my hopes, everything is out there on the circuit. Knowing that, I can't help but chase it... It's a cruel fate.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#8.10",
+   "en": "...Somehow, I feel like I really understand that.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#8.11",
+   "en": "I see. That makes me happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#9.0",
+   "en": "How about that GT-R?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#9.1",
+   "en": "Hmm, it's not making full use of the car's performance. That 86 over there is better.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#9.2",
+   "en": "The Levin?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#9.3",
+   "en": "Yeah. It slides the rear wheels well. But it's not a racing-style drive.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#9.4",
+   "en": "Huh... I can't really tell.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#10.0",
+   "en": "To an amateur's eyes, they all look fast, though?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#10.1",
+   "en": "...Unfortunately, none of them is very good. And none is super aggressive, either. They're all so-so, just passing grades, I'd say.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#10.2",
+   "en": "What about that Fiat?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#10.3",
+   "en": "The agility of the three-door Ritmo is just so-so, I'd say. I wish it ran a bit crisper.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#11.0",
+   "en": "Did you find anyone that meets your standards?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#11.1",
+   "en": "Hmm, sadly, no.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#12.0",
+   "en": "Slender-looking, but what's inside must be extraordinary. They say you can't make it unless you're almost arrogant.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#13.0",
+   "en": "Osamu, why did you become a driver?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#13.1",
+   "en": "Huh? Well, drivers are popular, aren't they?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#13.2",
+   "en": "That's all?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#13.3",
+   "en": "Yeah. Is that wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#13.4",
+   "en": "Sigh. Well, fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#14.0",
+   "en": "So did you get popular after becoming a driver?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#14.1",
+   "en": "Pretty much. Jackpot.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#14.2",
+   "en": "Girls squealing over you and everything, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#14.3",
+   "en": "Yeah. It's crazy.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#14.4",
+   "en": "Wow, maybe I'll become a driver.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#14.5",
+   "en": "Do you do any motorsports?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#14.6",
+   "en": "No, nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#14.7",
+   "en": "......Starting now would be a bit difficult. This world is pretty harsh.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#14.8",
+   "en": "I figured.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#15.0",
+   "en": "Well, F1 driver isn't the only popular job. You still have a chance.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#15.1",
+   "en": "Hmm, what job would be good?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#15.2",
+   "en": "How about actor? If you make it big, you'd be popular, wouldn't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#15.3",
+   "en": "W-w-what about a pilot?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#15.4",
+   "en": "Hmm, as a fighter pilot you might not meet many people... Oh, right, as an airliner pilot, you might get friendly with the stewardesses.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#15.5",
+   "en": "Hmm, airliner, huh......",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#15.6",
+   "en": "Do you want to be a pilot?",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#15.7",
+   "en": "Yes. Flying in the sky is my dream.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#15.8",
+   "en": "I see...... Pilot is a wonderful profession too. Do your best.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#15.9",
+   "en": "Yes, thank you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#16.0",
+   "en": "He's a ladies' man, but he seems solid at the core. He has a real goal, and above all, the way he watches the racers is deadly serious. No wonder he's survived the F1 circus.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#17.0",
+   "en": "Maybe I'll go check out the pier.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#18.0",
+   "en": "Well, see you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM011.MSG#18.1",
+   "en": "Yeah. Let's meet again.",
+   "status": "edited"
+  }
+ ]
+}

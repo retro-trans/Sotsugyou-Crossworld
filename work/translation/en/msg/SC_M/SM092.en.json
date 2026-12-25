@@ -1,0 +1,241 @@
+{
+ "file": "SM092.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM092.MSG#0.0",
+   "en": "She's late...",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#0.1",
+   "en": "It's already the time we agreed on.",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#1.0",
+   "en": "There's a faint 60s atmosphere hanging around the place.",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#1.1",
+   "en": "In the middle of the rotary in front of the station there's a small park, often used by couples as a meeting spot.",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#1.2",
+   "en": "At this time of day, there's nobody waiting for anyone, of course.",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#2.0",
+   "en": "I hear this station building is going to be torn down soon for renovations. Which means that even if I come back here next year, I'll never see this view again.",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#2.1",
+   "en": "I'll keep it in my heart so I don't forget.",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#2.2",
+   "en": "A scene of youth that I'll never get to see again...",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#2.3",
+   "en": "...Nailed it!",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#3.0",
+   "en": "This nostalgic station is gone after this year, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#4.0",
+   "en": "A shabby ramen shop, the kind every station front has.",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#4.1",
+   "en": "Water is self-service, and if you try to sit at a table by yourself, they tell you, 'If you're alone, please take a counter seat'...",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#4.2",
+   "en": "The customers are beefy guys who work at the port and salarymen worn out by life...",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#4.3",
+   "en": "It must be that kind of place.",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#4.4",
+   "en": "I'm sure it is.",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#5.0",
+   "en": "Places like this are always either amazingly good or awful. No in-between.",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#5.1",
+   "en": "I'm praying it's good.",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#6.0",
+   "en": "When the station gets renovated, will this ramen shop get torn down too? That's kind of a shame.",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#6.1",
+   "en": "That's enough ramen-shop gazing.",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#6.2",
+   "en": "It's not like I'm going to eat at this place anyway.",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#7.0",
+   "en": "I wonder if Cindy's around.",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#7.1",
+   "en": "Well, she stands out, so there's no way I'd mistake her.",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#7.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#7.3",
+   "en": "Anyway, she doesn't seem to be in sight.",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#8.0",
+   "en": "There! That blonde hair is definitely Cindy!",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#8.1",
+   "en": "Heeey, Cindy!",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#8.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#8.3",
+   "en": "It was just some delinquent girl who dyed her hair...",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#9.0",
+   "en": "I'm getting tired of looking, seriously.",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#10.0",
+   "en": "Well, patiently waiting is what makes a man a man.",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#11.0",
+   "en": "...She's not coming.",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#11.1",
+   "en": "What on earth happened?",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#12.0",
+   "en": "I've been waiting about an hour by now, haven't I?",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#12.1",
+   "en": "What happened? I hope she wasn't in a traffic accident or something.",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#12.2",
+   "en": "Should I wait another hour?",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#13.0",
+   "en": "All right, I'll settle in and wait.",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#14.0",
+   "en": "...She's not coming.",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#14.1",
+   "en": "What on earth happened?",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#14.2",
+   "en": "Maybe I should just go home.",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#15.0",
+   "en": "You're keeping me waiting way too long...",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#15.1",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#15.2",
+   "en": "I'm going home.",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#16.0",
+   "en": "Oh, rain...",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#17.0",
+   "en": "Looks like Cindy isn't coming, so I'll head home.",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#18.0",
+   "en": "Looks like Cindy isn't coming, so I'll head home.",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#18.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SM092.MSG#18.2",
+   "en": "Did I get stood up...?",
+   "status": "edited"
+  }
+ ]
+}

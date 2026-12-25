@@ -1,0 +1,66 @@
+{
+ "file": "SC095A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC095A.MSG#0.0",
+   "en": "Hey! Looks like you graduated safely.",
+   "status": "edited"
+  },
+  {
+   "id": "SC095A.MSG#0.1",
+   "en": "Shin-chan! When did you get back to Naka Ward?",
+   "status": "edited"
+  },
+  {
+   "id": "SC095A.MSG#0.2",
+   "en": "Yesterday.",
+   "status": "edited"
+  },
+  {
+   "id": "SC095A.MSG#0.3",
+   "en": "You could've called me!",
+   "status": "edited"
+  },
+  {
+   "id": "SC095A.MSG#0.4",
+   "en": "Well, I got in at night, so I figured it'd be a bother. So, want to have a meal together now?",
+   "status": "edited"
+  },
+  {
+   "id": "SC095A.MSG#0.5",
+   "en": "Hmm. Thanks for asking, but... sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SC095A.MSG#0.6",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SC095A.MSG#0.7",
+   "en": "I've got plans with friends today...",
+   "status": "edited"
+  },
+  {
+   "id": "SC095A.MSG#0.8",
+   "en": "Then how about tomorrow?",
+   "status": "edited"
+  },
+  {
+   "id": "SC095A.MSG#0.9",
+   "en": "Sorry. Starting tomorrow, I have to help my mom out.",
+   "status": "edited"
+  },
+  {
+   "id": "SC095A.MSG#0.10",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SC095A.MSG#0.11",
+   "en": "Bye then, Shin-chan. Bye-bye!",
+   "status": "edited"
+  }
+ ]
+}

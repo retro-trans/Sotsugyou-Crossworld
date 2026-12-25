@@ -1,0 +1,116 @@
+{
+ "file": "SBG_G01A.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_G01A.MSG#0.0",
+   "en": "A guy standing alone on the pier... doesn't even make a good picture.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01A.MSG#1.0",
+   "en": "The sea breeze feels nice.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01A.MSG#2.0",
+   "en": "Why did I even come here? Wanting some sea breeze, I must be getting a little sentimental.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01A.MSG#3.0",
+   "en": "That's a high-speed passenger ship.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01A.MSG#4.0",
+   "en": "Ships are great. They can sail freely across the sea...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01A.MSG#4.1",
+   "en": "Not that they come anywhere close to airplanes, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01A.MSG#5.0",
+   "en": "Why is the sea in Yokohama so dirty?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01A.MSG#6.0",
+   "en": "Huh? There's somebody painting over there. Even with a sea this dirty, is there something about it worth painting?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01A.MSG#7.0",
+   "en": "The sea, huh. The sky and the sea are totally different, but somehow alike. I can't help being drawn to it.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01A.MSG#8.0",
+   "en": "Maybe I'll come back in the middle of the night. I'd like to see the races, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01A.MSG#9.0",
+   "en": "They say drag races happen here in the middle of the night... Maybe this place is kind of sketchy.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01A.MSG#10.0",
+   "en": "I'll talk to the old guy who's painting. Excuse me!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01A.MSG#10.1",
+   "en": "Yes, yes, what can I do for you?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01A.MSG#10.2",
+   "en": "What are you painting?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01A.MSG#10.3",
+   "en": "Yes, yes, the sea.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01A.MSG#10.4",
+   "en": "You think even a sea like this is beautiful?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01A.MSG#10.5",
+   "en": "Yes, yes, it's beautiful. It's a sea where so many people work, you see. People's hearts, their sweat, all their feelings, shining brightly.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01A.MSG#10.6",
+   "en": "Their dreams, too?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01A.MSG#10.7",
+   "en": "Yes, yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01A.MSG#10.8",
+   "en": "I see. Dreams, shining...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01A.MSG#11.0",
+   "en": "Because dreams are beautiful, huh. Maybe that's why I thought it was like the sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G01A.MSG#12.0",
+   "en": "I'll try coming back at night. Maybe I'll see a different side of it.",
+   "status": "edited"
+  }
+ ]
+}

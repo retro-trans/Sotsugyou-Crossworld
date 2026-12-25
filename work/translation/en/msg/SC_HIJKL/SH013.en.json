@@ -1,0 +1,286 @@
+{
+ "file": "SH013.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SH013.MSG#0.0",
+   "en": "Well, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#0.1",
+   "en": "Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#0.2",
+   "en": "What happened to helping Kamijo?",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#0.3",
+   "en": "I'm off tonight.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#0.4",
+   "en": "Isn't it more like \"off tonight, too\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#0.5",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#1.0",
+   "en": "Yokohama's signature exotic spot: Yokohama Chinatown.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#2.0",
+   "en": "The shop-front displays in Chinatown are amazing.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#2.1",
+   "en": "Dragons and tigers, of course, and lately there are even pandas.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#2.2",
+   "en": "The primary reds, golds, and greens dazzle the eyes.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#2.3",
+   "en": "They're like totem poles built out of folk crafts, or something.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#3.0",
+   "en": "The exotic neon and decorations glitter brilliantly.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#3.1",
+   "en": "A town that gives visitors an atmosphere beyond time and place...",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#3.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#4.0",
+   "en": "At this hour, salarymen on their way home from work and old guys out entertaining clients really stand out.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#5.0",
+   "en": "If I listen closely, I can hear languages other than Japanese, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#5.1",
+   "en": "Maybe I should master at least one foreign language, starting now...",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#6.0",
+   "en": "Being one of Yokohama's top tourist spots, all sorts of languages are flying around.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#6.1",
+   "en": "After all, people from all over the world are here for the event right now...",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#7.0",
+   "en": "Could dinner tonight be Chinese?",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#7.1",
+   "en": "I wonder how much she'll eat...",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#7.2",
+   "en": "She might turn out to be a big eater, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#8.0",
+   "en": "What kind of food does a rich young lady like Reiko eat?",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#8.1",
+   "en": "She probably throws her money around on something outrageous.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#8.2",
+   "en": "...Is that a prejudice?",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#9.0",
+   "en": "Why is she in her uniform?",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#9.1",
+   "en": "A rich young lady like her wearing nothing but a uniform... I wonder if there's some reason.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#10.0",
+   "en": "Good evening, Shinjo. I see you're still walking around town alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#10.1",
+   "en": "I'm not into parading around with bodyguards, like you, Reiko.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#11.0",
+   "en": "Where would such people be?",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#11.1",
+   "en": "In the shadow of that shop, in the crowd at the food stalls, behind the utility pole, and then...",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#11.2",
+   "en": "...That's enough.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#12.0",
+   "en": "They're probably my father's doing anyway.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#12.1",
+   "en": "Your dad's?",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#12.2",
+   "en": "I don't have any real freedom.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#12.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#12.4",
+   "en": "No matter how free I may seem, I'm still only in the palm of my father's hand...",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#12.5",
+   "en": "Reiko...",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#12.6",
+   "en": "I don't need your sympathy.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#13.0",
+   "en": "This, too, is the duty of someone born with everything they should have.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#13.1",
+   "en": "She's pretty matter-of-fact about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#14.0",
+   "en": "And what brings you to Chinatown, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#14.1",
+   "en": "To look for a good place to eat.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#14.2",
+   "en": "Then don't rely on guidebooks.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#14.3",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#14.4",
+   "en": "Searching on your own two feet is the secret to finding a delicious restaurant.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#14.5",
+   "en": "That's a surprise.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#14.6",
+   "en": "What is?",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#14.7",
+   "en": "That we think the same way.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#14.8",
+   "en": "Oh please. I don't agree with you. You agree with me.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#14.9",
+   "en": "Is that so.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#15.0",
+   "en": "Well, I'll be going.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#15.1",
+   "en": "Of course. If you stand here chatting with me and my bodyguards glare at you, you'll be in trouble.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#15.2",
+   "en": "True enough.",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#16.0",
+   "en": "Now then, where should I go?",
+   "status": "edited"
+  },
+  {
+   "id": "SH013.MSG#17.0",
+   "en": "Well then, time for a taste test.",
+   "status": "edited"
+  }
+ ]
+}

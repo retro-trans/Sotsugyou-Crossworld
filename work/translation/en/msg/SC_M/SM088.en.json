@@ -1,0 +1,336 @@
+{
+ "file": "SM088.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM088.MSG#0.0",
+   "en": "Huh? Looks like there's a commotion at that food stall. Let me take a peek.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#1.0",
+   "en": "Hey, customers! Pay up, will you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#1.1",
+   "en": "Huh? We paid just fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#1.2",
+   "en": "You're short. My takoyaki is four hundred yen. You bought two and paid seven hundred. That's a hundred short!",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#1.3",
+   "en": "Hold on, we paid just fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#1.4",
+   "en": "You did not! Honestly, jokes are something you should keep to your faces.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#1.5",
+   "en": "What was that, huh?!",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#1.6",
+   "en": "Easy, Akira. First we ought to teach this girl the rules of business.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#1.7",
+   "en": "The rules of business?",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#1.8",
+   "en": "Exactly.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#1.9",
+   "en": "...Oh? That's interesting. Go on, teach me these rules of business.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#1.10",
+   "en": "Hey, Akira. When we paid, this girl checked it properly, didn't she?",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#1.11",
+   "en": "Yeah, I remember. And she even said, \"Thanks, come again!\"",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#1.12",
+   "en": "...You guys, you paid up to four hundred and then asked \"What time is it?\" That's not a thing! I was only joking along! What idiot takes that seriously?",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#1.13",
+   "en": "...What time is it? ...Oh, I get it. It's that \"Toki Soba\" routine. They probably paid a hundred yen at a time up to four hundred and asked \"What time is it?\" Then she answers \"five,\" so they keep going with six hundred, seven hundred, eight hundred. In the end, they come out a hundred yen ahead. Stylish, you could say, but still cheap.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM088.MSG#1.14",
+   "en": "...So, with that, we'll be on our way.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#1.15",
+   "en": "H-hey, hold on!",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#1.16",
+   "en": "Come on, clingy girls get hated, sweetheart.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#1.17",
+   "en": "Don't be stupid! Stop mumbling and pay the other hundred yen properly!",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#1.18",
+   "en": "Shut up already. Should we take her out?",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#1.19",
+   "en": "You should've just kept quiet.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#1.20",
+   "en": "What, you wanna fight? Funny. I'll take on both of you at once. Bring it on!",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#1.21",
+   "en": "One girl against three punks. If I don't help, I'm no man... Haaah!",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#2.0",
+   "en": "Ngh... ugh... W-what happened... Mmm... my side hurts like crazy... but there's a nice feeling...",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.0",
+   "en": "...U-ugh.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.1",
+   "en": "...Oh? You've come to, have you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.2",
+   "en": "W-where am I... What day is it... Who art thou?",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.3",
+   "en": "Quit pretending you've got amnesia. You jumped in between me and the thugs and got beaten up by both sides.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.4",
+   "en": "...Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.5",
+   "en": "Yeah, really. I was shocked, wondering what was going on.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.6",
+   "en": "...Man, how pathetic.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.7",
+   "en": "Ha ha, really, how pathetic.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.8",
+   "en": "Don't say it so bluntly... By the way, what about those guys?",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.9",
+   "en": "Those guys?",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.10",
+   "en": "The trio.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.11",
+   "en": "Oh, them? I got the full payment out of them and sent them packing. You're the only one left.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.12",
+   "en": "...I'm embarrassed.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.13",
+   "en": "You looked like a real fool.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.14",
+   "en": "No, I never thought I'd get knocked out by those guys' wimpy punches. Especially that body blow to my right side, it's still killing me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.15",
+   "en": "Oh, sorry. That was my straight punch.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.16",
+   "en": "......Seriously?",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.17",
+   "en": "Y-yeah. But, you know, you were cool.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.18",
+   "en": "What do you mean?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM088.MSG#3.19",
+   "en": "Everyone around just watched in silence. You were the only one who jumped in.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.20",
+   "en": "Still, jumping in and getting beaten is the height of pathetic.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.21",
+   "en": "Not at all. It's just...",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.22",
+   "en": "But?",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.23",
+   "en": "No matter what, don't you think staying on my lap like this forever is kind of pathetic?",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.24",
+   "en": "...Sorry. Having a lap pillow from a girl this cute is just too good a deal.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.25",
+   "en": "C-cute? Don't tease people!",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.26",
+   "en": "I mean it. Unless it's something really big, I don't lie.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.27",
+   "en": "Something really big, huh... Well, fine. It doesn't feel bad to hear that.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.28",
+   "en": "That's right. Ahh, a girl's lap is a great thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.29",
+   "en": "Snuggle, snuggle, snuggle.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#3.30",
+   "en": "......Knock it off, or I'll whack you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#4.0",
+   "en": "Maybe I got a little carried away.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#4.1",
+   "en": "Totally. Anyway, I'll say thanks. Thank you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#4.2",
+   "en": "No... it was nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#4.3",
+   "en": "Well then, I'm off.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#4.4",
+   "en": "U-um, could you tell me your name?",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#4.5",
+   "en": "? Mine?",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#4.6",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#4.7",
+   "en": "When you ask someone's name, you give yours first.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#4.8",
+   "en": "Oh, right. I'm Hayato Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#4.9",
+   "en": "I'm Saori. Saori Inuzuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SM088.MSG#5.0",
+   "en": "Inuzuka, huh...",
+   "status": "edited"
+  }
+ ]
+}

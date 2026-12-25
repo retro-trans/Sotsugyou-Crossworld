@@ -1,0 +1,531 @@
+{
+ "file": "SA012D.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA012D.MSG#0.0",
+   "en": "A clear view puts you in a good mood.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#0.1",
+   "en": "Overflowing morning sun, the sea reflecting the blue sky, and a gentle breeze.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#0.2",
+   "en": "Seeking a moment of coolness on the Bay Bridge in the morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#0.3",
+   "en": "...Yeah, that might be a bit lame... of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#0.4",
+   "en": "It really is lame.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#1.0",
+   "en": "Whoa! How long have you been there?!",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#1.1",
+   "en": "Let's see, since about \"Overflowing morning sun...\" or so, Poet Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#1.2",
+   "en": "...Noooo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#1.3",
+   "en": "Not very elegant for a morning poem.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#1.4",
+   "en": "I never thought I'd hear you use the word \"elegant,\" Kiyomi...",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#1.5",
+   "en": "What exactly do you think of me?",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#2.0",
+   "en": "What a huge bridge...",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#2.1",
+   "en": "Don't act impressed by the obvious.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#2.2",
+   "en": "Well, excuse me.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#2.3",
+   "en": "Nobody said you were wrong, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#3.0",
+   "en": "With a view like this, it'd make a perfectly good sightseeing route.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#3.1",
+   "en": "Want to ride around it together sometime?",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#3.2",
+   "en": "That sounds nice.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#3.3",
+   "en": "I'd give you a tandem ride, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#3.4",
+   "en": "Nope, I'll tour on my own bike.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#3.5",
+   "en": "Then you'd better get your big-bike license.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#4.0",
+   "en": "Ever crossed the Bay Bridge on a bike?",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#4.1",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#4.2",
+   "en": "What's it like?",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#4.3",
+   "en": "Dangerous on windy days.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#4.4",
+   "en": "That's not what I'm asking.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#4.5",
+   "en": "Oh, okay.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#4.6",
+   "en": "Are you trying to pick a fight with me?",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#4.7",
+   "en": "Sorry, fights cost money, and I'm flat broke right now.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SA012D.MSG#4.8",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#5.0",
+   "en": "The sea glittering in the morning sun. A symbol of hope, a signpost to the future... or so I'd like to say.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#6.0",
+   "en": "There's a big ship caked in red rust.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#6.1",
+   "en": "What country's ship is it, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#6.2",
+   "en": "The company mark on the stern says ONO.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#6.3",
+   "en": "ONO... A multinational with its Far East branch in Landmark Tower.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#6.4",
+   "en": "Wasn't it the main sponsor of the balloon festival...",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#7.0",
+   "en": "Come to think of it, I haven't been to the sea yet this year.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#7.1",
+   "en": "Aaargh! I wanna swim!",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#7.2",
+   "en": "What's with the sudden yelling?",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#7.3",
+   "en": "I want to swim!",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#7.4",
+   "en": "Want to go to a pool? Diving's fun.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#7.5",
+   "en": "If I get to see you in a swimsuit, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#7.6",
+   "en": "Why do you have to say stuff like that? Seriously, this guy.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#8.0",
+   "en": "Nice weather.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#8.1",
+   "en": "Looks like it'll top 30 degrees again today.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#8.2",
+   "en": "According to the radio, yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#8.3",
+   "en": "I see...",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#8.4",
+   "en": "By the way, the chance of rain is 0%.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#8.5",
+   "en": "Yikes, sounds hot.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#9.0",
+   "en": "There's no sky in Tokyo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#9.1",
+   "en": "That sounds like a line I've heard somewhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#9.2",
+   "en": "There's no real sky in Tokyo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#9.3",
+   "en": "Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#9.4",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#9.5",
+   "en": "No matter how many times you say it, I don't get that reference.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#9.6",
+   "en": "...Oh, okay.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#9.7",
+   "en": "Well, I'll look it up at the library sometime.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#9.8",
+   "en": "No, you don't have to go that far.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#9.9",
+   "en": "It's no fun if you get all excited over a joke I don't get.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#10.0",
+   "en": "Do you like the sky that much?",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#10.1",
+   "en": "Yeah, I love it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#10.2",
+   "en": "Why do you like it so much?",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#10.3",
+   "en": "Don't you think the sky holds infinite possibilities?",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#10.4",
+   "en": "Hmm. You're a romantic, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#10.5",
+   "en": "Anyone chasing a dream is a romantic.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#10.6",
+   "en": "...I don't hate that side of you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#11.0",
+   "en": "I never expected to run into Kiyomi this early in the morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#11.1",
+   "en": "Maybe she's been riding all night?",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#12.0",
+   "en": "She looks kind of sleepy.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#12.1",
+   "en": "Well, it is early in the morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#13.0",
+   "en": "Her long straight hair sways in the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#13.1",
+   "en": "Such glossy hair.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#14.0",
+   "en": "Why are you here, of all places?",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#15.0",
+   "en": "What does it matter?",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#15.1",
+   "en": "Geez. What a cold woman.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#15.2",
+   "en": "Sorry for being curt.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#15.3",
+   "en": "If you're sorry, why not fix it?",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#15.4",
+   "en": "Mind your own business.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#15.5",
+   "en": "Why does it always end up like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#15.6",
+   "en": "Who knows. Maybe we just don't click.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#16.0",
+   "en": "But I don't think bickering with you is so bad, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#16.1",
+   "en": "I guess it's like a casual greeting.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#16.2",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#16.3",
+   "en": "You know what they say about people who fight a lot.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#17.0",
+   "en": "What about you, Shinjo? What were you doing here?",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#17.1",
+   "en": "Feeling the sea breeze.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#17.2",
+   "en": "Huh. Still, I can see why you'd want to feel the sea breeze.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#17.3",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#17.4",
+   "en": "Because I came here to feel it too.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#17.5",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#17.6",
+   "en": "The sea breeze here is strangely gentle.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#17.7",
+   "en": "Yeah...",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#18.0",
+   "en": "The Bay Bridge at night is nice, but I love it best at about this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#18.1",
+   "en": "Oh? So you come here pretty often.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#18.2",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#18.3",
+   "en": "Which means if I come here, I can meet you, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#18.4",
+   "en": "Exactly.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#19.0",
+   "en": "But now I've lost the one place where I could be alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#19.1",
+   "en": "Kiyomi...",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#20.0",
+   "en": "Well, you're okay, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#20.1",
+   "en": "Thanks.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#20.2",
+   "en": "Only you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#21.0",
+   "en": "See you, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#21.1",
+   "en": "You're leaving already?",
+   "status": "edited"
+  },
+  {
+   "id": "SA012D.MSG#21.2",
+   "en": "Wouldn't want to get in your way, right?",
+   "status": "edited"
+  }
+ ]
+}

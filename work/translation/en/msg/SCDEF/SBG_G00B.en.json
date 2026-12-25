@@ -1,0 +1,101 @@
+{
+ "file": "SBG_G00B.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_G00B.MSG#0.0",
+   "en": "Brick warehouses stand in rows, giving a sense of the history of the port city of Yokohama.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00B.MSG#0.1",
+   "en": "At night, you can really feel a \"sketchy air\" here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00B.MSG#1.0",
+   "en": "Nobody's here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00B.MSG#1.1",
+   "en": "Even if someone were here, I doubt they'd know anything useful.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00B.MSG#2.0",
+   "en": "An old warehouse. The door hinges are all rusty... aren't they?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00B.MSG#2.1",
+   "en": "For some reason, only the hinges are new.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00B.MSG#3.0",
+   "en": "The door also has a sturdy padlock on it.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00B.MSG#3.1",
+   "en": "Apparently part of it has been renovated and is still in use.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00B.MSG#4.0",
+   "en": "What could be in there?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00B.MSG#5.0",
+   "en": "On TV, places like this get used for shady deals.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00B.MSG#5.1",
+   "en": "Like, \"I hid the goods in Warehouse 7 at the port\"...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00B.MSG#6.0",
+   "en": "What could be in there... I'm curious.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00B.MSG#7.0",
+   "en": "The door is locked.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00B.MSG#8.0",
+   "en": "An old warehouse. Inside is my uncle's dream... the Sylphide.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00B.MSG#9.0",
+   "en": "Thinking about it now, my uncle must have been the one who replaced the lock and hinges.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00B.MSG#10.0",
+   "en": "If I remember right, the balloon race starts on the morning of the 25th.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00B.MSG#10.1",
+   "en": "Which means I have to finish it by the night of the 24th.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00B.MSG#11.0",
+   "en": "If I still have more than 10 hours of work left on the night of the 24th, I'm done for.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00B.MSG#12.0",
+   "en": "No... I'm definitely going up into the sky. To that world where my dad was...",
+   "status": "edited"
+  }
+ ]
+}

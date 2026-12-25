@@ -1,0 +1,136 @@
+{
+ "file": "SA087A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA087A.MSG#0.0",
+   "en": "Damn, we came all this way and we can't fly?",
+   "status": "edited"
+  },
+  {
+   "id": "SA087A.MSG#0.1",
+   "en": "What's wrong, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SA087A.MSG#0.2",
+   "en": "The burner's acting up. I can probably still take off somehow, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SA087A.MSG#0.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SA087A.MSG#0.4",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SA087A.MSG#0.5",
+   "en": "No choice. Let's withdraw.",
+   "status": "edited"
+  },
+  {
+   "id": "SA087A.MSG#1.0",
+   "en": "Wait, I'll do it!",
+   "status": "edited"
+  },
+  {
+   "id": "SA087A.MSG#2.0",
+   "en": "Kiyomi!",
+   "status": "edited"
+  },
+  {
+   "id": "SA087A.MSG#2.1",
+   "en": "I appreciate the thought, but I can't drag you into this...",
+   "status": "edited"
+  },
+  {
+   "id": "SA087A.MSG#2.2",
+   "en": "Idiot! If the burner dies partway through, we'll crash, won't we?",
+   "status": "edited"
+  },
+  {
+   "id": "SA087A.MSG#2.3",
+   "en": "The tuning's perfect!",
+   "status": "edited"
+  },
+  {
+   "id": "SA087A.MSG#2.4",
+   "en": "Quit lying. There's no way a burner shooting flame like that is in good shape.",
+   "status": "edited"
+  },
+  {
+   "id": "SA087A.MSG#3.0",
+   "en": "Ngh...",
+   "status": "edited"
+  },
+  {
+   "id": "SA087A.MSG#3.1",
+   "en": "We can't take off like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SA087A.MSG#3.2",
+   "en": "I can't put anyone on a flight where we might crash!",
+   "status": "edited"
+  },
+  {
+   "id": "SA087A.MSG#3.3",
+   "en": "All the more reason! Listen, I'm riding as the engineer. Think about it. Are you fine with leaving things half-finished like this? Either I tune the burner and we fly, or it all ends here on the ground. One or the other, so decide!",
+   "status": "edited"
+  },
+  {
+   "id": "SA087A.MSG#3.4",
+   "en": "...Sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SA087A.MSG#3.5",
+   "en": "If you've got time to apologize, work out the flight plan.",
+   "status": "edited"
+  },
+  {
+   "id": "SA087A.MSG#3.6",
+   "en": "Got it. I'm counting on you to tune the burner.",
+   "status": "edited"
+  },
+  {
+   "id": "SA087A.MSG#3.7",
+   "en": "Leave it to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SA087A.MSG#3.8",
+   "en": "...My life and my dream. I'm entrusting them to you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA087A.MSG#3.9",
+   "en": "You hold on to my life and my dream. Now drop ballast to make up for my weight.",
+   "status": "edited"
+  },
+  {
+   "id": "SA087A.MSG#3.10",
+   "en": "How many kilos?",
+   "status": "edited"
+  },
+  {
+   "id": "SA087A.MSG#3.11",
+   "en": "...About 50.",
+   "status": "edited"
+  },
+  {
+   "id": "SA087A.MSG#3.12",
+   "en": "That's pretty heavy.",
+   "status": "edited"
+  },
+  {
+   "id": "SA087A.MSG#3.13",
+   "en": "I-idiot! That's a perfectly healthy weight!",
+   "status": "edited"
+  }
+ ]
+}

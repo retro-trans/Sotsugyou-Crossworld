@@ -1,0 +1,341 @@
+{
+ "file": "SD007A.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD007A.MSG#0.0",
+   "en": "What's wrong, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#0.1",
+   "en": "Huh? School, even though it's summer vacation?",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#1.0",
+   "en": "Yurika is standing in front of the old school gate.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#1.1",
+   "en": "She looks like a painting.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#2.0",
+   "en": "Speaking of the school gate, I used to vault over it like a hurdle every morning and have a heated battle with the hall monitor... It was only a month ago, but it feels like ages.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#2.1",
+   "en": "What are you grinning about?",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#2.2",
+   "en": "Ha ha! It's nothing. Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#2.3",
+   "en": "You're acting suspicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#2.4",
+   "en": "Did she get the wrong idea?",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#3.0",
+   "en": "What a great row of cherry trees.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#3.1",
+   "en": "They start blooming around graduation season.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#3.2",
+   "en": "The blossoms are gone and it's just leaves now, but I bet it's beautiful.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#3.3",
+   "en": "Oh, it's beautiful, all right.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#4.0",
+   "en": "The school building sits on a hill overlooking Naka Ward... It's impressive.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#5.0",
+   "en": "They say that clock tower was moved here from the old school building.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#5.1",
+   "en": "Are you looking at the clock tower?",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#5.2",
+   "en": "How can you tell?",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#5.3",
+   "en": "I can tell from your eyes. It's just like a tennis match.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#5.4",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#5.5",
+   "en": "You watch where your opponent is looking and read their next move.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#5.6",
+   "en": "Wow, you're like a ninja.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#6.0",
+   "en": "I'd better not look at anything weirder than this.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#7.0",
+   "en": "The wind-scented Seika Girls' High School.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#7.1",
+   "en": "The school sits on a hill overlooking the residential area and Yokohama's harbor.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#8.0",
+   "en": "Yurika is standing in front of the school gate.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#8.1",
+   "en": "So it must be a school day, after all?",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#9.0",
+   "en": "Yurika, in her school uniform, is looking this way.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#9.1",
+   "en": "Is that a tennis racket next to the sports bag at her feet?",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#9.2",
+   "en": "A girl in a uniform at a school gate. A perfectly ordinary sight, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#9.3",
+   "en": "Since it's summer vacation, it feels a little off.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#10.0",
+   "en": "Maybe summer prep classes or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#11.0",
+   "en": "Yurika, in her school uniform, is looking this way.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#12.0",
+   "en": "Why did she come to school?",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#12.1",
+   "en": "If she's in uniform, there must have been some kind of event.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#13.0",
+   "en": "If you stand around brooding in front of the school, people will think you're a creep.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#13.1",
+   "en": "You think so?",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#13.2",
+   "en": "Yes! You don't want people thinking you're some uniform-fetish creep brooding outside a girls' school, do you?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SD007A.MSG#13.3",
+   "en": "Of course I don't.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#14.0",
+   "en": "Talking to Yurika beats brooding awkwardly.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#15.0",
+   "en": "Did you have summer prep classes today?",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#15.1",
+   "en": "Those don't start until next year. Today was...",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#15.2",
+   "en": "Wait, let me deduce it.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#15.3",
+   "en": "Master detective Hayato Shinjo makes his entrance, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#15.4",
+   "en": "Something like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#16.0",
+   "en": "All right, time to deduce.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#16.1",
+   "en": "What kind of deduction will he come up with?",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#16.2",
+   "en": "You had club activities today.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#16.3",
+   "en": "Close, but no.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#16.4",
+   "en": "I've got it. You were helping out the tennis club!",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#16.5",
+   "en": "Wow! How did you know?",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#16.6",
+   "en": "Elementary, my dear Watson. It's all about observation and memory. What's at your feet is...",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#16.7",
+   "en": "A tennis racket.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#16.8",
+   "en": "Exactly.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#16.9",
+   "en": "What about you, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#16.10",
+   "en": "I came to see the view.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#16.11",
+   "en": "It's got a great view, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#16.12",
+   "en": "Yeah. From here, the sky feels close.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#16.13",
+   "en": "You're such a romantic, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#17.0",
+   "en": "Well, I can't stay and chat with you too long.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#17.1",
+   "en": "Why not?",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#17.2",
+   "en": "I have an errand to run.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#17.3",
+   "en": "What kind?",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#17.4",
+   "en": "It's a secret.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#18.0",
+   "en": "See you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#18.1",
+   "en": "Yeah, see you.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#18.2",
+   "en": "I don't think you should hang around the school too much.",
+   "status": "edited"
+  },
+  {
+   "id": "SD007A.MSG#18.3",
+   "en": "Got it. I'll be careful.",
+   "status": "edited"
+  }
+ ]
+}

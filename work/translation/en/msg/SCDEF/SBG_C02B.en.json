@@ -1,0 +1,76 @@
+{
+ "file": "SBG_C02B.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_C02B.MSG#0.0",
+   "en": "Aside from this place, this area is quiet at night.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C02B.MSG#1.0",
+   "en": "I feel like I can sense an incredible heat coming from inside... or is it just my imagination?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C02B.MSG#2.0",
+   "en": "Hhhh, haaah. Okay, deep breaths done. All that's left is to charge in!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C02B.MSG#3.0",
+   "en": "Think 1215, huh. I wonder what the name means.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C02B.MSG#4.0",
+   "en": "I hear they change the decor every day to match the style of the music.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C02B.MSG#5.0",
+   "en": "Since you go down underground, it's a London-style disco. At least here I won't have to put up with some weird drunk old guy.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C02B.MSG#6.0",
+   "en": "Still, I'm kind of hesitant to go down underground.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C02B.MSG#6.1",
+   "en": "It feels like I'm walking into somewhere sketchy.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C02B.MSG#7.0",
+   "en": "In a place like this, the guy who dares to walk in wins.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C02B.MSG#8.0",
+   "en": "I've hardly ever been to a disco. Will I be okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C02B.MSG#9.0",
+   "en": "Anyway, once I'm inside, I'll manage somehow. After that, all I can do is cover with the vibe.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C02B.MSG#10.0",
+   "en": "There's nobody here. Unless I go inside the shop, that is.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C02B.MSG#11.0",
+   "en": "All right, time to take the plunge and go in.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C02B.MSG#12.0",
+   "en": "I'm a little sleepy today. I'll come back another time.",
+   "status": "edited"
+  }
+ ]
+}

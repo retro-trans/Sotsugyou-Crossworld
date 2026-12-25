@@ -1,0 +1,146 @@
+{
+ "file": "SG033D.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG033D.MSG#0.0",
+   "en": "Hey, isn't that Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SG033D.MSG#0.1",
+   "en": "Good evening, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG033D.MSG#1.0",
+   "en": "There's no one around at this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SG033D.MSG#1.1",
+   "en": "No, there isn't.",
+   "status": "edited"
+  },
+  {
+   "id": "SG033D.MSG#2.0",
+   "en": "Megumi, what are you doing out at this hour?",
+   "status": "edited"
+  },
+  {
+   "id": "SG033D.MSG#2.1",
+   "en": "I'm on my way back from a friend's house.",
+   "status": "edited"
+  },
+  {
+   "id": "SG033D.MSG#3.0",
+   "en": "Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG033D.MSG#3.1",
+   "en": "Huh, what is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SG033D.MSG#3.2",
+   "en": "Never mind. It's nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SG033D.MSG#3.3",
+   "en": "You're being strange, Shinjo...?",
+   "status": "edited"
+  },
+  {
+   "id": "SG033D.MSG#4.0",
+   "en": "Is your friend a girl?",
+   "status": "edited"
+  },
+  {
+   "id": "SG033D.MSG#4.1",
+   "en": "O-of course she is!",
+   "status": "edited"
+  },
+  {
+   "id": "SG033D.MSG#4.2",
+   "en": "Good, that's a relief.",
+   "status": "edited"
+  },
+  {
+   "id": "SG033D.MSG#4.3",
+   "en": "Shinjo is the only man I'm close to.",
+   "status": "edited"
+  },
+  {
+   "id": "SG033D.MSG#4.4",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SG033D.MSG#4.5",
+   "en": "Do you think I'm lying?",
+   "status": "edited"
+  },
+  {
+   "id": "SG033D.MSG#4.6",
+   "en": "No, you're not one to lie, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG033D.MSG#4.7",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SG033D.MSG#5.0",
+   "en": "Still, I'm honored...",
+   "status": "edited"
+  },
+  {
+   "id": "SG033D.MSG#5.1",
+   "en": "Huh, what for?",
+   "status": "edited"
+  },
+  {
+   "id": "SG033D.MSG#5.2",
+   "en": "I'm the only guy you're close to, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SG033D.MSG#5.3",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SG033D.MSG#5.4",
+   "en": "Which means I get you all to myself.",
+   "status": "edited"
+  },
+  {
+   "id": "SG033D.MSG#5.5",
+   "en": "A-all to yourself? Don't say that...",
+   "status": "edited"
+  },
+  {
+   "id": "SG033D.MSG#6.0",
+   "en": "Well, time to head home... Want me to walk you home, Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SG033D.MSG#6.1",
+   "en": "I'll be fine. I can get home on my own.",
+   "status": "edited"
+  },
+  {
+   "id": "SG033D.MSG#6.2",
+   "en": "Okay... then be careful.",
+   "status": "edited"
+  },
+  {
+   "id": "SG033D.MSG#6.3",
+   "en": "Yes. You be careful, too, Shinjo...",
+   "status": "edited"
+  }
+ ]
+}

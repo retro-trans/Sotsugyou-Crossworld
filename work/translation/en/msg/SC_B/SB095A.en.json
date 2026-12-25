@@ -1,0 +1,26 @@
+{
+ "file": "SB095A.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB095A.MSG#0.0",
+   "en": "Goodbye, Japan. Goodbye, everyone...",
+   "status": "edited"
+  },
+  {
+   "id": "SB095A.MSG#0.1",
+   "en": "She had been frail from the start, and went to America for full-fledged treatment.",
+   "status": "edited"
+  },
+  {
+   "id": "SB095A.MSG#0.2",
+   "en": "Now, I regret that I couldn't support her.",
+   "status": "edited"
+  },
+  {
+   "id": "SB095A.MSG#0.3",
+   "en": "But... it's all too late now...",
+   "status": "edited"
+  }
+ ]
+}

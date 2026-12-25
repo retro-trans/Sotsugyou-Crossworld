@@ -1,0 +1,36 @@
+{
+ "file": "SB072A.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB072A.MSG#0.0",
+   "en": "...I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SB072A.MSG#0.1",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SB072A.MSG#0.2",
+   "en": "You must keep it a secret that we met here.",
+   "status": "edited"
+  },
+  {
+   "id": "SB072A.MSG#0.3",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SB072A.MSG#0.4",
+   "en": "It's an absolute secret, all right?",
+   "status": "edited"
+  },
+  {
+   "id": "SB072A.MSG#1.0",
+   "en": "She just left. What was that all about?",
+   "status": "edited"
+  }
+ ]
+}

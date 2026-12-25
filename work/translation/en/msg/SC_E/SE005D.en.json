@@ -1,0 +1,336 @@
+{
+ "file": "SE005D.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE005D.MSG#0.0",
+   "en": "Good evening, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#0.1",
+   "en": "Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#1.0",
+   "en": "What's the matter, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#1.1",
+   "en": "No, I just thought we could look at the stars together.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#2.0",
+   "en": "...Oh, you.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#3.0",
+   "en": "A mansion with an impressive entrance.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#3.1",
+   "en": "...............",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#3.2",
+   "en": "It's a little small to call a mansion.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#4.0",
+   "en": "The room at the upper left with the light on is Maina's.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#5.0",
+   "en": "The streetlights set a nice mood.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#5.1",
+   "en": "It's a piece of French Art Deco.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#6.0",
+   "en": "It's wet.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#6.1",
+   "en": "And there wasn't even an evening shower.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#7.0",
+   "en": "So few cars come through, it might as well be a pedestrian zone.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#7.1",
+   "en": "Don't you kind of feel like a gunslinger when you walk down the middle of the road?",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#8.0",
+   "en": "You keep looking at the road. Is something there?",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#8.1",
+   "en": "No, there's nothing in particular...",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#9.0",
+   "en": "What a beautiful starry sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#10.0",
+   "en": "Summer night skies usually don't look this nice...",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#10.1",
+   "en": "But here, they look beautiful.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#11.0",
+   "en": "No UFOs flying around tonight.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#11.1",
+   "en": "If you find one, please, please, absolutely tell Maina!",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#11.2",
+   "en": "Do you like them? UFOs.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#11.3",
+   "en": "Yes. Because there's romance in them, isn't there?",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#12.0",
+   "en": "Maina is gazing up at the night sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#12.1",
+   "en": "I wonder what she sees.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#13.0",
+   "en": "Her gaze seems to look far beyond me.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#13.1",
+   "en": "...Sometimes there's a mysterious air about her... Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#14.0",
+   "en": "Is something the matter?",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#14.1",
+   "en": "No, I just thought you're cute.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#14.2",
+   "en": "Oh my...",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#14.3",
+   "en": "I don't go around saying things like this all the time, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#14.4",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#14.5",
+   "en": "I can only say it because it's you, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#15.0",
+   "en": "Are you looking at the stars?",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#15.1",
+   "en": "Yes, the Summer Triangle is clearly visible tonight.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#15.2",
+   "en": "The Summer Triangle?",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#15.3",
+   "en": "Yes. It's the triangle connecting Deneb in Cygnus, Vega in Lyra, and Altair in Aquila.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#15.4",
+   "en": "Speaking of Cygnus, there's X-61.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#15.5",
+   "en": "You mean the black hole.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#15.6",
+   "en": "And speaking of black holes?",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#15.7",
+   "en": "Cygnus X-1, of course.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#15.8",
+   "en": "You know a lot.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#15.9",
+   "en": "I learned it on the computer network.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#15.10",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#16.0",
+   "en": "Do you like starry skies?",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#16.1",
+   "en": "Yes. Romance shines in the night sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#16.2",
+   "en": "Romance, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#16.3",
+   "en": "Besides, under the stars, I can really feel the energy of the universe.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#16.4",
+   "en": "The energy of the universe?",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#16.5",
+   "en": "Yes, the universe breathes too. Don't you feel it? The breath of the cosmos.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#16.6",
+   "en": "When I talk with you, Maina, I start to feel like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#17.0",
+   "en": "So you do feel it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#18.0",
+   "en": "But I don't think it's a good idea for a girl like you to be out walking at night.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#18.1",
+   "en": "...Is that so?",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#18.2",
+   "en": "I recommend you head home before the wolves come out.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#18.3",
+   "en": "There's a wolf right in front of Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#18.4",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#18.5",
+   "en": "A very gentle wolf.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#18.6",
+   "en": "Is she talking about me?",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#19.0",
+   "en": "Well, I've got somewhere else to be.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#19.1",
+   "en": "Good night.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#19.2",
+   "en": "Don't stay up too late.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#20.0",
+   "en": "Well, see you.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#20.1",
+   "en": "Good night, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE005D.MSG#20.2",
+   "en": "Good night.",
+   "status": "edited"
+  }
+ ]
+}

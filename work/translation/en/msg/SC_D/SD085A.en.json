@@ -1,0 +1,686 @@
+{
+ "file": "SD085A.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD085A.MSG#0.0",
+   "en": "Good morning! It's Yurika!",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#0.1",
+   "en": "Good morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#0.2",
+   "en": "Hee hee, today's the day we promised, so I woke up early.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#0.3",
+   "en": "It's only 8 o'clock.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#0.4",
+   "en": "I wondered what you were up to, so I called. Were you up?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#0.5",
+   "en": "Ha ha, I was asleep. But I'm wide awake now.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#0.6",
+   "en": "Then I'll wait for you at our meeting place.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#0.7",
+   "en": "Got it. Then 10 o'clock at Sakuramachi Shopping Mall.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#1.0",
+   "en": "Sorry to keep you waiting.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#1.1",
+   "en": "You didn't keep me waiting at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#1.2",
+   "en": "Really? Good.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#1.3",
+   "en": "Then let's go.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#1.4",
+   "en": "Where to?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#1.5",
+   "en": "First, the amusement park.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#1.6",
+   "en": "The amusement park?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#1.7",
+   "en": "We use the amusement park rides to cure your fear of heights while having fun, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#1.8",
+   "en": "I see. Go easy on me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#2.0",
+   "en": "To get used to heights, you've got to ride at least this much!",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#2.1",
+   "en": "But this is a little...",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#2.2",
+   "en": "What, are you scared?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#2.3",
+   "en": "No, I'm not scared, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#2.4",
+   "en": "It's okay, Yurika will stay right by you.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#2.5",
+   "en": "Damn, I feel kind of pathetic.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#2.6",
+   "en": "You're not pathetic at all, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#2.7",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#2.8",
+   "en": "You look your own weaknesses straight in the eye and work hard to overcome them. That's not pathetic at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#2.9",
+   "en": "No, but still...",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#2.10",
+   "en": "Look, we're almost at the top. After that, we just drop. How is it? Scary?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#2.11",
+   "en": "......Weird. It's not as scary as I thought.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#2.12",
+   "en": "Maybe it's not high enough?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#2.13",
+   "en": "That's not it. I couldn't even ride a Ferris wheel before.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#2.14",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#2.15",
+   "en": "Embarrassing as it is, it's true.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#2.16",
+   "en": "Then you're cured! Of your fear of heights!",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#2.17",
+   "en": "Am I?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#2.18",
+   "en": "Of course you are. If you weren't...",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#3.0",
+   "en": "Eeeeeeeeeeek!",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#3.1",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#3.2",
+   "en": "Noooooo!",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#3.3",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#3.4",
+   "en": "N-no more...!",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#3.5",
+   "en": "......H-hey, are you okay, Yurika?!",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#3.6",
+   "en": "N-n-no no no no nooo!!",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#4.0",
+   "en": "Wow, that was fun!",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#4.1",
+   "en": "You had fun on that?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#4.2",
+   "en": "Yeah. It was only a moment, though. How about you, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#4.3",
+   "en": "Well, just...",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#4.4",
+   "en": "Just?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#4.5",
+   "en": "Just that your screaming was incredible, is all.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#4.6",
+   "en": "So mean! Yurika is helping you out for your sake!",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#4.7",
+   "en": "Ha ha, sorry, sorry. But thanks to that, I didn't feel scared. Thanks.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#4.8",
+   "en": "Good!",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#4.9",
+   "en": "......Then shall we go to the next training spot?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#4.10",
+   "en": "Before we go to the next spot, can we make a little detour?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#4.11",
+   "en": "Sure, I don't mind.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#4.12",
+   "en": "Thanks, Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#5.0",
+   "en": "Where are we going?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#5.1",
+   "en": "It's a se-cret.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#6.0",
+   "en": "......Whew, that was quite a walk.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#6.1",
+   "en": "Was it? It's not that far. Maybe you're just out of shape, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#6.2",
+   "en": "Hey now. That's going too far.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#6.3",
+   "en": "Hee hee, sorry!",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#6.4",
+   "en": "By the way, did you come all the way here to buy something?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#6.5",
+   "en": "Yeah. Yurika's wanted this teddy bear forever.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#6.6",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#6.7",
+   "en": "But it's not so easy to get, so I stop by every time I come here.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#6.8",
+   "en": "You want it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#6.9",
+   "en": "Yeah. Soooo much.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#6.10",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#6.11",
+   "en": "Wouldn't it feel so nice to hug this fluffy, soft thing while sleeping...",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#6.12",
+   "en": "......Want me to buy it for you?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#6.13",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#6.14",
+   "en": "I don't mind. Think of it as payment in advance for the training.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#6.15",
+   "en": "Hmm...",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#6.16",
+   "en": "What'll it be?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#6.17",
+   "en": "On second thought... no thanks.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#6.18",
+   "en": "Why not?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#6.19",
+   "en": "Just like your dream, Hayato, I think I have to get it by my own power. You want to \"fly through the sky\" by your own power too, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#6.20",
+   "en": "I see. Looks like I was overstepping.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#6.21",
+   "en": "No, don't worry about it. I'm the one who's sorry, for turning down your kind offer.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#6.22",
+   "en": "It's fine. We'll save the present for another time.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#6.23",
+   "en": "Sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#6.24",
+   "en": "Don't worry about it. Then let's go to the next training spot.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#6.25",
+   "en": "Yeah. Next is the top floor of this place!",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#7.0",
+   "en": "How is it, Hayato? The view from here?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#7.1",
+   "en": "Amazing. I didn't think it'd be this beautiful.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#7.2",
+   "en": "Right? Yurika's been here once before.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#7.3",
+   "en": "Who with?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#7.4",
+   "en": "With Dad, on Yurika's birthday.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#7.5",
+   "en": "When's your birthday, Yurika?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#7.6",
+   "en": "May 17th. I'm a Taurus.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#7.7",
+   "en": "May 17th. Got it, I'll remember.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#7.8",
+   "en": "What, what, are you going to give me a present?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#7.9",
+   "en": "It's a secret. Now, shall we treat ourselves to dinner while looking at this wonderful night view?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#7.10",
+   "en": "Of course, a date ends with a fancy dinner.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#7.11",
+   "en": "Huh? When did this become a date?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#7.12",
+   "en": "Because, Hayato, you're not afraid of heights at all!",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#7.13",
+   "en": "True, strangely enough, I'm not scared.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#7.14",
+   "en": "If you're not scared, Hayato, then I figured today counts as a proper date.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#7.15",
+   "en": "Maybe so.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#8.0",
+   "en": "Thanks for today. For doing this for me...",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#8.1",
+   "en": "No, it's fine. I had fun too, and I got to enjoy this fancy dinner.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#8.2",
+   "en": "I thought the food you made, Yurika, was better.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#8.3",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#8.4",
+   "en": "If I said I want to eat it again, would you make it for me?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#8.5",
+   "en": "If you're fine with something like that, I'll make it as often as you want. But...",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#8.6",
+   "en": "But?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#8.7",
+   "en": "My cooking is for people who tell me my cooking is delicious. Comparing it to the food at a restaurant like this would be rude to the chef here.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#8.8",
+   "en": "You've got quite a bit of pride, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#8.9",
+   "en": "Huh? Maybe you got the wrong idea?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#8.10",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#8.11",
+   "en": "What I meant was, the chef here cooks so that lots of people will say it's delicious, so it's harder than what I do, and their skill is better than mine. Get it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#8.12",
+   "en": "Got it. But...",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#8.13",
+   "en": "But?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#8.14",
+   "en": "It's true that your cooking was better, Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#8.15",
+   "en": "......Thank you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#8.16",
+   "en": "Well, shall we head home?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#8.17",
+   "en": "Yeah. If it gets too late, Dad will worry.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#8.18",
+   "en": "Honestly, such a sheltered girl...",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#8.19",
+   "en": "Guard me so I don't get eaten by a wolf!",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#8.20",
+   "en": "And what if I'm the wolf?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#8.21",
+   "en": "It's okay. I trust you, Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#9.0",
+   "en": "Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#9.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#9.2",
+   "en": "Thanks for the treat today.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#9.3",
+   "en": "Don't mention it. It's thanks for the training.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#9.4",
+   "en": "Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#9.5",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#9.6",
+   "en": "Do your best and make your dream come true.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#10.0",
+   "en": "Now, I'll head home too.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#11.0",
+   "en": "Unexpectedly, I got over my fear of heights. Unc will be surprised when I tell him.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#11.1",
+   "en": "Okay, I'll swing by the shop first.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#12.0",
+   "en": "Don't I need to see Unc?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#13.0",
+   "en": "I'm tired today.",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#14.0",
+   "en": "Don't I need to see Unc?",
+   "status": "edited"
+  },
+  {
+   "id": "SD085A.MSG#15.0",
+   "en": "Yeah, the night is still young.",
+   "status": "edited"
+  }
+ ]
+}

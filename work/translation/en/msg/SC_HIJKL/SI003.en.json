@@ -1,0 +1,496 @@
+{
+ "file": "SI003.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SI003.MSG#0.0",
+   "en": "Welcome!",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#0.1",
+   "en": "Whoa!",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#0.2",
+   "en": "Customer, you can't say \"Whoa\" like that. \"Whoa\"!",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#0.3",
+   "en": "Sorry, sorry. I just heard a really lively voice out of nowhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#0.4",
+   "en": "Well, fine. Come on, this seat right here!",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#0.5",
+   "en": "Oh, thanks. Hey, do you maybe go to Seika?",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#1.0",
+   "en": "How'd you know, mister?",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#1.1",
+   "en": "Well, I just thought I'd ask in case. Was that too pushy?",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#1.2",
+   "en": "It was a pretty pushy line, but... you hit the jackpot. Mister, are you maybe a maniac?",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#1.3",
+   "en": "No way! It's just that I know a girl at Seika...",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#2.0",
+   "en": "I see. I'm Mika Kato. And you?",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#2.1",
+   "en": "I'm Hayato Shinjo. I live in at a place called Fieldscape...",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#2.2",
+   "en": "Oh, you're the paper-airplane boy everyone talks about!",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#2.3",
+   "en": "Huh? You know about me?",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#2.4",
+   "en": "Yep, you're pretty famous, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#2.5",
+   "en": "I see. Oh, just call me Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#3.0",
+   "en": "It's a nice place. You can see the care they put into all sorts of details.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#3.1",
+   "en": "What are you muttering about?",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#3.2",
+   "en": "N-nothing!",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#4.0",
+   "en": "Even the menu on the wall uses bamboo strips so it doesn't ruin the atmosphere. Is the owner just being thoughtful? Or maybe...",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#5.0",
+   "en": "I said, what are you muttering about?",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#5.1",
+   "en": "Uh, no, I just...",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#5.2",
+   "en": "What is it? Spit it out! You're creeping me out.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#5.3",
+   "en": "Who does the furnishings and the layout in here?",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#5.4",
+   "en": "My mom and me. Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#5.5",
+   "en": "No, I just thought it looked great. It really complements the calm feel of a soba shop. It's so relaxing.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#6.0",
+   "en": "R-really? Heh heh, flattery won't get you anything extra.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#6.1",
+   "en": "I didn't mean it that way.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#6.2",
+   "en": "Then what way... Oh, whatever!",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#7.0",
+   "en": "It's got that nicely aged look. That bamboo fence, for example.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#7.1",
+   "en": "Thanks. You really like it that much?",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#7.2",
+   "en": "Yeah, a lot.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#7.3",
+   "en": "Then come every day from now on! I'll give you good service!",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#7.4",
+   "en": "You're a good businesswoman.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#7.5",
+   "en": "I'm the poster girl, after all! Oh, welcome!",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#8.0",
+   "en": "Wow, there's a lot on the menu. Cold soba, hot soba, zaru, tanuki, kitsune, even kenchin. And rice bowls, and even set meals... What should I get?",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#9.0",
+   "en": "The prices are surprisingly reasonable, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#9.1",
+   "en": "\"Reasonable\"? That's a really old-fashioned word. Why not just say it's cheap?",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#9.2",
+   "en": "Good point. But why is it so cheap?",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#9.3",
+   "en": "We get a lot of students. Plenty of my classmates come, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#9.4",
+   "en": "Huh. So it's like everybody's hangout?",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#9.5",
+   "en": "Yeah, kind of.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#10.0",
+   "en": "Duck-and-leek mayonnaise soba?! W-w-what kind of food is that?",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#10.1",
+   "en": "It's my dad's pride and joy! The subtle pairing of mayonnaise and soba is indescribably delicious!",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#10.2",
+   "en": "O-oh. Then, I think I'll have the tanuki soba.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#10.3",
+   "en": "...Tanuki? Okay! Dad, one tanuki soba!",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#10.4",
+   "en": "Coming right up!",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#11.0",
+   "en": "Tanuki's up.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#11.1",
+   "en": "Okay!",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#12.0",
+   "en": "Thanks for waiting! Here's your tanuki soba.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#12.1",
+   "en": "Then let's dig in... M-man, that's good!",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#12.2",
+   "en": "Our soba is the best in Japan!",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#12.3",
+   "en": "Got it.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#13.0",
+   "en": "It's totally night out now.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#13.1",
+   "en": "What kind of obvious thing is that to say? When the sun goes down, it gets dark.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#13.2",
+   "en": "Well, true, but still.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#14.0",
+   "en": "Hey, it looks like somebody's peeking in here...",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#14.1",
+   "en": "Huh? Who could it be?",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#14.2",
+   "en": "Oh? They ran off!",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#14.3",
+   "en": "Huh? Could that be Shizuka?",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#14.4",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#14.5",
+   "en": "No, maybe I was seeing things...",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#15.0",
+   "en": "I hear you went to see Shizuka. Thanks, she was really happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#15.1",
+   "en": "Ha ha, was she?",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#15.2",
+   "en": "Yeah, this will perk her right up.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#16.0",
+   "en": "I heard you haven't visited Shizuka yet? That's no good. The way she is, she's just going to keep getting worse. If you go see her, Hayato, I bet she'll feel better.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#16.1",
+   "en": "You might be right. Yeah, I'll go tomorrow.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#16.2",
+   "en": "Please do.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#17.0",
+   "en": "There are still lots of people out even at night.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#17.1",
+   "en": "This is the way home from the station.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#17.2",
+   "en": "So salarymen on their way home come through.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#17.3",
+   "en": "Yep, exactly. That's why lots of people who live alone come to our place.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#17.4",
+   "en": "Well, it's just me and my uncle at home, so it's pretty much the same.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#17.5",
+   "en": "Ha ha, I guess so.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#18.0",
+   "en": "A girl like her is what you call a poster girl, I bet.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#19.0",
+   "en": "What are you staring at?",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#19.1",
+   "en": "Oh, no, I was just wondering when you go to school.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#20.0",
+   "en": "It's summer break right now.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#20.1",
+   "en": "No, I mean, there's club stuff, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#20.2",
+   "en": "Oh, club is just morning practice.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#20.3",
+   "en": "I see. So the rest of the day you help out at the shop?",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#20.4",
+   "en": "That's about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#21.0",
+   "en": "Mika Kato, huh. Cheerful, bright girl. Seems like a straightforward personality.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#22.0",
+   "en": "Do a lot of Seika students come here? It's close to the school, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#22.1",
+   "en": "Yeah. Hmm, quite a few of my friends do. Mami and Shizuka, for example. Kiyomi and Reiko hardly ever come.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#22.2",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#23.0",
+   "en": "Come to think of it, Shizuka hasn't been doing well since summer break started. The heat probably doesn't help, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#24.0",
+   "en": "Did you go visit her?",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#25.0",
+   "en": "I went.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#25.1",
+   "en": "Oh, thanks. Shizuka was happy, wasn't she?",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#25.2",
+   "en": "Yeah...",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#25.3",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#25.4",
+   "en": "N-no, she was happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#26.0",
+   "en": "Not yet. I'll go right away.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#27.0",
+   "en": "Please go. Shizuka must be waiting.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#27.1",
+   "en": "Got it.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#28.0",
+   "en": "I'm counting on you.",
+   "status": "edited"
+  },
+  {
+   "id": "SI003.MSG#29.0",
+   "en": "Thanks for the meal.",
+   "status": "edited"
+  }
+ ]
+}

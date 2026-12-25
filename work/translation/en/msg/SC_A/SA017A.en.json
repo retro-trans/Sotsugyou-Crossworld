@@ -1,0 +1,376 @@
+{
+ "file": "SA017A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA017A.MSG#0.0",
+   "en": "Hey, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#0.1",
+   "en": "What's this, minding the shop?",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#0.2",
+   "en": "Nope, that's not it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#0.3",
+   "en": "Heading to the circuit now?",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#0.4",
+   "en": "Bingo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#1.0",
+   "en": "Replacement parts are lined up.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#1.1",
+   "en": "Bikes sure have a lot of parts...",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#1.2",
+   "en": "Not as many as an airplane, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#2.0",
+   "en": "Motorcycle oil, motorcycle brake fluid...",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#2.1",
+   "en": "A specialty shop really is different.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#2.2",
+   "en": "Everything here is for bikes.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#3.0",
+   "en": "What have you been staring at those shelves for?",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#3.1",
+   "en": "Well, looking at these shelves, you can tell how hard your dad works.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#3.2",
+   "en": "What do you mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#3.3",
+   "en": "See, on this shelf, the stuff you use a lot is placed where it's easy to grab.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#3.4",
+   "en": "Huh, so you're not just some weirdo after all, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#3.5",
+   "en": "Hey, come on, that's not fair.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#4.0",
+   "en": "It's pitch black with oil stains.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#4.1",
+   "en": "There are small holes here and there.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#5.0",
+   "en": "You keep staring at the floor. Is something down there?",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#5.1",
+   "en": "Kiyomi's underwear...",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#5.2",
+   "en": "Where!",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#5.3",
+   "en": "Ju-st kid-ding.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#6.0",
+   "en": "Seriously...",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#6.1",
+   "en": "If you panic, there must be something.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#7.0",
+   "en": "Say more dumb stuff and I'll hit you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#7.1",
+   "en": "...Warn me before you hit me...",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#8.0",
+   "en": "Better not look around too much.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#8.1",
+   "en": "I'd probably get punched again.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#9.0",
+   "en": "The tools they use are American-made.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#9.1",
+   "en": "For wrench-type tools, American-made is the only way to go.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#9.2",
+   "en": "Above all, they're sturdy!",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#10.0",
+   "en": "This pressure gauge is German-made.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#10.1",
+   "en": "The pressure gauge is there to measure tire pressure.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#10.2",
+   "en": "For precision instruments, German-made is the way to go.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#11.0",
+   "en": "What are you looking around for?",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#11.1",
+   "en": "Tools.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#11.2",
+   "en": "You're a weird one.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#12.0",
+   "en": "Don't get mad.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#12.1",
+   "en": "I'm not mad. I'm just fed up.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#12.2",
+   "en": "Heh heh...",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#13.0",
+   "en": "Where's your bike, Kiyomi?",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#13.1",
+   "en": "That's not for sale, so it's not kept in the shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#13.2",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#14.0",
+   "en": "If Kiyomi is to be believed, the only bikes for sale are scooters.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#14.1",
+   "en": "Why don't they stock any big bikes?",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#15.0",
+   "en": "You don't keep any big ones?",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#15.1",
+   "en": "No orders for 'em, for now.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#15.2",
+   "en": "Order-only these days...",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#15.3",
+   "en": "My dad picks his customers. He won't sell to anyone who doesn't really love bikes.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#15.4",
+   "en": "Can that even make money?",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#16.0",
+   "en": "She looks oddly refreshed.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#16.1",
+   "en": "Maybe she just got out of the bath?",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#17.0",
+   "en": "A riding suit really shows off your body lines.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#17.1",
+   "en": "So it's fine on a girl with a figure like Kiyomi's, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#18.0",
+   "en": "What's up? Why are you staring at me?",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#18.1",
+   "en": "Just thinking you look like you're in good shape today.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#18.2",
+   "en": "I'm always full of energy.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#19.0",
+   "en": "So, did you want something from us?",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#19.1",
+   "en": "Do I need a reason to come here?",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#19.2",
+   "en": "Of course not! We're a motorcycle shop!",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#20.0",
+   "en": "If you've got no business here, go home.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#20.1",
+   "en": "Don't give me the cold shoulder.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#20.2",
+   "en": "I'm about to head out to the circuit.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#20.3",
+   "en": "It's already night.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#20.4",
+   "en": "I go because it's night.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#21.0",
+   "en": "If you don't need anything, get lost.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#22.0",
+   "en": "I'd like to head out soon.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#22.1",
+   "en": "Go right ahead. Suit yourself.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#22.2",
+   "en": "If I leave the house empty, I can't just leave you in here alone!",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#23.0",
+   "en": "Good point.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#23.1",
+   "en": "Then get out already!",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#24.0",
+   "en": "Okay, I'll come back another time.",
+   "status": "edited"
+  },
+  {
+   "id": "SA017A.MSG#24.1",
+   "en": "Don't bother coming back today, 'cause I won't be here!",
+   "status": "reviewed"
+  }
+ ]
+}

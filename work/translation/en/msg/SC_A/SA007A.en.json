@@ -1,0 +1,226 @@
+{
+ "file": "SA007A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA007A.MSG#0.0",
+   "en": "Hey, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#0.1",
+   "en": "Hey!",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#1.0",
+   "en": "Kiyomi is standing in front of the old, weathered school gate.",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#1.1",
+   "en": "It makes a pretty good picture.",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#2.0",
+   "en": "Speaking of school gates, I used to climb over mine whenever I was late...",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#2.1",
+   "en": "Why are you making that perverted face?",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#2.2",
+   "en": "Huh? Oh, nothing. Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#2.3",
+   "en": "Weirdo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#3.0",
+   "en": "What a great row of cherry trees.",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#3.1",
+   "en": "Your school's got some too, doesn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#3.2",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#4.0",
+   "en": "The school building sits on a hill overlooking Naka Ward... It's impressive.",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#4.1",
+   "en": "The view from the roof must be amazing.",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#5.0",
+   "en": "They say that clock tower was moved here from the old school building.",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#6.0",
+   "en": "Perfect timing on that chime.",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#7.0",
+   "en": "I'd better stop gawking around.",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#7.1",
+   "en": "Kiyomi's going to glare at me.",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#8.0",
+   "en": "This uniform looks totally different from the riding suit I usually see her in.",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#8.1",
+   "en": "Her long skirt sways in the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#9.0",
+   "en": "Funny how green doesn't make you feel hot when you look at it like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#9.1",
+   "en": "Still, the Seika uniform looks so different depending on who's wearing it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#9.2",
+   "en": "No matter how you look at it, Kiyomi's skirt length has to be against the dress code...",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#9.3",
+   "en": "Come to think of it, why do they nag you about skirts being too long but say nothing when they're short?",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#10.0",
+   "en": "What are you staring at all of a sudden?",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#10.1",
+   "en": "Oh, I was just wondering how you'd look in a miniskirt, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#10.2",
+   "en": "You're seriously... an idiot, aren't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#11.0",
+   "en": "It's rare to run into you in a place like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#11.1",
+   "en": "It's way rarer to see you here.",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#11.2",
+   "en": "Is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#11.3",
+   "en": "Besides, hanging around in front of a girls' school will get people the wrong idea about you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#11.4",
+   "en": "Think so?",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#12.0",
+   "en": "Wait, isn't it summer vacation right now?",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#12.1",
+   "en": "Duh. Why are you stating the obvious?",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#12.2",
+   "en": "Then why are you at school?",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#12.3",
+   "en": "A career counseling interview. Apparently it's only for the students with \"special problems.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#12.4",
+   "en": "\"Special problems,\" huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#13.0",
+   "en": "Hey, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#13.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#13.2",
+   "en": "You'd better get out of here before the teachers show up.",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#13.3",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#13.4",
+   "en": "Somebody broke into the school and stole gym clothes recently, and the teachers are going nuts trying to find the culprit.",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#13.5",
+   "en": "I see. I'd hate to get mistaken for the thief.",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#13.6",
+   "en": "Right?",
+   "status": "edited"
+  },
+  {
+   "id": "SA007A.MSG#14.0",
+   "en": "Well, I'm off, then.",
+   "status": "edited"
+  }
+ ]
+}

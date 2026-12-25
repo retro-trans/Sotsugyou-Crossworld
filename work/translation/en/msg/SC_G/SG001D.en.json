@@ -1,0 +1,321 @@
+{
+ "file": "SG001D.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG001D.MSG#0.0",
+   "en": "I wonder if Megumi's around today...",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#0.1",
+   "en": "There she is. Hey, Megumi!",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#1.0",
+   "en": "Oh, Shinjo. What brings you here?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#1.1",
+   "en": "Nothing much, I just thought I might see you if I came here.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#1.2",
+   "en": "You came to see me? I'm so happy...",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#2.0",
+   "en": "It's kind of cool around here, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#2.1",
+   "en": "It's up on high ground, so the wind blows through. That must be why.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#3.0",
+   "en": "Do you take care of the trees around here, too, Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#3.1",
+   "en": "No, that's beyond me.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#3.2",
+   "en": "Then who does?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#3.3",
+   "en": "We ask a contractor to do it for us.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#3.4",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#4.0",
+   "en": "Still as clean as ever. It's the fruit of your hard work, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#4.1",
+   "en": "I don't do anything special. I just sweep with a broom.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#5.0",
+   "en": "But you wipe down the buildings and stuff, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#5.1",
+   "en": "Y-yes. Not every day, but once every two or three days.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#5.2",
+   "en": "Most people can't do that much. Seriously, I bet you'd make the best wife.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#5.3",
+   "en": "Oh, stop... It's nothing special.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#6.0",
+   "en": "The big stone torii. It looks impressive every time I see it.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#6.1",
+   "en": "It's Grandfather's pride and joy. He says it's the finest one around here.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#7.0",
+   "en": "...Oh, p-please don't stare at me so much...",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#7.1",
+   "en": "Oh, sorry. It's just, I really think you look beautiful in your shrine maiden outfit, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#7.2",
+   "en": "Th-thank you...",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#8.0",
+   "en": "Oh, that's right...",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#8.1",
+   "en": "Hm? What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#9.0",
+   "en": "Oh, no, it's nothing. It's not important.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#9.1",
+   "en": "Now I'm curious. Tell me, if you don't mind.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#9.2",
+   "en": "But...",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#9.3",
+   "en": "Come on.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#9.4",
+   "en": "Actually, there's a stack of incense wood at the bottom of the stone steps...",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#9.5",
+   "en": "Oh yeah, now that you mention it, there were some bundles piled up.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#9.6",
+   "en": "I thought I should carry them up before I forget.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#9.7",
+   "en": "Well, then I'll do it for you.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#9.8",
+   "en": "Oh, no, that's all right. I'll do it later.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#9.9",
+   "en": "Don't be shy. Just wait here a moment.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#9.10",
+   "en": "Oh, I'll help too...",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#10.0",
+   "en": "...Is this the right spot?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#10.1",
+   "en": "Yes. Thank you so much, and I'm sorry for the trouble.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#10.2",
+   "en": "Don't mention it. Didn't I say before? Tell me anything I can do. You don't need to hold back with me. Right?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#10.3",
+   "en": "...Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#11.0",
+   "en": "Hayato, it must be boring for you, staying in a place like this, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#11.1",
+   "en": "No, not at all. If anything, I worry I'm bothering you, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#11.2",
+   "en": "Not at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#11.3",
+   "en": "Then maybe I'll hang around a little longer?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#11.4",
+   "en": "Yes, please stay as long as you like.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#11.5",
+   "en": "...What?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#11.6",
+   "en": "Oh, no, I mean, um... I'm sorry, what am I saying?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#12.0",
+   "en": "Honestly, it's always so hot, it's unbearable.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#12.1",
+   "en": "Yes, it is.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#12.2",
+   "en": "I wish it would hurry up and get cooler, really...",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#12.3",
+   "en": "...Do you dislike summer, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#12.4",
+   "en": "What about you, Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#12.5",
+   "en": "I like autumn.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#12.6",
+   "en": "Autumn, huh... When it comes to autumn, it's the season of appetite. For me, anyway.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#12.7",
+   "en": "Hee hee, that's nice too, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#13.0",
+   "en": "What do you like about autumn, Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#13.1",
+   "en": "The trees on the mountains turn all kinds of colors... that brief moment when summer, so full of life, is passing into the quiet of winter... I love that feeling so much.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#13.2",
+   "en": "I see... In a little while, when the mountains turn red and yellow, let's go see them together. Some mountain somewhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#13.3",
+   "en": "Yes, I'd love to.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#14.0",
+   "en": "Once autumn comes, above all else, it gets cool. I wish it would hurry up and be autumn.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#14.1",
+   "en": "Hee hee, Shinjo, honestly...",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#15.0",
+   "en": "Well, I'm heading home.",
+   "status": "edited"
+  },
+  {
+   "id": "SG001D.MSG#15.1",
+   "en": "Yes. Please come again.",
+   "status": "edited"
+  }
+ ]
+}

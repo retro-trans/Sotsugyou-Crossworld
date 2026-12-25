@@ -1,0 +1,221 @@
+{
+ "file": "SF037D.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF037D.MSG#0.0",
+   "en": "Hey, if it isn't Nishikawa.",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#1.0",
+   "en": "Oh, Hayato. What are you doing?",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#1.1",
+   "en": "Nooothing at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#1.2",
+   "en": "Still wasting time as usual, aren't you, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#2.0",
+   "en": "It's really deserted.",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#2.1",
+   "en": "It's always like this when I come, though?",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#2.2",
+   "en": "Is that so? Then maybe it's always like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#2.3",
+   "en": "I don't come here all the time, so I don't know.",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#3.0",
+   "en": "Isn't it usually a bit more crowded?",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#3.1",
+   "en": "When the new term starts, it'll be lively with students.",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#3.2",
+   "en": "The new term, huh. I won't be here by then.",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#4.0",
+   "en": "Oh, that's right. This isn't your hometown, Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#4.1",
+   "en": "Will you miss me?",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#5.0",
+   "en": "O-of course not. It doesn't matter to me at all!",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#5.1",
+   "en": "When you put it like that, it makes me a little sad.",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#6.0",
+   "en": "She's holding a can of coffee. Oh, I like that brand too.",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#6.1",
+   "en": "Oh, really? That's the only canned coffee I drink.",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#6.2",
+   "en": "...Looks tasty.",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#7.0",
+   "en": "You look like you want some... Want a sip?",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#7.1",
+   "en": "Oh, thanks... Ahh, that's good.",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#7.2",
+   "en": "Hee hee, an indirect kiss.",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#7.3",
+   "en": "...Now that you mention it, it is.",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#7.4",
+   "en": "Happy?",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#7.5",
+   "en": "Nooot really. If I'm going to, I'd rather ask for a direct one.",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#7.6",
+   "en": "Geez, you have no delicacy, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#7.7",
+   "en": "What's that? Can you eat it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#7.8",
+   "en": "That's you for you... Oh well. It suits you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#8.0",
+   "en": "By the way, what are you doing here?",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#8.1",
+   "en": "Oh, I got thirsty, so I bought a can of coffee and was drinking it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#8.2",
+   "en": "It's hot today.",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#8.3",
+   "en": "Want to get in the Trans Am? The AC's on.",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#8.4",
+   "en": "Nah, I'll pass. Thinking about stepping back outside makes me dizzy.",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#8.5",
+   "en": "Heh, true.",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#9.0",
+   "en": "Well, it's summer. Of course it's hot.",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#9.1",
+   "en": "Right. But racing in the summer is brutal.",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#9.2",
+   "en": "I see, formula machines don't have air conditioning, do they?",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#9.3",
+   "en": "Rally cars don't have it either.",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#9.4",
+   "en": "Neither do acrobatic planes.",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#9.5",
+   "en": "So you'll have a tough summer job too, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#9.6",
+   "en": "I don't know if I'll become an acrobatic pilot. But I kind of want to try doing what my dad did.",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#10.0",
+   "en": "Well, I'm off.",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#10.1",
+   "en": "Maybe I'll go too?",
+   "status": "edited"
+  },
+  {
+   "id": "SF037D.MSG#10.2",
+   "en": "See you, Maki.",
+   "status": "edited"
+  }
+ ]
+}

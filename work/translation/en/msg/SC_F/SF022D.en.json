@@ -1,0 +1,226 @@
+{
+ "file": "SF022D.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF022D.MSG#0.0",
+   "en": "Hey, if it isn't Nishikawa.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#0.1",
+   "en": "Huh, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#0.2",
+   "en": "What are you doing in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#0.3",
+   "en": "Nothing. I'm on my way home.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#1.0",
+   "en": "Being a bar district, it's pretty lively, unlike during the day.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#2.0",
+   "en": "Well, a place like this has little to do with high schoolers like us. Right, Maki?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#2.1",
+   "en": "...I wonder. Maybe you sneak in, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#2.2",
+   "en": "Ha ha ha, no way.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#2.3",
+   "en": "Heh, I'll believe you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#3.0",
+   "en": "Maki's walking beside me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#3.1",
+   "en": "We don't often walk side by side like this, do we?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#3.2",
+   "en": "True. You're always in the car, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#3.3",
+   "en": "This is nice once in a while...",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#4.0",
+   "en": "Hey, Hayato, if you don't mind, want to walk together a little longer?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#4.1",
+   "en": "Yeah, sure.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#4.2",
+   "en": "...But you know, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#4.3",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#4.4",
+   "en": "If someone saw us walking together like this in a place like this, they'd get the wrong idea, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#4.5",
+   "en": "Yeah. I especially don't want Verhoeven to see. If he flipped out and made us do another game of chicken, no thanks.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#4.6",
+   "en": "Heh, that chicken race really shook you up, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#4.7",
+   "en": "I guess so.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#5.0",
+   "en": "No Trans Am today?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#5.1",
+   "en": "Engine maintenance.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#5.2",
+   "en": "Maintenance? You do that yourself, Maki?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#5.3",
+   "en": "Yeah. The Trans Am is like my child, so I don't want to leave it to anyone else.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#5.4",
+   "en": "You can do it alone?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#5.5",
+   "en": "Our garage has a computer-controlled maintenance robot, so it's pretty easy.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#5.6",
+   "en": "A computer-controlled robot...............",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#5.7",
+   "en": "It's nothing like what you're imagining, Hayato. It's just a PC combined with an industrial robot.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#5.8",
+   "en": "Oh, like the ones in big factories?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#5.9",
+   "en": "Pretty much. My father tinkered with it a lot, so it helps with quite a lot of things.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#5.10",
+   "en": "What does your father do, Maki?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#5.11",
+   "en": "He's a scientist. His fields are robotics and astrophysics.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#5.12",
+   "en": "...Introduce me sometime. I'd love to have a long talk with him.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#5.13",
+   "en": "I'm telling you, it's definitely not the kind of work you're imagining, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#6.0",
+   "en": "Robotics, huh... Heh heh heh.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#6.1",
+   "en": "He doesn't build robots like the ones in comics.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#6.2",
+   "en": "You're sure he's not building one?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#6.3",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#6.4",
+   "en": "He might be building one in secret from you, Maki. The ultimate super robot that makes you a god or a devil once you climb aboard...",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#6.5",
+   "en": "He's not building anything like that. You read way too many comics, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#7.0",
+   "en": "Oh, I go this way.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#7.1",
+   "en": "I go this way. Well, this is goodbye.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022D.MSG#7.2",
+   "en": "See you, Maki.",
+   "status": "edited"
+  }
+ ]
+}

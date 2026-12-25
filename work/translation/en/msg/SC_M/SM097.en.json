@@ -1,0 +1,251 @@
+{
+ "file": "SM097.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM097.MSG#0.0",
+   "en": "What is it, Shinjo? Saying you have something to tell me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#0.1",
+   "en": "Sorry. Did I startle you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#0.2",
+   "en": "No, it's just so sudden that I'm a little flustered...",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#0.3",
+   "en": "Sorry, but I really need to tell you how I feel.",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#0.4",
+   "en": "That Hayato Shinjo is crazy about Misako Ishibashi.",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#0.5",
+   "en": "Huh? Even if you say that to me, I...",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#0.6",
+   "en": "I know the answer.",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#0.7",
+   "en": "But I can't help but tell you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#1.0",
+   "en": "I'm sorry. I'm glad you feel that way, but... I have entrance exams coming up next year... I'm truly sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#2.0",
+   "en": "I'm so happy... I like you too, Shinjo!",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#3.0",
+   "en": "Thank you. With you, Shinjo, I think I can manage both love and studying for exams!",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#4.0",
+   "en": "I'm happy... but no! After all, we're still high school students. Let's stay friends a little longer.",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#5.0",
+   "en": "I'm sorry. I'm happy to hear how you feel, but... I have entrance exams next year, so I cannot go out with you. I'm truly sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#6.0",
+   "en": "Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#6.1",
+   "en": "Misako! Did you come all this way to meet me?",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#6.2",
+   "en": "Yes, I wanted to see you right away, so I left school early and came!",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#6.3",
+   "en": "What? The stiff Misako? You've changed...",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#6.4",
+   "en": "Just kidding! I didn't leave early, that was a lie! The exams are over and classes end at noon. But I really did want to see you right away.",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#6.5",
+   "en": "I-I see. But you really have changed, Misako.",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#6.6",
+   "en": "Do you think so?",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#6.7",
+   "en": "So how did the exams go?",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#6.8",
+   "en": "I passed. Naturally. And how about you, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#6.9",
+   "en": "Mine went perfectly too, of course. Heh! And one more thing...",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#6.10",
+   "en": "One more thing? What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#6.11",
+   "en": "From spring, I'm at the same university as you, Misako!",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#6.12",
+   "en": "What?! Really?!",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#6.13",
+   "en": "Yeah, really. But your school's level was high, so it was tough!",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#6.14",
+   "en": "That's amazing. Handling both a pilot's license and college entrance exams. Hayato, you really are as good as I expected.",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#6.15",
+   "en": "Ha ha ha, well, that's my real ability.",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#6.16",
+   "en": "But I can't quite forgive you for keeping the exams secret from me...",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#6.17",
+   "en": "W-well, it'd be embarrassing if I'd failed.",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#6.18",
+   "en": "Hee hee hee, where did that confidence from a minute ago go?",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#6.19",
+   "en": "W-well, anyway, we're at the same university now. I'm looking forward to attending lectures together.",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#6.20",
+   "en": "But will you be able to find me at school?",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#6.21",
+   "en": "Hm? What do you mean by that?",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#6.22",
+   "en": "Hee hee, it's a se-cret!",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#7.0",
+   "en": "Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#7.1",
+   "en": "Huh? Wait, what? M-Misako?",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#7.2",
+   "en": "I actually wanted to test whether you'd notice me, Hayato, but I called out to you anyway.",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#7.3",
+   "en": "You switched to contact lenses.",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#7.4",
+   "en": "Yes, I thought I'd change my image a little once I became a college student.",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#7.5",
+   "en": "So that's it. So the other day... You kept it a secret, that's mean.",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#7.6",
+   "en": "Hee hee, sorry. I was just so embarrassed... Does it look strange?",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#7.7",
+   "en": "Not at all! You look really attractive!",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#7.8",
+   "en": "I'm glad. To hear you say that, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#7.9",
+   "en": "Miss, how about some tea?",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#7.10",
+   "en": "What? Honestly, what are you saying? No! We're attending lectures together after this, aren't we?",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#7.11",
+   "en": "Ugh... right. You're as strict as ever, Misako.",
+   "status": "edited"
+  },
+  {
+   "id": "SM097.MSG#7.12",
+   "en": "Hee hee hee... and you're as flighty as ever, Hayato! Now, let's go to lecture!",
+   "status": "edited"
+  }
+ ]
+}

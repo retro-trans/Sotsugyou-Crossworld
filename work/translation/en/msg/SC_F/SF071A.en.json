@@ -1,0 +1,31 @@
+{
+ "file": "SF071A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF071A.MSG#0.0",
+   "en": "Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SF071A.MSG#0.1",
+   "en": "...Oh, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF071A.MSG#0.2",
+   "en": "What's wrong, you seem down?",
+   "status": "edited"
+  },
+  {
+   "id": "SF071A.MSG#0.3",
+   "en": "It's nothing. See you...",
+   "status": "edited"
+  },
+  {
+   "id": "SF071A.MSG#1.0",
+   "en": "...I wonder if something happened.",
+   "status": "edited"
+  }
+ ]
+}

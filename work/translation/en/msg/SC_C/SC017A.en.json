@@ -1,0 +1,256 @@
+{
+ "file": "SC017A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC017A.MSG#0.0",
+   "en": "Oh, Shin-chan. Good evening.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#0.1",
+   "en": "Hey, it was hot again today.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#1.0",
+   "en": "It's a shop near Fieldscape.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#1.1",
+   "en": "They have a lot of unusual items on the menu... this place.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#2.0",
+   "en": "A shop curtain out front, plastic food samples in the window...",
+   "status": "reviewed"
+  },
+  {
+   "id": "SC017A.MSG#2.1",
+   "en": "It really looks like a Japanese soba place.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#3.0",
+   "en": "This is the home of my friend Mika-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#3.1",
+   "en": "Oh, I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#4.0",
+   "en": "Compared to Yamanote and Sakuramachi, this is a much calmer part of town.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#5.0",
+   "en": "It really feels like a neighborhood street.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#5.1",
+   "en": "There's even a delivery bike parked in the shade.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#6.0",
+   "en": "There isn't a single piece of trash on the ground.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#6.1",
+   "en": "I bet everyone here keeps an eye on it.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#6.2",
+   "en": "\"Meet Your Lover Right Away\"... You see these everywhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#7.0",
+   "en": "This area is residential. Old-downtown style, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#8.0",
+   "en": "It's kind of lacking in mood for a date spot...",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#8.1",
+   "en": "Then again, a date at a soba shop...",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#8.2",
+   "en": "Japanese-style might be nice.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#9.0",
+   "en": "What are you looking around at?",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#9.1",
+   "en": "Anything but Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#9.2",
+   "en": "...Shin-chan, you jerk.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#10.0",
+   "en": "Sorry. Just kidding, just kidding.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#10.1",
+   "en": "Hmph!",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#11.0",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#11.1",
+   "en": "Nothing... I just thought you look cute every time I see you.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#11.2",
+   "en": "Geez, Mami isn't going to fall for words like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#11.3",
+   "en": "Because, well, Mami is cute.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#12.0",
+   "en": "...............",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#12.1",
+   "en": "See, you're speechless at how cute Mami is.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#13.0",
+   "en": "Mami is cute...",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#13.1",
+   "en": "Let's just leave it at that.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#14.0",
+   "en": "If I keep staring, she'll call me a pervert.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#15.0",
+   "en": "What brings you here, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#15.1",
+   "en": "This is Mika-chan's house.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#15.2",
+   "en": "Is she a friend?",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#15.3",
+   "en": "We're classmates and best buddies.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#16.0",
+   "en": "I thought you'd just finished eating soba.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#16.1",
+   "en": "They won't let me eat here until I pay off my tab.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#16.2",
+   "en": "How big is the tab?",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#16.3",
+   "en": "Um, like 80 bowls or so...",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#16.4",
+   "en": "I feel bad for Choju-an.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#16.5",
+   "en": "You should pay it off soon.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#16.6",
+   "en": "Yeah. I'll pay it all at the end of the month, so it's fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#17.0",
+   "en": "What did you come here for, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#17.1",
+   "en": "Nothing. Just wandering around like always.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#18.0",
+   "en": "Well, I've decided where to go for now.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#18.1",
+   "en": "You've decided already?",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#18.2",
+   "en": "I make snap decisions. That's me.",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#19.0",
+   "en": "If you're Japanese, it's soba, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SC017A.MSG#19.1",
+   "en": "Maybe duck and leek soba?",
+   "status": "edited"
+  }
+ ]
+}

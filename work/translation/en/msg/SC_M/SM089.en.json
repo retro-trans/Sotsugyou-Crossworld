@@ -1,0 +1,286 @@
+{
+ "file": "SM089.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM089.MSG#0.0",
+   "en": "So this is Think 1215. They hyped it as the first disco in Yokohama that people under eighteen could get into...",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#1.0",
+   "en": "Oh? There's a blonde girl. Yokohama really is international.",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#2.0",
+   "en": "Dancing alone feels kind of lame. Maybe I'll talk to a girl or something.",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#3.0",
+   "en": "Heeey. I don't see your face before. You, first time you come to a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#3.1",
+   "en": "No, it's not like it's my first time, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#3.2",
+   "en": "Then why you standing around spacing out? You know what kind of place this is, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#3.3",
+   "en": "Yeah, of course.",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#3.4",
+   "en": "Then dance with me! You are very much Cindy's type!",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#3.5",
+   "en": "Whoa, a foreign girl is picking me up!",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#3.6",
+   "en": "No! Cindy is Japanese now. So what you do, nice guy? Dance with Cindy? Or not dance? Choose one, please!",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#3.7",
+   "en": "You're right. A guy shouldn't dither over something like this and trouble a lady. By the way, I'd be happy if you called me by my name instead of \"you.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#3.8",
+   "en": "Oh, sorry. But Cindy don't know your name, so Cindy can only call you \"you.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#3.9",
+   "en": "Right, I haven't introduced myself yet. My name is...",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#3.10",
+   "en": "Oh, stop! I talked to you first, so it is good manners that I go first. My name is Cindy Sakurai. Okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#3.11",
+   "en": "Okay, nice to meet you, Cindy.",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#3.12",
+   "en": "Are you name?",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#3.13",
+   "en": "My name is Hayato Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#3.14",
+   "en": "Okay. Nice to meet you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#3.15",
+   "en": "This feels kind of weird...",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#3.16",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#3.17",
+   "en": "No, it's just, the intonation doesn't match, and that feels odd.",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#3.18",
+   "en": "Oh, Hayato! Cindy is not a fake foreigner!",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#3.19",
+   "en": "I never called you a fake foreigner.",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#3.20",
+   "en": "You just don't say it straight out. The meaning is the same.",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#3.21",
+   "en": "Sorry. I didn't mean any harm...",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#3.22",
+   "en": "It's okay now. Cindy doesn't mind. More importantly, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#3.23",
+   "en": "What is it, Cindy?",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#3.24",
+   "en": "Dance or not dance. I want you to decide one.",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#3.25",
+   "en": "All right, I'll dance tonight.",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#3.26",
+   "en": "Okay! Let's dancing, now!",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#4.0",
+   "en": "Whew, I haven't danced in so long, I'm worn out.",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#4.1",
+   "en": "Getting tired is proof Hayato is an old man. Cindy is still full of energy!",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#4.2",
+   "en": "What?! I'm only eighteen!",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#4.3",
+   "en": "Still older than Cindy!",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#4.4",
+   "en": "And how old are you, Cindy?",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#4.5",
+   "en": "Cindy is only sixteen.",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#4.6",
+   "en": "Sixteen... S-sixteen?!",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#4.7",
+   "en": "Why you so surprised?",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#4.8",
+   "en": "A girl under eighteen can't be in a place like this at this hour!",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#4.9",
+   "en": "Oh, in Brazil it's not any kind of problem.",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#4.10",
+   "en": "This is Japan, I'm telling you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#4.11",
+   "en": "But no problem happened until now. No problem!",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#4.12",
+   "en": "That's because you don't look sixteen. It's gotta be. Those can't possibly be sixteen-year-old... chest...",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#4.13",
+   "en": "What? You said something?",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#4.14",
+   "en": "No, just talking to myself.",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#4.15",
+   "en": "Hmm, but if Hayato really wants, Cindy will hold back on night playing. But... in return, I want you to call me on the phone!",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#4.16",
+   "en": "A phone call?",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#5.0",
+   "en": "Yes, I want a telephone call. So I don't go out in the middle of the night. This is my telephone number...",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#5.1",
+   "en": "Hey, hey, is that okay? Giving your number to someone you just met?",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#5.2",
+   "en": "I can tell if I can trust someone by looking at their eyes. Hayato has clear eyes, so you can't lie or do bad things. Cindy knows that much. And I tell you, I don't do this with just anybody. Okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#5.3",
+   "en": "Yeah. But when you say it like that, I get embarrassed...",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#6.0",
+   "en": "Then Cindy will wait for Hayato's call. See you, Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#6.1",
+   "en": "Hey, you're leaving already?",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#6.2",
+   "en": "Yes. Let's call it the end for today. If I stay too late, Hayato might dislike me. Right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#6.3",
+   "en": "You can't just say something like that out of nowhere, that's a little...",
+   "status": "edited"
+  },
+  {
+   "id": "SM089.MSG#6.4",
+   "en": "Goodbye, Hayato!",
+   "status": "edited"
+  }
+ ]
+}

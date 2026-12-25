@@ -1,0 +1,211 @@
+{
+ "file": "SB081A.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB081A.MSG#0.0",
+   "en": "Um, excuse me.",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.1",
+   "en": "Welcome! Looking for something?",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.2",
+   "en": "Um, I'm sorry. I'm not a customer.",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.3",
+   "en": "Oh... Then are you a part-timer my uncle hired?",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.4",
+   "en": "No, that's not it either.",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.5",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.6",
+   "en": "Um... Is there a Hayato Shinjo here?",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.7",
+   "en": "Yes, there is. What do you need him for?",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.8",
+   "en": "Um... this...",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.9",
+   "en": "T-this paper airplane!",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.10",
+   "en": "...Y-yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.11",
+   "en": "Where did you find this paper airplane?",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.12",
+   "en": "I found it in the park in Yamanote.",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.13",
+   "en": "I see, so at that time of day the wind blows toward the sea... Which means if it catches the wind well, it can easily fly several dozen kilometers.",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.14",
+   "en": "Um...",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.15",
+   "en": "It's just a paper airplane, but maybe the folds that take aerodynamics into account really paid off.",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.16",
+   "en": "Oh... excuse me. Are you listening to me?",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.17",
+   "en": "...Oh, sorry. By the way, why are you here?",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.18",
+   "en": "Your address and name were written on the paper airplane. And I pass this shop every day on my way to school, so I knew where it was...",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.19",
+   "en": "I see, thanks. Thanks to you, I think I can figure out the wind patterns.",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.20",
+   "en": "Could it be that you're Mr. Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.21",
+   "en": "Yeah, I'm Hayato Shinjo. What's your name?",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.22",
+   "en": "I'm Shizuka Nakamoto.",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.23",
+   "en": "Okay, Nakamoto. To thank you for retrieving my plane, how about some tea?",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.24",
+   "en": "I'm sorry. It's a kind invitation, but I have summer classes to get to.",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.25",
+   "en": "Hmm, that's too bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.26",
+   "en": "Also, the reason I brought the paper airplane all the way here is that there's something I wanted to say.",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.27",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.28",
+   "en": "Flying paper airplanes is fine, but I think you shouldn't just fly them and leave them...",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.29",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.30",
+   "en": "Some people might think it's just scrap paper, and you wouldn't like it either if scrap paper landed in your own front yard, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.31",
+   "en": "Scrap paper, huh... Hearing it said to my face like that, it takes all the romance out of it.",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.32",
+   "en": "But a paper airplane flying through the sky... it was really beautiful.",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.33",
+   "en": "That's nice of you to say. All right, I'll fly them again tomorrow!",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.34",
+   "en": "Um, Mr. Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.35",
+   "en": "Yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.36",
+   "en": "I'm not telling you not to fly paper airplanes. But please be sure to pick them up afterward. Paper is a precious resource too.",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.37",
+   "en": "Fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.38",
+   "en": "Well then, if you'll excuse me, I'll be going now.",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#0.39",
+   "en": "Thanks a lot.",
+   "status": "edited"
+  },
+  {
+   "id": "SB081A.MSG#1.0",
+   "en": "...Shizuka Nakamoto, huh. She seemed like a quiet girl.",
+   "status": "edited"
+  }
+ ]
+}

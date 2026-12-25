@@ -1,0 +1,241 @@
+{
+ "file": "SE026A.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE026A.MSG#0.0",
+   "en": "Hey, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#0.1",
+   "en": "Oh, Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#0.2",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#0.3",
+   "en": "I just didn't think I'd run into you here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#0.4",
+   "en": "So you were surprised.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#0.5",
+   "en": "...Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#1.0",
+   "en": "Takoyaki, akashiyaki, obanyaki, okonomiyaki... There are all kinds of stalls.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#1.1",
+   "en": "Up until around lunchtime, that's about all there is.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#1.2",
+   "en": "By this hour, squid-on-a-stick, Kobe-yaki, ramen, and oden have joined in.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#2.0",
+   "en": "Food stalls mean Kitakyushu.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#2.1",
+   "en": "And Kitakyushu means Hakata!",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#2.2",
+   "en": "And Hakata means Nagahama ramen!",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#2.3",
+   "en": "No Nagahama ramen stall, it seems...",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#3.0",
+   "en": "Lately there are apparently even French-food stalls, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#3.1",
+   "en": "...Doesn't look like there's one here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#3.2",
+   "en": "Relieved and kind of disappointed at the same time.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#4.0",
+   "en": "Beside Komarusaka, there's a small park.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#4.1",
+   "en": "At this hour, it's probably where students take a break before cram school.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#5.0",
+   "en": "Looks like it's well maintained.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#5.1",
+   "en": "A big zelkova tree is swaying in the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#6.0",
+   "en": "The crowd is a bit different at this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#6.1",
+   "en": "It's after five, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#7.0",
+   "en": "Dusk through early evening, like now, seems to have the most stalls.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#7.1",
+   "en": "After all, stalls for students and stalls for after-work salarymen are open at the same time.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#8.0",
+   "en": "The guys running the stalls are working at full power.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#8.1",
+   "en": "After all, this is when they make their money.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#9.0",
+   "en": "Maina is looking this way.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#10.0",
+   "en": "She still cares more about food than romance, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#11.0",
+   "en": "She seems to be enjoying the atmosphere of the stall village.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#12.0",
+   "en": "Lit by the stall lights, Maina smiles happily.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#12.1",
+   "en": "It looks like a scene from a festival.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#13.0",
+   "en": "You look like you're having fun.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#13.1",
+   "en": "Hee hee, can you tell?",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#13.2",
+   "en": "Sure I can. You're expressing your joy with your whole body.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#14.0",
+   "en": "Maina found a French-food stall here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#14.1",
+   "en": "What! I couldn't find one.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#14.2",
+   "en": "So how was the taste?",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#14.3",
+   "en": "It's not up to Sakuratei, but it tasted wonderful.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#14.4",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#15.0",
+   "en": "It's rare to see you here at this hour, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#15.1",
+   "en": "Nobody's home today, so I'm eating out.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#15.2",
+   "en": "Picking a street stall for eating out...",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#15.3",
+   "en": "Is that odd?",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#15.4",
+   "en": "No, I think it suits you, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#16.0",
+   "en": "Well, I've got somewhere else to be.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#16.1",
+   "en": "Yes, take care.",
+   "status": "edited"
+  },
+  {
+   "id": "SE026A.MSG#16.2",
+   "en": "Don't take any detours on your way home, Maina.",
+   "status": "edited"
+  }
+ ]
+}

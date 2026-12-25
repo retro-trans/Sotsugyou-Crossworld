@@ -1,0 +1,191 @@
+{
+ "file": "SM034.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM034.MSG#0.0",
+   "en": "Hey, if it isn't Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#0.1",
+   "en": "Hey, going to the movies?",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#0.2",
+   "en": "Yeah. It's nice once in a while.",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#1.0",
+   "en": "Let's see... \"Love and Emotion Romance Special\"? Hey, Ryu, you actually watch stuff like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#1.1",
+   "en": "What do you mean, \"stuff like this\"? They'll make you cry. You should check them out too, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#1.2",
+   "en": "Ha ha ha, I'll pass.",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#2.0",
+   "en": "This theater changes its program almost every day.",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#2.1",
+   "en": "You could almost say it changes by the hour. You never get bored, even if you drop in every day.",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#3.0",
+   "en": "You're holding a program. Let me see it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#3.1",
+   "en": "Sure. Here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#3.2",
+   "en": "...\"Seven Souls of Love and Remembrance\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#3.3",
+   "en": "Yeah. It's the latest in the \"Seven\" series.",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#3.4",
+   "en": "...Was it good?",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#3.5",
+   "en": "Yeah. I cried like crazy.",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#3.6",
+   "en": "...I-I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#4.0",
+   "en": "There's more. \"Everything for Our Love.\" That one's a tearjerker too...",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#4.1",
+   "en": "I-I-I see...",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#5.0",
+   "en": "Still, I never knew you were into movies. This is news to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#5.1",
+   "en": "Someone in my family loves them. I started going with them and ended up loving them too.",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#5.2",
+   "en": "Huh. So is the romance stuff a family hobby, too?",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#5.3",
+   "en": "Nope, that one's all mine.",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#5.4",
+   "en": "...Please, don't say it so proudly.",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#6.0",
+   "en": "Movies are great, Hayato. Movies!",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#6.1",
+   "en": "I like movies too, so I get it, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#6.2",
+   "en": "You get it, but what?",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#6.3",
+   "en": "It's just hard to get behind your taste.",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#6.4",
+   "en": "Why? What's wrong with it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#7.0",
+   "en": "Well, I think I'll get going.",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#7.1",
+   "en": "Okay. I'm going to watch it one more time. See ya.",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#7.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#8.0",
+   "en": "Oh, Ryu.",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#8.1",
+   "en": "...Hmph.",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#9.0",
+   "en": "Hey, wait, Ryu! Hear me out!",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#10.0",
+   "en": "...It's no use. Ryu's gone.",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#11.0",
+   "en": "Ryu's not here anymore...",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#12.0",
+   "en": "I've got to settle things with him somehow...",
+   "status": "edited"
+  },
+  {
+   "id": "SM034.MSG#13.0",
+   "en": "...There's no point in staying here...",
+   "status": "edited"
+  }
+ ]
+}

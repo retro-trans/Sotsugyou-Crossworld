@@ -1,0 +1,366 @@
+{
+ "file": "SC025D.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC025D.MSG#0.0",
+   "en": "Yahoo, Shin-chan!",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#0.1",
+   "en": "Hey, if it isn't Mami. What are you doing here?",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#0.2",
+   "en": "Heh heh, just a little something.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#1.0",
+   "en": "It's an old movie theater.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#1.1",
+   "en": "Could it have been converted from a bowling alley?",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#2.0",
+   "en": "It's a mini-theater that looks like a second-run house.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#3.0",
+   "en": "What are you looking at?",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#3.1",
+   "en": "A movie theater.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#3.2",
+   "en": "Is it fun?",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#3.3",
+   "en": "Do I look like I'm having fun?",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#3.4",
+   "en": "Nope. Not at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#3.5",
+   "en": "Looking at a movie theater can't be fun, of course.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#3.6",
+   "en": "Right? Rather than that, Mami wants you to look at her.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#4.0",
+   "en": "A sign painted by a craftsman.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#4.1",
+   "en": "Looking closer, you can see an older sign showing through.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#5.0",
+   "en": "But when what's playing now is this different from the sign, I'm left speechless.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#6.0",
+   "en": "Looking closer, this sign...",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#6.1",
+   "en": "\"Blazing Wild West\"! Isn't that the legendary gun-action Western nobody can find?!",
+   "status": "reviewed"
+  },
+  {
+   "id": "SC025D.MSG#6.2",
+   "en": "Dammit! If I'd come to Naka Ward just two years earlier, I could have seen it!",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#7.0",
+   "en": "There's hardly anyone around here.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#7.1",
+   "en": "Can a movie theater make money in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#8.0",
+   "en": "Actually, Seika Girls' High is on the opposite side of this road.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#8.1",
+   "en": "Which means the gaze I've been feeling this whole time is...!",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#8.2",
+   "en": "Mami's heeere!",
+   "status": "reviewed"
+  },
+  {
+   "id": "SC025D.MSG#8.3",
+   "en": "Oh, right, Mami was here.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#8.4",
+   "en": "Isn't \"right, Mami was here\" kind of rude?",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#8.5",
+   "en": "Ha ha, sorry, sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#9.0",
+   "en": "What are you looking around for?",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#9.1",
+   "en": "I sense an enemy...",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#9.2",
+   "en": "Are the Andromedan invaders here?!",
+   "status": "reviewed"
+  },
+  {
+   "id": "SC025D.MSG#9.3",
+   "en": "No doubt about it. They're somewhere nearby.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#9.4",
+   "en": "Could it be the Creepy Aliens?",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#9.5",
+   "en": "Maybe. Be careful.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#9.6",
+   "en": "I'm the one who egged you on, but... Shin-chan, are you broken from the heat or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#9.7",
+   "en": "Just a little...",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#10.0",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#10.1",
+   "en": "Nothing... I just think you look cute every time I see you.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#11.0",
+   "en": "Oh, stop, don't say things that are so true.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#11.1",
+   "en": "Truth has always been a sin. Being too beautiful is one of the crimes.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#11.2",
+   "en": "What are you talking about?",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#11.3",
+   "en": "That I can't take my eyes off how cute you are, Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#12.0",
+   "en": "Mami is right in front of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#12.1",
+   "en": "Oh, she turned this way.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#13.0",
+   "en": "If I stare too much, she'll say \"Don't look at me!\"",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#13.1",
+   "en": "Geez, I know Mami's cute, but don't look at me so much!",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#13.2",
+   "en": "See? Told you.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#14.0",
+   "en": "Just kidding! Hee hee hee!",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#15.0",
+   "en": "What brings you here, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#15.1",
+   "en": "I came to check the showtimes.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#15.2",
+   "en": "Showtimes?",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#15.3",
+   "en": "Watching a movie and writing a review is one of this year's free assignments.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#15.4",
+   "en": "A free assignment, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#15.5",
+   "en": "I was wondering what movies they're showing.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#15.6",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#16.0",
+   "en": "So what's on the schedule?",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#16.1",
+   "en": "Sundays in August are Special Action Day, a triple feature of action movies.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#16.2",
+   "en": "Then you can't write a review.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#16.3",
+   "en": "That's why I'm wondering what to do.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#16.4",
+   "en": "Wouldn't a video work?",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#16.5",
+   "en": "Oh, right. I can do that. Thanks, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#16.6",
+   "en": "Don't mention it.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#16.7",
+   "en": "What do you recommend, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#16.8",
+   "en": "Let's see. I'd recommend something like \"On a Moonlit Night\" or \"Love in Silence.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#16.9",
+   "en": "What are they about?",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#16.10",
+   "en": "That's something you'll have to see for yourself.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#16.11",
+   "en": "True.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#17.0",
+   "en": "Where are you going, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#17.1",
+   "en": "I haven't decided yet. I'll figure it out eventually.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#17.2",
+   "en": "Then Mami recommends Jurassic Parlor.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#17.3",
+   "en": "Right. If I get the chance, I'll stop by.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#18.0",
+   "en": "Well, I've decided where to go for now.",
+   "status": "edited"
+  },
+  {
+   "id": "SC025D.MSG#18.1",
+   "en": "Okay.",
+   "status": "edited"
+  }
+ ]
+}

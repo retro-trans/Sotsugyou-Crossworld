@@ -1,0 +1,341 @@
+{
+ "file": "SB016C.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB016C.MSG#0.0",
+   "en": "Good evening, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#0.1",
+   "en": "Hey, Shizuka. It was hot again today.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#0.2",
+   "en": "But now that the sun has set, it's gotten a little cooler.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#0.3",
+   "en": "Maybe autumn is closer than we think.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#1.0",
+   "en": "The first shop I walked into after coming to Naka Ward was Choju-an.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#1.1",
+   "en": "It just happens to be near Fieldscape, that's all.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#2.0",
+   "en": "It's a textbook Japanese soba shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#3.0",
+   "en": "This shop is my friend Mika's family's place.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#3.1",
+   "en": "Oh, I didn't know that.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#3.2",
+   "en": "They have nothing but strange items on the menu.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#3.3",
+   "en": "That's for sure.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#4.0",
+   "en": "Compared to Yamanote and Sakuramachi, this feels like an ordinary street.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#5.0",
+   "en": "It feels like an everyday neighborhood street.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#5.1",
+   "en": "There's even a delivery bike parked in the shade.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#6.0",
+   "en": "There isn't a single piece of trash on the ground.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#6.1",
+   "en": "I bet everyone here keeps an eye on it.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#6.2",
+   "en": "Found a slogan! \"Crime-Prevention Model District\"... You see these everywhere, don't you...",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#7.0",
+   "en": "This area is a residential neighborhood with an old downtown feel.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#8.0",
+   "en": "It kind of lacks the mood to be a date spot...",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#8.1",
+   "en": "Then again, a date at a soba shop might be nice in a traditional Japanese way.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#9.0",
+   "en": "What are you looking at?",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#9.1",
+   "en": "Anything except you, Shizuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#10.0",
+   "en": "Of course. It's no fun to look at someone like me, is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#10.1",
+   "en": "I'm kidding.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#11.0",
+   "en": "It's all right. You don't have to force yourself.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#11.1",
+   "en": "...Come on, now.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#12.0",
+   "en": "She isn't even sweating...",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#12.1",
+   "en": "She looks cool and comfortable.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#12.2",
+   "en": "For the record, it was seriously hot today.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#13.0",
+   "en": "Are you okay with the sun?",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#13.1",
+   "en": "I'm fine in this outfit.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#13.2",
+   "en": "You look like you have delicate skin, Shizuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#13.3",
+   "en": "I do. It's awful if I get a weird sunburn.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#13.4",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#13.5",
+   "en": "I turn completely red...",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#13.6",
+   "en": "That sounds painful.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#13.7",
+   "en": "That's why I can't go to swimming pools...",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#13.8",
+   "en": "You've got a lot to deal with, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#14.0",
+   "en": "Staring at her isn't cool.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#15.0",
+   "en": "Why are you here?",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#15.1",
+   "en": "This is my friend's house.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#15.2",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#15.3",
+   "en": "She's a classmate of mine and a really close friend.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#16.0",
+   "en": "Unlike me, she's cheerful and bright, and always looks on the bright side of things, like a sunflower.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#16.1",
+   "en": "If you praise her that much, Shizuka, she must be a really great girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#16.2",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#16.3",
+   "en": "But you can hold your own against her, Shizuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#16.4",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#16.5",
+   "en": "You're bright, fun, and interesting to talk to.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#17.0",
+   "en": "Honestly. Oh, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#17.1",
+   "en": "Ha ha, but it's the truth.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#18.0",
+   "en": "Did you come to see her, Shizuka?",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#18.1",
+   "en": "No. I just happened to be passing by.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#18.2",
+   "en": "I see. Want to have some soba together?",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#18.3",
+   "en": "I don't have much of an appetite today.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#18.4",
+   "en": "Right. You should be careful.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#18.5",
+   "en": "Hm?",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#18.6",
+   "en": "Summer fatigue hits all of a sudden. By the way, udon is gentle on the stomach.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#19.0",
+   "en": "I'm sorry. I'm not very fond of udon.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#19.1",
+   "en": "Oh, I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#19.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#20.0",
+   "en": "What are you going to do now, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#20.1",
+   "en": "I'm thinking it over right now.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#21.0",
+   "en": "Anyway, I've decided where to go.",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#21.1",
+   "en": "Where are you going?",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#21.2",
+   "en": "A secret?",
+   "status": "edited"
+  },
+  {
+   "id": "SB016C.MSG#22.0",
+   "en": "If I eat here, I'll pick anything but the duck-and-mayonnaise soba.",
+   "status": "edited"
+  }
+ ]
+}

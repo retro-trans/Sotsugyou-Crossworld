@@ -1,0 +1,211 @@
+{
+ "file": "SF087A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF087A.MSG#0.0",
+   "en": "...Huh, it's not lifting?",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#0.1",
+   "en": "...Right, I need to heat the air in the balloon a little more.",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#1.0",
+   "en": "...Damn, the burner's output won't go up!",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#1.1",
+   "en": "What in the world is going on?",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#2.0",
+   "en": "Could there be a mistake in the design?",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#2.1",
+   "en": "No way. It's supposed to be perfect!",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#3.0",
+   "en": "There's absolutely no problem with the balloon!",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#4.0",
+   "en": "Why won't the burner's output go up?",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#5.0",
+   "en": "Damn, this is getting me nowhere!",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#6.0",
+   "en": "...There's plenty of gas.",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#7.0",
+   "en": "...Which means the problem is in the burner itself?",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#8.0",
+   "en": "It should be fine. I calculated the ballast exactly when I loaded it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#9.0",
+   "en": "Let me check once more... It's fine. No abnormalities.",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.0",
+   "en": "Damn it! Why won't it fly?",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.1",
+   "en": "Hayato, what on earth is wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.2",
+   "en": "The burner's output won't go up. Even if we manage to take off, we won't be able to gain altitude like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.4",
+   "en": "Damn it, to come this far and...",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.5",
+   "en": "Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.6",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.7",
+   "en": "Are you going to give up on your dream?",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.8",
+   "en": "Of course not!",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.9",
+   "en": "Then for now, entrust your dream to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.10",
+   "en": "To you...?",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.11",
+   "en": "I'll adjust the burner.",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.12",
+   "en": "You can tell what's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.13",
+   "en": "The number two sprocket is fouled.",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.14",
+   "en": "How can you tell?",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.15",
+   "en": "By the sound. The propane isn't burning properly... Fred, can you hear me?",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.16",
+   "en": "OK, I hear you, Maki!",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.17",
+   "en": "I'm going to connect the burner's supply hose, so hit the boost when I give the signal!",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.18",
+   "en": "Roger!",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.19",
+   "en": "...B-boost?",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.20",
+   "en": "Don't just stand there, drop the weights! Fifty kilos!",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.21",
+   "en": "Got it!",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.22",
+   "en": "Leave the rest to me. Hayato, concentrate on flight control and reading the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.23",
+   "en": "Got it. I'm counting on you, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.24",
+   "en": "Honestly, men...",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.25",
+   "en": "...Did you say something?",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.26",
+   "en": "Nothing. Fred, boost on!",
+   "status": "edited"
+  },
+  {
+   "id": "SF087A.MSG#10.27",
+   "en": "...Oh, yes! We're rising, we're rising!!",
+   "status": "edited"
+  }
+ ]
+}

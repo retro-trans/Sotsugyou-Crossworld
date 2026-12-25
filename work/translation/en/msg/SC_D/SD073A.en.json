@@ -1,0 +1,36 @@
+{
+ "file": "SD073A.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD073A.MSG#0.0",
+   "en": "Oh, welcome!",
+   "status": "edited"
+  },
+  {
+   "id": "SD073A.MSG#0.1",
+   "en": "Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SD073A.MSG#0.2",
+   "en": "Please take that seat over there. Then, take your time.",
+   "status": "edited"
+  },
+  {
+   "id": "SD073A.MSG#0.3",
+   "en": "Huh, are you going somewhere?",
+   "status": "edited"
+  },
+  {
+   "id": "SD073A.MSG#0.4",
+   "en": "Delivery! Okay, I'm off!",
+   "status": "edited"
+  },
+  {
+   "id": "SD073A.MSG#1.0",
+   "en": "So Sakuratei does deliveries too.",
+   "status": "edited"
+  }
+ ]
+}

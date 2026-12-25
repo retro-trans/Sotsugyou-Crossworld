@@ -1,0 +1,251 @@
+{
+ "file": "SG089A.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG089A.MSG#0.0",
+   "en": "Oh, the phone. Who could it be...",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#1.0",
+   "en": "Hello, Shinjo residence.",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#1.1",
+   "en": "Oh, um, is this the Shinjo residence? My name is Yokoyama...",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#1.2",
+   "en": "Oh, Megumi. It's me.",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#1.3",
+   "en": "Um... there's something I'd like to talk to you about.",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#1.4",
+   "en": "To talk about? What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#1.5",
+   "en": "Well, um, not over the phone... Could we talk in person?",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#1.6",
+   "en": "Sure, no problem. Then how about the plaza in front of the station, tomorrow at ten hundred hours? Oh, I mean 10 a.m.",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#1.7",
+   "en": "Yes, that's fine. I'm sorry for the trouble.",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#1.8",
+   "en": "Okay, let's meet tomorrow.",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#1.9",
+   "en": "Then, goodbye...",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#2.0",
+   "en": "In person, huh... What could it be?",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#3.0",
+   "en": "Oh, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#3.1",
+   "en": "Hey. So, what did you want to talk about?",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#4.0",
+   "en": "...U-um...",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#4.1",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#4.2",
+   "en": "Um... I have two movie tickets... and if, if you'd like...",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#4.3",
+   "en": "With me?",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#5.0",
+   "en": "...I-I knew it, it's a bother, isn't it? I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#5.1",
+   "en": "Not at all!",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#5.2",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#5.3",
+   "en": "I'd be happy to go.",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#5.4",
+   "en": "R-really?",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#5.5",
+   "en": "Yeah. Really.",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#5.6",
+   "en": "...I'm so glad.",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#6.0",
+   "en": "Then, shall we meet here at 10 on the 18th... is that all right?",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#6.1",
+   "en": "Sure. The 18th at ten hundred hours, then.",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#6.2",
+   "en": "...W-well then, I have to go to school now, so excuse me.",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#6.3",
+   "en": "Even though it's summer vacation?",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#6.4",
+   "en": "I have committee activities.",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#6.5",
+   "en": "That sounds tough. Okay, see you on the 18th.",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#6.6",
+   "en": "Please be sure to come, okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#6.7",
+   "en": "Yeah. I'll definitely be there.",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#7.0",
+   "en": "...Going to a movie together... so that's a date, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#7.1",
+   "en": "But I'm surprised Megumi was the one who asked me out.",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#7.2",
+   "en": "The 18th, 10 a.m.... Okay, got it memorized.",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#7.3",
+   "en": "Well, I guess I'll head home.",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#8.0",
+   "en": "When are you going?",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#8.1",
+   "en": "Um, it's Sunday the 18th...",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#8.2",
+   "en": "The 18th, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#8.3",
+   "en": "...I-I knew it, it's a bother, isn't it? I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#8.4",
+   "en": "Ah, that day's kind of bad for me.",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#8.5",
+   "en": "Oh, no, I wasn't trying to force you...",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#8.6",
+   "en": "Sorry. But the tickets will go to waste, won't they?",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#8.7",
+   "en": "Oh, please don't worry. I'll go with my brother.",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#8.8",
+   "en": "I'm really sorry. If there's another chance, ask me again.",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#8.9",
+   "en": "Yes. Well, I should get going...",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#9.0",
+   "en": "Maybe I let a good chance slip by...",
+   "status": "edited"
+  },
+  {
+   "id": "SG089A.MSG#9.1",
+   "en": "Well, guess I'll head home.",
+   "status": "edited"
+  }
+ ]
+}

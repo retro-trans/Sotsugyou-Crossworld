@@ -1,0 +1,496 @@
+{
+ "file": "SA022D.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA022D.MSG#0.0",
+   "en": "Hey, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#0.1",
+   "en": "Shinjo...",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#0.2",
+   "en": "You look down. What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#1.0",
+   "en": "Why are hospital walls almost always white, I wonder?",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#1.1",
+   "en": "Ambulances are white, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#1.2",
+   "en": "Is there some connection?",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#1.3",
+   "en": "They're both medical stuff, aren't they?",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#2.0",
+   "en": "They say the director here is young but really sharp, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#2.1",
+   "en": "Their skill's the real deal. And they take patients' concerns to heart, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#2.2",
+   "en": "You know a lot about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#2.3",
+   "en": "I heard it from Shizuka... from a friend.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#3.0",
+   "en": "I hate shots.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#3.1",
+   "en": "Is there anyone who likes them?",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#3.2",
+   "en": "If there were, that person would be seriously weird.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#3.3",
+   "en": "Heh, no kidding.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#3.4",
+   "en": "Do you hate shots too, Kiyomi?",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#3.5",
+   "en": "I hate anything that hurts.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#4.0",
+   "en": "It's a big double door.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#4.1",
+   "en": "I can't see it from here, but there's a red emergency light.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#5.0",
+   "en": "It's wide. You could probably play table tennis in there.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#5.1",
+   "en": "You're the only one who'd think of that, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#5.2",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#5.3",
+   "en": "Totally. I guarantee it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#6.0",
+   "en": "Not a single piece of trash on the ground.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#6.1",
+   "en": "The nurses here are clean freaks.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#6.2",
+   "en": "Wow, you know a lot about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#6.3",
+   "en": "I got yelled at once.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#6.4",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#7.0",
+   "en": "What a refreshing blue sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#7.1",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#7.2",
+   "en": "You seem kind of blue today, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#7.3",
+   "en": "Say something dumb and I'll punch you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#7.4",
+   "en": "Ugh...",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#7.5",
+   "en": "Even you'd be weak against a sucker punch, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#7.6",
+   "en": "If I can counter it, it's not a sucker punch, is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#8.0",
+   "en": "That summer-sky blue is easy on the eyes.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#8.1",
+   "en": "Why state the obvious?",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#8.2",
+   "en": "Re-recognizing the obvious is what's important.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#8.3",
+   "en": "Important for what?",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#8.4",
+   "en": "For life.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#8.5",
+   "en": "Every now and then you say something really deep, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#9.0",
+   "en": "Do you know why the sky is blue?",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#9.1",
+   "en": "Because it's blue, obviously.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#9.2",
+   "en": "Yeah...",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#9.3",
+   "en": "Our timing's totally off...",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#10.0",
+   "en": "Behind the hospital is a parking lot for patients.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#10.1",
+   "en": "Parking lot is a generous term. It's really just an empty lot.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#11.0",
+   "en": "Oh, Kiyomi's bike is parked over there.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#11.1",
+   "en": "Is Kiyomi coming down with summer fatigue or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#12.0",
+   "en": "By the way, Dr. Shiba's pride and joy is a Citroen 2CV.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#12.1",
+   "en": "It looks like a compact, but it's actually a pretty big car.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#12.2",
+   "en": "Apparently, they've been driving it for nearly ten years.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#13.0",
+   "en": "Kiyomi... she doesn't seem very energetic, somehow.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#13.1",
+   "en": "I wonder if she's not feeling well.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#14.0",
+   "en": "But judging by Kiyomi's outfit, she obviously came by bike.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#14.1",
+   "en": "If she can ride a bike, it's probably nothing serious.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#14.2",
+   "en": "But how is she planning to get examined, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#14.3",
+   "en": "Riding suits are a pain to take off.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#14.4",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#14.5",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#14.6",
+   "en": "Well, I was just wondering what you've got on under that.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#14.7",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#14.8",
+   "en": "Huh? She's not mad?",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#15.0",
+   "en": "Did you need something from me?",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#15.1",
+   "en": "No, nothing in particular.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#15.2",
+   "en": "Then quit staring at me so much.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#16.0",
+   "en": "What's wrong? Summer fatigue?",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#16.1",
+   "en": "Do I look like it?",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#16.2",
+   "en": "You do. You look like you're having a hard time.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#16.3",
+   "en": "You think so?",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#16.4",
+   "en": "Can't you count on me?",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#16.5",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#16.6",
+   "en": "I don't like seeing you look so down, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#16.7",
+   "en": "Shinjo...",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#16.8",
+   "en": "Riding a bike in that state of mind is dangerous.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#16.9",
+   "en": "You're right.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#17.0",
+   "en": "I'll listen to whatever's bothering you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#17.1",
+   "en": "You're a weird one.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#17.2",
+   "en": "I'm a worrier. Especially when it comes to you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#17.3",
+   "en": "Maybe I could talk to you about it, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#18.0",
+   "en": "Oh, you seem to be perking up.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#18.1",
+   "en": "Listen, keep this to yourself.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#18.2",
+   "en": "Leave it to me. My lips are sealed.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#18.3",
+   "en": "I'm not the one with business at the hospital.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#18.4",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#19.0",
+   "en": "My dad hasn't been feeling well lately.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#19.1",
+   "en": "Then bring him in, why don't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#19.2",
+   "en": "The thing is, he's stubborn. He won't even get a checkup.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#19.3",
+   "en": "So that's why you came to ask for advice.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#19.4",
+   "en": "Exactly.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#19.5",
+   "en": "You really care about your dad, huh, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#19.6",
+   "en": "Of course. Is there anyone who doesn't care about their family?",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#19.7",
+   "en": "Right.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#20.0",
+   "en": "Thanks. For listening.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#20.1",
+   "en": "I'll listen to your problems anytime, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#20.2",
+   "en": "You say the nicest things, don't you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#21.0",
+   "en": "Well, I've got somewhere to be. Cheer up.",
+   "status": "edited"
+  },
+  {
+   "id": "SA022D.MSG#22.0",
+   "en": "Now, maybe I'll stop in, too.",
+   "status": "edited"
+  }
+ ]
+}

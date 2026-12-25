@@ -1,0 +1,311 @@
+{
+ "file": "SB028C.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB028C.MSG#0.0",
+   "en": "Good evening, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#0.1",
+   "en": "Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#1.0",
+   "en": "Takoyaki, akashiyaki, obanyaki, okonomiyaki... There are all kinds of stalls.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#1.1",
+   "en": "Apparently there's even a French food stall these days.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#1.2",
+   "en": "I wonder how many stalls there are, exactly?",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#1.3",
+   "en": "I think there are about 20 regulars, plus around 12 that change every day.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#1.4",
+   "en": "You know a lot.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#1.5",
+   "en": "Actually, I've been secretly counting.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#2.0",
+   "en": "It's pretty busy.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#2.1",
+   "en": "Have you found any stalls that look good?",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#2.2",
+   "en": "That's kind of surprising.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#3.0",
+   "en": "Oh, I'm a girl my age too, so it's no wonder I have a weakness for tasty things.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#3.1",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#4.0",
+   "en": "Food stalls make me think of red lanterns.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#4.1",
+   "en": "Right, that's the image. If one were under the railway tracks, it'd be perfect.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#4.2",
+   "en": "Isn't that a Sakaemachi stall, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#4.3",
+   "en": "Oh? Is that so?",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#4.4",
+   "en": "That sounded kind of fake.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#5.0",
+   "en": "There's a small park beside Komarusaka.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#5.1",
+   "en": "At this hour, it's probably where students take a break before cram school.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#6.0",
+   "en": "Looks like it's well maintained.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#6.1",
+   "en": "A big zelkova tree is swaying in the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#7.0",
+   "en": "The crowd is a bit different at this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#8.0",
+   "en": "Dusk into early evening seems to be when there are the most stalls.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#9.0",
+   "en": "The guys running the stalls are working at full power.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#9.1",
+   "en": "After all, this is when they make their money.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#10.0",
+   "en": "Shizuka is looking this way.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#11.0",
+   "en": "She was happily eating takoyaki until just now.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#12.0",
+   "en": "Oh, she's wiping the sauce from her lips with a handkerchief...",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#12.1",
+   "en": "Somehow that's kind of alluring...",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#13.0",
+   "en": "What's wrong, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#13.1",
+   "en": "Is takoyaki good?",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#13.2",
+   "en": "The takoyaki here is delicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#13.3",
+   "en": "What about the others?",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#13.4",
+   "en": "The others are so-so. I don't know why, but they sit heavy in my stomach.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#13.5",
+   "en": "Maybe it's the oil they use?",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#14.0",
+   "en": "It's rare to run into you on Komarusaka at this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#14.1",
+   "en": "Was that a surprise?",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#14.2",
+   "en": "Kind of.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#14.3",
+   "en": "I stop by on my way home from summer prep courses. To relieve stress, I suppose?",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#14.4",
+   "en": "Exam-takers have it rough.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#14.5",
+   "en": "Oh? Aren't you an exam-taker too, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#14.6",
+   "en": "I'm heading straight for my dream, and I don't believe in wasted effort.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#14.7",
+   "en": "That sounds nice. I'm a little envious.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#15.0",
+   "en": "What subjects are you good at, Shizuka?",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#15.1",
+   "en": "Modern Japanese and English, I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#15.2",
+   "en": "So you're a humanities person.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#15.3",
+   "en": "But I'm fine in everything except gym, so...",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#15.4",
+   "en": "Oh, I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#15.5",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#15.6",
+   "en": "No, you're smarter than me.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#15.7",
+   "en": "Honestly. That's not true.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#16.0",
+   "en": "What are your hobbies, Shizuka?",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#16.1",
+   "en": "Hee hee, this feels like an arranged-marriage meeting.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#16.2",
+   "en": "Have you ever been to one?",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#17.0",
+   "en": "Honestly. Why would I be going to one at my age?",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#17.1",
+   "en": "Well, I figured a marriage proposal could come your way at any time, Shizuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#17.2",
+   "en": "Sadly, no such offers have come yet.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#18.0",
+   "en": "I have mixed feelings about that.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#19.0",
+   "en": "Well, I've got somewhere else to be.",
+   "status": "edited"
+  },
+  {
+   "id": "SB028C.MSG#19.1",
+   "en": "Be careful not to trip on the slope.",
+   "status": "edited"
+  }
+ ]
+}

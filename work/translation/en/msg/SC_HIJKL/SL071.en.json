@@ -1,0 +1,86 @@
+{
+ "file": "SL071.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SL071.MSG#0.0",
+   "en": "Thud!",
+   "status": "edited"
+  },
+  {
+   "id": "SL071.MSG#1.0",
+   "en": "Oh! What are you doing in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SL071.MSG#1.1",
+   "en": "Hey, hey, look where you're walking.",
+   "status": "edited"
+  },
+  {
+   "id": "SL071.MSG#1.2",
+   "en": "Wow, it's Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SL071.MSG#1.3",
+   "en": "You should check who it is before you get mad.",
+   "status": "edited"
+  },
+  {
+   "id": "SL071.MSG#1.4",
+   "en": "OK, I'll do that from now on.",
+   "status": "edited"
+  },
+  {
+   "id": "SL071.MSG#1.5",
+   "en": "Not dancing today?",
+   "status": "edited"
+  },
+  {
+   "id": "SL071.MSG#1.6",
+   "en": "Not really feeling it today.",
+   "status": "edited"
+  },
+  {
+   "id": "SL071.MSG#1.7",
+   "en": "That's too bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SL071.MSG#1.8",
+   "en": "If Hayato had come a little earlier, I might have been in the groove.",
+   "status": "edited"
+  },
+  {
+   "id": "SL071.MSG#1.9",
+   "en": "It's not too late even now.",
+   "status": "edited"
+  },
+  {
+   "id": "SL071.MSG#1.10",
+   "en": "Sorry. Today is already no good. Once Cindy gets into a bad mood, I'm a total wreck.",
+   "status": "edited"
+  },
+  {
+   "id": "SL071.MSG#1.11",
+   "en": "I see. Then it can't be helped.",
+   "status": "edited"
+  },
+  {
+   "id": "SL071.MSG#1.12",
+   "en": "That's how it is. Okay, Hayato, bye. See you again.",
+   "status": "edited"
+  },
+  {
+   "id": "SL071.MSG#2.0",
+   "en": "Cindy's not here today... A little disappointing.",
+   "status": "edited"
+  },
+  {
+   "id": "SL071.MSG#2.1",
+   "en": "But knowing her, she might come back.",
+   "status": "edited"
+  }
+ ]
+}

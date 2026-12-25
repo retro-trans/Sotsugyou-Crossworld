@@ -1,0 +1,31 @@
+{
+ "file": "SC090A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC090A.MSG#0.0",
+   "en": "It's no good. I can't stop shaking.",
+   "status": "edited"
+  },
+  {
+   "id": "SC090A.MSG#0.1",
+   "en": "Damn... after coming this far...",
+   "status": "edited"
+  },
+  {
+   "id": "SC090A.MSG#0.2",
+   "en": "Get a grip! Isn't flying through the sky your dream?!",
+   "status": "edited"
+  },
+  {
+   "id": "SC090A.MSG#0.3",
+   "en": "...Damn it! This is no time to be trembling like a little kid...",
+   "status": "edited"
+  },
+  {
+   "id": "SC090A.MSG#0.4",
+   "en": "Shin-chan!",
+   "status": "edited"
+  }
+ ]
+}

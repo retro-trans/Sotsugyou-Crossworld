@@ -1,0 +1,316 @@
+{
+ "file": "SH003.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SH003.MSG#0.0",
+   "en": "Good afternoon, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#0.1",
+   "en": "Hey. My uncle's out, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#0.2",
+   "en": "So that's why you're here.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#0.3",
+   "en": "Exactly.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#1.0",
+   "en": "The store's trademark is its cramped interior, packed with merchandise.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#1.1",
+   "en": "To someone who doesn't know better, it might look like nothing but a dead-stock warehouse.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#1.2",
+   "en": "Anyway, small as it is, it's my uncle's shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#2.0",
+   "en": "...It always looks cluttered, no matter when I see it.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#2.1",
+   "en": "Agreed.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#2.2",
+   "en": "Wouldn't it be better to tidy up a little?",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#2.3",
+   "en": "I can't go messing with the interior without the owner's permission.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#3.0",
+   "en": "Even on the owner's orders?",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#3.1",
+   "en": "Of course. I'm not employed by you, Reiko.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#3.2",
+   "en": "...How very reliable of you.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#4.0",
+   "en": "I agree with Reiko that it should be tidied up a bit.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#4.1",
+   "en": "If the merchandise ever avalanched, it'd be a disaster.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#5.0",
+   "en": "A table my uncle set up for the regulars.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#5.1",
+   "en": "Very occasionally, a regular stays here for a long chat.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#6.0",
+   "en": "When I get tired of minding the shop, maybe I'll have coffee or something here.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#6.1",
+   "en": "Outdoor gear, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#7.0",
+   "en": "Still, how does my uncle remember the product names in this mess?",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#7.1",
+   "en": "Even I don't know everything in here.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#8.0",
+   "en": "The goods sold here are basically mainly things you can use outdoors.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#8.1",
+   "en": "Some of it is even U.S. military surplus.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#9.0",
+   "en": "She's kind of high and mighty.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#9.1",
+   "en": "Well, she's the owner of this place, so being high and mighty is only natural, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#10.0",
+   "en": "Why is she wearing a sailor uniform even in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#10.1",
+   "en": "Should I ask?",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#11.0",
+   "en": "Sometimes I really don't want to believe she's still in high school.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#11.1",
+   "en": "That's when she's acting all high and mighty!",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#11.2",
+   "en": "Maybe it's just an innate quality?",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#12.0",
+   "en": "You're getting quite good at minding the shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#12.1",
+   "en": "...Thanks, I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#12.2",
+   "en": "How are sales?",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#12.3",
+   "en": "So-so, I'd say.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#12.4",
+   "en": "Well, fine. I don't expect any sales from this shop anyway.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#12.5",
+   "en": "My uncle would slump his shoulders if he heard that.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#12.6",
+   "en": "He'll be fine. Unlike you, Kamijo is a grown man.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#12.7",
+   "en": "Is that how it works?",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#12.8",
+   "en": "That's how it works.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#13.0",
+   "en": "Here I went to the trouble of coming, and Kamijo is out. It can't be helped.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#13.1",
+   "en": "Did you need something from my uncle?",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#13.2",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#13.3",
+   "en": "I can pass along a message if you like.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#13.4",
+   "en": "No, thank you. It's something I must tell him directly.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#13.5",
+   "en": "Is it that important?",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#13.6",
+   "en": "Yes, very.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#14.0",
+   "en": "Come to think of it, you're still in high school, aren't you, Reiko?",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#14.1",
+   "en": "What of it?",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#14.2",
+   "en": "Then, instead of doing stuff like this, maybe you should be enjoying your youth a bit more.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#14.3",
+   "en": "Oh, I'm enjoying myself plenty.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#14.4",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#14.5",
+   "en": "Yes. I will one day stand above others. My struggles now are for that time. If you understand that now decides the future, nothing is more fun than this.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#14.6",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#15.0",
+   "en": "Well, I'm going out for a bit.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#15.1",
+   "en": "Oh? What about the shop?",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#15.2",
+   "en": "I'll just hang a \"Preparing\" sign and it'll be fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#15.3",
+   "en": "My, what a sloppy way to mind a shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#16.0",
+   "en": "Well, I'm heading up to my room.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#16.1",
+   "en": "Oh? What about the shop?",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#16.2",
+   "en": "I'll just hang a \"Preparing\" sign.",
+   "status": "edited"
+  },
+  {
+   "id": "SH003.MSG#16.3",
+   "en": "My, what a sloppy way to mind a shop.",
+   "status": "edited"
+  }
+ ]
+}

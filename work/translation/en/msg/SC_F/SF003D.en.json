@@ -1,0 +1,496 @@
+{
+ "file": "SF003D.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF003D.MSG#0.0",
+   "en": "It's as lively as ever here.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#1.0",
+   "en": "...But how come they don't wipe out, leaning the bikes over that far?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#1.1",
+   "en": "Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#1.2",
+   "en": "Hm?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#2.0",
+   "en": "Hey, Maki. You're in a good mood.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#2.1",
+   "en": "Yeah. Coming here just clears my head.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#3.0",
+   "en": "The machines' headlights are blinding.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#3.1",
+   "en": "There are lights mounted at the corners by the wire fence, but the headlights are still what lights up this area.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#3.2",
+   "en": "The parked machines have their headlights on too, so it's pretty bright.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#4.0",
+   "en": "People who came to run and people who came to watch... as always, the place is packed.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#4.1",
+   "en": "Speaking of which, Maki, where's the Trans Am?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#4.2",
+   "en": "It's parked over by the pier.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#5.0",
+   "en": "Hey, the terrifying 720-degree Double Typhoon Bank is gone! The shape of the course has changed a bit, hasn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#6.0",
+   "en": "...Ow. You hit me again. And with a fist, no less.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#6.1",
+   "en": "...That's what you get for still saying stuff like that. If you make fun of it, I won't forgive you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#6.2",
+   "en": "...I'm sorry. I'll reflect deeply.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#7.0",
+   "en": "That's right, reflect deeply!",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#8.0",
+   "en": "But the course really did change, didn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#8.1",
+   "en": "We change the course every few months. It'd be boring if it were always the same.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#8.2",
+   "en": "Oh, but who changes the course?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#8.3",
+   "en": "Everyone does. We talk it over, decide, and change it together.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#8.4",
+   "en": "Oh, I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#9.0",
+   "en": "I'm starting to be able to tell the regulars from the others.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#9.1",
+   "en": "I think you're plenty of a regular yourself, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#9.2",
+   "en": "Am I?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#9.3",
+   "en": "You should get a license and ride something too, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#9.4",
+   "en": "That's not a bad idea, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#9.5",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#9.6",
+   "en": "First I'd have to get a pilot's license.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#10.0",
+   "en": "The crowd might be similar to the one at an air show.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#10.1",
+   "en": "An air show?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#10.2",
+   "en": "Yeah. It's a kind of festival of airplanes. My father was a pilot who specialized in aerobatic flying there.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#10.3",
+   "en": "Wow, I'd love to see that once.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#10.4",
+   "en": "I'll take you next time. It's fun.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#10.5",
+   "en": "I'll look forward to it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#11.0",
+   "en": "I'm starting to see which machine is how fast.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#11.1",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#11.2",
+   "en": "Yeah. Like that bike with the blue and yellow cowl, that one's pretty fast.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#11.3",
+   "en": "Oh, that's the third fastest rider here.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#11.4",
+   "en": "I'm even starting to get a vague sense of how much difference it makes where you take each corner and how fast.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#11.5",
+   "en": "But being able to picture that is pretty valuable, you know. Why don't you ride a bike too, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#11.6",
+   "en": "I'll pass. My stage is the sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#11.7",
+   "en": "I'm sure you'll make a great pilot, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#12.0",
+   "en": "What about you, Maki? What do you think of bikes?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#13.0",
+   "en": "I don't want to ride one. Cars are definitely faster, and safer.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#13.1",
+   "en": "You seem pretty openly against it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#14.0",
+   "en": "Yeah. Watching is fine, but I don't want to ride.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#15.0",
+   "en": "Still, you really perk up when you're here, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#15.1",
+   "en": "I love circuits. This atmosphere gets my blood pumping.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#15.2",
+   "en": "But compared to an F3000 circuit, it must have no intensity at all, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#15.3",
+   "en": "Well, sure. But if you go there, F1 is even more incredible.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#15.4",
+   "en": "True enough.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#15.5",
+   "en": "Karts, street races like this, F3000, F1 -- every kind of race has its own good points.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#15.6",
+   "en": "Is that so?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#15.7",
+   "en": "Hmm... For example, propeller planes and jet planes are both great to you, aren't they?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#15.8",
+   "en": "I see, that's true.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#16.0",
+   "en": "The machines' lights reflect in her eyes. Beautiful.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#16.1",
+   "en": "Maki gives off a black panther kind of image.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#16.2",
+   "en": "...Huh, did you say something, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#16.3",
+   "en": "No, nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#17.0",
+   "en": "...Oh, that pass just now was amazing.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#17.1",
+   "en": "Huh, which one?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#17.2",
+   "en": "Too late now.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#17.3",
+   "en": "I see, hmm...",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#17.4",
+   "en": "Hey Hayato, since you came all the way out here, why not pay more attention to the machines?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#17.5",
+   "en": "Pay attention?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#17.6",
+   "en": "Yeah. If you watch carefully, you can tell how they work the gears going into a corner, where they brake, and where they accelerate.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#17.7",
+   "en": "You think so?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#17.8",
+   "en": "Try watching carefully. Not just with your eyes, but with your ears too. That way the engine sound tells you even more.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#17.9",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#17.10",
+   "en": "Pilots need concentration, insight, and dynamic visual acuity and stuff, right? I think it'd be good training.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#17.11",
+   "en": "R-right. Then let's give it a shot!",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#18.0",
+   "en": "...So, did you notice anything?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#18.1",
+   "en": "...Hmm, I kind of get it and kind of don't...",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#19.0",
+   "en": "How about now?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#19.1",
+   "en": "...Please don't talk to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#19.2",
+   "en": "Oh, sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#20.0",
+   "en": "...Oh.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#20.1",
+   "en": "See something?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#20.2",
+   "en": "It might just be my imagination, but I felt like that rider's eyes just smiled.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#20.3",
+   "en": "Huh, really?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#20.4",
+   "en": "Yeah. That rider might pass the one in front right here next lap.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#21.0",
+   "en": "...I knew it, they passed!",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#21.1",
+   "en": "Wow... Amazing.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#22.0",
+   "en": "You were right, Maki. If you observe carefully, you start to see things... It might be training to become a pilot.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#22.1",
+   "en": "...But you're amazing too, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#22.2",
+   "en": "Huh, why?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#22.3",
+   "en": "When it connects to flying, you take everything seriously and give it your all. I think that's incredible concentration.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#22.4",
+   "en": "...I don't have any money on me today, so flattery won't get you a treat.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#22.5",
+   "en": "I really mean it. I wish I had even a fraction of your concentration, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#22.6",
+   "en": "It's only natural to give your all to what you love. You have amazing concentration when you're actually in a machine, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#22.7",
+   "en": "No I don't. I can't compare to you...",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#22.8",
+   "en": "Maki, the moment you think you can't compare, you can never beat that person. Don't ever think that way!",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#22.9",
+   "en": "...You're right. Sorry, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#23.0",
+   "en": "...Well, I think I'll get going.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#23.1",
+   "en": "...I'd like to stay here a little longer.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#23.2",
+   "en": "I see. See you later, then. Don't stay up too late.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003D.MSG#23.3",
+   "en": "Okaaay, got it.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "file": "SM080.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM080.MSG#0.0",
+   "en": "Huh? We actually have a customer.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.0",
+   "en": "Good afternoon, Kamijo. Has the item I ordered arrived?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.1",
+   "en": "Yes, it's arrived, Miss Reiko.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.2",
+   "en": "Splendid, Kamijo. Gathering fine goods quickly and precisely. Hmhm, that is no small feat. And that is exactly why it is worthwhile for the Takagi family to invest in this shop.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.3",
+   "en": "Thanks to you, it looks like I can make my own dream come true.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.4",
+   "en": "Oh, think nothing of it. I merely have you manage this shop as one of my hobbies. By the way, Kamijo...",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.5",
+   "en": "Yes?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.6",
+   "en": "How is that plan of ours coming along?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.7",
+   "en": "Yes. The basic design is done, and construction has begun in the warehouse.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.8",
+   "en": "...Hey, what's this \"plan\" you're talking about?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.9",
+   "en": "You keep quiet.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.10",
+   "en": "Oh my, and who is this young man?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.11",
+   "en": "Ah, forgive me for not introducing him, miss. This is...",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.12",
+   "en": "Name's Hayato Shinjo. Nice to meet you, miss.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.13",
+   "en": "How old are you?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.14",
+   "en": "Seventeen.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.15",
+   "en": "My, the same age as me.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.16",
+   "en": "Surprised?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.17",
+   "en": "I was quite certain you were a college student.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.18",
+   "en": "Well, if you weren't wearing that uniform, I'd never have guessed you were in high school either.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.19",
+   "en": "Oh? Then what do I look like?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.20",
+   "en": "Let's see... I'd say either some rich patron, or a sheltered rich girl dabbling for fun.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.21",
+   "en": "H-Hayato! Why, you...!",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.22",
+   "en": "......Kamijo.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.23",
+   "en": "Y-yes! What is it, miss?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.24",
+   "en": "I find myself somewhat offended. I shall be going home for today.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.25",
+   "en": "I'm terribly sorry. I'll have a good talk with this one...",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.26",
+   "en": "Hey, hey, I'm not done talking yet.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.27",
+   "en": "I see no need to speak with you any further.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.28",
+   "en": "Jeez, you're impatient, princess. Can't you hear me out before you go?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.29",
+   "en": "Hayato, that's enough!",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.30",
+   "en": "Reiko. You're beautiful, you know that?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.31",
+   "en": "...Wh-why, I... I'm well aware of that without being told... Kamijo.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.32",
+   "en": "Yes.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.33",
+   "en": "I'll be leaving for today. I'm counting on you with that matter.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#1.34",
+   "en": "Leave it to me.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#2.0",
+   "en": "What \"matter\"?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#2.1",
+   "en": "Can't tell you yet.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#2.2",
+   "en": "Is that so.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#2.3",
+   "en": "You'll know when the time comes.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#2.4",
+   "en": "Sure sounds mysterious...",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#3.0",
+   "en": "When my uncle talks like this, there's no point hanging around here.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#4.0",
+   "en": "If Unc's not gonna tell me anything, no point sticking around.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#4.1",
+   "en": "Hayato, where do you think you're going?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#4.2",
+   "en": "Just a walk.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#5.0",
+   "en": "Huh?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM080.MSG#5.1",
+   "en": "Another customer. That's rare.",
+   "status": "reviewed"
+  }
+ ]
+}

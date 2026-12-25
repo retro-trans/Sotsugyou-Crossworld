@@ -1,0 +1,296 @@
+{
+ "file": "SM086.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM086.MSG#0.0",
+   "en": "It's really taking shape.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#0.1",
+   "en": "Let's run a little test here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#0.2",
+   "en": "Going straight to the real thing would be a bit much, so let's test with a model first.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#0.3",
+   "en": "That is a wise way of thinking.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#1.0",
+   "en": "Done.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#1.1",
+   "en": "That's much faster than planned.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#1.2",
+   "en": "I was really focused.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#1.3",
+   "en": "Do you know which way the wind blows?",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#1.4",
+   "en": "I know the wind patterns above Naka Ward because I flew paper airplanes.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#1.5",
+   "en": "Then there's no worry about it drifting out to sea.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#1.6",
+   "en": "The problem is how a balloon flies.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#1.7",
+   "en": "Is there some problem besides the wind direction?",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#1.8",
+   "en": "A balloon gets carried by the wind. A paper airplane rides the wind. That difference is the problem.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#1.9",
+   "en": "Anyway, let's test it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#1.10",
+   "en": "Got it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#2.0",
+   "en": "All right, it worked!",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#2.1",
+   "en": "It flies beautifully.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#2.2",
+   "en": "Of course. I built it, so naturally it flies.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#2.3",
+   "en": "I'm sorry to shatter that confidence, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#2.4",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#2.5",
+   "en": "Isn't it being blown away quite a lot?",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#2.6",
+   "en": "You're right. Let's bring it down with the remote control.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#3.0",
+   "en": "It's not coming down.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#3.1",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#3.2",
+   "en": "Isn't it drifting in a strange direction?",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#3.3",
+   "en": "We'd better chase it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#3.4",
+   "en": "Then chase it!",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#4.0",
+   "en": "Damn! It's pretty fast!",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#4.1",
+   "en": "But it's coming down slowly.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#5.0",
+   "en": "So it fell here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#6.0",
+   "en": "It fell in a troublesome place.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#6.1",
+   "en": "No choice. Let's go in.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#7.0",
+   "en": "She said to wait, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#8.0",
+   "en": "Sorry to keep you waiting.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#8.1",
+   "en": "An hour is rough.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#8.2",
+   "en": "It can't be helped. I was searching the entire vast Seika campus by myself.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#8.3",
+   "en": "Thanks, Reiko.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#8.4",
+   "en": "What is it? Thanking me all of a sudden.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#8.5",
+   "en": "For some reason, Reiko, you get serious whenever it comes to this balloon.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#8.6",
+   "en": "Don't say foolish things.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#9.0",
+   "en": "I'm going back to Fieldscape.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#10.0",
+   "en": "She's gone...",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#10.1",
+   "en": "I guess I'll head back to the warehouse too.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#11.0",
+   "en": "Huh? Reiko, what about the shop?",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#11.1",
+   "en": "I left it to Miyata. How long until the model is finished?",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#11.2",
+   "en": "Two hours should do it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#11.3",
+   "en": "Then go ahead and try.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#11.4",
+   "en": "You're not going to help?",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#11.5",
+   "en": "I'll watch you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#11.6",
+   "en": "Just watching...",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#11.7",
+   "en": "Do you have some complaint?",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#11.8",
+   "en": "No.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#11.9",
+   "en": "Well, time to focus on building the model.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#12.0",
+   "en": "Wait a moment.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#12.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#12.2",
+   "en": "Seika is a girls' school that forbids boys. As a trustee's daughter, I cannot overlook a boy my age trespassing.",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#12.3",
+   "en": "So what do we do?",
+   "status": "edited"
+  },
+  {
+   "id": "SM086.MSG#12.4",
+   "en": "I will go look for it. Shinjo, you wait here.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,716 @@
+{
+ "file": "SF001D.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF001D.MSG#0.0",
+   "en": "Hey, if it isn't Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#0.1",
+   "en": "Hey, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#0.2",
+   "en": "You look as free as ever. What brings you here today?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#0.3",
+   "en": "Nothing much. I just wanted to see your face, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#0.4",
+   "en": "Heh, that kind of line doesn't work on me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#1.0",
+   "en": "This gate is super alloy, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#1.1",
+   "en": "Yeah. It is.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#1.2",
+   "en": "Isn't super alloy just die-cast zinc?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#1.3",
+   "en": "...Didn't I tell you it wasn't?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#1.4",
+   "en": "Then what kind of alloy is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#1.5",
+   "en": "Dunno, I don't know the details, but apparently they refine an ore that can only be found at the foot of Mt. Fuji and make it from that.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#1.6",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#1.7",
+   "en": "Apparently that ore costs a fortune to use. Grandpa's been grumbling about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#1.8",
+   "en": "Then why use it on a gate?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#1.9",
+   "en": "Who knows. I'll ask him next time.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#2.0",
+   "en": "A super alloy gate.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#2.1",
+   "en": "Whenever you come to my place, you can't help fixating on the gate, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#2.2",
+   "en": "My eyes just kind of go to it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#2.3",
+   "en": "If you like it that much, should I ask Grandpa to make you one?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#2.4",
+   "en": "Thanks, but I have nowhere to put it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#2.5",
+   "en": "I see. You're always looking at it, so I thought maybe you'd want one.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#3.0",
+   "en": "Hey, Nishikawa, why doesn't your house have a nameplate?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#3.1",
+   "en": "Because there's no need.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#3.2",
+   "en": "No need? What about mail and stuff?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#3.3",
+   "en": "I have it held at the post office and I go pick it up.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#3.4",
+   "en": "Huh. Isn't that a hassle?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#3.5",
+   "en": "Most of the time nobody's home, so this is actually easier.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#4.0",
+   "en": "But doesn't it cause trouble, not having a nameplate?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#4.1",
+   "en": "Why would it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#4.2",
+   "en": "I mean, you know, for various things.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#4.3",
+   "en": "I don't need one. There's no point telling strangers this is my house, and people who know already know it's my house.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#4.4",
+   "en": "You think so?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#4.5",
+   "en": "It's never caused me any trouble so far. I think it's fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#4.6",
+   "en": "I guess that's true.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#5.0",
+   "en": "Hmm, I just can't stop thinking about nameplates.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#5.1",
+   "en": "...Does your house have a nameplate, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#5.2",
+   "en": "Of course. A nameplate is the face of a house. Without one, mail often doesn't get delivered properly. How many times have I struggled because mail didn't arrive...!",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#5.3",
+   "en": "...Why are you getting so worked up?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#6.0",
+   "en": "That thing that looks like a guard post is a security system, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#6.1",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#6.2",
+   "en": "Security, like contracting a security company that rushes over when a burglar breaks in?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#6.3",
+   "en": "Nope.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#6.4",
+   "en": "Then what is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#6.5",
+   "en": "Our security is an automatic defense system.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#6.6",
+   "en": "Automatic defense?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#6.7",
+   "en": "Like the high-voltage current in the gate, an air gun that fires automatically, pitfalls set into the road...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#6.8",
+   "en": "...What the heck is that?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#6.9",
+   "en": "Like I said, an automatic defense system.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#6.10",
+   "en": "...That's not quite right, is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#6.11",
+   "en": "It's Grandpa's hobby.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#6.12",
+   "en": "Maki's grandpa might be a little... you know.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SF001D.MSG#7.0",
+   "en": "...Oh, right.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#7.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#7.2",
+   "en": "I registered you in the security system.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#7.3",
+   "en": "Oh? What happens when you're registered?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#7.4",
+   "en": "The system stops catching you. I figured it was about time to register you too, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#7.5",
+   "en": "Hmm. So now I can see Maki's sleeping face.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#8.0",
+   "en": "...Go ahead and try. I'll take you down.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#8.1",
+   "en": "I'm kidding. I'd announce it in advance in that case.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#8.2",
+   "en": "...Look, don't puff your chest out about something hopeless.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#8.3",
+   "en": "Well, I just thought announcing it first would be more manly.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#9.0",
+   "en": "...You know, you're kind of weird, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#9.1",
+   "en": "Am I?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#9.2",
+   "en": "Yeah, really weird.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#9.3",
+   "en": "Even if you put it that strongly...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#9.4",
+   "en": "...Well, I do think that's part of your charm, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#10.0",
+   "en": "...But you know, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#10.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#10.2",
+   "en": "...Even if you announce it, if you come in while I'm sleeping, you won't get off easy.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#10.3",
+   "en": "...Tch.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#11.0",
+   "en": "Anyway, it looks like I got registered in this security system.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#12.0",
+   "en": "Hey, what are you looking around for?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#12.1",
+   "en": "Oh, I'm checking to see if anyone I know walks by.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#12.2",
+   "en": "What will you do if someone does?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#12.3",
+   "en": "Introduce you and brag.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#12.4",
+   "en": "...Could you not do that?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#13.0",
+   "en": "I wonder if anyone I know will walk by...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#13.1",
+   "en": "I hope none of Hayato's friends walk by...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#14.0",
+   "en": "...Are our stairs really that unusual?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#14.1",
+   "en": "No, not really.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#14.2",
+   "en": "You know, Hayato, you have a habit of staring at the weirdest things.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#15.0",
+   "en": "...No, better not. It'll just make Maki think I'm strange.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#16.0",
+   "en": "You've been laughing a lot lately, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#16.1",
+   "en": "Have I? I haven't noticed.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#16.2",
+   "en": "At first you glared at me the whole time, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#16.3",
+   "en": "Back then, I didn't know anything about you. And yet you came up and talked to me all chummy like that...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#16.4",
+   "en": "Was I really that chummy?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#16.5",
+   "en": "You were sooo chummy.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#16.6",
+   "en": "Still, if I hadn't talked to you so chummily back then, we never would've become friends like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#16.7",
+   "en": "...You sure have a way of putting things.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#17.0",
+   "en": "You really do look better when you're smiling, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#17.1",
+   "en": "...Think so?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#17.2",
+   "en": "...Why are you turning bright red?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#17.3",
+   "en": "I-I am not turning red!",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#17.4",
+   "en": "You are. Even your earlobes are red.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#17.5",
+   "en": "...............Idiot.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#18.0",
+   "en": "...Maki is still bright red.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#18.1",
+   "en": "She must not be used to hearing this kind of thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#18.2",
+   "en": "...You know, I think you look really cute right now, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#18.3",
+   "en": "S-stop it... Don't say things like that...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#18.4",
+   "en": "...Right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#19.0",
+   "en": "Hey Hayato, by the way, how's your dream going?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#19.1",
+   "en": "Can I ask you the same question?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#19.2",
+   "en": "Mine... Oh, that's right. Thanks, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#19.3",
+   "en": "Huh? Did I do something?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#19.4",
+   "en": "You know, about Hamada.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#19.5",
+   "en": "Oh, so you met Osamu?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#19.6",
+   "en": "Yeah. Hamada is a pro driver for the Ono Racing team, and the team's looking for a second driver to race alongside.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#19.7",
+   "en": "Don't tell me that's F1?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#19.8",
+   "en": "Yeah. And I'm racing in F3000, right? So he asked if I wanted to step up to F1!",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#19.9",
+   "en": "Hey, that's great! Wow, an F1 driver already...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#19.10",
+   "en": "I-it's not settled yet. They said they'd decide after seeing my F3000 results this season...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#19.11",
+   "en": "So all you need is good results this season, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#19.12",
+   "en": "You make it sound so easy, but it's not that easy.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#19.13",
+   "en": "But if you give it your all, you might grab your dream. That's amazing!",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#19.14",
+   "en": "Yeah... I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#19.15",
+   "en": "Do your best, Maki. I can't help you with anything, but I'm rooting for you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#19.16",
+   "en": "...Thanks, Hayato. I'll definitely give it everything I've got.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#20.0",
+   "en": "...So, what about you, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#20.1",
+   "en": "What about me?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SF001D.MSG#20.2",
+   "en": "Your dream. Are you working hard at it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#21.0",
+   "en": "Hey Hayato, by the way, how's your dream going?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#22.0",
+   "en": "...You know how it is.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#22.1",
+   "en": "Oh? So you haven't made much progress?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#22.2",
+   "en": "...Pretty much.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#23.0",
+   "en": "Ohh, then maybe I'll make my dream come true before you?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#23.1",
+   "en": "No way. Just watch, I'll make mine come true first.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#24.0",
+   "en": "Let's both do our best.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#25.0",
+   "en": "But it's strange. Ever since I met you, Hayato, everything has started going well somehow.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#25.1",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#25.2",
+   "en": "When I look at you, I think I have to try harder. I can't throw myself into one thing like an idiot the way you do, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#25.3",
+   "en": "Fine, I'm an idiot, then.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#25.4",
+   "en": "Oh, I meant that as a compliment. Maybe I said it badly. Sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#25.5",
+   "en": "But if I've been useful to you, nothing could make me happier.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#25.6",
+   "en": "It's not just me. I think you influence all kinds of people, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#25.7",
+   "en": "You think so?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#25.8",
+   "en": "That's what I think, anyway.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#26.0",
+   "en": "Well then, pardon the intrusion.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#26.1",
+   "en": "Too bad. I have to go out now.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#26.2",
+   "en": "I see. Then I'll take the next chance.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#27.0",
+   "en": "Well then, I guess I should be going.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001D.MSG#27.1",
+   "en": "See you, Hayato.",
+   "status": "edited"
+  }
+ ]
+}

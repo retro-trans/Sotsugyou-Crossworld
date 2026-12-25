@@ -1,0 +1,351 @@
+{
+ "file": "SH008.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SH008.MSG#0.0",
+   "en": "This place is usually packed with couples, but at this hour there's nobody.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#0.1",
+   "en": "Right now, the only thing here is silence.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#1.0",
+   "en": "...Correction: only the exhaust notes of the occasional car speeding by and the sound of the tide.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#2.0",
+   "en": "The illuminated bridge towers up as if piercing the night sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#2.1",
+   "en": "Seen from above, it must look like a giant river of light.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#3.0",
+   "en": "The lit-up Bay Bridge fully shows off the distinctive beauty of modern architecture.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#3.1",
+   "en": "Maybe it has something in common with Reiko's beauty.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#4.0",
+   "en": "I'd better stop looking at the bridge.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#4.1",
+   "en": "I didn't come here to look at the bridge anyway.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#5.0",
+   "en": "Why is the sea dark at night?",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#5.1",
+   "en": "Because it reflects the darkness in people's hearts...",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#6.0",
+   "en": "At this hour, the number of ships sailing by has dropped off sharply.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#6.1",
+   "en": "Still, it's not zero.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#7.0",
+   "en": "Come to think of it, I haven't been to the beach yet this year.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#8.0",
+   "en": "The Bay Bridge's lights get in the way, so I can't see the stars well.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#9.0",
+   "en": "The night sky has romance.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#9.1",
+   "en": "Do I pick that romance, or the beauty of the illuminated view...",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#9.2",
+   "en": "It's a really tough call.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#10.0",
+   "en": "I have no interest in a night sky without stars.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#11.0",
+   "en": "This area, with the best view of the Bay Bridge, is bustling with couples seeking a romantic mood... but not at this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#12.0",
+   "en": "The sound of a bell?",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#12.1",
+   "en": "Meow",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#12.2",
+   "en": "Oh, it's just a cat.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#12.3",
+   "en": "It's wearing a collar, so it's somebody's pet.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#12.4",
+   "en": "Hurry on home to your owner.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#12.5",
+   "en": "Meow",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#13.0",
+   "en": "Huh? Isn't that Reiko over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#13.1",
+   "en": "What is she doing at this hour?",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#14.0",
+   "en": "I never expected to run into Reiko at this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#14.1",
+   "en": "She looks kind of sad.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#15.0",
+   "en": "Being in a place like this, at this hour...",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#15.1",
+   "en": "What on earth happened?",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#16.0",
+   "en": "Should I talk to her instead of just watching?",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#17.0",
+   "en": "Reiko...",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#18.0",
+   "en": "Well, Shinjo. What brings you here at this hour?",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#18.1",
+   "en": "That's my line.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#19.0",
+   "en": "I'm the one asking the questions.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#19.1",
+   "en": "...I was taking a walk.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#20.0",
+   "en": "Isn't it rather late for that?",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#20.1",
+   "en": "We're even. I came here to enjoy the night breeze.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#20.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#20.3",
+   "en": "I'm telling you, I'm serious.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#20.4",
+   "en": "Heh, you really are a strange person.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#20.5",
+   "en": "Now it's your turn, Reiko.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#21.0",
+   "en": "Must I really say?",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#21.1",
+   "en": "You don't have to if you don't want to.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#21.2",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#21.3",
+   "en": "I don't want to force you.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#21.4",
+   "en": "You're kind.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#22.0",
+   "en": "In honor of your kindness, Shinjo, I'll tell you why I came here.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#22.1",
+   "en": "Are you sure?",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#23.0",
+   "en": "Yes. It's something I decided.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#23.1",
+   "en": "Fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#23.2",
+   "en": "I came here because I meant to think about something.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#23.3",
+   "en": "Did you get your thoughts sorted out?",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#23.4",
+   "en": "It's all right now. I no longer need to.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#23.5",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#23.6",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#23.7",
+   "en": "Then there's no need for you to talk with me anymore.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#24.0",
+   "en": "Well, I'm heading home.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#24.1",
+   "en": "Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#24.2",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#24.3",
+   "en": "About your uncle. Please be a little more considerate of him.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#24.4",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#24.5",
+   "en": "Promise me. Keep what we talked about tonight a secret.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#24.6",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#24.7",
+   "en": "Especially from Kamijo.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#24.8",
+   "en": "Fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SH008.MSG#25.0",
+   "en": "I'll go somewhere else too.",
+   "status": "edited"
+  }
+ ]
+}

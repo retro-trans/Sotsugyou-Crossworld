@@ -1,0 +1,136 @@
+{
+ "file": "SG028D.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG028D.MSG#0.0",
+   "en": "Oh, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SG028D.MSG#0.1",
+   "en": "Seeing a movie?",
+   "status": "edited"
+  },
+  {
+   "id": "SG028D.MSG#0.2",
+   "en": "Yes. I just finished watching one. Did you come, too, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SG028D.MSG#0.3",
+   "en": "Nope, I'm just wandering around like always.",
+   "status": "edited"
+  },
+  {
+   "id": "SG028D.MSG#1.0",
+   "en": "Anything good playing today?",
+   "status": "edited"
+  },
+  {
+   "id": "SG028D.MSG#1.1",
+   "en": "Yes. It was a pretty flashy movie.",
+   "status": "edited"
+  },
+  {
+   "id": "SG028D.MSG#2.0",
+   "en": "A movie, huh... Let's go see one together sometime.",
+   "status": "edited"
+  },
+  {
+   "id": "SG028D.MSG#2.1",
+   "en": "Yes, I'd love to.",
+   "status": "edited"
+  },
+  {
+   "id": "SG028D.MSG#3.0",
+   "en": "Looks like the movie was good.",
+   "status": "edited"
+  },
+  {
+   "id": "SG028D.MSG#3.1",
+   "en": "Yes, it was great.",
+   "status": "edited"
+  },
+  {
+   "id": "SG028D.MSG#4.0",
+   "en": "What kind of movie was it?",
+   "status": "edited"
+  },
+  {
+   "id": "SG028D.MSG#4.1",
+   "en": "Oh, the one I just saw?",
+   "status": "edited"
+  },
+  {
+   "id": "SG028D.MSG#4.2",
+   "en": "Yeah, that one.",
+   "status": "edited"
+  },
+  {
+   "id": "SG028D.MSG#5.0",
+   "en": "The next showing is about to start, so why don't you go see it?",
+   "status": "edited"
+  },
+  {
+   "id": "SG028D.MSG#5.1",
+   "en": "Going to a movie alone is kind of depressing, so I'll pass.",
+   "status": "edited"
+  },
+  {
+   "id": "SG028D.MSG#6.0",
+   "en": "Well, I guess I'll get going.",
+   "status": "edited"
+  },
+  {
+   "id": "SG028D.MSG#6.1",
+   "en": "Then I'll head home, too. Goodbye.",
+   "status": "edited"
+  },
+  {
+   "id": "SG028D.MSG#7.0",
+   "en": "Invaders attack from outer space.",
+   "status": "edited"
+  },
+  {
+   "id": "SG028D.MSG#7.1",
+   "en": "Th-the movie opens with space invaders, just like that?",
+   "status": "edited"
+  },
+  {
+   "id": "SG028D.MSG#7.2",
+   "en": "Yes. And then a scientist who predicted the alien invasion secretly creates a deadly cyborg to fight them.",
+   "status": "edited"
+  },
+  {
+   "id": "SG028D.MSG#7.3",
+   "en": "A d-deadly cyborg, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SG028D.MSG#7.4",
+   "en": "But the cyborg ends up switching sides to the aliens, and humanity is driven into a hopeless crisis.",
+   "status": "edited"
+  },
+  {
+   "id": "SG028D.MSG#7.5",
+   "en": "Wow, so what happens?",
+   "status": "edited"
+  },
+  {
+   "id": "SG028D.MSG#8.0",
+   "en": "For the rest, you'll have to see the movie yourself.",
+   "status": "edited"
+  },
+  {
+   "id": "SG028D.MSG#8.1",
+   "en": "...Don't pull that movie-trailer \"see it in theaters\" stuff on me, please.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SG028D.MSG#8.2",
+   "en": "But I really think this kind of thing is better seen for yourself.",
+   "status": "edited"
+  }
+ ]
+}

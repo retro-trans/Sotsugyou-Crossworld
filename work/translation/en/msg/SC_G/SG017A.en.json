@@ -1,0 +1,151 @@
+{
+ "file": "SG017A.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG017A.MSG#0.0",
+   "en": "Oh, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#0.1",
+   "en": "Hi, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#0.2",
+   "en": "Hello.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#1.0",
+   "en": "Huh, Megumi, waiting for the bus?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#1.1",
+   "en": "Yes. What about you, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#1.2",
+   "en": "Just wandering around like usual.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#1.3",
+   "en": "If you don't mind, would you like to talk until the bus comes?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#1.4",
+   "en": "Sure.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#1.5",
+   "en": "Sorry about this.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#2.0",
+   "en": "Megumi is wearing her Seika uniform.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#3.0",
+   "en": "On your way back from somewhere?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#3.1",
+   "en": "Yes. I went to see a movie.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#3.2",
+   "en": "A movie, huh... I haven't been to one lately.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#3.3",
+   "en": "Movies really have to be seen in a theater, don't they?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#3.4",
+   "en": "Totally. I want to go see a movie, too... Oh, hey, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#3.5",
+   "en": "Yes, what is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#3.6",
+   "en": "Want to go see a movie together sometime?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#3.7",
+   "en": "Together?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#3.8",
+   "en": "Only if it's not a bother, of course.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#4.0",
+   "en": "A-a bother? Of course not...",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#4.1",
+   "en": "I'll leave the choice of movie up to you. If you're up for it, think it over, okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#5.0",
+   "en": "All right. I'd be happy to.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#5.1",
+   "en": "I'm looking forward to it.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#6.0",
+   "en": "Is it okay if we plan it for when I'm free?",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#6.1",
+   "en": "Yeah, of course. I'll leave it to you.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#6.2",
+   "en": "Understood.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#7.0",
+   "en": "...Oh, the bus is here.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#7.1",
+   "en": "Then I guess I'll get going, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SG017A.MSG#7.2",
+   "en": "Well then, Shinjo, see you...",
+   "status": "edited"
+  }
+ ]
+}

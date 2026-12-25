@@ -1,0 +1,221 @@
+{
+ "file": "SM083.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM083.MSG#0.0",
+   "en": "Welcome!",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#0.1",
+   "en": "Hi. Nice place you've got.",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#0.2",
+   "en": "Thanks. What would you like?",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#0.3",
+   "en": "Hmm... what do you recommend?",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#0.4",
+   "en": "Let's see, I'd say the classic kake soba.",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#0.5",
+   "en": "Kake?",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#0.6",
+   "en": "Listen, mister. Kake is the basic soba.",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#0.7",
+   "en": "...Okay, then I'll have that.",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#0.8",
+   "en": "Thank you! Dad! One kake!",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#0.9",
+   "en": "\"Dad\"? Are you maybe the owner's daughter?",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#0.10",
+   "en": "That's right... Huh? Is this your first time here?",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#0.11",
+   "en": "More than that, I haven't been in this town very long.",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#0.12",
+   "en": "Oh, I see. Are you sightseeing or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#0.13",
+   "en": "No, I'm helping out a relative. Though mostly I'm just goofing off.",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#0.14",
+   "en": "That's no good, you should help out properly. Like me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#0.15",
+   "en": "It's easy for girls. You can just sit there and be the shop's poster girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#0.16",
+   "en": "True, I've never heard of a poster boy.",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#0.17",
+   "en": "If there were one, it'd be kind of weird...",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#0.18",
+   "en": "Ha ha, but if he were super handsome, I might become a regular...",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#0.19",
+   "en": "Hey, hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#0.20",
+   "en": "Hey, Mika! Quit chatting with the customers! Here, one kake!",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#0.21",
+   "en": "Coming!",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#0.22",
+   "en": "Oh, your name's Mika?",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#0.23",
+   "en": "Wait just a moment. I'll bring it right over.",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#0.24",
+   "en": "Sure, thanks.",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#1.0",
+   "en": "Oh, here it comes.",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#2.0",
+   "en": "Here you go, sorry for the wait!",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#2.1",
+   "en": "Ooh? What a shine!",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#2.2",
+   "en": "Right! Our soba shines differently... but never mind the fuss, hurry up and try it! It's definitely delicious!",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#2.3",
+   "en": "Let's see...",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#3.0",
+   "en": "Looks delicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#4.0",
+   "en": "Wow, I never expected a place like this to have such a cute girl working here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#4.1",
+   "en": "She's a hard worker... and cheerful...",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#4.2",
+   "en": "And man, this kake soba is great. No wonder she recommended it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#4.3",
+   "en": "If the basic kake is this good, the others must be great too. Okay, I'm putting this place on my list.",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#4.4",
+   "en": "Most of all, Mika is cute.",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#5.0",
+   "en": "Thanks for the meal.",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#5.1",
+   "en": "Thank you very much! That's 280 yen... and here's your 20 yen change. ...It was good, wasn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#5.2",
+   "en": "Yeah, it was insanely good! And cheap, too. I'll drop by often from now on.",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#5.3",
+   "en": "I'll have something extra special ready for you!",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#5.4",
+   "en": "Okay, see you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#5.5",
+   "en": "Thank you very much!",
+   "status": "edited"
+  },
+  {
+   "id": "SM083.MSG#6.0",
+   "en": "Wow, who knew this place was so good. Naka Ward, Yokohama, you are something else.",
+   "status": "edited"
+  }
+ ]
+}

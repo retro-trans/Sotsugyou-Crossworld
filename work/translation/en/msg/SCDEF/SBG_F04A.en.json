@@ -1,0 +1,106 @@
+{
+ "file": "SBG_F04A.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_F04A.MSG#0.0",
+   "en": "The library is on the second floor, and the first floor is the ward office.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04A.MSG#1.0",
+   "en": "A children's center is supposedly attached, too. Basically a community center.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04A.MSG#2.0",
+   "en": "To get to the library, you have to go through this courtyard first.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04A.MSG#2.1",
+   "en": "It's a fairly modern design.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04A.MSG#3.0",
+   "en": "For a library that boasts the largest collection in Yokohama, it feels pretty compact.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04A.MSG#4.0",
+   "en": "Large glass windows gleam in the sunlight.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04A.MSG#4.1",
+   "en": "The glass on the second floor is apparently heat-reflective.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04A.MSG#4.2",
+   "en": "Otherwise the inside would turn into a greenhouse.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04A.MSG#5.0",
+   "en": "The first floor is the ward office.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04A.MSG#6.0",
+   "en": "The totally undecorated design gives it a dreary feel, I think.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04A.MSG#7.0",
+   "en": "Just looking from outside, nothing's going to happen.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04A.MSG#8.0",
+   "en": "I don't live in Naka Ward, so this place has nothing to do with me.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04A.MSG#9.0",
+   "en": "No point looking at the ward office any longer.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04A.MSG#10.0",
+   "en": "A library is a good place to kill time.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04A.MSG#10.1",
+   "en": "It's cool and quiet, and there are plenty of books to pass the time.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04A.MSG#10.2",
+   "en": "Though the air conditioning can get a little too strong...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04A.MSG#10.3",
+   "en": "I hope they've got a good selection of aviation books.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04A.MSG#11.0",
+   "en": "Hanging around here is a waste of time.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04A.MSG#12.0",
+   "en": "The library should be open at this hour. Let's go check it out.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04A.MSG#13.0",
+   "en": "The library is closed.",
+   "status": "edited"
+  }
+ ]
+}

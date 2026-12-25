@@ -1,0 +1,571 @@
+{
+ "file": "SA000A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA000A.MSG#0.0",
+   "en": "Whoa!",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#0.1",
+   "en": "Hey, that's dangerous!",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#1.0",
+   "en": "You're the dangerous one here, you idiot!",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#1.1",
+   "en": "What did you say?!",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#2.0",
+   "en": "The girl who slammed her bike to a stop right in front of me yanked off her helmet and started yelling at me.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#3.0",
+   "en": "I don't know why, but she's angry.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#3.1",
+   "en": "That's weird. Did I do something to make her mad?",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#3.2",
+   "en": "For starters, this is the first time I've ever met her.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#3.3",
+   "en": "And what is she hiding in the hand behind her back?",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#3.4",
+   "en": "Mmm, I'm curious...",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#3.5",
+   "en": "If it's a steel pipe, that's no joke.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#4.0",
+   "en": "But what amazing riding technique.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#4.1",
+   "en": "For a sound like an accident, there's not a single scratch on the bike.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#4.2",
+   "en": "And besides...",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#4.3",
+   "en": "How long are you gonna keep staring at me?",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#4.4",
+   "en": "She's pretty foul-mouthed, this girl...",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#5.0",
+   "en": "She's wearing a body-hugging riding suit and it looks perfect on her.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#5.1",
+   "en": "That kind of leather one-piece looks easy to wear, but it's actually hard to pull off.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#5.2",
+   "en": "Especially when it's brand new, you can barely stand up straight in it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#5.3",
+   "en": "After all, racing suits even double as protective gear.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#5.4",
+   "en": "They're also made to make it easy to hold a forward-leaning posture.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#6.0",
+   "en": "Besides the suit, she's got everything down to the gloves and boots, all perfectly matched.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#6.1",
+   "en": "Just getting all that together costs a fair bit.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#6.2",
+   "en": "...In other words, a girl dressed in a riding suit is either a rich eccentric or a serious bike lover. One or the other.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#7.0",
+   "en": "A leather riding suit... so cool.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#8.0",
+   "en": "Her long hair is swaying in the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#8.1",
+   "en": "It's pretty long. It goes down to her waist.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#9.0",
+   "en": "Still, how does all that volume fit inside a helmet?",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#9.1",
+   "en": "It's kind of a mystery.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#10.0",
+   "en": "Hmm...",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#10.1",
+   "en": "Her hair is amazingly glossy.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#11.0",
+   "en": "You're the one who threw this paper airplane, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#11.1",
+   "en": "Oh! That's my beloved plane, the Hayato Flyer III!",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#11.2",
+   "en": "I don't care about the name. So you admit you flew this thing, then.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#11.3",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#11.4",
+   "en": "If you're gonna fly paper airplanes, think about where you do it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#11.5",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#11.6",
+   "en": "Because of this thing, I almost died.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#11.7",
+   "en": "What do you mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#11.8",
+   "en": "It fell apart in midair and stuck to my visor.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#11.9",
+   "en": "What...? Sorry. I thought I folded it so it wouldn't fall apart...",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#11.10",
+   "en": "I'm only telling you the facts.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#12.0",
+   "en": "My bad. I'll be more careful from now on.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#12.1",
+   "en": "You're pretty honest, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#12.2",
+   "en": "It's my fault, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#12.3",
+   "en": "You're a weird one.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#12.4",
+   "en": "Am I?",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#12.5",
+   "en": "Well, since you're so honest about it, I'll let it slide.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#13.0",
+   "en": "Thanks... um...",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#13.1",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#13.2",
+   "en": "I didn't catch your name.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#13.3",
+   "en": "I already know yours.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#13.4",
+   "en": "How?",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#13.5",
+   "en": "It was written on the paper airplane, wasn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#13.6",
+   "en": "Oh, right.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#13.7",
+   "en": "My name's Kiyomi Arai.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#14.0",
+   "en": "Kiyomi-chan, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#14.1",
+   "en": "Don't \"-chan\" me.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#14.2",
+   "en": "Got it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#15.0",
+   "en": "Later, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#15.1",
+   "en": "You're leaving already?",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#15.2",
+   "en": "I'm done here.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#16.0",
+   "en": "Be careful.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#16.1",
+   "en": "I wouldn't wipe out if somebody didn't fly paper airplanes around.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#17.0",
+   "en": "Now, let's head back to my room and write up the flight data.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#18.0",
+   "en": "Hello!",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#18.1",
+   "en": "Coming! Who is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#18.2",
+   "en": "My name's Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#18.3",
+   "en": "Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#19.0",
+   "en": "Just now, you said Shinjo, right? What's your first name?",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#19.1",
+   "en": "...Isn't it only polite to give your own name first when you ask for someone else's?",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#19.2",
+   "en": "My name's Kiyomi Arai. Satisfied?",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#19.3",
+   "en": "I'm Hayato Shinjo. I'm staying at a shop called Fieldscape in Shin-Motomachi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#19.4",
+   "en": "So it's you, no mistake.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#19.5",
+   "en": "Of course.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#19.6",
+   "en": "Then you recognize this paper airplane.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#19.7",
+   "en": "Oh! That's my beloved plane, the Hayato Flyer III!",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#19.8",
+   "en": "I don't care about the name. So you admit you flew this thing, then.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#19.9",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#19.10",
+   "en": "If you're gonna fly paper airplanes, think about where you do it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#19.11",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#19.12",
+   "en": "Because of this thing, I almost died.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#19.13",
+   "en": "What do you mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#19.14",
+   "en": "It fell apart in midair and stuck to my visor.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#19.15",
+   "en": "What...? Sorry. I thought I folded it so it wouldn't fall apart...",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#19.16",
+   "en": "I'm only telling you the facts.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#19.17",
+   "en": "Where in the world did it stick to you?",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#19.18",
+   "en": "At the exit ramp of the Bay Bridge.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#19.19",
+   "en": "I see... I'm really sorry. I'll be more careful from now on.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#20.0",
+   "en": "You're pretty honest, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#20.1",
+   "en": "It's my fault, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#20.2",
+   "en": "You're a weird one.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#20.3",
+   "en": "Am I?",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#20.4",
+   "en": "Well, since you're so honest about it, I'll let it slide. But...",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#20.5",
+   "en": "But?",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#20.6",
+   "en": "When you're done with your business, get lost.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#20.7",
+   "en": "Got it. I'll go home now.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#20.8",
+   "en": "What did you come here for, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#20.9",
+   "en": "Well, after you yelled at me, I totally forgot.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#21.0",
+   "en": "Then get out!",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#22.0",
+   "en": "I got thrown out.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#22.1",
+   "en": "...Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#22.2",
+   "en": "There's a student handbook lying here...",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#22.3",
+   "en": "It's Kiyomi's...",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#22.4",
+   "en": "She might still be angry... what should I do?",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#22.5",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#22.6",
+   "en": "Okay, I'll drop it in the mailbox.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#22.7",
+   "en": "Now, I got the spot where she picked up the paper airplane, so let's go back to my room and write it up.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#22.8",
+   "en": "Steady data collection is what really matters.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#23.0",
+   "en": "Phew... I guess that's about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#23.1",
+   "en": "Huh... two hours have already gone by.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#23.2",
+   "en": "It takes a lot more time than I thought.",
+   "status": "edited"
+  },
+  {
+   "id": "SA000A.MSG#24.0",
+   "en": "When the sunlight hits it, you can see an angel's halo. Her hair has plenty of cuticle.",
+   "status": "edited"
+  }
+ ]
+}

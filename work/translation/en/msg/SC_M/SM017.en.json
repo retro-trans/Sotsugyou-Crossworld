@@ -1,0 +1,376 @@
+{
+ "file": "SM017.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM017.MSG#0.0",
+   "en": "Are they demolishing a ramen shop? Is this that redevelopment thing that's all the rage now?",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#0.1",
+   "en": "...Is this really right? Is this really the Yokohama the citizens wanted? Making the citizens' dreams come true... Is this the result?",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#0.2",
+   "en": "What's with that guy?",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#1.0",
+   "en": "Excuse me, it sounded like you were muttering something... Isn't it dangerous here?",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#1.1",
+   "en": "Hm? Oh, you're right. Thank you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#1.2",
+   "en": "I thought I heard something about redevelopment?",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#1.3",
+   "en": "Ha ha, did I say it out loud again? Bad habit... Oh, before you get suspicious, let me introduce myself. I'm Seiichi Hoshina.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#1.4",
+   "en": "Seiichi Hoshina? I've heard that name somewhere... Oh! Yokohama's new mayor!",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#1.5",
+   "en": "Ha ha, well, I do that job too. Don't worry about it. I don't think being mayor is anything special.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#1.6",
+   "en": "Even so...",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#2.0",
+   "en": "Blues Alley looks pretty rundown, too, when you look closely.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#2.1",
+   "en": "Indeed it does. But this town will be reborn soon.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#2.2",
+   "en": "Reborn?",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#2.3",
+   "en": "Yes, into a new, clean town.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#3.0",
+   "en": "So is that the redevelopment thing?",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#3.1",
+   "en": "Well, to put it plainly, yes. But the city isn't pushing it ahead on its own. We hold prior discussions with the citizens in the redevelopment area and proceed only once both sides are satisfied.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#4.0",
+   "en": "Both sides satisfied, huh. So that's why there aren't the usual protests.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#4.1",
+   "en": "More or less, yes. But, you know...",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#4.2",
+   "en": "What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#4.3",
+   "en": "No, it's nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#5.0",
+   "en": "That's a shady signboard.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#5.1",
+   "en": "It certainly is a shady sign.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#5.2",
+   "en": "It's seriously a shady sign.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#5.3",
+   "en": "You're right. It really is a shady sign.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#5.4",
+   "en": "Y-you're throwing off my rhythm.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#5.5",
+   "en": "Hm? Did I say something wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#5.6",
+   "en": "This guy...",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#6.0",
+   "en": "I said it's a shady sign!",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#6.1",
+   "en": "Yes, it's truly a shady sign.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#6.2",
+   "en": "Come on!",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#6.3",
+   "en": "What is it? It is a shady sign, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#7.0",
+   "en": "When someone sees a shady sign and says \"Oh, a shady sign,\" normally you'd call them out on it, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#7.1",
+   "en": "Is that so? Oh, I'm sorry about that. What you said was so precisely on target. Then, let me try again.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#7.2",
+   "en": "???",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#7.3",
+   "en": "What are you talking about! Are you an idiot? ...How's that?",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#7.4",
+   "en": "That's it, I'm done with you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#8.0",
+   "en": "What's that place?",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#8.1",
+   "en": "Oh, that's where an unoccupied apartment building used to stand. We tore it down about a month ago.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#8.2",
+   "en": "Hmm. It was a rundown apartment? Was nobody really living there?",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#8.3",
+   "en": "No, it had been vacant for over a year. It wouldn't have withstood even a quake. Citizens in the area had also been requesting its demolition.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#8.4",
+   "en": "So that's why you tore it down. But I wonder. What about the memories of the people who lived in that apartment, and the dreams spoken in those cramped rooms? Where do they go?",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#8.5",
+   "en": "That's...",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#9.0",
+   "en": "If you're careless, you tear down the dreams and memories, all of it together. Have you ever thought about that?",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#9.1",
+   "en": "Shinjo...",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#9.2",
+   "en": "Hayato is fine. Mr. Hoshina, redevelopment may be fine. But is a place prepared for those memories and dreams to go? Unless the dreams everyone entrusted to this apartment are properly realized... or there's a place for them to be kept, it can't really be called mutual agreement, can it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#9.3",
+   "en": "You're a considerate person, Hayato. You're certainly right. But I haven't failed to think about that myself. I'm preparing it properly, a place for everyone's feelings to go.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#10.0",
+   "en": "A place for those feelings to go... May I ask where you're preparing it, Mr. Hoshina?",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#10.1",
+   "en": "The Bay Front.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#10.2",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#10.3",
+   "en": "I plan to build a new residential district in the harbor area. It's not decided yet, it's only in my mind. But I think building public housing where you can see the sea is not such a bad idea.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#10.4",
+   "en": "I see. With public housing, rent would be cheap too... So he's thought it through.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#11.0",
+   "en": "He seems kind of spacey, but he's surprisingly solid. Well, he's the mayor, so that's only natural.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#12.0",
+   "en": "Redevelopment... huh. One wrong step and it could end in forced evictions. He's probably feeling his way while thinking about that, so Mr. Hoshina must be under enormous mental strain.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#13.0",
+   "en": "Mr. Hoshina.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#13.1",
+   "en": "What is it, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#13.2",
+   "en": "What's... your dream, Mr. Hoshina?",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#13.3",
+   "en": "That's sudden. Then I'd like to hear yours first.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#14.0",
+   "en": "My dream is to fly in the sky. To fly through that blue, endlessly wide sky my dad was always telling me about when I was little.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#14.1",
+   "en": "Ha ha ha.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#14.2",
+   "en": "Is it funny?",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#14.3",
+   "en": "No. Your dream is so big that what I was worrying about suddenly seems silly.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#14.4",
+   "en": "What you were worrying about?",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#14.5",
+   "en": "My dream is to build a town everyone can be satisfied with. But I'd been oddly afraid that I was forcing my own wishes on people, that I was crushing the citizens' voices.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#14.6",
+   "en": "How does that relate to my dream?",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#14.7",
+   "en": "You said something as grand as flying in the sky so casually that what I'd been agonizing over got blown away like air. The fog in my head just got blown away.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#14.8",
+   "en": "I still don't really get it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#14.9",
+   "en": "Anyway, thank you. I'm grateful to you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#15.0",
+   "en": "If I was any help to you, Mr. Hoshina, then fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#15.1",
+   "en": "Thanks to you, I've got my drive back. Well, time to head back to city hall. There's a mountain of work.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#15.2",
+   "en": "...Anyway, good luck.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#15.3",
+   "en": "Thanks. I'll do my best. Oh, one more thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#15.4",
+   "en": "Yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#15.5",
+   "en": "When you fly in the sky, I'd like to come along. Looking at the city of Yokohama from the air might be nice.",
+   "status": "edited"
+  },
+  {
+   "id": "SM017.MSG#16.0",
+   "en": "Redevelopment... huh.",
+   "status": "edited"
+  }
+ ]
+}

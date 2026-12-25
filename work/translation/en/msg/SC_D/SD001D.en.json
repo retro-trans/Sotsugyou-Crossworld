@@ -1,0 +1,321 @@
+{
+ "file": "SD001D.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD001D.MSG#0.0",
+   "en": "The shopping street around here looks new, but it actually has a really long history.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#0.1",
+   "en": "For example, the greengrocer right in front of me has a sign saying it was founded in the 30th year of Meiji.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#0.2",
+   "en": "Maybe that's why, but they also open awfully early.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#0.3",
+   "en": "So there are customers buying ingredients for breakfast.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#0.4",
+   "en": "Customers?",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#0.5",
+   "en": "Huh... Yurika's there.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#1.0",
+   "en": "Out for a walk this early in the morning. How healthy.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#1.1",
+   "en": "Looks like it'll be hot again today.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#2.0",
+   "en": "Right, I didn't come here to shop anyway... Better go somewhere else.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#3.0",
+   "en": "Yurika's there.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#3.1",
+   "en": "She's sweating on her forehead, shopping with all her might.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#3.2",
+   "en": "She's picking out each item carefully.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#4.0",
+   "en": "She still doesn't seem to have noticed me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#4.1",
+   "en": "Or maybe she's too busy to notice.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#4.2",
+   "en": "Yurika's the type who stops looking around once she's absorbed in something.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#5.0",
+   "en": "Yurika is scrutinizing the vegetables with all her might.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#5.1",
+   "en": "There's a big shopping basket at her feet, filled with vegetables.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#6.0",
+   "en": "Yurika is right in front of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#6.1",
+   "en": "Other than her, there's the morning sun and a shopping street bustling with shoppers.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#7.0",
+   "en": "Is she picking out ingredients for the restaurant?",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#7.1",
+   "en": "That's a pretty ordinary guess, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#8.0",
+   "en": "Should I talk to her?",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#8.1",
+   "en": "We're not so distant that I'd hold back from calling out to her.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#9.0",
+   "en": "That looks like about a week's worth for just me and Unc.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#9.1",
+   "en": "Still, that's a small amount for a restaurant.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#10.0",
+   "en": "It's full of ingredients Yurika carefully selected.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#10.1",
+   "en": "I'm sure these will turn into delicious dishes.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#11.0",
+   "en": "Yurika's good at shopping.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#11.1",
+   "en": "Even at a glance, the vegetables have a different shine.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#11.2",
+   "en": "Experience must really count.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#12.0",
+   "en": "Oh, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#12.1",
+   "en": "Hey, shopping this early in the morning? I'm impressed. Yurika will make a great wife.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#12.2",
+   "en": "Stop it... Hayato, you're terrible.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#12.3",
+   "en": "Don't be shy.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#12.4",
+   "en": "What about you, Hayato? What are you doing out and about this early?",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#12.5",
+   "en": "Actually, I've been up all night.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#12.6",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#12.7",
+   "en": "Ju-st kid-ding.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#13.0",
+   "en": "Kyahaha, Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#13.1",
+   "en": "Hey, hey. No need to laugh that much.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#13.2",
+   "en": "Sorry. But it was funny.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#13.3",
+   "en": "Ah, the age when even a rolling chopstick sets you off.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#13.4",
+   "en": "A pickled shallot rolling would work too!",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#13.5",
+   "en": "How about a rice ball rolling down a hole?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SD001D.MSG#13.6",
+   "en": "And then a loach pops out to say hello, right?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SD001D.MSG#13.7",
+   "en": "Pretty sure that was the acorn that fell in the pond...",
+   "status": "reviewed"
+  },
+  {
+   "id": "SD001D.MSG#14.0",
+   "en": "That's a ton of stuff. Is it for breakfast?",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#14.1",
+   "en": "Hahaha, Hayato, you and your fake goofs!",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#14.2",
+   "en": "Busted?",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#14.3",
+   "en": "But you know Yurika is shopping.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#14.4",
+   "en": "You could've let yourself be fooled.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#14.5",
+   "en": "Yurika can't lie, so no way.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#14.6",
+   "en": "Oh, I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#14.7",
+   "en": "What's with that exasperated look?",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#14.8",
+   "en": "More importantly, Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#14.9",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#14.10",
+   "en": "Has your cooking improved?",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#14.11",
+   "en": "Of course. Try it sometime.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#14.12",
+   "en": "I'll look forward to it. By the way, is it okay to be wasting time chatting here?",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#14.13",
+   "en": "Oh no! If I don't hurry, I won't get everything together before opening!",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#14.14",
+   "en": "Want a hand?",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#14.15",
+   "en": "No, I'm fine. Okay, see you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD001D.MSG#15.0",
+   "en": "Right, I didn't come here to shop anyway... Better go somewhere else.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "file": "SB082A.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB082A.MSG#0.0",
+   "en": "This area is one of the liveliest spots in Naka Ward.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#0.1",
+   "en": "Food stalls and such line the street, and there are lots of girls done with club activities, plus people who love the stall atmosphere.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#1.0",
+   "en": "Nakamoto's here.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#1.1",
+   "en": "It's unusual to see her in a place like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#2.0",
+   "en": "Takoyaki, akashiyaki, obanyaki, okonomiyaki... There are all kinds of stalls.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#3.0",
+   "en": "Stalls from all over the country are lined up side by side.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#4.0",
+   "en": "Food stalls make me think of red paper lanterns... Come on, what era was I born in?",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#5.0",
+   "en": "Beside Komarusaka, there's a small park.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#6.0",
+   "en": "It looks like it's well maintained.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.0",
+   "en": "...What a beautiful sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.1",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.2",
+   "en": "Hey, if your dream came true and you could fly freely through the sky, what would you feel and think up in that wide open space?",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.3",
+   "en": "Probably nothing, I guess?",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.4",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.5",
+   "en": "My dad told me that when you fly through a deep blue sky, you forget all the unpleasant stuff completely...",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.6",
+   "en": "...I envy you.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.7",
+   "en": "Huh? Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.8",
+   "en": "Because you can talk about your dream with such a happy face and such shining eyes. I could never do that.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.9",
+   "en": "I think anyone has a chance of making their dream come true.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.10",
+   "en": "...That's not true. I don't have the strength to make a dream come true.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.11",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.12",
+   "en": "If I push myself even a little, I collapse right away... Just living a normal life is hard enough, so making a dream come true is completely out of the question...",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.13",
+   "en": "...What's your dream, Nakamoto?",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.14",
+   "en": "...What?",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.15",
+   "en": "I'll help you make it come true. So please don't say you can't.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.16",
+   "en": "...You're right. I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.17",
+   "en": "You don't need to apologize. More importantly, could you tell me your dream?",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.18",
+   "en": "My dream?",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.19",
+   "en": "Yeah. If I don't know what your dream is, I can't help.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.20",
+   "en": "You're right. I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.21",
+   "en": "...Come to think of it, don't you always say \"I'm sorry\" and \"excuse me\" to everyone around you?",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.22",
+   "en": "Maybe I do. I've always only thought about not troubling the people around me...",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.23",
+   "en": "So that's why you seem so gloomy.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.24",
+   "en": "Gloomy... Is that really how I look?",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.25",
+   "en": "At the very least, you don't look cheerful. When you're alone, you always seem kind of down.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.26",
+   "en": "I don't mean to be...",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.27",
+   "en": "Don't you think being cheerful is the best?",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.28",
+   "en": "Yes... you're right.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.29",
+   "en": "Anyway, about your dream...",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.30",
+   "en": "Oh, right... My dream is to become a doctor.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.31",
+   "en": "A doctor? Not a nurse?",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.32",
+   "en": "I think nursing is a wonderful job too, but I want to do work that truly cures illness and protects people's health. I'm not very strong myself... so I want to reduce, even a little, the number of people who go through what I have...",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.33",
+   "en": "...That's a good dream. It's more realistic than mine.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.34",
+   "en": "Is it? To me, your dream looks like the brighter one.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.35",
+   "en": "Not at all. Your dream will definitely come true too, Nakamoto.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.36",
+   "en": "How can you say that so surely?",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.37",
+   "en": "Because your eyes were shining when you talked about your dream.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.38",
+   "en": "My eyes were shining?",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.39",
+   "en": "Yeah. Let's both make our dreams come true. If you ever feel like giving up, I'll help you anytime.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#7.40",
+   "en": "...Thank you. I'm so... so happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#8.0",
+   "en": "Thank you for today.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#8.1",
+   "en": "You're welcome. What matters is what comes next.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#8.2",
+   "en": "Yes. Well then, Mr. Shinjo, I'll be going now.",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#9.0",
+   "en": "Guess I'll get going too...",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#10.0",
+   "en": "Now, where should I go next?",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#11.0",
+   "en": "What's wrong, Nakamoto?",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#11.1",
+   "en": "There's something I'd like to talk about. Is that all right?",
+   "status": "edited"
+  },
+  {
+   "id": "SB082A.MSG#11.2",
+   "en": "Sure, not a problem at all.",
+   "status": "edited"
+  }
+ ]
+}

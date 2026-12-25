@@ -1,0 +1,26 @@
+{
+ "file": "SF072A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF072A.MSG#0.0",
+   "en": "Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SF072A.MSG#0.1",
+   "en": "...Get out of the way.",
+   "status": "edited"
+  },
+  {
+   "id": "SF072A.MSG#0.2",
+   "en": "H-hey, what's the matter?",
+   "status": "edited"
+  },
+  {
+   "id": "SF072A.MSG#1.0",
+   "en": "What's wrong? She looked really angry...",
+   "status": "edited"
+  }
+ ]
+}

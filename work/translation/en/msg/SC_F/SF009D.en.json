@@ -1,0 +1,46 @@
+{
+ "file": "SF009D.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF009D.MSG#0.0",
+   "en": "Huh, isn't that Maki?",
+   "status": "edited"
+  },
+  {
+   "id": "SF009D.MSG#1.0",
+   "en": "Oh, Hayato. If you came now, there's no race, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SF009D.MSG#1.1",
+   "en": "R-right. The races are only at night.",
+   "status": "edited"
+  },
+  {
+   "id": "SF009D.MSG#1.2",
+   "en": "Well, I'm going home. Bye, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF009D.MSG#2.0",
+   "en": "...She's gone.",
+   "status": "edited"
+  },
+  {
+   "id": "SF009D.MSG#3.0",
+   "en": "There's nobody here. Just two or three people working far off.",
+   "status": "edited"
+  },
+  {
+   "id": "SF009D.MSG#4.0",
+   "en": "Maki went home, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SF009D.MSG#5.0",
+   "en": "...I guess I'll go home too.",
+   "status": "edited"
+  }
+ ]
+}

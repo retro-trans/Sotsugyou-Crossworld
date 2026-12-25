@@ -1,0 +1,321 @@
+{
+ "file": "SC007D.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC007D.MSG#0.0",
+   "en": "Yahoo, Shin-chan. It's hot again today.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#0.1",
+   "en": "Yeah. It's less \"hot\" and more \"hoooot.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#1.0",
+   "en": "Sakuratei was apparently converted from a mansion where a French diplomat once lived.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#1.1",
+   "en": "No wonder it has such a nice atmosphere.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#2.0",
+   "en": "A spacious garden, an entrance leading to the front door...",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#2.1",
+   "en": "Everything seems designed for relaxing.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#3.0",
+   "en": "This restaurant is the family home of a Seika student.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#3.1",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#3.2",
+   "en": "Shin-chan, are you okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#3.3",
+   "en": "Yeah, it's just a bit hot...",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#3.4",
+   "en": "You should rest in the shade.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#4.0",
+   "en": "It looks like harmony with the garden was the top priority.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#5.0",
+   "en": "It's all neatly tidied up.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#6.0",
+   "en": "There isn't a single piece of trash on the ground.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#6.1",
+   "en": "I bet everyone here keeps an eye on it.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#7.0",
+   "en": "I wonder what kind of trees are in Sakuratei's garden?",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#7.1",
+   "en": "Cherry trees.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#7.2",
+   "en": "Oh... Mami, do you know why cherry blossoms are so beautiful?",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#7.3",
+   "en": "Because there are bodies buried under them, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#7.4",
+   "en": "...Who told you that?",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#7.5",
+   "en": "Shizuka. She's Mami's classmate, and she's super smart.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#7.6",
+   "en": "Maybe she reads a lopsided selection of books.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#7.7",
+   "en": "Mami doesn't really get it.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#7.8",
+   "en": "What did you think when you heard that story, Mami?",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#7.9",
+   "en": "Mami thought it was a horror story.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#8.0",
+   "en": "It's a relatively open spot, even for Yamanote.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#8.1",
+   "en": "It's breezy, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#8.2",
+   "en": "The paper airplane I threw before made it as far as around here.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#9.0",
+   "en": "If I keep looking around, they'll take me for a tourist.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#10.0",
+   "en": "The summer sun is casting Mami's silhouette on the asphalt.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#10.1",
+   "en": "I could tell who it is from the silhouette alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#10.2",
+   "en": "I could find Mami anywhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#11.0",
+   "en": "I wonder if she's okay about sunburn?",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#12.0",
+   "en": "Staring this much isn't great, either.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#13.0",
+   "en": "What brings you here, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#13.1",
+   "en": "To cool off. This area is breezy.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#13.2",
+   "en": "I see. Don't you like air conditioners, Mami?",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#13.3",
+   "en": "It's not that. Cooler is obviously better!",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#13.4",
+   "en": "Right.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#13.5",
+   "en": "What about you, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#13.6",
+   "en": "I'm not a fan of air conditioners.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#14.0",
+   "en": "By the way, Shin-chan, have you had the food at Sakuratei?",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#14.1",
+   "en": "Have I eaten there?",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#15.0",
+   "en": "It was delicious, right? Mami loves the French food here.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#16.0",
+   "en": "What! You haven't had any yet?",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#16.1",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#16.2",
+   "en": "What a waste.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#16.3",
+   "en": "Mami thinks you absolutely should.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#17.0",
+   "en": "Where are you going now, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#17.1",
+   "en": "Ask the sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#17.2",
+   "en": "Oh, Shin-chan, you're such a poet!",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#17.3",
+   "en": "Heh heh, I've got other variations, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#17.4",
+   "en": "How many?",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#17.5",
+   "en": "About as many as Mami has secrets.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#18.0",
+   "en": "Now, where should I go?",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#18.1",
+   "en": "How about \"wherever the wind takes me\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#18.2",
+   "en": "Oh, Mami's quite the poet too.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#18.3",
+   "en": "It's Shin-chan's influence. Definitely.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#19.0",
+   "en": "Well, time to treat myself to a fancy meal.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#19.1",
+   "en": "I'm jealous.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#19.2",
+   "en": "Wanna come along, Mami?",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#19.3",
+   "en": "Sorry, but Mami has something to do.",
+   "status": "edited"
+  },
+  {
+   "id": "SC007D.MSG#19.4",
+   "en": "I see.",
+   "status": "edited"
+  }
+ ]
+}

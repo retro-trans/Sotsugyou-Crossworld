@@ -1,0 +1,116 @@
+{
+ "file": "SG033A.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG033A.MSG#0.0",
+   "en": "Oh, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG033A.MSG#0.1",
+   "en": "Oh, Megumi. Good evening.",
+   "status": "edited"
+  },
+  {
+   "id": "SG033A.MSG#0.2",
+   "en": "Good evening.",
+   "status": "edited"
+  },
+  {
+   "id": "SG033A.MSG#1.0",
+   "en": "A quiet residential neighborhood.",
+   "status": "edited"
+  },
+  {
+   "id": "SG033A.MSG#1.1",
+   "en": "It's especially quiet at this hour, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SG033A.MSG#2.0",
+   "en": "Megumi, what are you doing out at this hour?",
+   "status": "edited"
+  },
+  {
+   "id": "SG033A.MSG#2.1",
+   "en": "I'm on my way back from a friend's house.",
+   "status": "edited"
+  },
+  {
+   "id": "SG033A.MSG#3.0",
+   "en": "She's smiling at me.",
+   "status": "edited"
+  },
+  {
+   "id": "SG033A.MSG#4.0",
+   "en": "Do you have shrine maiden work today?",
+   "status": "edited"
+  },
+  {
+   "id": "SG033A.MSG#4.1",
+   "en": "I do. In between, I was doing homework with my friend.",
+   "status": "edited"
+  },
+  {
+   "id": "SG033A.MSG#4.2",
+   "en": "Homework, huh. Do they give you a lot at your school, too?",
+   "status": "edited"
+  },
+  {
+   "id": "SG033A.MSG#4.3",
+   "en": "Yes, a lot.",
+   "status": "edited"
+  },
+  {
+   "id": "SG033A.MSG#4.4",
+   "en": "Same here. I don't even want to think about it, honestly.",
+   "status": "edited"
+  },
+  {
+   "id": "SG033A.MSG#4.5",
+   "en": "But knowing this is the last summer vacation and the last summer homework, doesn't it make you a little sad?",
+   "status": "edited"
+  },
+  {
+   "id": "SG033A.MSG#4.6",
+   "en": "The summer vacation part, yeah. But the homework part? Not sad at all!",
+   "status": "edited"
+  },
+  {
+   "id": "SG033A.MSG#4.7",
+   "en": "Hee hee, that's so like you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG033A.MSG#5.0",
+   "en": "Well, time to head home... Want me to walk you home, Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SG033A.MSG#5.1",
+   "en": "Oh, I'm fine. I can get home by myself.",
+   "status": "edited"
+  },
+  {
+   "id": "SG033A.MSG#5.2",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SG033A.MSG#5.3",
+   "en": "Yes. I'll be fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SG033A.MSG#5.4",
+   "en": "Okay, be careful.",
+   "status": "edited"
+  },
+  {
+   "id": "SG033A.MSG#5.5",
+   "en": "Yes. You too, Shinjo...",
+   "status": "edited"
+  }
+ ]
+}

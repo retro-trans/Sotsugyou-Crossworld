@@ -1,0 +1,541 @@
+{
+ "file": "SJ002.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SJ002.MSG#0.0",
+   "en": "So this is Seika Girls' High School. A historic mission school... I bet the girls who go here are cute, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#0.1",
+   "en": "You can say that so loudly, but it is troubling for us, you know? Paper-airplane boy, Hayato Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#1.0",
+   "en": "And you are?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#1.1",
+   "en": "I am Misako Ishibashi, vice president of the student council at Seika Girls' High School.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#1.2",
+   "en": "Seika's vice president?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#2.0",
+   "en": "Yes. I serve as vice president of Seika Girls' High School, which prides itself on tradition and prestige.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#2.1",
+   "en": "Pretty grand, huh. You're just a high school student council VP, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#3.0",
+   "en": "Even if I am \"just\" the vice president, I have a duty to protect Seika's students. I cannot overlook someone like you loitering in front of our school.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#3.1",
+   "en": "I don't mean to, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#3.2",
+   "en": "Is that so? Mr. Keijiro Akagi told me you are the most dangerous person to watch.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#3.3",
+   "en": "I see. So nobody understands my real intentions.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#3.4",
+   "en": "Your real intentions?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#3.5",
+   "en": "I'm chasing my dream of flying in the sky, and that's why I fly paper airplanes. And people thought it was to hit on girls...",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#4.0",
+   "en": "...I am sorry. It is true that I was looking at you through tinted glasses. I will treat everything I have heard from others until now as if it never happened.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#4.1",
+   "en": "It's fine as long as you understand.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#5.0",
+   "en": "It is a relief to hear you say that.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#6.0",
+   "en": "Huh? Ishibashi?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#6.1",
+   "en": "Oh? ...Shinjo! Good afternoon.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#6.2",
+   "en": "Student council work again today?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#6.3",
+   "en": "Yes, that is every day. But I have other errands today as well.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#6.4",
+   "en": "Studying?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#6.5",
+   "en": "Something like that. After all, \"persistence pays off.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#7.0",
+   "en": "Oh, Ishibashi...",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#8.0",
+   "en": "I have nothing to say to you. Excuse me.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#9.0",
+   "en": "Ishibashi...",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#10.0",
+   "en": "There are no students at all... well, that's natural, I guess. Right, it's summer break.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#10.1",
+   "en": "Yes. But there are people like me doing student council or committee work, and students who come for club practice.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#10.2",
+   "en": "Track team? Swim team, too?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#10.3",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#10.4",
+   "en": "...I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#11.0",
+   "en": "Why are you grinning like that?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#11.1",
+   "en": "Huh? Oh, no, I was just thinking, healthy sweat and stuff. That kind of thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#11.2",
+   "en": "What kind of thing?!",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#11.3",
+   "en": "The sweat of youth! Come on, let's run toward the sunset together!",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#12.0",
+   "en": "I do not want to run.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#12.1",
+   "en": "What are you saying, Misako! Have you forgotten the words you swore that day facing the white finish tape, the vow to win?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#12.2",
+   "en": "Shinjo, it is 1997. No matter how popular the '70s are, there is no need to go back to a hot-blooded school drama. It is also hopelessly anachronistic.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#12.3",
+   "en": "...That's harsh.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#13.0",
+   "en": "It's surprisingly quiet around here.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#13.1",
+   "en": "I think it is a good environment for studying hard.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#13.2",
+   "en": "Well, true. But isn't there nowhere to play?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#13.3",
+   "en": "A student's duty is to study.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#13.4",
+   "en": "That's true, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#13.5",
+   "en": "If you head toward Honmotomachi Station, you can unwind. It seems Senior Shimura is often at Jurassic Parlor.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#13.6",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#14.0",
+   "en": "A quiet environment that's good for learning, huh... So that's what makes the ideal Japanese woman.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#14.1",
+   "en": "Yes. This is a place that raises twenty-first-century ideal Japanese women, who can hold their own on the world stage.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#14.2",
+   "en": "A balance of independence and modesty, maybe?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#14.3",
+   "en": "You used difficult words. Then let me put it simply. In short, it is balance.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#14.4",
+   "en": "And that produces women like you, Ishibashi.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#14.5",
+   "en": "...Huh? Oh, no, that's...",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#15.0",
+   "en": "So that's the school building where you study hard, Ishibashi.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#15.1",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#15.2",
+   "en": "I see. Is it comfortable?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#15.3",
+   "en": "It is a place for learning, so comfort matters little.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#15.4",
+   "en": "Even so, wouldn't studying be better if it's enjoyable?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#15.5",
+   "en": "In that sense, it is an environment without fault.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#16.0",
+   "en": "A school building where you can study hard... That's the work of tradition and prestige, maybe.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#16.1",
+   "en": "No, in short I think it comes down to the attitude of those who learn there. In any place, as long as you have the will to learn, you can learn. You are studying aviation while working part-time, are you not, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#16.2",
+   "en": "Logically that's right, but I'm just doing what I like.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#16.3",
+   "en": "The moment you think you dislike it, you become unable to do anything. As they say, \"what you love, you get good at.\" I think it is important to have a mindset of enjoying it.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#17.0",
+   "en": "I'd like to spend my high school life in a building like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#17.1",
+   "en": "You are a man, Shinjo, so transferring to Seika is impossible.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#17.2",
+   "en": "I'd have to take a trip to Morocco first.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#17.3",
+   "en": "Pardon?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#18.0",
+   "en": "Wow. A school with this many cherry trees, lined up from the gate to the entrance, is pretty rare.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#18.1",
+   "en": "Around the entrance ceremony, the petals flutter down, and it is very beautiful.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#19.0",
+   "en": "The cherry blossom blizzard in spring must be gorgeous. But the leafy cherry trees in summer are hard to give up, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#19.1",
+   "en": "I feel vitality from the deep green leaves. But...",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#19.2",
+   "en": "But?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#19.3",
+   "en": "In summer, you see...",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#19.4",
+   "en": "In summer?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#20.0",
+   "en": "...There are caterpillars, you know?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#20.1",
+   "en": "Caterpillars? You don't like caterpillars, Ishibashi?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#21.0",
+   "en": "I am a girl too, you know!",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#21.1",
+   "en": "So even the mighty vice president is afraid of caterpillars!",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#21.2",
+   "en": "Is that not allowed?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#21.3",
+   "en": "It's allowed. If anything, it's kind of cute.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#22.0",
+   "en": "Sa-ku-ra, Sa-ku-ra...",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#22.1",
+   "en": "Japanese songs are wonderful, are they not? Rentaro Taki, Kosaku Yamada... all quiet yet powerful...",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#22.2",
+   "en": "Huh. That's a surprise.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#22.3",
+   "en": "There are other composers I like, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#22.4",
+   "en": "You start with what you learned at school, I guess. For you, Ishibashi, that was what touched your own sensibility.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#22.5",
+   "en": "That... is true.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#23.0",
+   "en": "She seems stiff, but if you talk to her properly, she's actually fun to chat with.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#24.0",
+   "en": "Talking with Ishibashi is nice, but I'd like to talk with other Seika students too. For that I'd have to get inside the school... and Ishibashi doesn't look like she'd allow it.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#25.0",
+   "en": "You know I'm called the paper-airplane boy, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#25.1",
+   "en": "Yes. You are surprisingly famous, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#25.2",
+   "en": "That's fine. But as I think I told you before, there's a reason I fly paper airplanes.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#25.3",
+   "en": "I heard. To make your dream of flying in the sky come true.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#25.4",
+   "en": "That's right.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#26.0",
+   "en": "Flying is incredibly hard.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#26.1",
+   "en": "Yes. Even getting a single license requires long training, and of course exams.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#26.2",
+   "en": "Even normally it's that difficult, but there's one more big obstacle on top of that.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#26.3",
+   "en": "An obstacle? Is someone opposed? Or is it about money?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#26.4",
+   "en": "No, that's not it.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#26.5",
+   "en": "Then... is it something mental?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#26.6",
+   "en": "Yeah...",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#27.0",
+   "en": "I have a dream of flying. But dreams and reality are different.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#27.1",
+   "en": "I understand.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#27.2",
+   "en": "I... I'm afraid of heights...",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#27.3",
+   "en": "A fear of heights... is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#27.4",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#27.5",
+   "en": "I cannot remove your fear. But perhaps I can help you with your dream of flying.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#27.6",
+   "en": "Thanks.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#27.7",
+   "en": "No, there is no need to thank me. It is the least I can do to apologize for misjudging you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ002.MSG#28.0",
+   "en": "Well, see you around.",
+   "status": "edited"
+  }
+ ]
+}

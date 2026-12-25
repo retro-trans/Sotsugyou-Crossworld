@@ -1,0 +1,281 @@
+{
+ "file": "SA024A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA024A.MSG#0.0",
+   "en": "...Wow.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#0.1",
+   "en": "Pretty stylish inside.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#0.2",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#0.3",
+   "en": "Kiyomi's here.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#1.0",
+   "en": "The place is packed with foreigners.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#1.1",
+   "en": "Everyone's speaking English. If they don't switch to Japanese, I've got no clue what they're saying.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#2.0",
+   "en": "At the back of the bar there's a little stage, where a band is playing.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#2.1",
+   "en": "It has a grown-up atmosphere.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#3.0",
+   "en": "I can't believe I'm in Japan. This is clearly America.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#3.1",
+   "en": "And Kiyomi... showing up in a place like this dressed like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#3.2",
+   "en": "Does she even realize the situation she's in?",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#4.0",
+   "en": "Rows of big backs wrapped in military uniforms.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#5.0",
+   "en": "The bartender is dealing with the soldiers' talk.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#5.1",
+   "en": "Wow, he seems to be speaking English.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#6.0",
+   "en": "An older bartender with a calm, composed air.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#7.0",
+   "en": "Besides the counter, the place has several tables.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#7.1",
+   "en": "Round tables with four chairs each. Looks like a saloon in a Western.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#7.2",
+   "en": "How about a game of poker at a table like that?",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#8.0",
+   "en": "Still, this really is like some movie...",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#9.0",
+   "en": "There are three waiters in all, briskly carrying drinks and food.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#10.0",
+   "en": "They're all Japanese... I think.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#11.0",
+   "en": "U.S. soldiers. I'm not sure, but maybe they come from the base around Yokosuka?",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#11.1",
+   "en": "They're here at this hour, so they must be off duty.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#12.0",
+   "en": "Come to think of it, what's the U.S. Navy's carrier-based aircraft again?",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#12.1",
+   "en": "...The A-6, if I remember right.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#13.0",
+   "en": "Kiyomi is right in front of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#13.1",
+   "en": "She's still in her riding suit.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#14.0",
+   "en": "Frankly, depending on how you look at it, that's a provocative costume.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#14.1",
+   "en": "That outfit feels out of place somewhere like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#15.0",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#16.0",
+   "en": "Ooh, you get mad so easily, you know!",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#16.1",
+   "en": "Don't talk like that, it's creepy!",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#16.2",
+   "en": "Shhh! Don't shout!",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#16.3",
+   "en": "Why not?",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#17.0",
+   "en": "Because everyone in the place will look over here.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#17.1",
+   "en": "...I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#18.0",
+   "en": "Is this place always full of Americans?",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#18.1",
+   "en": "No idea. I hardly ever come here.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#19.0",
+   "en": "Why did you come here?",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#19.1",
+   "en": "I heard the driver of that black Trans Am is a regular here.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#19.2",
+   "en": "But?",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#19.3",
+   "en": "Looks like he's not here today.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#20.0",
+   "en": "Kiyomi...",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#20.1",
+   "en": "I wanted to race him head-to-head, just once...",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#20.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#21.0",
+   "en": "Well, getting down about it won't help.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#22.0",
+   "en": "Bartender, I'll have a milk.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#22.1",
+   "en": "...Coming right up.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#22.2",
+   "en": "Sure enough, in a dangerous-feeling place like this, you've got to order milk.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#22.3",
+   "en": "You'd need a Stetson with a hole in it, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#22.4",
+   "en": "Add a tattered cloak and it'd be perfect.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#23.0",
+   "en": "We don't need either of those for now.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#24.0",
+   "en": "I'm heading home soon.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#24.1",
+   "en": "I'll stay here a little longer.",
+   "status": "edited"
+  },
+  {
+   "id": "SA024A.MSG#24.2",
+   "en": "Be careful.",
+   "status": "edited"
+  }
+ ]
+}

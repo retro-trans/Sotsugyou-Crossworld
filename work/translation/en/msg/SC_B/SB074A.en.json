@@ -1,0 +1,41 @@
+{
+ "file": "SB074A.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB074A.MSG#0.0",
+   "en": "Hello, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SB074A.MSG#0.1",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SB074A.MSG#0.2",
+   "en": "You know my name, don't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SB074A.MSG#0.3",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SB074A.MSG#0.4",
+   "en": "...I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SB074A.MSG#1.0",
+   "en": "She's gone...",
+   "status": "edited"
+  },
+  {
+   "id": "SB074A.MSG#1.1",
+   "en": "She could have at least let me answer...",
+   "status": "edited"
+  }
+ ]
+}

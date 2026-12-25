@@ -1,0 +1,356 @@
+{
+ "file": "SA088A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA088A.MSG#0.0",
+   "en": "Heeey. Wake up!",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#0.1",
+   "en": "Mmm... a little more...",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#0.2",
+   "en": "S-sexy, somehow... No good, what am I thinking?! ...Right. Let's take stock of our situation again. The Sylphide, with us in it, crashed and we washed up here. In other words, Kiyomi and I are the only two castaways.",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#0.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#0.4",
+   "en": "...*gulp*",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#1.0",
+   "en": "No good! Don't flutter, don't sway, my Burning Heart! Even if I'm alone with such a great girl until rescue comes, I-I won't lose! If I lose here, this story is going to rush off in a dangerous direction!",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#1.1",
+   "en": "...Hey, are you done?",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#1.2",
+   "en": "Gah! S-since when have you been awake?",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#1.3",
+   "en": "Since \"take stock of our situation again\" or so. Anyone would wake up with that much racket right in their ear.",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#1.4",
+   "en": "...So that means... Ahem. Look, \"a dangerous direction\" was only one possibility, and, um...",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#1.5",
+   "en": "Anyway, let's find somewhere to rest before the sun goes down.",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#1.6",
+   "en": "...Oh my, so matter-of-fact, Kiyomi-chan...",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#2.0",
+   "en": "Where are we, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#2.1",
+   "en": "For now, both Kiyomi and I need somewhere to rest.",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#3.0",
+   "en": "We found a cave not far from the shore, and decided to take shelter there.",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#3.1",
+   "en": "Here, we won't get soaked even if it rains, and we can see the shore, so we can head out right away if a rescue team shows up.",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#3.2",
+   "en": "But... where are we, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#4.0",
+   "en": "Hey, are you okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#4.1",
+   "en": "I'm fine. Are you okay, though?",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#4.2",
+   "en": "What do you mean?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SA088A.MSG#4.3",
+   "en": "Your body. Did you hit anything when we went down?",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#4.4",
+   "en": "Didn't hit anything. After all, it was a very safe splashdown.",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#4.5",
+   "en": "...Crash and then call it safe?",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#4.6",
+   "en": "Well, they say \"failure is the mother of success.\" I'll do better next time.",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#4.7",
+   "en": "...Heh, heh heh...",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#4.8",
+   "en": "What? What's so funny?",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#4.9",
+   "en": "Nothing. It's just, normally after something like this, you'd say \"never again!\" But you always think positive. I just thought, that's kind of nice.",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#4.10",
+   "en": "Well, yeah. Looks like my fear of heights is cured too... so there's nothing left to scare me... nothing...",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#4.11",
+   "en": "Hey, your voice keeps getting closer.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SA088A.MSG#4.12",
+   "en": "I-I-it's your imagination. S-see, sounds echo inside a cave, right? So that's why.",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#4.13",
+   "en": "...That excuse is pathetic, so quit it. If you want to see that badly...",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#4.14",
+   "en": "You'll show me?",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#4.15",
+   "en": "No-pe. Not until you get rid of that lecherous side of yours, at least!",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#4.16",
+   "en": "...So I'll never get to see it, huh. *sniff*",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#4.17",
+   "en": "Hahaha.",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#5.0",
+   "en": "...Hey, don't cling to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#5.1",
+   "en": "You're the one who clung to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#5.2",
+   "en": "What? You're blaming me?",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#5.3",
+   "en": "...Eh, whatever... It's warmer this way...",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#5.4",
+   "en": "...Hey, if help doesn't come, what'll happen to us?",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#5.5",
+   "en": "Worried? It's fine, a rescue team will be here soon.",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#5.6",
+   "en": "I'm asking what if help doesn't come.",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#5.7",
+   "en": "Well, then it'd be just you and me. On this island, we'd become Adam and Eve...",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#6.0",
+   "en": "...Hey, if it stayed like this, just like this forever, would you hate it?",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#6.1",
+   "en": "Ow, ow... Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#6.2",
+   "en": "...Would you hate being with me?",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#6.3",
+   "en": "I wouldn't hate it, but I'd hate it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#6.4",
+   "en": "...What's that supposed to mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#6.5",
+   "en": "I mean, if I could, I'd stay like this with you forever. But if we stay like this, we'd never be able to make our dreams come true.",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#6.6",
+   "en": "...Yeah... I feel the same.",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#6.7",
+   "en": "So let's believe that help will definitely come, and wait. For both of our dreams.",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#6.8",
+   "en": "...For both of our dreams, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#6.9",
+   "en": "...Ahh, I nailed that one! Don't you think so too, Kiyomi? Right?",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#6.10",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#6.11",
+   "en": "Heeey.",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#6.12",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#6.13",
+   "en": "What, you fell asleep?",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#6.14",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#6.15",
+   "en": "Maybe I should kiss you...",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#6.16",
+   "en": "...You... idiot.",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#7.0",
+   "en": "Doesn't look like a very big island.",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#8.0",
+   "en": "I wonder if the balloon washed ashore.",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#9.0",
+   "en": "We're definitely somewhere in Tokyo Bay.",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#10.0",
+   "en": "So after all that, I never did swim this year.",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#11.0",
+   "en": "The balloon... Where is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#11.1",
+   "en": "The gondola has an emergency kit on board. I hope it washed up in one piece somehow...",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#12.0",
+   "en": "...There it is! The gondola!",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#12.1",
+   "en": "...No good. It'll never fly again. Damn it!",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#12.2",
+   "en": "Right. The emergency kit...",
+   "status": "edited"
+  },
+  {
+   "id": "SA088A.MSG#12.3",
+   "en": "Found it! This should get us through two or three days.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,321 @@
+{
+ "file": "SD012D.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD012D.MSG#0.0",
+   "en": "Yurika, is that you?",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#0.1",
+   "en": "Oh, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#1.0",
+   "en": "This place has a nice feel.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#1.1",
+   "en": "Right? Yurika loves it too.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#2.0",
+   "en": "Why is it called \"Twilight,\" I wonder?",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#2.1",
+   "en": "Why don't you ask the owner?",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#2.2",
+   "en": "I don't think he'd tell me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#2.3",
+   "en": "Why not?",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#2.4",
+   "en": "My uncle tried once and failed.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#2.5",
+   "en": "Ahaha!",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#3.0",
+   "en": "I shouldn't peek inside so much.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#3.1",
+   "en": "You said it.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#4.0",
+   "en": "The sidewalks are wide.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#4.1",
+   "en": "It's a likable design, putting pedestrians ahead of cars.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#5.0",
+   "en": "Why are the roads in Yamanote so wide?",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#5.1",
+   "en": "Yurika has no idea about that.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#6.0",
+   "en": "Not a speck of trash.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#6.1",
+   "en": "In the Yamanote area, a street-cleaning truck comes through twice a day.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#6.2",
+   "en": "...Only in Yamanote?",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#7.0",
+   "en": "It's really clear out.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#7.1",
+   "en": "It's hot again today, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#7.2",
+   "en": "If only we'd get an evening shower to cool things down.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#7.3",
+   "en": "Ew, no! I hate thunder.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#8.0",
+   "en": "That summer-sky blue is easy on the eyes.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#8.1",
+   "en": "It really is a summer-colored sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#8.2",
+   "en": "Summer-colored... That's a nice way to put it.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#9.0",
+   "en": "Is the sky really that interesting?",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#9.1",
+   "en": "Yeah, the best.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#9.2",
+   "en": "Well, it's the stage for your \"dream,\" Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#9.3",
+   "en": "Exactly.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#10.0",
+   "en": "Yurika is standing in front of a coffee shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#10.1",
+   "en": "She's peering into the coffee shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#10.2",
+   "en": "Is there something in there?",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#11.0",
+   "en": "What is she doing?",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#12.0",
+   "en": "Is something up with this coffee shop?",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#12.1",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#12.2",
+   "en": "You were looking at it for a while...",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#12.3",
+   "en": "Oh, Hayato, how embarrassing! You could've just said something...",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#12.4",
+   "en": "Ha ha ha, sorry about that.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#12.5",
+   "en": "I was looking and thinking how nice it'd be to come here someday with a wonderful boyfriend.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#12.6",
+   "en": "Would I not do?",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#12.7",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#12.8",
+   "en": "Am I not good enough for you?",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#12.9",
+   "en": "It's not that... Honestly, Hayato, you're so mean.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#12.10",
+   "en": "What's mean about it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#12.11",
+   "en": "Because you said exactly what Yurika wanted to say!",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#12.12",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#13.0",
+   "en": "Honestly, Hayato, saying that made me break into a big smile.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#13.1",
+   "en": "Ha ha, you look better when you're smiling, Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#13.2",
+   "en": "Well, if you insist, maybe I'll smile just for you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#13.3",
+   "en": "That makes me happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#13.4",
+   "en": "Heh.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#14.0",
+   "en": "Well, I'd better get going.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#14.1",
+   "en": "Oh, wait!",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#14.2",
+   "en": "Hm?",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#14.3",
+   "en": "No. It's nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#15.0",
+   "en": "See you, Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#15.1",
+   "en": "Yeah. See you.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#16.0",
+   "en": "Stars twinkle in the clear night sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#17.0",
+   "en": "Not a single cloud in the night sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#17.1",
+   "en": "Looks like it'll be hot again tomorrow.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#17.2",
+   "en": "If only we'd get an evening shower to cool things down.",
+   "status": "edited"
+  },
+  {
+   "id": "SD012D.MSG#17.3",
+   "en": "Ew, no! I hate thunder.",
+   "status": "edited"
+  }
+ ]
+}

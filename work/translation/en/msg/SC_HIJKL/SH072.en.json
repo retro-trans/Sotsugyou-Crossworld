@@ -1,0 +1,46 @@
+{
+ "file": "SH072.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SH072.MSG#0.0",
+   "en": "Well, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SH072.MSG#0.1",
+   "en": "Shopping today?",
+   "status": "edited"
+  },
+  {
+   "id": "SH072.MSG#0.2",
+   "en": "No.",
+   "status": "edited"
+  },
+  {
+   "id": "SH072.MSG#0.3",
+   "en": "Then you're here to inspect?",
+   "status": "edited"
+  },
+  {
+   "id": "SH072.MSG#0.4",
+   "en": "Inspecting a retail shop is not my job.",
+   "status": "edited"
+  },
+  {
+   "id": "SH072.MSG#0.5",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SH072.MSG#0.6",
+   "en": "Exactly. More to the point, Shinjo. You really should think about your uncle once in a while.",
+   "status": "edited"
+  },
+  {
+   "id": "SH072.MSG#1.0",
+   "en": "She just left.",
+   "status": "edited"
+  }
+ ]
+}

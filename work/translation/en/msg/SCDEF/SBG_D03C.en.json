@@ -1,0 +1,91 @@
+{
+ "file": "SBG_D03C.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_D03C.MSG#0.0",
+   "en": "The lighting's a little dim.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03C.MSG#1.0",
+   "en": "I had some idea of what to expect, but I never imagined the interior would be like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03C.MSG#2.0",
+   "en": "It's got a pretty nice atmosphere.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03C.MSG#3.0",
+   "en": "A glass with ice floating in it could just slide right across this counter. Like in a sixties American movie.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03C.MSG#4.0",
+   "en": "\"Master, the usual...\" I wonder how cool it'd be to say that.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03C.MSG#5.0",
+   "en": "I.W. Harper 12 Year, Johnnie Walker Swing, Kentucky Nobleman, and even Blanton's. There are a ton of other brands too.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03C.MSG#6.0",
+   "en": "Whoa? Is that gold canister what I think it is, Wild Turkey 12 Year!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03C.MSG#7.0",
+   "en": "Dammit, I can tell there's a lot of expensive, good liquor here, but I'm underage.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03C.MSG#8.0",
+   "en": "It's more like a designer advertisement than a painting. It's probably old American stuff, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03C.MSG#9.0",
+   "en": "That one's a photo. Maybe a scene from a jazz concert?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03C.MSG#10.0",
+   "en": "Soft drinks... they have those, right? If not, I've got nothing to drink.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03C.MSG#11.0",
+   "en": "Excuse me, what soft drinks do you have?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03C.MSG#11.1",
+   "en": "We've got just about any fresh juice you can think of.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03C.MSG#11.2",
+   "en": "Then I'll take an apple juice.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03C.MSG#11.3",
+   "en": "Coming right up.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03C.MSG#12.0",
+   "en": "Oh, that's good. Even for 100 percent juice, it's got a real sweetness.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03C.MSG#13.0",
+   "en": "Well, time to head out.",
+   "status": "edited"
+  }
+ ]
+}

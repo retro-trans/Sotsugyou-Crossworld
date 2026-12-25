@@ -1,0 +1,486 @@
+{
+ "file": "SM087.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM087.MSG#0.0",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#0.1",
+   "en": "That thing caught in the tree in the courtyard is...",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#1.0",
+   "en": "Found it!",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#2.0",
+   "en": "Wow, they've got a courtyard like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#3.0",
+   "en": "The courtyard. I guess it's where the students come to relax.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#4.0",
+   "en": "On a warm spring or fall day, I'd love to lounge around here eating a sandwich. Is that a little old-mannish?",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#5.0",
+   "en": "The old building's on the left, the new one's on the right. The old one somehow has more charm.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#6.0",
+   "en": "The new and old buildings are connected by a passage.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#7.0",
+   "en": "There's a cross underneath, so it must be the Virgin Mary, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#8.0",
+   "en": "So Seika is a mission school. There's a cross under the bronze statue, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#9.0",
+   "en": "A mission school, wow. Though not everyone there is Christian, I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#10.0",
+   "en": "What a magnificent zelkova. It must have been here since the school opened.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#11.0",
+   "en": "I bet lots of students have read books and chatted under that zelkova.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#12.0",
+   "en": "Are you listening, Miss Mary statue? I've got a dream of flying through the sky. Since we met here, it must be fate, so lend me a hand, will you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#13.0",
+   "en": "Holy Mary, please. Cure my fear of heights.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#14.0",
+   "en": "There it is! Good thing it didn't get lost. Now, to get down... Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#14.1",
+   "en": "Whoa! T-that's Ishibashi!",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#14.2",
+   "en": "Wh-wh-wh-what if... is she... changing clothes?!",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#14.3",
+   "en": "W-w-what do I do?",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#15.0",
+   "en": "!",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#15.1",
+   "en": "I climbed a tree and saw something incredible...",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#16.0",
+   "en": "W-what... are you doing?",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#16.1",
+   "en": "H-hi... Ishibashi...",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#17.0",
+   "en": "\"Hi\" is not an answer! Do you know where this is?!",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#17.1",
+   "en": "The courtyard of Seika Girls' High School.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#17.2",
+   "en": "And what are you doing in that courtyard?! Boys are forbidden here!",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#17.3",
+   "en": "W-well, as you can see.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#17.4",
+   "en": "So you climbed a tree to peep. You even sneaked into the school grounds for it... I'm disappointed in you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#17.5",
+   "en": "W-wait, I'm not a peeping Tom.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#17.6",
+   "en": "Anyway, come down from that tree this instant!",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#17.7",
+   "en": "Don't shout. If someone comes, it'll be a disaster.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#17.8",
+   "en": "You're the one who'll be in trouble, aren't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#17.9",
+   "en": "Just listen to me for a second! I only came to get the small hot-air balloon stuck in this tree. Look, this thing, see it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#17.10",
+   "en": "Is that really all?",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#17.11",
+   "en": "I swear to heaven and earth.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#17.12",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#17.13",
+   "en": "Really! There's no way I could've known you're the type who looks slimmer in clothes and was changing!",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#17.14",
+   "en": "I-I knew it...",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#17.15",
+   "en": "W-wait a second... What are you about to do? What's that chalkboard eraser in your hand for? L-let's talk this out. This is a democratic, civilized country, not a lawless zone...",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#17.16",
+   "en": "No more talk!",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#17.17",
+   "en": "Whoa!",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#18.0",
+   "en": "Honestly, I told you to wait quietly...",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#18.1",
+   "en": "Huh... Where am I?",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#18.2",
+   "en": "The Seika courtyard. Honestly, do you trust me that little?",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#18.3",
+   "en": "Well, you know, you have to take responsibility for what you built yourself...",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#18.4",
+   "en": "Never mind. Anyway, now that the balloon's found, there's no reason to linger.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#19.0",
+   "en": "Thanks, Reiko.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#19.1",
+   "en": "What is it? Thanking me all of a sudden.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#19.2",
+   "en": "It looked like you searched for this thing seriously.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#19.3",
+   "en": "Did I? I just searched normally.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#19.4",
+   "en": "You were running out of breath, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#19.5",
+   "en": "Don't say foolish things.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#20.0",
+   "en": "I'm going back to Fieldscape.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#21.0",
+   "en": "She's gone...",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#21.1",
+   "en": "I guess I'll head back to the warehouse too.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#22.0",
+   "en": "So this is a girls' school. The atmosphere is totally different from my high school.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#23.0",
+   "en": "Nobody's here. Well, of course, it's summer vacation.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#24.0",
+   "en": "Is it okay that I just walked in? I don't want to make excuses like \"I got lost\"... Hm, nobody's here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#25.0",
+   "en": "Should I go upstairs?",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#26.0",
+   "en": "Climbing stairs is a pain. Maybe I'll go around toward the courtyard.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#27.0",
+   "en": "Opening your shoe locker every morning always makes your heart pound. Maybe there's a love letter in there... Oh, right, it's a girls' school, so no.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#28.0",
+   "en": "Mika Kato, huh? Sorry, just gonna open this for a sec... Huh? Isn't this a love letter?",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#28.1",
+   "en": "A love letter at a girls' school? D-does that mean... same-sex love? No, it must be from a brave boy from a boys' school who delivered it at the risk of his life. Yeah, let's believe that.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#29.0",
+   "en": "Everyone comes here... I bet it's a madhouse in the morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#30.0",
+   "en": "Mmm, a mob of schoolgirls... getting squished in the crowd, huh? What am I thinking?!",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#31.0",
+   "en": "Now, what should I do? Doesn't look like anyone's here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#32.0",
+   "en": "Huh? There's a courtyard over there. Let's go take a look.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#33.0",
+   "en": "Should I go in? I hope I don't run into anybody.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#34.0",
+   "en": "I walked in on my own, so I'd better not stay too long.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#35.0",
+   "en": "It really is summer vacation. It's dead quiet.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#36.0",
+   "en": "Is it because everything's shut up? It's really stuffy in here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#37.0",
+   "en": "Where did that hot-air balloon go? Maybe I can see something from the window.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#38.0",
+   "en": "Maybe I'll go in a little... No, better not. I'm already here without permission.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#39.0",
+   "en": "I'd love to scribble something on the blackboard, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#40.0",
+   "en": "Huh? What's that caught in that tree...",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#41.0",
+   "en": "That thing caught in the tree... no doubt about it, it's the balloon!",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#42.0",
+   "en": "The balloon's caught in the tree. Can I get it? No, not from here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#43.0",
+   "en": "Career counseling? Oh, so some girls come to school even during summer break.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#44.0",
+   "en": "Hm? The track team's practice schedule? They only put up the July one, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#45.0",
+   "en": "So quiet. It's fine in the daytime, but at night there'd be no place scarier. A school at night... brrr.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#46.0",
+   "en": "Nobody's here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#47.0",
+   "en": "If I shouted in a place like this, the old security guard would come running and I'd be in a world of trouble.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#48.0",
+   "en": "Maybe I'll head toward the entrance.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#49.0",
+   "en": "Where did that little balloon go? Should I go inside the school building?",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#50.0",
+   "en": "Maybe I'll head toward the entrance.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#51.0",
+   "en": "Sorry to keep you waiting.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#51.1",
+   "en": "An hour is rough.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#51.2",
+   "en": "It can't be helped. I was searching the entire vast Seika campus by myself.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#51.3",
+   "en": "Thanks, Reiko.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#51.4",
+   "en": "What is it? Thanking me all of a sudden.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#51.5",
+   "en": "For some reason, Reiko, you get serious whenever it comes to this balloon.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#51.6",
+   "en": "Don't say foolish things.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#52.0",
+   "en": "I'm going back to Fieldscape.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#53.0",
+   "en": "She's gone...",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#53.1",
+   "en": "I guess I'll head back to the warehouse too.",
+   "status": "edited"
+  },
+  {
+   "id": "SM087.MSG#54.0",
+   "en": "Reiko's taking a while. I'll wait a bit longer.",
+   "status": "edited"
+  }
+ ]
+}

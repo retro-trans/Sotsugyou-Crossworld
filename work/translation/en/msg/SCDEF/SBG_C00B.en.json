@@ -1,0 +1,116 @@
+{
+ "file": "SBG_C00B.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_C00B.MSG#0.0",
+   "en": "Even at night, there are just as many people. Is this what they call a city that never sleeps?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00B.MSG#1.0",
+   "en": "The atmosphere really changes from the daytime. They use a lot of neon here, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00B.MSG#2.0",
+   "en": "The crowd feels different, too. Somehow, they seem a bit older.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00B.MSG#3.0",
+   "en": "That char siu hanging over there looks so good. I kind of want to take a huge bite out of the whole thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00B.MSG#4.0",
+   "en": "Huh? I must look like I want something really bad. Uh-oh, I'd better wipe the drool off my mouth.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00B.MSG#5.0",
+   "en": "Pork buns or skewered shumai, I can't decide what to eat.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00B.MSG#6.0",
+   "en": "Huh? I've only got coins. What should I do? Looking at stalls without any money feels kind of lousy.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00B.MSG#7.0",
+   "en": "It'd be fun if there were more stall-type shops.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00B.MSG#8.0",
+   "en": "Ugh, my stomach's growling like crazy. I only have coins, but maybe I'll buy a skewered shumai anyway.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00B.MSG#9.0",
+   "en": "They say the little shops on the back streets of Chinatown are better, but is that true? Judging by looks, the famous shops on the main street seem better.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00B.MSG#10.0",
+   "en": "Excuse me, how much is that skewered shumai?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00B.MSG#10.1",
+   "en": "Hm? That one's 500 yen each.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00B.MSG#10.2",
+   "en": "Um, oh, I only have 400 yen. Can't you knock it down a bit?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00B.MSG#10.3",
+   "en": "No can do. It's 500 yen a skewer.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00B.MSG#10.4",
+   "en": "Come on, please.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00B.MSG#10.5",
+   "en": "I said no. I can't knock it down.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00B.MSG#10.6",
+   "en": "Please! I'm begging you!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00B.MSG#10.7",
+   "en": "...Hmm, all right, fine. 400 yen will do.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00B.MSG#10.8",
+   "en": "Yes, it worked! Mmm, it's delicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00B.MSG#11.0",
+   "en": "I can't exactly ask him to knock it down again...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00B.MSG#12.0",
+   "en": "Well, maybe I'll head home.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C00B.MSG#13.0",
+   "en": "It looks kind of expensive, but maybe I'll go in.",
+   "status": "edited"
+  }
+ ]
+}

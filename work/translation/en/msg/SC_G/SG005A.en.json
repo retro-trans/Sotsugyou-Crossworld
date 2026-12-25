@@ -1,0 +1,416 @@
+{
+ "file": "SG005A.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG005A.MSG#0.0",
+   "en": "I wonder if Megumi's around...",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#0.1",
+   "en": "Oh, there she is. Megumi!",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#1.0",
+   "en": "Oh, Shinjo, good evening.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#1.1",
+   "en": "Megumi, you're still working as a shrine maiden this late?",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#1.2",
+   "en": "Yes, there's cleaning and tidying up to do.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#1.3",
+   "en": "Are you cleaning right now?",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#1.4",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#1.5",
+   "en": "Then I'll help you.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#2.0",
+   "en": "Really? Then, may I take you up on that?",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#2.1",
+   "en": "Yeah. Lean on me all you want.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#3.0",
+   "en": "Thank you. I'm so happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#4.0",
+   "en": "It gets pitch-dark at night, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#4.1",
+   "en": "There are few houses around this shrine. And no streetlights, either. I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#4.2",
+   "en": "It's not your fault, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#5.0",
+   "en": "But it's quiet...",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#5.1",
+   "en": "Yes. You can sleep well at night. Hee hee.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#6.0",
+   "en": "It looks small, but when you actually clean it, it's pretty big, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#6.1",
+   "en": "I'm sorry for making you help...",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#6.2",
+   "en": "Don't worry about it. I'm the one who said I'd help.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#6.3",
+   "en": "But thanks to you, Shinjo, it looks like we'll finish early today.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#6.4",
+   "en": "How long does it usually take?",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#6.5",
+   "en": "Let me see... about two hours, I think.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#6.6",
+   "en": "Two hours? That long?",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#6.7",
+   "en": "Yes. But today it should be done in about half that. Heavy work really is too much for a girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#7.0",
+   "en": "You do the cleaning every day, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#7.1",
+   "en": "Yes, of course.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#7.2",
+   "en": "Two hours of cleaning every day... I'd pass out.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#7.3",
+   "en": "Once you get used to it, it's really not that hard.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#7.4",
+   "en": "No, being able to get used to it is the amazing part. I can't hold a candle to you, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#7.5",
+   "en": "That's not true. I could never work so single-mindedly toward a dream like you do, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#7.6",
+   "en": "If you can handle something this hard, I'm sure you can do it, Megumi. Absolutely.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#8.0",
+   "en": "The big stone torii looks like it changes color at this time of day.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#9.0",
+   "en": "She's silently cleaning the grounds. She's such a hard worker.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#9.1",
+   "en": "...Oops, this is no time to be staring. I've got to help too.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#9.2",
+   "en": "You're really a big help. Thank you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#10.0",
+   "en": "In the dark grounds, Megumi's outfit seems to float into view.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#10.1",
+   "en": "She looks like a fairy or something...",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#10.2",
+   "en": "Huh, what is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#10.3",
+   "en": "No, I just thought you looked like a fairy, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#10.4",
+   "en": "A fairy...?",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#10.5",
+   "en": "Yeah. Your white kimono seems to glow faintly, and it's really beautiful.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#10.6",
+   "en": "Hee hee, flattery won't get you anything.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#11.0",
+   "en": "It really does get a bit cooler once the sun goes down.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#11.1",
+   "en": "Yes, it does.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#11.2",
+   "en": "Looks like we're almost done.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#11.3",
+   "en": "Yes. All that's left is throwing away this trash.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#11.4",
+   "en": "The garbage area is that spot at the bottom of the stone steps, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#11.5",
+   "en": "Yes, that's right.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#11.6",
+   "en": "Then I'll throw it out on my way home.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#11.7",
+   "en": "Are you sure?",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#11.8",
+   "en": "Of course.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#11.9",
+   "en": "Then, thank you, please.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#11.10",
+   "en": "So, cleaning's done.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#11.11",
+   "en": "Yes. Thank you for your hard work.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#11.12",
+   "en": "You're the one who worked hard, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#12.0",
+   "en": "...Oh, that's right. Please wait a moment. I'll bring you some cold barley tea.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#12.1",
+   "en": "Oh, don't go to any trouble.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#12.2",
+   "en": "No, it's the least I can do, and I'm sorry it's so little... Please wait just a moment.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#13.0",
+   "en": "...That was seriously hard labor, though. And she does this by herself every day...",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#14.0",
+   "en": "Sorry to keep you waiting... Here you are.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#14.1",
+   "en": "Thanks. Well, bottoms up... Thanks for the drink.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#14.2",
+   "en": "D-drinking it that fast is bad for you.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#14.3",
+   "en": "I'm fine. I'm not that weak.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#14.4",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#14.5",
+   "en": "W-what? Do I have something on my face?",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#14.6",
+   "en": "...Oh, no, I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#14.7",
+   "en": "Ha ha, it's fine. Nobody minds being stared at by a beautiful girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#15.0",
+   "en": "Would you like a refill of barley tea?",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#15.1",
+   "en": "Oh, yes, please.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#15.2",
+   "en": "...Here you are.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#15.3",
+   "en": "Thanks... Thanks for the drink.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#15.4",
+   "en": "You really should drink it more slowly...",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#15.5",
+   "en": "Ha ha ha, once I put it to my lips, I just chug it down. Maybe it's because it's the barley tea you made, Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#15.6",
+   "en": "It's just the cheapest cold-brew barley tea from the supermarket.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#15.7",
+   "en": "Just because you made it, I'm sure it's different.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#15.8",
+   "en": "That's not...",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#16.0",
+   "en": "Well, I'd better head home...",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#17.0",
+   "en": "O-oh, I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#17.1",
+   "en": "Oh, I'll take the trash bags out on my way.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#17.2",
+   "en": "Thank you for helping me out today. I'm really sorry about all this.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#17.3",
+   "en": "Don't mention it. For something like this, just say the word anytime.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005A.MSG#17.4",
+   "en": "Thank you. Please get home safely.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "file": "SH073.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SH073.MSG#0.0",
+   "en": "Well, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SH073.MSG#0.1",
+   "en": "Reiko.",
+   "status": "edited"
+  },
+  {
+   "id": "SH073.MSG#0.2",
+   "en": "Eating out?",
+   "status": "edited"
+  },
+  {
+   "id": "SH073.MSG#0.3",
+   "en": "I'm trying to decide.",
+   "status": "edited"
+  },
+  {
+   "id": "SH073.MSG#0.4",
+   "en": "I can recommend the food here.",
+   "status": "edited"
+  },
+  {
+   "id": "SH073.MSG#0.5",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SH073.MSG#0.6",
+   "en": "Yes. See you.",
+   "status": "edited"
+  },
+  {
+   "id": "SH073.MSG#1.0",
+   "en": "She just left.",
+   "status": "edited"
+  }
+ ]
+}

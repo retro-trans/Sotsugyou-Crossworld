@@ -1,0 +1,706 @@
+{
+ "file": "SF002A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF002A.MSG#0.0",
+   "en": "...It's pretty empty in here.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#0.1",
+   "en": "Well, considering the hour, maybe that's to be expected.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#0.2",
+   "en": "...Oh.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#0.3",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#1.0",
+   "en": "Nishikawa...? Is that you?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#1.1",
+   "en": "...What are you here for?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#2.0",
+   "en": "It's a jazz cafe with a nice atmosphere. Jazz is playing all around us. Say, Nishikawa?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#2.1",
+   "en": "...What?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#2.2",
+   "en": "What's the song that's playing right now?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#2.3",
+   "en": "...It's an original for this place.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#2.4",
+   "en": "Oh, an original. So, did the Master compose it or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#2.5",
+   "en": "Maki's the one who composed it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#2.6",
+   "en": "Maki? ...You mean Nishikawa?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#2.7",
+   "en": "Master, don't say unnecessary things!",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#2.8",
+   "en": "Yeah, yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#2.9",
+   "en": "Wow, you can compose?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#2.10",
+   "en": "...It's none of your business.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#3.0",
+   "en": "There's a piano in the back. A grand piano... So do they do live performances here?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#3.1",
+   "en": "By the way, Nishikawa, can you play the piano?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#3.2",
+   "en": "...Why do I have to tell you that?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#4.0",
+   "en": "It's still before evening, so there are hardly any customers. There's the Master at the counter, me, the waiter wiping the tables, and Nishikawa right in front of me. That's all.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#4.1",
+   "en": "...By the way, Nishikawa, do you work here part-time? Or are you a customer?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#4.2",
+   "en": "That's none of your business.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#5.0",
+   "en": "The wooden counter is polished to a shine. It looks like it's been here a long time.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#6.0",
+   "en": "At the counter, the Master is polishing glasses.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#7.0",
+   "en": "Behind the counter there's a big shelf, lined with all kinds of drinks.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#7.1",
+   "en": "Huh, me? I'm underage, so I can't drink. Right, Nishikawa?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#7.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#8.0",
+   "en": "He must be the Master. He's got too much experience to be a waiter. And he has presence.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#8.1",
+   "en": "Hey, mister, you're the Master here, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#8.2",
+   "en": "...Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#9.0",
+   "en": "The Master silently keeps polishing glasses. What an unfriendly guy.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#9.1",
+   "en": "...Sorry for being unfriendly.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#9.2",
+   "en": "No, I didn't mean you, Nishikawa. I said the Master was unfriendly.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#9.3",
+   "en": "...Sorry about that.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#10.0",
+   "en": "Besides the counter, the place has a few tables.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#10.1",
+   "en": "Round tables with four chairs each. Kind of like a saloon in a Western.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#11.0",
+   "en": "There's no one at the tables.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#11.1",
+   "en": "It seems it's still too early for this place to fill up with customers.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#12.0",
+   "en": "The waiter is wiping the tables briskly. Impressive efficiency.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#13.0",
+   "en": "Pretty young for it. I wonder if that's a part-timer.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#14.0",
+   "en": "Unfortunately, there are no customers. Except me and Nishikawa.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#15.0",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#15.1",
+   "en": "W-what?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#15.2",
+   "en": "Nothing, I just felt like looking at a customer.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#15.3",
+   "en": "...Then why don't you look at your own face?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#15.4",
+   "en": "Good point. I'm a customer too, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#16.0",
+   "en": "Nishikawa is right in front of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#16.1",
+   "en": "...I don't seem to be very welcome. Did I do something to get on her bad side?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#17.0",
+   "en": "...Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#17.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#17.2",
+   "en": "Don't look at me with those creepy eyes.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#17.3",
+   "en": "No way, of course not!",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#17.4",
+   "en": "...Just now.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#17.5",
+   "en": "W-was I? Well, I was looking at your chest area, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#18.0",
+   "en": "...Men are all the same.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#18.1",
+   "en": "What do you mean by that?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#19.0",
+   "en": "Never mind...",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#20.0",
+   "en": "I said stop staring. Can't you hear me?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#21.0",
+   "en": "It's a place with a nice atmosphere.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#21.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#21.2",
+   "en": "Nishikawa, are you maybe a regular here?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#21.3",
+   "en": "...That's none of your business, is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#22.0",
+   "en": "Hmm, the mood is not friendly at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#22.1",
+   "en": "...Right, I've got it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#22.2",
+   "en": "Come to think of it, the car you drive is a Trans Am, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#22.3",
+   "en": "...So what?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#22.4",
+   "en": "I don't have a license yet, but once I get one, I'm thinking of driving an American car or a four-wheel drive.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#22.5",
+   "en": "...Why a four-wheel drive?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#22.6",
+   "en": "I'm staying at my uncle's place, and it's an outdoor shop. Partly because of that, I love the outdoors.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#23.0",
+   "en": "The outdoors, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#23.1",
+   "en": "How about you, Nishikawa? Do you like climbing mountains or diving in the sea?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#23.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#23.3",
+   "en": "I know, if you're up for it, let's go together sometime. The summit of Devils Tower would be fine, or the Sea of Trees at Mount Fuji.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#23.4",
+   "en": "...The Sea of Trees at Mount Fuji, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#23.5",
+   "en": "Oh yeah, speaking of forests, there's the Oregon Vortex. That place is fascinating. Birds flying overhead suddenly start struggling. Apparently the magnetic field around there is off.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#23.6",
+   "en": "...I don't care about places like that. As long as I can get in a car and run as hard as I can, anywhere is fine...",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#23.7",
+   "en": "Is that so?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#23.8",
+   "en": "...But.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#23.9",
+   "en": "But what?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#23.10",
+   "en": "...You really are a weird guy.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#23.11",
+   "en": "Am I? But I think ordinary people are boring.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#24.0",
+   "en": "...Maybe you're right.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#25.0",
+   "en": "Oh yeah, since I came into the shop, I should order something...",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#25.1",
+   "en": "Master, can I order?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#25.2",
+   "en": "What'll it be?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#25.3",
+   "en": "Apple juice!",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#25.4",
+   "en": "...Coming right up.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#25.5",
+   "en": "That pause bothers me. What do you think?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#25.6",
+   "en": "...Who knows.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#26.0",
+   "en": "Hmm, then I'll order exactly what you're hoping for. Hey, Master!",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#26.1",
+   "en": "What'll it be?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#26.2",
+   "en": "One amazake!",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#26.3",
+   "en": "...We don't carry that here.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#26.4",
+   "en": "Tch, what the heck!",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#26.5",
+   "en": "...Are you an idiot?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#27.0",
+   "en": "Oh right, I meant to give you this.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#27.1",
+   "en": "...Matches?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#27.2",
+   "en": "Yeah. Matches from this place. You dropped them when we first met.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#27.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#27.4",
+   "en": "That's how I was able to find you, Nishikawa.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#27.5",
+   "en": "...Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#27.6",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#27.7",
+   "en": "...Why did you come looking for me?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#27.8",
+   "en": "No reason.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#27.9",
+   "en": "...What kind of answer is that?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#27.10",
+   "en": "You suddenly showed up in front of me, then left on your own. So I got curious what kind of girl you were.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#27.11",
+   "en": "...That's got nothing to do with you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#27.12",
+   "en": "But you found my paper airplane and brought it back to me, Nishikawa. In other words, you helped out my dream.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#27.13",
+   "en": "Dream?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#27.14",
+   "en": "Didn't I tell you? My dream is to fly in the sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#27.15",
+   "en": "To fly... in the sky, you say?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#27.16",
+   "en": "Yeah. That's right.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#28.0",
+   "en": "I want to follow in the footsteps of my father, who was a pilot.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#29.0",
+   "en": "I want to see for myself what my father saw and kept chasing.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#30.0",
+   "en": "That's my dream...",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#31.0",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#31.1",
+   "en": "Flying paper airplanes is one of the steps toward making that dream come true.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#31.2",
+   "en": "I want to know where the airplanes I fold fly to and who picks them up. That's why I write my name and address on each one.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#31.3",
+   "en": "And you returned one of my airplanes to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#31.4",
+   "en": "You were a little blunt about it, but you returned it. I wonder why?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#32.0",
+   "en": "Didn't I tell you? I just wanted to see the face of the fool who writes his own name on a paper airplane and flies it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#32.1",
+   "en": "Is that all?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#32.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#32.3",
+   "en": "Somehow I felt you'd be deeply involved in my dream, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#32.4",
+   "en": "...Are you stupid?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#32.5",
+   "en": "Well, don't say that. Whether what I'm saying is stupid or not, time will tell.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#32.6",
+   "en": "...Hmph. It's got... nothing to do with me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#33.0",
+   "en": "Well, I should be heading out. Master, I'll come again.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#33.1",
+   "en": "...Yeah, thanks.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#33.2",
+   "en": "See you, Nishikawa.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#34.0",
+   "en": "You're the girl from the other day...",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#34.1",
+   "en": "...What are you here for?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#34.2",
+   "en": "No particular reason... What about you?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#34.3",
+   "en": "...Maki Nishikawa.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#34.4",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#34.5",
+   "en": "That's my name. I don't like being called \"you.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#34.6",
+   "en": "OK, got it. Is \"Nishikawa\" fine?",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#34.7",
+   "en": "Whatever. Anything's fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SF002A.MSG#34.8",
+   "en": "Got it. Then I'll call you Nishikawa.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,311 @@
+{
+ "file": "SD000A.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD000A.MSG#0.0",
+   "en": "Um, excuse me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#0.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#0.2",
+   "en": "Are you, by any chance, the guy who works part-time at Fieldscape?",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#0.3",
+   "en": "That's me... and you are?",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#0.4",
+   "en": "My name is Yurika Tani.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#0.5",
+   "en": "I-I'm Hayato Shinjo...",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#0.6",
+   "en": "Hayato, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#0.7",
+   "en": "So what can I do for you?",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#0.8",
+   "en": "Actually, I wanted to give you this...",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#0.9",
+   "en": "Hey, this is the paper airplane I threw!",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#0.10",
+   "en": "Where did you find it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#0.11",
+   "en": "I found it in our yard. I was going to return it if I got the chance... I'm so glad I ran into you here.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#0.12",
+   "en": "Thanks, Yurika-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#0.13",
+   "en": "Just Yurika is fine. Adding -chan is embarrassing.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#0.14",
+   "en": "Thanks, Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#0.15",
+   "en": "Hehe, being called by name by a boy is kind of embarrassing too.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#0.16",
+   "en": "Is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#0.17",
+   "en": "It is. For girls, anyway.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#0.18",
+   "en": "Well, I'm done here.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#0.19",
+   "en": "Wait a second.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#0.20",
+   "en": "What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#0.21",
+   "en": "Where can I find you?",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#0.22",
+   "en": "If you come to a restaurant called Sakuratei in Yamanote, I think you can find me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#0.23",
+   "en": "Do you work part-time at the restaurant or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#0.24",
+   "en": "No. That's Yurika's home.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#0.25",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#0.26",
+   "en": "See you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.0",
+   "en": "Um, excuse me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.2",
+   "en": "Are you, by any chance, the guy who works part-time at Fieldscape?",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.3",
+   "en": "That's me... and you are?",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.4",
+   "en": "My name is Yurika Tani.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.5",
+   "en": "I-I'm Hayato Shinjo...",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.6",
+   "en": "Hayato, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.7",
+   "en": "Need something?",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.8",
+   "en": "Actually, I wanted to give you this...",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.9",
+   "en": "Hey, this is the paper airplane I threw!",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.10",
+   "en": "Where did you find it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.11",
+   "en": "I found it in our yard. I was going to return it if I got the chance... I'm so glad I ran into you here.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.12",
+   "en": "Thanks, Yurika-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.13",
+   "en": "Just Yurika is fine. Adding -chan is embarrassing.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.14",
+   "en": "Thanks, Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.15",
+   "en": "Hehe, being called by name by a boy is kind of embarrassing too.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.16",
+   "en": "Is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.17",
+   "en": "It is. For girls, anyway.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.18",
+   "en": "Well, I'm done here.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.19",
+   "en": "Wait a second.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.20",
+   "en": "What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.21",
+   "en": "Where can I find you?",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.22",
+   "en": "Hehe, Yurika's home is right here.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.23",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.24",
+   "en": "Yep. So if you come here, you can probably find Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.25",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.26",
+   "en": "Okay, Hayato. Take your time and enjoy your meal.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.27",
+   "en": "No, I'll take my leave for today.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.28",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#1.29",
+   "en": "I've got something to do. I'll come back and eat another time.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#2.0",
+   "en": "Well, back to my room to put together the flight data on the paper airplane.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#3.0",
+   "en": "Phew... I guess that's about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#3.1",
+   "en": "Huh... two hours have already gone by.",
+   "status": "edited"
+  },
+  {
+   "id": "SD000A.MSG#3.2",
+   "en": "It takes a lot more time than I thought.",
+   "status": "edited"
+  }
+ ]
+}

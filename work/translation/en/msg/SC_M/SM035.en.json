@@ -1,0 +1,206 @@
+{
+ "file": "SM035.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM035.MSG#0.0",
+   "en": "Hey, Hayato. What are you doing at the gym?",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#0.1",
+   "en": "Oh, Ryu. No, I didn't come here for the gym or anything.",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#0.2",
+   "en": "Your usual wandering around?",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#0.3",
+   "en": "Don't talk about me like I'm some monster or pervert.",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#1.0",
+   "en": "A sports gym, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#1.1",
+   "en": "If you're going to work out, do iaido or jujutsu with me instead of in a place like this. It's better exercise.",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#1.2",
+   "en": "That might not be a bad idea. I'll think about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#2.0",
+   "en": "Still, you need stamina to fly, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#2.1",
+   "en": "Aren't you softer than you were in middle school?",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#2.2",
+   "en": "Can't deny it. Probably.",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#3.0",
+   "en": "You're pretty buff, Ryu.",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#3.1",
+   "en": "Come on. Don't talk about me like I'm Schwarzenegger.",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#3.2",
+   "en": "Well, okay, not as much as him, but you've got a lot of muscle.",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#3.3",
+   "en": "I guess that's from all the daily training, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#3.4",
+   "en": "Training? You mean fighting?",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#3.5",
+   "en": "No! I mean iaido and jujutsu.",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#4.0",
+   "en": "Middle school aside, I wouldn't stand a chance against you now.",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#5.0",
+   "en": "What are you doing here, Ryu?",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#5.1",
+   "en": "I'm meeting someone I know who comes to the gym.",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#5.2",
+   "en": "Oh? Someone you know uses the gym?",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#5.3",
+   "en": "Some remedial class for school, I heard. They're supposed to be good at sports, so what are they even doing here...",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#5.4",
+   "en": "Remedial classes at a gym, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#6.0",
+   "en": "Is this person going to be a while?",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#6.1",
+   "en": "Yeah. Apparently there's quite a lot in the curriculum.",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#7.0",
+   "en": "See you later, Ryu.",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#7.1",
+   "en": "Yeah. See ya.",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#8.0",
+   "en": "...Tch. Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#8.1",
+   "en": "Hey, Ryu, hear me out.",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#9.0",
+   "en": "This is no time to be looking around!",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#10.0",
+   "en": "He's glaring at me like I killed his parents.",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#10.1",
+   "en": "...Pretty much the same thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#11.0",
+   "en": "Man, I have to make him understand somehow.",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#12.0",
+   "en": "Hey, Ryu, listen. Megumi and I...",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#12.1",
+   "en": "Shut up! You want me to kill you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#12.2",
+   "en": "...It's no use. It's hopeless.",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#13.0",
+   "en": "Stay away from my sister. For old times' sake, since we used to be buddies, promise me right now and I'll let it slide.",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#13.1",
+   "en": "I already told you before. No.",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#13.2",
+   "en": "...Is that so. I'll let you walk this time, but one day we're settling this.",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#14.0",
+   "en": "Get out of my sight. Disappear!",
+   "status": "edited"
+  },
+  {
+   "id": "SM035.MSG#14.1",
+   "en": "...I'd better leave for now.",
+   "status": "edited"
+  }
+ ]
+}

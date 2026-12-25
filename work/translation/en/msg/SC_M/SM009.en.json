@@ -1,0 +1,311 @@
+{
+ "file": "SM009.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM009.MSG#0.0",
+   "en": "The back of the shrine is dim and creepy even in the daytime.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#1.0",
+   "en": "What did you say! How irreverent!",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#1.1",
+   "en": "W-what's with you, old geezer?",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#1.2",
+   "en": "I have a name, Sadakane Yokoyama!",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#1.3",
+   "en": "Well, I've got a name too, Hayato Shinjo!",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#1.4",
+   "en": "Oh, is that so, Hayato Shinjo!",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#1.5",
+   "en": "Yeah, that's right, Sadakane Yokoyama!",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#2.0",
+   "en": "Huh? There's a little shrine over there. It was in shadow, so I couldn't see it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#2.1",
+   "en": "Oh, that's the Dragon God's shrine. Treat it carelessly and you'll be cursed.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#2.2",
+   "en": "Huh, but there aren't any offerings.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#2.3",
+   "en": "Th-that Megumi! She forgot again! It's because she watches nothing but Western moving pictures!",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#2.4",
+   "en": "Huh, Megumi...?",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#3.0",
+   "en": "Oh, the one with the long hair...",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#3.1",
+   "en": "You know her?",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#3.2",
+   "en": "Yeah, a little.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#4.0",
+   "en": "Who's Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#4.1",
+   "en": "My granddaughter. I'm warning you, you're not getting her.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#5.0",
+   "en": "The Dragon God, huh. Not like touching it would cause a flood.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#5.1",
+   "en": "F-fool! Stop that! You must not touch this shrine.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#5.2",
+   "en": "What's the big deal?",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#5.3",
+   "en": "Do you want to call back an ancient calamity!",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#5.4",
+   "en": "An ancient calamity... what's that?",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#5.5",
+   "en": "Anyway, don't touch it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#6.0",
+   "en": "Small and shabby... I can't imagine it carries a curse.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#6.1",
+   "en": "In the Kamakura era, thousands of people killed one another over this shrine. There was a legend that the Dragon God's treasure was buried beneath it...",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#6.2",
+   "en": "Are you going to say humans are ugly in every age...?",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#6.3",
+   "en": "I'm just tired of the killing at this shrine.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#6.4",
+   "en": "Tired of it? Was there a serial murder case or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#6.5",
+   "en": "...It's an old story.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#6.6",
+   "en": "......Hey, what's that supposed to mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#7.0",
+   "en": "That's a pretty magnificent cedar.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#7.1",
+   "en": "How old is it? You don't see cedars this grand very often.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#7.2",
+   "en": "Even I don't know. But it's certainly been here since long ago.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#8.0",
+   "en": "Does this cedar have any legend?",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#8.1",
+   "en": "Hmph, it's none of your business.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#8.2",
+   "en": "Aw, don't say that, tell me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#8.3",
+   "en": "There's no legend. There's only a record that a warrior of old slashed his sword at this cedar. From that sword wound, red blood flows every summer. Look, even now.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#8.4",
+   "en": "Waaah!",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#8.5",
+   "en": "Just a joke. You're rather pathetic, aren't you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#8.6",
+   "en": "S-shut up!",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#9.0",
+   "en": "I bet he mistook the sap for blood.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#9.1",
+   "en": "Well, that's about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#10.0",
+   "en": "He knows more than I expected, that old geezer. Can't underestimate him.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#11.0",
+   "en": "You're the abbot here, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#11.1",
+   "en": "This is a shrine. We have no abbot.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#11.2",
+   "en": "......My bad. You're the shrine keeper.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#11.3",
+   "en": "Chief priest.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#11.4",
+   "en": "......Then why are you in a backyard like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#11.5",
+   "en": "I came to check on the Dragon God's mood. And then you were standing here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#12.0",
+   "en": "Is this little shrine that important?",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#12.1",
+   "en": "Beneath the shrine lies the lake where the Dragon God rests. They say another paradise lies beyond its clear waters.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#12.2",
+   "en": "Paradise?",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#12.3",
+   "en": "I don't like using this word, but... it's what you people call heaven.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#13.0",
+   "en": "So this shrine is the entrance to paradise. With a story like that, it's no wonder people thought treasure was sleeping here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#13.1",
+   "en": "You don't believe it, do you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#13.2",
+   "en": "Paradise? Like I could believe that.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#13.3",
+   "en": "Well, believe it or not, as you like. But if you touch it thinking of treasure hunting, I can't guarantee your life.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#13.4",
+   "en": "Don't scare me like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#14.0",
+   "en": "Who is this geezer, anyway? His ideas seem too wild for a mere chief priest.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#15.0",
+   "en": "I can't afford to be cursed.",
+   "status": "edited"
+  },
+  {
+   "id": "SM009.MSG#15.1",
+   "en": "You don't need to come back.",
+   "status": "edited"
+  }
+ ]
+}

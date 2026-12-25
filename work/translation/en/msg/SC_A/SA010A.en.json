@@ -1,0 +1,221 @@
+{
+ "file": "SA010A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA010A.MSG#0.0",
+   "en": "Hey, if it isn't Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#0.1",
+   "en": "...Oh, it's just Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#1.0",
+   "en": "...There really aren't many people around at this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#1.1",
+   "en": "The only ones around here are me and Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#1.2",
+   "en": "...Right, it's just me and Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#1.3",
+   "en": "You'd better not be thinking anything weird.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#2.0",
+   "en": "Whoa, a ship's coming in. Is the port open even at this hour?",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#2.1",
+   "en": "Sailors work 24 hours a day.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#2.2",
+   "en": "You know a lot.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#2.3",
+   "en": "One of our regulars at the shop is a sailor.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#2.4",
+   "en": "Huh... What does he ride?",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#2.5",
+   "en": "A Pointer.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#2.6",
+   "en": "Cool... That's Shin Meiwa's legendary bike, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#2.7",
+   "en": "Well, at least it's not a shaft-drive Lilac.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#2.8",
+   "en": "...What a super-maniacal world.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#3.0",
+   "en": "Is she on her way back from the circuit?",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#3.1",
+   "en": "She's still in her riding suit.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#4.0",
+   "en": "Isn't she hot in that getup...",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#4.1",
+   "en": "Leather suits get pretty stuffy.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#4.2",
+   "en": "In winter, steam practically rises off you when you take it off.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#5.0",
+   "en": "If I stare too much, she'll probably punch me.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#6.0",
+   "en": "Hey, how's it going?",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#6.1",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#6.2",
+   "en": "Hellooo?",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#6.3",
+   "en": "You're always in good spirits, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#6.4",
+   "en": "Ha ha ha, if you're jealous, want me to share some?",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#7.0",
+   "en": "...Idiot?",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#7.1",
+   "en": "Come on, you can't just call me an idiot like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#7.2",
+   "en": "Then, fool.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#7.3",
+   "en": "That's the same thing!",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#8.0",
+   "en": "Hey, hey, don't take it so seriously.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#9.0",
+   "en": "What are you doing here, Kiyomi?",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#9.1",
+   "en": "Enjoying the night breeze.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#9.2",
+   "en": "So you're cooling off your overheated body.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#9.3",
+   "en": "Yeah, something like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#9.4",
+   "en": "Don't catch a cold.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#9.5",
+   "en": "Don't lump me in with you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#9.6",
+   "en": "What do you mean by that?",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#9.7",
+   "en": "Secret. Figure it out yourself.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#10.0",
+   "en": "I'm heading out now. Are you staying, Kiyomi?",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#10.1",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#10.2",
+   "en": "See you, Kiyomi. Don't stay up too late.",
+   "status": "edited"
+  },
+  {
+   "id": "SA010A.MSG#10.3",
+   "en": "Look who's talking.",
+   "status": "edited"
+  }
+ ]
+}

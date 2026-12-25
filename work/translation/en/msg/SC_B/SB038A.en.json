@@ -1,0 +1,296 @@
+{
+ "file": "SB038A.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB038A.MSG#0.0",
+   "en": "Good evening, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#0.1",
+   "en": "Oh? Nakamoto, are you shopping?",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#0.2",
+   "en": "Yes, I just ran out of seasoning.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#1.0",
+   "en": "The shopping street around here is known as a tourist spot, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#1.1",
+   "en": "It's even listed in travel guides as a shopping street that keeps the charm of good old Yokohama.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#2.0",
+   "en": "At this hour, a lot of the shops start getting ready to close.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#3.0",
+   "en": "Most of the shops around here are closed.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#4.0",
+   "en": "A pretty sturdy tree.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#5.0",
+   "en": "Lots of greenery is a good thing, but Japan's rate of tree-planting in urban areas is actually on the low side.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#6.0",
+   "en": "What have you been looking at this whole time?",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#6.1",
+   "en": "That street tree over there. I thought I saw something move.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#6.2",
+   "en": "Probably a wild bird. I've heard they've started nesting in street trees lately.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#6.3",
+   "en": "Wow, you know a lot.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#6.4",
+   "en": "Not that much. I just heard about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#7.0",
+   "en": "The night sky is beautiful. A sky full of stars has such romance, doesn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#7.1",
+   "en": "It does. People have been making wishes on the stars since ancient times.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#7.2",
+   "en": "You're not making fun of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#7.3",
+   "en": "I'm not so shameless as to make fun of someone who's talking about romance.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#7.4",
+   "en": "Thanks.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#7.5",
+   "en": "You're welcome.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#8.0",
+   "en": "I like the stars shining in the night sky too.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#8.1",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#8.2",
+   "en": "I don't think I'll ever forget the starry sky I saw in Hokkaido.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#8.3",
+   "en": "I'd love to see it together sometime.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#9.0",
+   "en": "I'll have to thank the stars.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#9.1",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#9.2",
+   "en": "It gave me a chance to talk with you, Nakamoto.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#9.3",
+   "en": "Did it?",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#9.4",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#9.5",
+   "en": "I thought you and I always got along well when we talked, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#10.0",
+   "en": "Maybe she came shopping...",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#10.1",
+   "en": "But a girl on a shopping street... the only thing I can connect that with is shopping. What does that say about me...",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#10.2",
+   "en": "Maybe my imagination is pretty poor...",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#11.0",
+   "en": "Shizuka's uniform is the standard sailor suit.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#11.1",
+   "en": "Her skirt length and the way she ties her scarf both follow the basic pattern.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#11.2",
+   "en": "Maybe being ordinary is exactly why she makes such a good impression.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#12.0",
+   "en": "There's fish in the shopping bag.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#12.1",
+   "en": "It's salmon. Maybe she's going to salt-grill it.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#13.0",
+   "en": "Are you shopping too, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#13.1",
+   "en": "Yeah, sort of.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#13.2",
+   "en": "How about you, Shizuka?",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#14.0",
+   "en": "Do you want me to say it again? I'm shopping.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#14.1",
+   "en": "In your uniform?",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#14.2",
+   "en": "I was in a hurry, so...",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#14.3",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#15.0",
+   "en": "Really. If you keep pestering me, people will start to dislike you.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#15.1",
+   "en": "I don't want that.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#16.0",
+   "en": "I'm kidding. I wouldn't dislike you over something like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#17.0",
+   "en": "Do you maybe shop every day?",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#17.1",
+   "en": "Not every day. My mother usually does it.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#17.2",
+   "en": "Is your mom a full-time homemaker?",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#17.3",
+   "en": "Something like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#17.4",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#17.5",
+   "en": "I'd better not ask about her family.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#18.0",
+   "en": "I'm sorry, Shinjo. I really should get going.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#18.1",
+   "en": "Yeah, you're right. Time flies when we talk here.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#19.0",
+   "en": "Well, see you later.",
+   "status": "edited"
+  },
+  {
+   "id": "SB038A.MSG#19.1",
+   "en": "Okay.",
+   "status": "edited"
+  }
+ ]
+}

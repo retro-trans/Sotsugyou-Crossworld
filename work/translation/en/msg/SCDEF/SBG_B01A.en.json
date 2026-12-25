@@ -1,0 +1,156 @@
+{
+ "file": "SBG_B01A.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_B01A.MSG#0.0",
+   "en": "As expected, the Shin-Motomachi shopping street is full of people.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#0.1",
+   "en": "Everybody's shopping. You can find everything here, from groceries to clothes.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#1.0",
+   "en": "Maybe I'll buy something too.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#2.0",
+   "en": "Wow, there's stuff I want everywhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#3.0",
+   "en": "Oh, that bandana over there looks good. Let me take a look.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#3.1",
+   "en": "Excuse me... someone bought it. Damn, too bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#4.0",
+   "en": "Anything else worth looking at...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#5.0",
+   "en": "They look a little pricey, but there seem to be some pretty good clothes.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#6.0",
+   "en": "Some people seem to be stocking up. I wonder if Sakuratei and Choju-an do the same.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#7.0",
+   "en": "I bet they stock up in the early morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#7.1",
+   "en": "Or maybe in the evening?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#8.0",
+   "en": "Hmm, maybe I'll stroll around a bit.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#9.0",
+   "en": "Oh, excuse me.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#9.1",
+   "en": "What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#9.2",
+   "en": "Um, are there any shops you'd recommend on the Shin-Motomachi shopping street?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#9.3",
+   "en": "Huh? Is this for some kind of interview?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#9.4",
+   "en": "N-no, it's not like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#9.5",
+   "en": "Then what? Don't mess with me!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#9.6",
+   "en": "Uh, wait a second... and they're gone.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#10.0",
+   "en": "Hmm, there's nothing in particular to ask.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#11.0",
+   "en": "Um, excuse me.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#11.1",
+   "en": "Welcome. What are you looking for?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#11.2",
+   "en": "I'd like some black clothes that make me look sharp.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#11.3",
+   "en": "Let's see... how about this one?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#11.4",
+   "en": "That's kind of expensive. Don't you have anything cheaper?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#11.5",
+   "en": "Pardon me, but what's your budget?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#11.6",
+   "en": "...2,000 yen.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#11.7",
+   "en": "If you're just browsing, please leave.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#12.0",
+   "en": "I don't have the money. Forget it.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B01A.MSG#13.0",
+   "en": "Now, where should I go?",
+   "status": "edited"
+  }
+ ]
+}

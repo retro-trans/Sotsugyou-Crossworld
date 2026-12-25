@@ -1,0 +1,231 @@
+{
+ "file": "SF022A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF022A.MSG#0.0",
+   "en": "Hey, if it isn't Nishikawa.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#0.1",
+   "en": "...It's you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#0.2",
+   "en": "Huh, no Trans Am today?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#0.3",
+   "en": "I left it at Blue Label.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#0.4",
+   "en": "...Which means you're heading to Blue Label now?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#0.5",
+   "en": "...Pretty much.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#1.0",
+   "en": "Daytime aside, this place has a unique atmosphere at night.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#1.1",
+   "en": "...Well, it's an entertainment district.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#2.0",
+   "en": "Shop signs and lanterns line the street. It's probably more than enough of a pull for worn-out working men.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#3.0",
+   "en": "Nishikawa is walking beside me. Since she won't stop, I'm the one matching her pace.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#3.1",
+   "en": "...I didn't ask you to match my pace.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#4.0",
+   "en": "Nishikawa is walking fast.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#4.1",
+   "en": "What do you think of places like this, Nishikawa?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#4.2",
+   "en": "Think how?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#4.3",
+   "en": "Do you like this kind of atmosphere?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#4.4",
+   "en": "...Not really.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#4.5",
+   "en": "Then why are you here?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#4.6",
+   "en": "It just happens to be a shortcut back to Blue Label.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#4.7",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#5.0",
+   "en": "By the way, if your Trans Am's at Blue Label, why are you here? Couldn't you just drive the Trans Am?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#5.1",
+   "en": "That's got nothing to do with you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#5.2",
+   "en": "Well, true.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#5.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#5.4",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#5.5",
+   "en": "...The engine was acting up, so I'm letting it rest.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#5.6",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#6.0",
+   "en": "So is the Trans Am okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#6.1",
+   "en": "Okay how?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#6.2",
+   "en": "Will it be fixed properly?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#6.3",
+   "en": "...Why do you care?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#6.4",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#6.5",
+   "en": "Why do you care about my car?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#6.6",
+   "en": "I kind of like that Trans Am.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#6.7",
+   "en": "You like... my Trans Am?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#6.8",
+   "en": "Yeah. I like American cars to begin with, but that Trans Am especially draws me in.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#6.9",
+   "en": "...It's fine. It'll be fixed properly.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#6.10",
+   "en": "Good, I'm glad.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#6.11",
+   "en": "...Thank you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#6.12",
+   "en": "Huh, for what?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#6.13",
+   "en": "...It's nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#6.14",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#7.0",
+   "en": "Well, I'll leave you here.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#7.1",
+   "en": "You're not going to Blue Label?",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#7.2",
+   "en": "Nope. Not today. Though if you really insist, I'd think about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF022A.MSG#7.3",
+   "en": "...Don't talk nonsense.",
+   "status": "edited"
+  }
+ ]
+}

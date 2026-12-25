@@ -1,0 +1,276 @@
+{
+ "file": "SC022A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC022A.MSG#0.0",
+   "en": "Good evening! Shin-chan. Over here!",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#0.1",
+   "en": "Whoa! What are you doing here at this hour?",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#1.0",
+   "en": "This place is something, every time I come.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#1.1",
+   "en": "The ceiling's low, too...",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#1.2",
+   "en": "Well, it's underground, so it can't be helped.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#2.0",
+   "en": "The lights switch wildly, and the mirror ball catches them and bounces them around.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#2.1",
+   "en": "Apparently discos these days run some unusual events.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#2.2",
+   "en": "Is that why Mami's in her uniform?",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#3.0",
+   "en": "It's a little cooler inside the shop than outside.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#3.1",
+   "en": "It's hotter in here, if anything, and that's not because of a busted air conditioner.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#3.2",
+   "en": "It's the heat of all the people dancing.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#4.0",
+   "en": "Whoa! What on earth is this?!",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#4.1",
+   "en": "The place is packed with girls in school uniforms.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#5.0",
+   "en": "Looking closer, there are girls in uniforms from schools other than Seika Girls' High.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#5.1",
+   "en": "Which high school around here has a girls' division...?",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#5.2",
+   "en": "Ah, Akaishi Academy.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#5.3",
+   "en": "That's Ryu's school, so they must be his schoolmates.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#6.0",
+   "en": "But all the female customers are in uniform.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#6.1",
+   "en": "Why on earth is this happening?",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#7.0",
+   "en": "It's a poster of a girl in a cute stage costume.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#7.1",
+   "en": "There's writing on it. \"Tomorrow Stage\"... \"Stage of tomorrow\"? ...Anyway, girls are cute.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#8.0",
+   "en": "Today is Uniform Thanks Day: girls in school uniforms get in free and drinks are half price.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#8.1",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#8.2",
+   "en": "Now I sort of get why Mami's in uniform.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#9.0",
+   "en": "\"This is a respectable establishment. We do not permit underage drinking.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#9.1",
+   "en": "Ah, I see. That's why high schoolers are okay here.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#10.0",
+   "en": "She's dancing to the rhythm, looking like she's having fun.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#11.0",
+   "en": "You can tell why she's in uniform just by looking at the poster.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#11.1",
+   "en": "But there's something else I have to warn her about.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#12.0",
+   "en": "She's dancing happily with a spotlight all to herself.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#12.1",
+   "en": "She's a good match for Cindy.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#13.0",
+   "en": "It's rare to see you in a place like this, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#13.1",
+   "en": "I just never run into you here, Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#13.2",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#13.3",
+   "en": "Yeah. Believe it or not, at school they call me the Elvis of the Heisei era.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#13.4",
+   "en": "What's an Elvis? Is it yummy?",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#13.5",
+   "en": "...............",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#14.0",
+   "en": "Still, I'm surprised.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#14.1",
+   "en": "By what?",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#14.2",
+   "en": "To find Mami in a place like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#14.3",
+   "en": "Heh heh, it's one of Mami's forty-eight special skills.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#14.4",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#14.5",
+   "en": "Aww! Don't just accept it that easily!",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#14.6",
+   "en": "I win... heh heh.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#15.0",
+   "en": "Sorry to interrupt your fun, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#15.1",
+   "en": "What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#15.2",
+   "en": "I think you should head home pretty soon.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#15.3",
+   "en": "Why not?",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#15.4",
+   "en": "One of the teachers from your school was patrolling Yamanoshita.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#15.5",
+   "en": "Whoa!",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#15.6",
+   "en": "Whether you go home or not is up to you, Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#16.0",
+   "en": "Well, I'm heading out ahead of you.",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#16.1",
+   "en": "Oh, Shin-chan...",
+   "status": "edited"
+  },
+  {
+   "id": "SC022A.MSG#16.2",
+   "en": "Don't stay up too late.",
+   "status": "edited"
+  }
+ ]
+}

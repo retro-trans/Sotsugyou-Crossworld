@@ -1,0 +1,506 @@
+{
+ "file": "SC003D.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC003D.MSG#0.0",
+   "en": "Man, summer in Yokohama is hot...",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#0.1",
+   "en": "At a time like this, I could go for an ice cream bar...",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#0.2",
+   "en": "Huh... Mami's there.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#1.0",
+   "en": "I wonder what's up?",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#2.0",
+   "en": "That sign gets me every time.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#2.1",
+   "en": "It's a dinosaur!",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#2.2",
+   "en": "A dinosaur, since it's Jurassic, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#2.3",
+   "en": "What's a Jurassic?",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#2.4",
+   "en": "It's the name of the shop. The shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#2.5",
+   "en": "What does the name mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#2.6",
+   "en": "Maybe \"Jurassic-like\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#2.7",
+   "en": "What's the Jurassic?",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#2.8",
+   "en": "Simply put, it's the age of the dinosaurs.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#3.0",
+   "en": "Only one entrance, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#3.1",
+   "en": "There's a secret back door in the rear.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#3.2",
+   "en": "How do you know that?",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#3.3",
+   "en": "Once after the shop closed, they let Mami out the back.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#3.4",
+   "en": "Oh?",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#3.5",
+   "en": "It was like a spy movie. Mami's heart was pounding!",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#3.6",
+   "en": "The point is that it's different from the usual.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#4.0",
+   "en": "I shouldn't peek inside so much.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#4.1",
+   "en": "That looks so bad!",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#4.2",
+   "en": "Ugh, getting told that by Mami is kind of humiliating.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#4.3",
+   "en": "What's humiliating?",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#4.4",
+   "en": "Never mind. Forget it.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#4.5",
+   "en": "Uuu. But Mami really wants to know...",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#5.0",
+   "en": "Since it's right in front of the shop, the pavement is spotless.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#5.1",
+   "en": "Thanks for your hard work, part-time guy.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#6.0",
+   "en": "Lucky! Found 500 yen!",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#6.1",
+   "en": "If you don't take it to the police, you'll be a thief.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#6.2",
+   "en": "Embezzlement of lost property, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#6.3",
+   "en": "Embezzle-ment of lost prop-erty?",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#6.4",
+   "en": "Is Em Bez Lement some important person from China?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SC003D.MSG#6.5",
+   "en": "Nope! It's just the law that says you can't pocket stuff you found.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#6.6",
+   "en": "Wow, Shin-chan knows a lot.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#6.7",
+   "en": "I guess so.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#7.0",
+   "en": "Nothing else on the ground.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#7.1",
+   "en": "If you find something, give it to Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#7.2",
+   "en": "...You have to turn found things in to the police, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#8.0",
+   "en": "Oh, Shin-chan, you're such a joker!",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#9.0",
+   "en": "A scorching sun shining in the blue sky...",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#9.1",
+   "en": "Looks like it'll top 30 degrees again today.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#9.2",
+   "en": "When it's this hot, Mami's gonna melt. Mmmm...",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#9.3",
+   "en": "Hey now, if you melt in the road, you'll get run over by a car.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#9.4",
+   "en": "Blehhh...",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#9.5",
+   "en": "Hey, hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#9.6",
+   "en": "Mami's really gonna melt...",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#10.0",
+   "en": "Is something flying up there?",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#10.1",
+   "en": "A dream...",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#10.2",
+   "en": "Oh, Shin-chan, you're such a poet!",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#10.3",
+   "en": "All guys are romantics.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#10.4",
+   "en": "Oh, really?",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#10.5",
+   "en": "You'd better remember that.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#11.0",
+   "en": "Just staring at the sky is boring.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#11.1",
+   "en": "Good point.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#11.2",
+   "en": "Are you having fun, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#11.3",
+   "en": "Looks like you're not, Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#11.4",
+   "en": "Because it makes Mami's neck tired.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#11.5",
+   "en": "Yeah, if you keep looking up.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#12.0",
+   "en": "Her skirt hem is fluttering in the breeze.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#12.1",
+   "en": "It must be soft fabric.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#13.0",
+   "en": "Mami's everyday clothes could totally pass as an idol's stage costume.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#14.0",
+   "en": "What's wrong, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#14.1",
+   "en": "It's hot again today.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#14.2",
+   "en": "If you say that, Mami will turn into a puddle!",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#14.3",
+   "en": "Got it. For now, I'll refrain from saying it here.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#14.4",
+   "en": "You mean, \"Empty your mind, and even fire feels hot\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#14.5",
+   "en": "I think that's a little off.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#15.0",
+   "en": "Aren't you stopping by today?",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#15.1",
+   "en": "Nope, Mami's got somewhere to go today.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#15.2",
+   "en": "Somewhere to go?",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#15.3",
+   "en": "Yup. It's a secret from you, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#15.4",
+   "en": "What's that? A secret from me?",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#15.5",
+   "en": "It's a secret because it's a secret!",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#15.6",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#16.0",
+   "en": "What are you up to, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#16.1",
+   "en": "It's a secret.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#16.2",
+   "en": "Hmph.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#16.3",
+   "en": "Heh heh heh heh.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#17.0",
+   "en": "Ahahahahahaha!",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#17.1",
+   "en": "Fwahahahahahaha!",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#17.2",
+   "en": "Nyahahahahahahaha!",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#17.3",
+   "en": "...Can we quit it already? This laughing contest.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#18.0",
+   "en": "...Yeah. Mami's tired too.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#19.0",
+   "en": "Mami's going to Mama's salon now to get her hair done for summer.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#19.1",
+   "en": "A summer hairstyle?",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#19.2",
+   "en": "Yup. You put your hair up on both sides and swirl it around.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#19.3",
+   "en": "Isn't that the same as what you have now?",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#19.4",
+   "en": "If you can't spot a girl's subtle changes, you won't get even one girlfriend!",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#19.5",
+   "en": "Whoa! That's not like you, Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#19.6",
+   "en": "Mami can say things like that when she wants to.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#19.7",
+   "en": "...Sorry about that.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#19.8",
+   "en": "Besides, Mami wants you to notice, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#19.9",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#19.10",
+   "en": "That a girl's heart changes a little bit at a time.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#19.11",
+   "en": "I'll remember that.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#20.0",
+   "en": "Well, I've got somewhere to be.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#20.1",
+   "en": "Okay. Bye-bye!",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#21.0",
+   "en": "Mami recommends the Tyranno Parfait.",
+   "status": "edited"
+  },
+  {
+   "id": "SC003D.MSG#21.1",
+   "en": "Thanks.",
+   "status": "edited"
+  }
+ ]
+}

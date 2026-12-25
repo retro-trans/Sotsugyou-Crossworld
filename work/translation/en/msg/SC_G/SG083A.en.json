@@ -1,0 +1,361 @@
+{
+ "file": "SG083A.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG083A.MSG#0.0",
+   "en": "...Huh, that's Megumi. Is she shopping...?",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.1",
+   "en": "...Maybe I should make simmered vegetables after all?",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.2",
+   "en": "Megumi, how about some fresh-picked eggplant? Mapo eggplant would be nice, wouldn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.3",
+   "en": "But Grandfather doesn't like Chinese food. Do you have any potatoes?",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.4",
+   "en": "Potatoes are good, but this eggplant is good too. Look at the firmness and the shine on it. Just like your skin, Megumi! Ha ha ha!",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.5",
+   "en": "Oh, stop it, mister...",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.6",
+   "en": "But Megumi, you're great at cooking, laundry, cleaning, everything. You'll make a wonderful bride, really.",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.7",
+   "en": "Oh, you're such a flatterer...",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.8",
+   "en": "Ha ha, honestly, I wish my old lady would take a page out of your book.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SG083A.MSG#0.9",
+   "en": "Oh, you'll get scolded if you say things like that, you know?",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.10",
+   "en": "Bah, fights are an everyday thing at our house.",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.11",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.12",
+   "en": "Hey, don't make that worried face. They say the more a couple fights, the closer they are, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.13",
+   "en": "I see... It must be nice, being able to fight...",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.14",
+   "en": "Oh? Megumi, have you got somebody you like?",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.15",
+   "en": "It's not like that! It's not...",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.16",
+   "en": "Ha ha ha, I'm jealous... So, what'll you do about the eggplant?",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.17",
+   "en": "Hmm. What should I do...",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.18",
+   "en": "I don't recommend autumn eggplant for girls, but summer eggplant is healthy and good for you.",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.19",
+   "en": "Why are you pushing the eggplant so hard?",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.20",
+   "en": "...The truth is...",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.21",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.22",
+   "en": "I bought way too much!",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.23",
+   "en": "So that's why it's so cheap?",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.24",
+   "en": "Yep, that's it. Come on, buy some to help me out, Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.25",
+   "en": "Then I'll take one plate's worth, please.",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.26",
+   "en": "Thanks a bunch!",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.27",
+   "en": "Let's make grilled eggplant tonight. Grandfather will be satisfied with that.",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.28",
+   "en": "I'll throw in some dried shiitake and ginkgo nuts, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.29",
+   "en": "Thank you, mister.",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.30",
+   "en": "Nah, I'm just clearing out stock.",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.31",
+   "en": "With these, chawanmushi would be nice, too...",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.32",
+   "en": "You're as big on Japanese food as ever, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.33",
+   "en": "Grandfather likes it. Well, thank you very much.",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#0.34",
+   "en": "Thanks! Come again.",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#1.0",
+   "en": "Ow!",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#1.1",
+   "en": "Eek... I-I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#2.0",
+   "en": "That hurt! Where do you think you're walking?!",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#2.1",
+   "en": "I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#2.2",
+   "en": "If \"sorry\" were enough, we wouldn't need cops!",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#2.3",
+   "en": "Now, now, hold on, Akira. Sorry about that, miss.",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#2.4",
+   "en": "Yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#2.5",
+   "en": "How about it? To make up for it, I was thinking of treating you to some tea.",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#2.6",
+   "en": "Um... that's kind of you, but I have to go get dinner ready. I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#2.7",
+   "en": "Hey, girlie, if you keep saying stuff like that, you'll be an old maid before you know it!",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#2.8",
+   "en": "Yeah, yeah, \"Life is short, so fall in love, maiden,\" as they say.",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#2.9",
+   "en": "No, thank you. I'm sorry... I'm in a hurry...",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#2.10",
+   "en": "This chick turned down Shingo's invitation!",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#2.11",
+   "en": "What do we do, Shingo?",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#2.12",
+   "en": "Can't be helped. Let's teach her a lesson.",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#2.13",
+   "en": "Ah, p-please stop!",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#2.14",
+   "en": "It's too late for that now!",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#2.15",
+   "en": "Uh-oh, this is bad. I have to save her from those thugs!",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#3.0",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#3.1",
+   "en": "Whoa!",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#3.2",
+   "en": "Eek, I-I'm sorry. It was reflex!",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#3.3",
+   "en": "Youuuuu!",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#4.0",
+   "en": "I-I'm sorry. Are you all right?",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#4.1",
+   "en": "...Not bad...",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#4.2",
+   "en": "I'm sorry. I didn't mean to do something like this...",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#4.3",
+   "en": "I like you. Now I definitely have to treat you to dinner, not just tea.",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#4.4",
+   "en": "Um, I'm sorry. I'm in a hurry...",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#4.5",
+   "en": "You're not going home until you beat me!",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#4.6",
+   "en": "Noooooo!",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#5.0",
+   "en": "Ooof...☆",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#5.1",
+   "en": "I'm sorry. That's why I said I didn't want to...",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#5.2",
+   "en": "...W-wow.",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#6.0",
+   "en": "...Oh, S-Shinjo!",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#6.1",
+   "en": "...Hey... h-how's it going?",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#6.2",
+   "en": "N-no, please!",
+   "status": "edited"
+  },
+  {
+   "id": "SG083A.MSG#7.0",
+   "en": "...She's pretty strong... that girl...",
+   "status": "edited"
+  }
+ ]
+}

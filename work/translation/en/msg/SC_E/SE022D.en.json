@@ -1,0 +1,246 @@
+{
+ "file": "SE022D.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE022D.MSG#0.0",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#0.1",
+   "en": "What's up? In a school uniform at this hour...",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#1.0",
+   "en": "It's a fitness club that's said to be popular with Seika students.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#1.1",
+   "en": "Being on a building's first floor gives it that members-only atmosphere.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#2.0",
+   "en": "Get a magnificent body with state-of-the-art training... huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#2.1",
+   "en": "I'd end up ridiculously muscular.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#3.0",
+   "en": "The owner of this fitness club is the same person as one of Seika's board directors.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#3.1",
+   "en": "Oh yeah? I didn't know that.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#4.0",
+   "en": "The road is wide and well maintained.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#4.1",
+   "en": "I guess they're expecting customers to drive here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#5.0",
+   "en": "They probably repaved it to match the building.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#5.1",
+   "en": "It's neatly paved with fine-grained asphalt.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#6.0",
+   "en": "There isn't a single piece of trash on the ground.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#6.1",
+   "en": "Since it's in front of a store, the contractors must be careful.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#7.0",
+   "en": "A little way down the street, you come out in front of Honmotomachi Station.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#8.0",
+   "en": "This area was redeveloped recently.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#8.1",
+   "en": "Look around, and what you see isn't the old-fashioned Motomachi but a cluster of brand-new office buildings.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#8.2",
+   "en": "It's soulless, and kind of charmless.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#9.0",
+   "en": "Not many people around at night.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#10.0",
+   "en": "What's wrong? Something's off.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#11.0",
+   "en": "She's looking around with an anxious expression.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#12.0",
+   "en": "She seems to be lost in thought.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#13.0",
+   "en": "What's wrong? You look troubled.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#13.1",
+   "en": "I sense something bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#13.2",
+   "en": "Yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#13.3",
+   "en": "A flow of evil aura lurking deep in people's hearts...",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#13.4",
+   "en": "What the heck is that?",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#13.5",
+   "en": "Didn't you feel it?",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#13.6",
+   "en": "Not at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#14.0",
+   "en": "Oh?",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#14.1",
+   "en": "What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#15.0",
+   "en": "It's gone.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#15.1",
+   "en": "Gone?",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#15.2",
+   "en": "The moment you arrived, Hayato, the evil flow vanished.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#15.3",
+   "en": "Is that so.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#15.4",
+   "en": "Perhaps you have the power to purify, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#15.5",
+   "en": "Is that a big deal...?",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#16.0",
+   "en": "Yes. A huge one.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#16.1",
+   "en": "I don't get it, but Maina's happy, so that's fine, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#17.0",
+   "en": "What will you do now, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#17.1",
+   "en": "Actually, I haven't decided yet.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#17.2",
+   "en": "Please be careful.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#17.3",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#17.4",
+   "en": "The Dark is after you.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#17.5",
+   "en": "O-oh, okay, I'll be careful.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#18.0",
+   "en": "Well, I've decided where to go for now.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#18.1",
+   "en": "Please be careful.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022D.MSG#18.2",
+   "en": "I'm fine.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "file": "SG068D.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG068D.MSG#0.0",
+   "en": "Hello, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#0.1",
+   "en": "Hey, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#1.0",
+   "en": "This is Sakuratei, a French restaurant.",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#1.1",
+   "en": "Hayato, have you eaten yet?",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#1.2",
+   "en": "I'm fine for now, but what about you, Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#1.3",
+   "en": "I'm fine too.",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#2.0",
+   "en": "It's a pretty quiet feel around here, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#2.1",
+   "en": "Yes, it is.",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#3.0",
+   "en": "You're always so cheerful, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#3.1",
+   "en": "Yes. I try to be careful to act as cheerful as I can around other people.",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#3.2",
+   "en": "But I think that effort is paying off.",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#3.3",
+   "en": "...Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#3.4",
+   "en": "Looking at you makes me feel warm inside, Megumi. Honestly, I really look forward to seeing you.",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#3.5",
+   "en": "Is that... true?",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#3.6",
+   "en": "It's just something I feel on my own, so it might be a bother, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#3.7",
+   "en": "A bother? Not at all... that's not true.",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#3.8",
+   "en": "Ahaha, I'm glad to hear you say that.",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#4.0",
+   "en": "Shinjo, do you still fly paper airplanes?",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#4.1",
+   "en": "Nah, I hardly fly them lately. I've pretty much finished collecting data.",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#4.2",
+   "en": "Then are you finally going to fly?",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#4.3",
+   "en": "No, paper airplane data alone won't get me that far yet.",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#5.0",
+   "en": "When I do fly, I'd like you to watch, too, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#6.0",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#6.1",
+   "en": "...Huh, what's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#7.0",
+   "en": "N-no, it's nothing...",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#8.0",
+   "en": "I'm thinking of going into Sakuratei. What about you, Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#8.1",
+   "en": "Oh, I'll pass. I'm sorry. I already ate.",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#8.2",
+   "en": "No need to apologize. Let's eat together another time.",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#8.3",
+   "en": "Yes. Well, then...",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#9.0",
+   "en": "Well, time to get going.",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#9.1",
+   "en": "I have to head home, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SG068D.MSG#9.2",
+   "en": "See you later.",
+   "status": "edited"
+  }
+ ]
+}

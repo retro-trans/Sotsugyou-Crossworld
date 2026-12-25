@@ -1,0 +1,406 @@
+{
+ "file": "SD082A.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD082A.MSG#0.0",
+   "en": "Hey there.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#0.1",
+   "en": "Oh, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#1.0",
+   "en": "Huh? The place feels kind of different than usual.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#1.1",
+   "en": "There isn't a single customer.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#1.2",
+   "en": "It's just Yurika, in her school uniform.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#2.0",
+   "en": "She really looks like a high school girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#3.0",
+   "en": "What is it? This atmosphere?",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#3.1",
+   "en": "Is it because of Yurika after all...?",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#4.0",
+   "en": "Oh, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#4.1",
+   "en": "What's up? It feels different than usual.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#4.2",
+   "en": "Maybe the \"closed\" sign wasn't out?",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#4.3",
+   "en": "I didn't look, so I don't know.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#4.4",
+   "en": "Sorry. Dad's at the association today, so the restaurant is closed.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#4.5",
+   "en": "Which means no meal, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#4.6",
+   "en": "I'm really sorry. But there's something Yurika made as a test run... Want to try it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#4.7",
+   "en": "Can it be ready soon?",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#4.8",
+   "en": "It just needs a little more work.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#5.0",
+   "en": "Sorry, but I'll come back another time.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#5.1",
+   "en": "What a shame. I really wanted you to eat Yurika's home cooking, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#5.2",
+   "en": "I'll do it another time.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#6.0",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#6.1",
+   "en": "Of course. I'm starving right now.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#6.2",
+   "en": "All right, then come over here.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#7.0",
+   "en": "It'll be done soon, so wait a bit.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#7.1",
+   "en": "I can't wait...",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#7.2",
+   "en": "...Hmm, this stew might be a little sweet. Is sweet okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#7.3",
+   "en": "Sure. Sweet, spicy, salty, I'm fine with all of it!",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#7.4",
+   "en": "This is my first time cooking for someone.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#7.5",
+   "en": "Oh, I'm honored. I'll eat it all, so make as much as you like.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#7.6",
+   "en": "Really? Okay, leave it to me! I'm not as good as Dad, but Yurika's good at cooking!",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#7.7",
+   "en": "Hm. Then why is this your first time cooking for someone? Isn't cooking normally made to feed people?",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#7.8",
+   "en": "I mean it's my first time cooking \"for somebody.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#7.9",
+   "en": "So the first time Yurika cooks for someone, it's for me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#7.10",
+   "en": "That's right. Honored?",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#7.11",
+   "en": "Heh, I am most honored indeed, Lady Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#7.12",
+   "en": "Oh, stop it, that's embarrassing!",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#7.13",
+   "en": "H-hey, watch your hands. Especially when you're using a knife.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#7.14",
+   "en": "It's fine. Yurika has never gotten hurt while cooking.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#7.15",
+   "en": "There's a saying, \"Overconfidence is your worst enemy.\" Better safe than sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#7.16",
+   "en": "Okay. You're such a worrywart, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#7.17",
+   "en": "If you got hurt while cooking for me, I wouldn't be able to enjoy the food, would I?",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#7.18",
+   "en": "True. Okay, then I'll use the ultimate secret ingredient just for you, Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#7.19",
+   "en": "Huh, what's that?",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#7.20",
+   "en": "Hee hee, it's a secret!",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#8.0",
+   "en": "......Still, you really did make a lot.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#8.1",
+   "en": "You said to make as much as I like, so I didn't hold back!",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#8.2",
+   "en": "Yurika, ever heard the saying \"everything has its limits\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#8.3",
+   "en": "It's fine. I'm eating too.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#8.4",
+   "en": "......Oh well. She made it for me, after all. All right, thanks for the food.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#8.5",
+   "en": "Let's eat!",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#9.0",
+   "en": "Is that stew good?",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#9.1",
+   "en": "Mm, it's great.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#9.2",
+   "en": "Is that meuniere good?",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#9.3",
+   "en": "Mm, it's really great.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#9.4",
+   "en": "Is that gratin good?",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#9.5",
+   "en": "Mm, it's insanely great.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#9.6",
+   "en": "Yay! ...Hey, where are you off to with a grain of rice stuck on your face?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SD082A.MSG#9.7",
+   "en": "Oops, damn.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#9.8",
+   "en": "......Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#9.9",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#9.10",
+   "en": "Sitting like this, we look like newlyweds.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#10.0",
+   "en": "Pfffbt!",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#10.1",
+   "en": "Eek!",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#10.2",
+   "en": "S-sorry!",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#10.3",
+   "en": "Geez, look how much you sprayed everywhere...",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#10.4",
+   "en": "That's what you get for saying weird things. Or is that how you really feel, Yurika?",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#10.5",
+   "en": "Hayato, you're mean. Yurika doesn't know!",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#10.6",
+   "en": "Hahaha.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#10.7",
+   "en": "But, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#10.8",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#10.9",
+   "en": "Is \"great\" all you have to say about it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#10.10",
+   "en": "\"Great\" is the best way to describe something delicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#11.0",
+   "en": "But if you tell me how it tastes good, I can make it even better next time.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#11.1",
+   "en": "Well, I'm no food critic or gourmet... How about this: I could eat your cooking even on a full stomach.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#11.2",
+   "en": "Reeeally?",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#11.3",
+   "en": "You think I'm lying?",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#11.4",
+   "en": "Then next time Yurika cooks, will you eat it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#11.5",
+   "en": "Of course. Call me any time.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#12.0",
+   "en": "Whew, I ate way too much without even realizing it.",
+   "status": "edited"
+  },
+  {
+   "id": "SD082A.MSG#12.1",
+   "en": "There's no point staying here any longer. Let's go somewhere.",
+   "status": "edited"
+  }
+ ]
+}

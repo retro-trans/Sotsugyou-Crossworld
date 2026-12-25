@@ -1,0 +1,21 @@
+{
+ "file": "SA092A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA092A.MSG#0.0",
+   "en": "The rescue team found us the next day.",
+   "status": "edited"
+  },
+  {
+   "id": "SA092A.MSG#0.1",
+   "en": "I found out later that the place Kiyomi and I washed up was an isolated island in Tokyo Bay called Hihi Island, and it was apparently within swimming distance if we'd felt like it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA092A.MSG#0.2",
+   "en": "...Well, we made it back safely, so I'll call it good.",
+   "status": "edited"
+  }
+ ]
+}

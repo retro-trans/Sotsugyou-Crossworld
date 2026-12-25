@@ -1,0 +1,66 @@
+{
+ "file": "SE072A.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE072A.MSG#0.0",
+   "en": "Hey, isn't that Maina?",
+   "status": "edited"
+  },
+  {
+   "id": "SE072A.MSG#0.1",
+   "en": "Oh, Hayato, hello.",
+   "status": "edited"
+  },
+  {
+   "id": "SE072A.MSG#0.2",
+   "en": "What are you doing in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SE072A.MSG#0.3",
+   "en": "I spotted a butterfly.",
+   "status": "edited"
+  },
+  {
+   "id": "SE072A.MSG#0.4",
+   "en": "A butterfly?",
+   "status": "edited"
+  },
+  {
+   "id": "SE072A.MSG#0.5",
+   "en": "Yes, and while I was chasing the butterfly, I found myself here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE072A.MSG#0.6",
+   "en": "...Maybe you should be a bit more careful?",
+   "status": "edited"
+  },
+  {
+   "id": "SE072A.MSG#0.7",
+   "en": "......About what?",
+   "status": "edited"
+  },
+  {
+   "id": "SE072A.MSG#0.8",
+   "en": "No, nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SE072A.MSG#0.9",
+   "en": "Well then, excuse me.",
+   "status": "edited"
+  },
+  {
+   "id": "SE072A.MSG#0.10",
+   "en": "Yeah. Make sure you get home, okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SE072A.MSG#1.0",
+   "en": "...Typical Maina, I guess.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,606 @@
+{
+ "file": "SI006.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SI006.MSG#0.0",
+   "en": "So this is Sports Graphics, the biggest sports gym in Naka Ward...",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#1.0",
+   "en": "Oh, good evening. Starting now?",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#1.1",
+   "en": "Oh, no, I just came to look around...",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#1.2",
+   "en": "I see. Oh, I'm Mika Kato. If you want to know anything, just ask me.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#1.3",
+   "en": "I'm Hayato Shinjo. I'm at a place called Fieldscape...",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#1.4",
+   "en": "I see. You're the famous paper-airplane boy, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#2.0",
+   "en": "Did you come to do aerobics?",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#2.1",
+   "en": "Nobody says \"aerobics\" these days.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#2.2",
+   "en": "What do they say?",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#2.3",
+   "en": "They call it \"fitting.\" I come about twice a week.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#2.4",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#2.5",
+   "en": "It doubles as my own training for club, too. What about you, Shinjo? Here to work out?",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#2.6",
+   "en": "Yeah, I thought I'd take a look around. To make my dream... becoming a pilot... come true, I have to build up my stamina, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#2.7",
+   "en": "Right, your body is your capital in everything.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#3.0",
+   "en": "They stay open pretty late here.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#3.1",
+   "en": "They seem to be open until about eleven at night. Salarymen on their way home come too, so I think the hours are set for them.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#3.2",
+   "en": "Eleven at night, huh. Then I could come even after the shop closes.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#3.3",
+   "en": "Oh, right. You work at Fieldscape, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#3.4",
+   "en": "Mika, are you off from helping at home today?",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#3.5",
+   "en": "I have to take a break once in a while. I'm always helping out.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#4.0",
+   "en": "There are all kinds of people here. Mostly men, but quite a few women too.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#4.1",
+   "en": "This place is set up so men and women can both train. There's even a women-only floor, so it's fine for people who worry about wearing a leotard and all that.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#4.2",
+   "en": "Leotards, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#5.0",
+   "en": "Why are you grinning like a goof? It's creepy, seriously.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#5.1",
+   "en": "Huh? Oh, no, I didn't mean anything by it.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#5.2",
+   "en": "Making excuses while you drool isn't gonna work.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#5.3",
+   "en": "Sorry...",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#6.0",
+   "en": "Good, you're honest. Well, you're a guy too, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#6.1",
+   "en": "Right, right. I'm a guy, so it can't be helped. Ha ha ha.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#6.2",
+   "en": "...Don't push your luck.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#6.3",
+   "en": "My bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#7.0",
+   "en": "Whoa! Those muscles are huge.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#7.1",
+   "en": "Oh, those are the bodybuilders.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#7.2",
+   "en": "You're not surprised. Because you're used to them?",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#7.3",
+   "en": "Yeah, there are tons of them in the gym.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#7.4",
+   "en": "Mika, is that the type you like? Muscular guys?",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#7.5",
+   "en": "Hmm, not particularly. Besides, bodybuilder types have amazing muscles, but that doesn't mean they're athletically gifted.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#7.6",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#7.7",
+   "en": "Yeah. There are outer muscles and inner muscles, you see. Bodybuilder types train the outer muscles, the ones you can see. But what supports the explosive power that matters in sports is the inner muscles.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#7.8",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#7.9",
+   "en": "Doesn't that happen a lot in pro sports lately? You think, he's really bulked up, this is going to be his year, and then he just fizzles out.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#7.10",
+   "en": "Totally. You hear it a lot about baseball pitchers.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#7.11",
+   "en": "That's because they only trained the outside, so their explosive power got killed.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#7.12",
+   "en": "I see. So Mika doesn't like muscular types, then.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#7.13",
+   "en": "It's not that I dislike them, but I prefer someone slim and supple... you know. Like a swimmer.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#8.0",
+   "en": "But this place is on the edge of Honmotomachi, so it's a little off the downtown area, and kind of dark.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#8.1",
+   "en": "You think? I like it, it's quiet. And I never get hassled by drunks after practice.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#8.2",
+   "en": "That's one way to look at it. But it looks like there's a bar in the building next door?",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#8.3",
+   "en": "Oh, the \"a beer after you've worked up a sweat\" crowd, right? I get that it tastes ten times better when you're parched, but all those calories you just burned go to waste.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#8.4",
+   "en": "True.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#9.0",
+   "en": "Huh? A drunk is coming this way.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#9.1",
+   "en": "Ugh. I can't stand that smell. It takes all the fight out of me to yell at him. Shinjo, can you handle it?",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#9.2",
+   "en": "Leave it to me. Ha ha ha!",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#9.3",
+   "en": "Are you sure about this?",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#9.4",
+   "en": "Hey, young folks! Workin' up a good sweat? Just kiddin', ha ha ha!",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#9.5",
+   "en": "He's totally plastered. Old man, you gotta keep the drinking in moderation.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#9.6",
+   "en": "Huh? Who're you, ya whelp? Talkin' all high and mighty. Take this, haaaah!",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#10.0",
+   "en": "Ugh, ew, it reeks!",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#10.1",
+   "en": "Old man, quit harassing people and hurry home.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#10.2",
+   "en": "Shaddup, ya damn brat!",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#11.0",
+   "en": "Ow!",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#11.1",
+   "en": "A-are you okay, old man?",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#11.2",
+   "en": "S-sorry! My hand just kind of reacted on its own.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#11.3",
+   "en": "Ow, ow! My arm's broken!",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#11.4",
+   "en": "Quit being dramatic. A little spit will fix that right up! Ptoo.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#11.5",
+   "en": "Gah, nasty! What the hell're ya doin', ya idiot!",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#11.6",
+   "en": "No good, trying to scare us with half-learned Kansai dialect. Run on home and suck on Mama's milk.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#11.7",
+   "en": "Y-you little...",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#12.0",
+   "en": "What a jerk! And don't come back!",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#12.1",
+   "en": "Mika...",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#13.0",
+   "en": "Yeah, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#13.1",
+   "en": "That kick you just threw landed dead on me... ugh.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#13.2",
+   "en": "Huh? S-sorry! B-but hey, they do say \"every cloud has a silver lining,\" right?",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#13.3",
+   "en": "This is what you call \"kicked while I'm down\"...",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#14.0",
+   "en": "Shinjo? Shinjo! Shinjo...",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#15.0",
+   "en": "Thank goodness you're awake. Are you okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#15.1",
+   "en": "Huh? Oh, right. I passed out, didn't I.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#15.2",
+   "en": "Sorry! It wasn't... on purpose.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#15.3",
+   "en": "Forget it. Being held like this makes us even.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#15.4",
+   "en": "Thanks for saying that! Really, I'm so sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#16.0",
+   "en": "Looks like no more drunks are coming.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#16.1",
+   "en": "Really, I'm sorry. I know! To make it up to you, next time I'll treat you to our duck-and-leek mayonnaise soba!",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#16.2",
+   "en": "Huh? Oh, n-no, that's okay. The thought is enough for me.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#16.3",
+   "en": "No way, I have to! Okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#16.4",
+   "en": "No, I'm good, thanks!",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#16.5",
+   "en": "You're really modest, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#16.6",
+   "en": "No, it's not that... It's just, mayonnaise on duck-and-leek soba, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#17.0",
+   "en": "That's a weirdly shaped sculpture.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#17.1",
+   "en": "Hm? Oh, that. I've never really thought about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#18.0",
+   "en": "What is it, I wonder? Maybe it's meant to express the dynamic human body?",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#18.1",
+   "en": "It doesn't look like that to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#19.0",
+   "en": "Hey, doesn't this shape look like the breaststroke?",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#19.1",
+   "en": "Oh, yeah. Maybe it does.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#19.2",
+   "en": "Right? Okay, this sculpture's name is officially \"Man Doing the Breaststroke\"!",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#19.3",
+   "en": "Hmm, but is that really what it is?",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#20.0",
+   "en": "Cheerful and bright is great, but she also seems surprisingly strong... Well, maybe it's wise to keep my distance.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#21.0",
+   "en": "I've been feeling a little out of shape lately. A pilot needs stamina too, so I should probably start training again.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#22.0",
+   "en": "Practicing at night too? That's tough.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#22.1",
+   "en": "No, I don't really feel that way. I like moving my body, you know. Besides, if I don't practice hard, there's the inter-high.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#22.2",
+   "en": "The inter-high?",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#22.3",
+   "en": "Yeah. This year I've got to get past the prefectural qualifiers.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#22.4",
+   "en": "I see, good luck. But with helping at home and club, you must not have any time to play, even on summer break, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#22.5",
+   "en": "That's not true. I went out with Shizuka just the other day.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#23.0",
+   "en": "Come to think of it, Shizuka hasn't been doing well since summer break started. The heat probably doesn't help, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#24.0",
+   "en": "Did you go visit her?",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#25.0",
+   "en": "I did.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#25.1",
+   "en": "Oh, thanks. Shizuka was happy, wasn't she?",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#25.2",
+   "en": "Yeah...",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#25.3",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#25.4",
+   "en": "N-no, she was happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#26.0",
+   "en": "Not yet. I'll go right away.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#27.0",
+   "en": "Please go. Shizuka must be waiting.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#27.1",
+   "en": "Got it.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#28.0",
+   "en": "I'm counting on you.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#29.0",
+   "en": "Next time I have some free time, I'll try a trial session. They do those, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#29.1",
+   "en": "I wonder. I don't know.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#30.0",
+   "en": "When you work out, I'd rather do it with somebody and have fun than grind away alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#30.1",
+   "en": "That's true, but... Well, I'm not your partner, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#31.0",
+   "en": "I know! Why not come with Shizuka? If you ease her into it little by little, she might get stronger.",
+   "status": "edited"
+  },
+  {
+   "id": "SI006.MSG#32.0",
+   "en": "Well then, see you later.",
+   "status": "edited"
+  }
+ ]
+}

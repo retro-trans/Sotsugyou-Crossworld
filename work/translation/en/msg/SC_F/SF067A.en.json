@@ -1,0 +1,326 @@
+{
+ "file": "SF067A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF067A.MSG#0.0",
+   "en": "Hey, Nishikawa, are you feeling sick or something??",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#0.1",
+   "en": "...It's none of your business.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#1.0",
+   "en": "Shiba Clinic... I'm in front of a hospital.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#2.0",
+   "en": "You look pale. Are you feeling sick somewhere?",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#2.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#3.0",
+   "en": "Even an amateur can tell you look pretty rough.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#4.0",
+   "en": "Nishikawa, are you okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#4.1",
+   "en": "It's... none of your business.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#4.2",
+   "en": "Doesn't look that way. We're right in front of a hospital, so come on, I'll take you in.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#4.3",
+   "en": "I've already... been to the hospital.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#4.4",
+   "en": "...Oh, you're right. You're carrying a bag of medicine.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#5.0",
+   "en": "What did the doctor say?",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#5.1",
+   "en": "...I told you... it's none of your business.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#5.2",
+   "en": "Nishikawa!",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#5.3",
+   "en": "...Just fatigue. I'll get better if I rest.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#5.4",
+   "en": "Then rest at the hospital a little longer.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#5.5",
+   "en": "I hate... hospitals.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#6.0",
+   "en": "You're hopeless... What about the Trans Am?",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#6.1",
+   "en": "I'm coming back from school, so I'm on foot...",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#6.2",
+   "en": "Well, in this state she couldn't possibly drive anyway.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#7.0",
+   "en": "I'm going into the hospital. Want to come along?",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#7.1",
+   "en": "...I'm done with hospitals for today.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#7.2",
+   "en": "Okay. Get home safe, then.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#8.0",
+   "en": "You okay? Want me to walk you home, if you like?",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#8.1",
+   "en": "...I'm fine. Leave me alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#8.2",
+   "en": "...Okay. Take care.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#9.0",
+   "en": "...I can't just leave her like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#9.1",
+   "en": "I'll take her to Nishikawa's house.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#10.0",
+   "en": "Here, I'll lend you my shoulder.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#10.1",
+   "en": "What... are you doing?",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#10.2",
+   "en": "I'm taking you home. Come on, lean on my shoulder.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#10.3",
+   "en": "Leave me alone...",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#10.4",
+   "en": "How could I leave you alone!",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#10.5",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#10.6",
+   "en": "Besides, can you even walk by yourself? You can't, can you?",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#10.7",
+   "en": "...I can walk.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#10.8",
+   "en": "There's a time and place for acting tough.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#10.9",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#10.10",
+   "en": "Come on, you can put your weight on me. Hey, are you okay, Nishikawa!",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#11.0",
+   "en": "...I carried the unconscious Nishikawa on my back and headed for her house.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#11.1",
+   "en": "Groaning in pain on my back, Nishikawa was surprisingly light.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#11.2",
+   "en": "...No matter how tough she acts, Nishikawa is a girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#12.0",
+   "en": "...H-huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#12.1",
+   "en": "You came to.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#12.2",
+   "en": "Shinjo...",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#12.3",
+   "en": "This is your house.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#12.4",
+   "en": "...Did I pass out?",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#12.5",
+   "en": "Yeah. It actually made you easier to carry.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#12.6",
+   "en": "...Put me down.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#12.7",
+   "en": "Okay. You all right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#13.0",
+   "en": "...I'm fine from here.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#13.1",
+   "en": "Really? Want me to take you to the front door?",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#13.2",
+   "en": "I'm really fine, so...",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#13.3",
+   "en": "Okay. Don't push yourself.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#13.4",
+   "en": "...Ah.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#13.5",
+   "en": "What is it, are you okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#13.6",
+   "en": "...Thank you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#13.7",
+   "en": "...Oh, y-yeah. Take care of yourself.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#14.0",
+   "en": "...Nishikawa went inside the house.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#14.1",
+   "en": "I'm worried, but I obviously can't follow her inside.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#14.2",
+   "en": "But... this is the first time I've seen Nishikawa this frail...",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#15.0",
+   "en": "You okay? Want me to walk you home, if you like?",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#15.1",
+   "en": "...I'm fine. Leave me alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SF067A.MSG#15.2",
+   "en": "...Okay. Take care.",
+   "status": "edited"
+  }
+ ]
+}

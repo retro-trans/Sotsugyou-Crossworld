@@ -1,0 +1,176 @@
+{
+ "file": "SD017A.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD017A.MSG#0.0",
+   "en": "Huh? Yurika, is that you?",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#0.1",
+   "en": "I wonder what's up?",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#1.0",
+   "en": "Yurika is standing at the entrance to my uncle's shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#1.1",
+   "en": "I wonder what's going on.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#1.2",
+   "en": "She's looking at me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#2.0",
+   "en": "There's nobody behind me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#2.1",
+   "en": "So that means she's looking at me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#3.0",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#3.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#3.2",
+   "en": "Our eyes met.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#4.0",
+   "en": "Hayato. Do you need something from Yurika?",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#4.1",
+   "en": "That's my line.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#4.2",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#5.0",
+   "en": "It's unusual for Yurika to come this way.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#5.1",
+   "en": "Maybe she's on her way back from the shopping street.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#6.0",
+   "en": "Maybe she had some business with my uncle?",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#7.0",
+   "en": "I was helping out today.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#7.1",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#7.2",
+   "en": "Or are you about to go out?",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#7.3",
+   "en": "Hold on, wait. I'm not following you.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#7.4",
+   "en": "This is your uncle's shop, right, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#7.5",
+   "en": "Yep.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#7.6",
+   "en": "You said you help out at your uncle's shop, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#7.7",
+   "en": "Uh-huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#7.8",
+   "en": "Every time Yurika walks by, you're never there.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#7.9",
+   "en": "We just keep missing each other.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#8.0",
+   "en": "I really feel uncomfortable.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#8.1",
+   "en": "Yeah, it's better to part ways with Yurika here.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#9.0",
+   "en": "Right. If I keep talking to Yurika and my uncle comes out, I won't be able to slip away today.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#10.0",
+   "en": "Well, I've still got things to do.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#11.0",
+   "en": "I've got other work today.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#11.1",
+   "en": "Oh, I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#11.2",
+   "en": "See you.",
+   "status": "edited"
+  },
+  {
+   "id": "SD017A.MSG#11.3",
+   "en": "Yeah. Bye-bye.",
+   "status": "edited"
+  }
+ ]
+}

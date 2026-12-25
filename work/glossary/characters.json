@@ -1,0 +1,379 @@
+{
+ "note": "Name order: given name first in English. Gender only from sources/corpus evidence; \"not stated\" means use names or they/them-neutral phrasing until confirmed in context.",
+ "characters": [
+  {
+   "jp": "新條隼人",
+   "reading": "しんじょう はやと (reading from corpus: 新條→新ちゃん; 隼人 standard)",
+   "en": "Hayato Shinjo",
+   "short": "Hayato",
+   "gender": "male",
+   "gender_evidence": "MobyGames describes the player character as \"his\"; uses 俺",
+   "role": "Protagonist, high-school student spending the summer at his uncle's shop Fieldscape in Shin-Motomachi, Naka Ward, Yokohama; known as the \"paper-airplane boy\"",
+   "personality": "Easygoing, wry, dreamer (wants to fly); narrates in （） as inner voice",
+   "origin": "Crossworld",
+   "sources": [
+    "https://www.mobygames.com/game/218131/sotsugyo-crossworld/",
+    "corpus SA000A.MSG#19.3, SC000A.MSG#12.8"
+   ],
+   "nicknames": {
+    "新ちゃん": "Shin-chan (Mami)"
+   },
+   "address": "Kiyomi calls him 新條 (Shinjo); most girls 隼人"
+  },
+  {
+   "jp": "新井聖美",
+   "reading": "あらい きよみ",
+   "en": "Kiyomi Arai",
+   "short": "Kiyomi",
+   "gender": "female",
+   "gender_evidence": "heroine (girls' school student); wiki profile",
+   "role": "Seika Girls' 3-B student; family runs a motorbike shop",
+   "personality": "Delinquent, defiant, but loyal and big-hearted; tomboyish speech (オレ, だぜ); hobby touring",
+   "origin": "Sotsugyou",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/卒業_〜Graduation〜",
+    "https://ja.wikipedia.org/wiki/卒業_(ゲーム)"
+   ],
+   "speech": "Rough boyish speech, uses オレ"
+  },
+  {
+   "jp": "加藤美夏",
+   "reading": "かとう みか",
+   "en": "Mika Kato",
+   "short": "Mika",
+   "gender": "female",
+   "gender_evidence": "heroine; wiki profile",
+   "role": "Seika Girls' 3-B class representative; family runs an old soba shop",
+   "personality": "Sporty, earnest, gets carried away once fired up",
+   "origin": "Sotsugyou",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/卒業_〜Graduation〜",
+    "https://ja.wikipedia.org/wiki/卒業_(ゲーム)"
+   ]
+  },
+  {
+   "jp": "志村まみ",
+   "reading": "しむら まみ",
+   "en": "Mami Shimura",
+   "short": "Mami",
+   "gender": "female",
+   "gender_evidence": "heroine; wiki profile",
+   "role": "Seika Girls' 3-B student; family runs a boutique / parents are fashion designers",
+   "personality": "Childish, clingy, big eater, poor grades; calls herself まみちゃん; calls Hayato 新ちゃん",
+   "origin": "Sotsugyou",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/卒業_〜Graduation〜",
+    "https://ja.wikipedia.org/wiki/卒業_(ゲーム)"
+   ],
+   "speech": "Third-person self reference (Mami...)"
+  },
+  {
+   "jp": "高城麗子",
+   "reading": "たかぎ れいこ",
+   "en": "Reiko Takagi",
+   "short": "Reiko",
+   "gender": "female",
+   "gender_evidence": "heroine; wiki profile",
+   "role": "Seika Girls' 3-B student; heiress of the Takagi conglomerate (高城財閥)",
+   "personality": "Proud, elegant, thinks money solves most things; ojou-sama speech",
+   "origin": "Sotsugyou",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/卒業_〜Graduation〜",
+    "https://ja.wikipedia.org/wiki/卒業_(ゲーム)"
+   ],
+   "speech": "Refined, haughty"
+  },
+  {
+   "jp": "中本静",
+   "reading": "なかもと しずか",
+   "en": "Shizuka Nakamoto",
+   "short": "Shizuka",
+   "gender": "female",
+   "gender_evidence": "heroine; wiki profile",
+   "role": "Seika Girls' 3-B student; top grades but frail, often absent; wears glasses",
+   "personality": "Gentle, polite, intellectual",
+   "origin": "Sotsugyou",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/卒業_〜Graduation〜",
+    "https://ja.wikipedia.org/wiki/卒業_(ゲーム)"
+   ]
+  },
+  {
+   "jp": "石橋美佐子",
+   "reading": "いしばし みさこ",
+   "en": "Misako Ishibashi",
+   "short": "Misako",
+   "gender": "female",
+   "gender_evidence": "heroine; wiki profile",
+   "role": "Seika Girls' student council vice president (2nd year) (self-introduction: 清華女子高校生徒会副会長, SJ001.MSG#1.1)",
+   "personality": "Strait-laced, very proper, inflexible; classmates call her a stick-in-the-mud",
+   "origin": "Sotsugyou II",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/卒業II_〜Neo_Generation〜",
+    "https://ja.wikipedia.org/wiki/卒業_(ゲーム)"
+   ]
+  },
+  {
+   "jp": "犬塚さおり",
+   "reading": "いぬづか さおり",
+   "en": "Saori Inuzuka",
+   "short": "Saori",
+   "gender": "female",
+   "gender_evidence": "heroine; wiki profile",
+   "role": "Seika Girls' 2nd-year student from Osaka",
+   "personality": "Gambler type, always carries dice; Kansai dialect (や, はん)",
+   "origin": "Sotsugyou II",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/卒業II_〜Neo_Generation〜",
+    "https://ja.wikipedia.org/wiki/卒業_(ゲーム)"
+   ],
+   "speech": "Kansai dialect -> render with a light casual flavor, no fake accent spelling"
+  },
+  {
+   "jp": "シンディ桜井",
+   "reading": "シンディ さくらい",
+   "en": "Cindy Sakurai",
+   "short": "Cindy",
+   "gender": "female",
+   "gender_evidence": "heroine; wiki profile",
+   "role": "Seika Girls' 2nd-year student; third-generation Japanese-Brazilian returnee",
+   "personality": "Energetic, forward, loose with rules; mixes English into shaky Japanese",
+   "origin": "Sotsugyou II",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/卒業II_〜Neo_Generation〜",
+    "https://ja.wikipedia.org/wiki/卒業_(ゲーム)"
+   ]
+  },
+  {
+   "jp": "谷由利佳",
+   "reading": "たに ゆりか",
+   "en": "Yurika Tani",
+   "short": "Yurika",
+   "gender": "female",
+   "gender_evidence": "heroine; wiki profile",
+   "role": "Seika Girls' 2nd-year student; family runs a French restaurant; baby sister Erika",
+   "personality": "Hyper, trouble-maker, cheerful, honest, childish",
+   "origin": "Sotsugyou II",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/卒業II_〜Neo_Generation〜",
+    "https://ja.wikipedia.org/wiki/卒業_(ゲーム)"
+   ]
+  },
+  {
+   "jp": "安田舞奈",
+   "reading": "やすだ まいな",
+   "en": "Maina Yasuda",
+   "short": "Maina",
+   "gender": "female",
+   "gender_evidence": "heroine; wiki profile",
+   "role": "Seika Girls' 2nd-year student; sheltered daughter of artist parents | Has a relative she calls 修兄さま \"Big Brother Osamu\" (SE085A#11.10); relation to Osamu Hamada unconfirmed.",
+   "personality": "Dreamy, calm, no common sense; occult/sixth sense",
+   "origin": "Sotsugyou II",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/卒業II_〜Neo_Generation〜",
+    "https://ja.wikipedia.org/wiki/卒業_(ゲーム)"
+   ]
+  },
+  {
+   "jp": "西川真樹",
+   "reading": "にしかわ まき",
+   "en": "Maki Nishikawa",
+   "short": "Maki",
+   "gender": "female",
+   "gender_evidence": "heroine; wiki profile",
+   "role": "Crossworld heroine, 18; Fred calls her マキ",
+   "personality": "Harsh-tongued, cool loner with a lonely side; sings, plays harmonica",
+   "origin": "Crossworld",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/卒業_(ゲーム)"
+   ]
+  },
+  {
+   "jp": "横山めぐみ",
+   "reading": "よこやま めぐみ",
+   "en": "Megumi Yokoyama",
+   "short": "Megumi",
+   "gender": "female",
+   "gender_evidence": "heroine; wiki profile",
+   "role": "Crossworld heroine, 17; shrine maiden at her grandfather's shrine",
+   "personality": "(not stated on wiki; check corpus)",
+   "origin": "Crossworld",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/卒業_(ゲーム)"
+   ]
+  },
+  {
+   "jp": "上条蒼一",
+   "reading": "かみじょう そういち (reading not on wiki; standard)",
+   "en": "Soichi Kamijo",
+   "short": "Kamijo",
+   "gender": "male",
+   "gender_evidence": "called おじさん / おっさん (uncle) in corpus",
+   "role": "Hayato's uncle (叔父キ); owner of the outdoor shop Fieldscape; adventurer; dreams of flying a hot-air balloon",
+   "personality": "Laid-back, adventurous",
+   "origin": "Crossworld",
+   "sources": [
+    "corpus SM060.MSG#8.0, SC087A.MSG#0.4"
+   ],
+   "address": "Hayato calls him 叔父キ (\"Unc\") / 上条のおっさん"
+  },
+  {
+   "jp": "司馬",
+   "reading": "しば (reading not on wiki)",
+   "en": "Dr. Shiba",
+   "short": "Shiba",
+   "gender": "not stated",
+   "gender_evidence": "—",
+   "role": "Director (院長) of Shiba Clinic in Sakuramachi; Kamijo's senior; drives a Citroen 2CV; young and capable",
+   "personality": "Joking, kind",
+   "origin": "Crossworld",
+   "sources": [
+    "corpus SBG_F01A, SA022A, SM065"
+   ],
+   "note_for_translators": "Gender not stated: use \"Dr. Shiba\" / \"the director\", avoid he/she."
+  },
+  {
+   "jp": "赤城圭二郎",
+   "reading": "あかぎ けいじろう (reading not on wiki)",
+   "en": "Keijiro Akagi",
+   "short": "Akagi",
+   "gender": "male",
+   "gender_evidence": "corpus: 私は…赤城圭二郎というものだ spoken by speaker 男 (Man)",
+   "role": "Seika Girls' discipline teacher (math)",
+   "personality": "Stern lecturer; long sermons",
+   "origin": "Sotsugyou series",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/卒業_〜Graduation〜",
+    "https://ja.wikipedia.org/wiki/卒業_(ゲーム)",
+    "corpus SM021.MSG#1.3"
+   ]
+  },
+  {
+   "jp": "保科誠一",
+   "reading": "ほしな せいいち (reading not on wiki)",
+   "en": "Seiichi Hoshina",
+   "short": "Hoshina",
+   "gender": "male",
+   "gender_evidence": "introduces himself while labelled 男 (Man) in corpus SM017",
+   "role": "New mayor of Yokohama; drives redevelopment",
+   "personality": "Friendly, idealistic",
+   "origin": "Crossworld",
+   "sources": [
+    "corpus SM017"
+   ]
+  },
+  {
+   "jp": "井上昌弘",
+   "reading": "いのうえ まさひろ (reading not on wiki)",
+   "en": "Masahiro Inoue",
+   "short": "Inoue",
+   "gender": "not stated",
+   "gender_evidence": "—",
+   "role": "Talent scout chasing Maina",
+   "personality": "Pushy",
+   "origin": "Crossworld",
+   "sources": [
+    "corpus SM004-SM007, SK011"
+   ]
+  },
+  {
+   "jp": "横山貞兼",
+   "reading": "よこやま さだかね (reading not on wiki)",
+   "en": "Sadakane Yokoyama",
+   "short": "Sadakane",
+   "gender": "male",
+   "gender_evidence": "introduces himself as 宮司 while labelled 男 (Man); Megumi's grandfather per wiki",
+   "role": "Chief priest of the shrine; Megumi's grandfather",
+   "personality": "Gruff old man speech (わし, じゃ)",
+   "origin": "Crossworld",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/卒業_(ゲーム)",
+    "corpus SM008.MSG#0.3"
+   ]
+  },
+  {
+   "jp": "龍",
+   "reading": "りゅう (reading not on wiki)",
+   "en": "Ryu",
+   "short": "Ryu",
+   "gender": "male",
+   "gender_evidence": "younger brother of Megumi (姉貴 / 兄貴 kinship terms, SG094A)",
+   "role": "Hayato's old best friend turned rival; attends Seiryu High; has an older sister (姉貴) | Megumi Yokoyama's younger brother (calls her 姉貴, SG094A; Megumi mentions a younger brother SG082A/SG085A).",
+   "personality": "Tough talker (俺, ぜ)",
+   "origin": "Crossworld",
+   "sources": [
+    "corpus SG094A"
+   ]
+  },
+  {
+   "jp": "フレッド",
+   "reading": "フレッド",
+   "en": "Fred Verhoeven",
+   "short": "Fred",
+   "gender": "male",
+   "gender_evidence": "uses 俺 (corpus SF084A, batch 025); surname バーホーベン in SF086A#24.0",
+   "role": "U.S. Navy sailor who pursues Maki",
+   "personality": "Cocky; mixes English (ヘーイ, ホワッツ)",
+   "origin": "Crossworld",
+   "sources": [
+    "corpus SF084A"
+   ]
+  },
+  {
+   "jp": "浜田修",
+   "reading": "はまだ おさむ (reading not on wiki)",
+   "en": "Osamu Hamada",
+   "short": "Osamu",
+   "gender": "not stated",
+   "gender_evidence": "—",
+   "role": "Japanese F1 driver at Ono Racing",
+   "personality": "Calm",
+   "origin": "Crossworld",
+   "sources": [
+    "corpus SD021A.MSG#18.3, SM010"
+   ]
+  },
+  {
+   "jp": "シンゴ",
+   "reading": "シンゴ",
+   "en": "Shingo",
+   "short": "Shingo",
+   "gender": "not stated",
+   "gender_evidence": "—",
+   "role": "Street punk, leader of Akira and Hiroshi",
+   "personality": "",
+   "origin": "Crossworld",
+   "sources": [
+    "corpus SG083A, SM088"
+   ]
+  },
+  {
+   "jp": "アキラ",
+   "reading": "アキラ",
+   "en": "Akira",
+   "short": "Akira",
+   "gender": "not stated",
+   "gender_evidence": "—",
+   "role": "Street punk",
+   "personality": "",
+   "origin": "Crossworld",
+   "sources": [
+    "corpus SG083A"
+   ]
+  },
+  {
+   "jp": "ヒロシ",
+   "reading": "ヒロシ",
+   "en": "Hiroshi",
+   "short": "Hiroshi",
+   "gender": "not stated",
+   "gender_evidence": "—",
+   "role": "Street punk",
+   "personality": "",
+   "origin": "Crossworld",
+   "sources": [
+    "corpus SG083A"
+   ]
+  }
+ ]
+}

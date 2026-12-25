@@ -1,0 +1,376 @@
+{
+ "file": "SC000A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC000A.MSG#0.0",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#0.1",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#0.2",
+   "en": "Maybe you're the one who was flying paper airplanes?",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#0.3",
+   "en": "What's this? All of a sudden?",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#1.0",
+   "en": "She seems like a really lively girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#1.1",
+   "en": "I wonder how old she is.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#2.0",
+   "en": "She's looking at me with a kind of mischievous expression.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#2.1",
+   "en": "...What is it? I'm curious.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#2.2",
+   "en": "And what could she be hiding in the hand behind her back?",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#3.0",
+   "en": "Do I know a girl like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#3.1",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#3.2",
+   "en": "Nope. I can't remember.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#3.3",
+   "en": "I get it!",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#3.4",
+   "en": "It's a TV show or something.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#3.5",
+   "en": "They have a cute girl talk to me out of nowhere to fluster a healthy young guy. That's their plan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#3.6",
+   "en": "What are you looking around for?",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#3.7",
+   "en": "I'm looking for the camera.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#3.8",
+   "en": "Where is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#3.9",
+   "en": "...Doesn't seem to be a staged show.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#4.0",
+   "en": "It's a cute outfit with lots of frills.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#5.0",
+   "en": "You don't even see this kind of outfit in girls' manga these days.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#6.0",
+   "en": "Where does she even buy those?",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#6.1",
+   "en": "Clothes like that must be expensive.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#7.0",
+   "en": "Her hair is gathered on both sides.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#7.1",
+   "en": "How should I describe this hairstyle?",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#7.2",
+   "en": "Double side ponytail!",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#7.3",
+   "en": "The double side part is fine, but they're not ponytails, so that's wrong.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#8.0",
+   "en": "Let's see... I'll call it the Side Spiral.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#8.1",
+   "en": "Or else, the Rolling Tail.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#8.2",
+   "en": "Sounds like the name of a special move.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#9.0",
+   "en": "Hmm...",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#9.1",
+   "en": "They spiral beautifully on both sides.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#9.2",
+   "en": "If you straightened them out, they might reach the ground.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#10.0",
+   "en": "Hey, hey, did you fly this paper airplane?",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#10.1",
+   "en": "Yeah, I did.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#10.2",
+   "en": "It flies really well, this paper airplane.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#10.3",
+   "en": "Sure does. This paper airplane is the culmination of all my research.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#10.4",
+   "en": "Wow, you're so smart!",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#10.5",
+   "en": "No, not really.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#11.0",
+   "en": "Why did you talk to me?",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#11.1",
+   "en": "Um, because I wanted this paper airplane.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#11.2",
+   "en": "You could have just taken it without saying anything.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#11.3",
+   "en": "Then I'd be a thief! I have to hear the owner say \"Okay, you can have it\" first.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#11.4",
+   "en": "If that's all it takes, you can have as many as you want.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#11.5",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#11.6",
+   "en": "But...",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#11.7",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#11.8",
+   "en": "There's a condition.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#11.9",
+   "en": "I don't like hard stuff.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#11.10",
+   "en": "It's easy. Could you tell me your name?",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#11.11",
+   "en": "My name?",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#11.12",
+   "en": "Is that a no?",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#11.13",
+   "en": "Nope. That's totally okay!",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#11.14",
+   "en": "I'm Hayato Shinjo. I'm staying at a shop called Fieldscape in Shin-Motomachi.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#11.15",
+   "en": "Mami's... Mami!",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#11.16",
+   "en": "Mami?",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#12.0",
+   "en": "Mami, that's me! And you know what? Mami's a third-year at the famous Seika Girls' High School!",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#12.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#12.2",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#12.3",
+   "en": "She doesn't look my age.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#12.4",
+   "en": "Aw, you can't just go speechless because Mami's so cute!",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#12.5",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#12.6",
+   "en": "Hey, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#12.7",
+   "en": "S-Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#12.8",
+   "en": "Because you're Shinjo, Mami shortened it to Shin-chan. Is that bad?",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#12.9",
+   "en": "Not bad exactly... Oh well, whatever.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#12.10",
+   "en": "Then, Shin-chan, can Mami have this paper airplane?",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#12.11",
+   "en": "As promised, it's yours.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#12.12",
+   "en": "Yay! Then Mami's gonna go fly it right now!",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#13.0",
+   "en": "Mami Shimura, huh. What a fun girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#13.1",
+   "en": "Now, let's head back to my room and write up the flight data.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#14.0",
+   "en": "Phew... I guess that's about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#14.1",
+   "en": "Huh... two hours have already gone by.",
+   "status": "edited"
+  },
+  {
+   "id": "SC000A.MSG#14.2",
+   "en": "It takes a lot more time than I thought.",
+   "status": "edited"
+  }
+ ]
+}

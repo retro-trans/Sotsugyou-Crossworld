@@ -1,0 +1,36 @@
+{
+ "file": "SJ071.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SJ071.MSG#0.0",
+   "en": "Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ071.MSG#0.1",
+   "en": "Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ071.MSG#0.2",
+   "en": "Even during summer vacation, loitering around the school is not something I'd call a good idea.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ071.MSG#0.3",
+   "en": "Thanks for the advice.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ071.MSG#0.4",
+   "en": "Well then, excuse me.",
+   "status": "edited"
+  },
+  {
+   "id": "SJ071.MSG#1.0",
+   "en": "Maybe I should get going too.",
+   "status": "edited"
+  }
+ ]
+}

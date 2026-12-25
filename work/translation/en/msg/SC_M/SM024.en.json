@@ -1,0 +1,256 @@
+{
+ "file": "SM024.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM024.MSG#0.0",
+   "en": "Chinatown. At this hour, it's packed.",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#0.1",
+   "en": "I see. If it's that packed, why not go home for today?",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#1.0",
+   "en": "It's you. You're the discipline teacher at Seika, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#1.1",
+   "en": "Yes, Keijiro Akagi. By the way, Hayato Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#1.2",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#1.3",
+   "en": "Which restaurants in Chinatown are good?",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#1.4",
+   "en": "Yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#2.0",
+   "en": "So many people. Chinatown at this hour really might be hell.",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#2.1",
+   "en": "Ow, ow ow ow! You stepped on my foot, how rude!",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#2.2",
+   "en": "What is he doing? And I have to walk around with this guy? What a pain.",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#3.0",
+   "en": "People, people, people. But I guess this energy is what Chinatown is all about.",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#3.1",
+   "en": "I've had my fill of the energy. Shinjo, let's go inside somewhere, shall we?",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#3.2",
+   "en": "Old people, honestly...",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#4.0",
+   "en": "Oh? Look at that, roast pork! Looks delicious!",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#4.1",
+   "en": "Stop gawking at the storefront and do something! At this rate, I'll be turned into paste before I ever eat Chinese food!",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#4.2",
+   "en": "You're exaggerating. Fine, let's go into that alley.",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#5.0",
+   "en": "Want to eat a pork bun, Mr. Akagi?",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#5.1",
+   "en": "Mmmgh.",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#5.2",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#5.3",
+   "en": "I feel sick...",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#5.4",
+   "en": "Geez. Did the crowd get to you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#5.5",
+   "en": "It seems... so...",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#6.0",
+   "en": "If you're not feeling well, eating a pork bun is out of the question for now.",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#6.1",
+   "en": "Gr, grr... To think this would happen to me, Keijiro Akagi...",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#6.2",
+   "en": "It can't be helped, right? There's a good breeze here, so rest for a while.",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#6.3",
+   "en": "Sorry... I'd be uneasy if you went too far. I can see about six street stalls. Go browse around there.",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#7.0",
+   "en": "I feel much better. Thank you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#7.1",
+   "en": "Don't mention it. We help each other out when we're in trouble.",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#7.2",
+   "en": "I may have misjudged you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#7.3",
+   "en": "What are you saying, you old coot? I'm a playboy paper-airplane boy who leads Seika students astray, remember?",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#7.4",
+   "en": "Heh heh... Then I'll go on disciplining you strictly, as before.",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#7.5",
+   "en": "Yeah, bring it on.",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#8.0",
+   "en": "Those pork buns look delicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#9.0",
+   "en": "Oh? They're selling soup dumplings here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#10.0",
+   "en": "Too many choices. What should I eat?",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#11.0",
+   "en": "He must be stressed out, too. It looks like fatigue has built up.",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#12.0",
+   "en": "Maybe he's pushing himself harder than I thought. Well, sparring with me probably gives him energy, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#13.0",
+   "en": "Hey, Mr. Akagi. Are you all right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#13.1",
+   "en": "Ugh, this heat is unbearable.",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#14.0",
+   "en": "Shouldn't you go home?",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#14.1",
+   "en": "Not until I eat one of those pork buns at the street stall...",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#15.0",
+   "en": "Get it together, Mr. Discipline Teacher.",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#15.1",
+   "en": "Gr, if only I were in better shape, I wouldn't have to endure this humiliation...",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#16.0",
+   "en": "Now, where should I go?",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#17.0",
+   "en": "There you are, Red Head!",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#17.1",
+   "en": "How rude! I only dyed it to understand the hearts of young people.",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#17.2",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#17.3",
+   "en": "What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#17.4",
+   "en": "Isn't it to cover up gray hair?",
+   "status": "edited"
+  },
+  {
+   "id": "SM024.MSG#17.5",
+   "en": "Grr...",
+   "status": "edited"
+  }
+ ]
+}

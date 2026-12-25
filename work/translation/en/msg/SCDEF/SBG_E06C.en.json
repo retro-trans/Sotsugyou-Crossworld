@@ -1,0 +1,86 @@
+{
+ "file": "SBG_E06C.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_E06C.MSG#0.0",
+   "en": "What a great atmosphere. It's calm, but not frumpy.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06C.MSG#1.0",
+   "en": "The consistent wood grain is really soothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06C.MSG#2.0",
+   "en": "msg",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06C.MSG#3.0",
+   "en": "Oh, there's a painting. A Gothic-style portrait.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06C.MSG#4.0",
+   "en": "The one over there is modern art, like you'd see in New York. It's just overlapping triangles, so why is it so captivating?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06C.MSG#5.0",
+   "en": "The other one's Art Nouveau. That's Alphonse Mucha.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06C.MSG#6.0",
+   "en": "It's polished and gleaming. Refined in a way that feels good.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06C.MSG#7.0",
+   "en": "Usually, a shop interior that goes for refinement is pretentious, but when it gets this far, I can't say a word. It's on another level.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06C.MSG#8.0",
+   "en": "That calm beige tablecloth is a killer.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06C.MSG#8.1",
+   "en": "Uh-oh, it's so appealing I'm starting not to want to go home.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06C.MSG#9.0",
+   "en": "There's a surprising number of them.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06C.MSG#10.0",
+   "en": "Oh, there it is. Coffee's got to be espresso, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06C.MSG#11.0",
+   "en": "Isn't that a steam-type espresso machine over there? Did they import it from Italy? That's the real deal.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06C.MSG#12.0",
+   "en": "Excuse me, one espresso, please.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06C.MSG#12.1",
+   "en": "Certainly.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06C.MSG#13.0",
+   "en": "Mmm, what a great aroma. This makes the trip worth it.",
+   "status": "edited"
+  }
+ ]
+}

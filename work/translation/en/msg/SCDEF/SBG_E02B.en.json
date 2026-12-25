@@ -1,0 +1,66 @@
+{
+ "file": "SBG_E02B.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_E02B.MSG#0.0",
+   "en": "Coming to a deserted place like this, what are you planning to do?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E02B.MSG#1.0",
+   "en": "It's the back of the shrine, where even the moonlight doesn't reach.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E02B.MSG#2.0",
+   "en": "There are a lot of thick-trunked trees.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E02B.MSG#3.0",
+   "en": "Apparently this wood has protected the shrine from the sea breeze for ages.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E02B.MSG#4.0",
+   "en": "What am I doing here in the middle of the night?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E02B.MSG#5.0",
+   "en": "A shrine at night is deserted enough already, and I even went around to the back...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E02B.MSG#6.0",
+   "en": "...Maybe I should just go home...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E02B.MSG#7.0",
+   "en": "I bet she cleans back here, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E02B.MSG#8.0",
+   "en": "Handling all the housework and the shrine maiden duties on top of that...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E02B.MSG#9.0",
+   "en": "She probably doesn't even have time to catch her breath.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E02B.MSG#10.0",
+   "en": "Isn't there something I can do for her...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E02B.MSG#11.0",
+   "en": "Yeah, I'm going home.",
+   "status": "edited"
+  }
+ ]
+}

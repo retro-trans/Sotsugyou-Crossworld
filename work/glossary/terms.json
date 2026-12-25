@@ -1,0 +1,312 @@
+[
+ {
+  "jp": "清華女子高校",
+  "en": "Seika Girls' High School",
+  "note": "Catholic girls' high school, Naka Ward, Yokohama; class 3-B (Sotsugyou cast), 2nd years (Sotsugyou II cast)"
+ },
+ {
+  "jp": "誠龍高校",
+  "en": "Seiryu High School",
+  "note": "Boys' boarding school across the station; Ryu attends"
+ },
+ {
+  "jp": "フィールドスケイプ",
+  "en": "Fieldscape",
+  "note": "Kamijo's outdoor-gear shop where Hayato stays"
+ },
+ {
+  "jp": "新元町",
+  "en": "Shin-Motomachi",
+  "note": "Neighborhood of Fieldscape"
+ },
+ {
+  "jp": "桜町",
+  "en": "Sakuramachi",
+  "note": "Neighborhood with Shiba Clinic"
+ },
+ {
+  "jp": "栄町",
+  "en": "Sakaemachi",
+  "note": "Neighborhood (jazz cafe)"
+ },
+ {
+  "jp": "司馬クリニック",
+  "en": "Shiba Clinic",
+  "note": ""
+ },
+ {
+  "jp": "横浜市中区",
+  "en": "Naka Ward, Yokohama",
+  "note": ""
+ },
+ {
+  "jp": "高城財閥",
+  "en": "the Takagi Group",
+  "note": "Reiko's family conglomerate"
+ },
+ {
+  "jp": "叔父キ",
+  "en": "Unc / my uncle",
+  "note": "Hayato's casual name for Kamijo"
+ },
+ {
+  "jp": "紙飛行機",
+  "en": "paper airplane",
+  "note": "Recurring motif"
+ },
+ {
+  "jp": "熱気球",
+  "en": "hot-air balloon",
+  "note": "Kamijo's dream"
+ },
+ {
+  "jp": "オノ・レーシング",
+  "en": "Ono Racing",
+  "note": "F1 team"
+ },
+ {
+  "jp": "宮司",
+  "en": "chief priest",
+  "note": "Shinto shrine head (Sadakane)"
+ },
+ {
+  "jp": "巫女",
+  "en": "shrine maiden",
+  "note": "Megumi"
+ },
+ {
+  "jp": "看板娘",
+  "en": "poster girl",
+  "note": "Girl who draws customers to a shop"
+ },
+ {
+  "jp": "見る",
+  "en": "Look",
+  "note": "command menu"
+ },
+ {
+  "jp": "移動",
+  "en": "Move",
+  "note": "command menu"
+ },
+ {
+  "jp": "話す",
+  "en": "Talk",
+  "note": "command menu"
+ },
+ {
+  "jp": "他に行く",
+  "en": "Go elsewhere",
+  "note": "command menu"
+ },
+ {
+  "jp": "考える",
+  "en": "Think",
+  "note": "command menu"
+ },
+ {
+  "jp": "最初から",
+  "en": "New Game",
+  "note": "title menu"
+ },
+ {
+  "jp": "続きから",
+  "en": "Continue",
+  "note": "title menu"
+ },
+ {
+  "jp": "おまけ",
+  "en": "Extras",
+  "note": "title menu"
+ },
+ {
+  "jp": "本元町",
+  "en": "Honmotomachi",
+  "note": "neighborhood / station"
+ },
+ {
+  "jp": "黄昏刻",
+  "en": "Twilight",
+  "note": "bar/cafe in Sakaemachi (kernel place name uses the same)"
+ },
+ {
+  "jp": "新井モータース",
+  "en": "Arai Motors",
+  "note": "Kiyomi's family bike shop"
+ },
+ {
+  "jp": "ブルース横町",
+  "en": "Blues Alley",
+  "note": ""
+ },
+ {
+  "jp": "ブルーレーベル",
+  "en": "Blue Label",
+  "note": "shop"
+ },
+ {
+  "jp": "山ノ手",
+  "en": "Yamanote",
+  "note": ""
+ },
+ {
+  "jp": "桜町住区センター",
+  "en": "Sakuramachi Neighborhood Center",
+  "note": ""
+ },
+ {
+  "jp": "トランザム",
+  "en": "Trans Am",
+  "note": "car"
+ },
+ {
+  "jp": "アフリカツイン",
+  "en": "Africa Twin",
+  "note": "Honda motorcycle"
+ },
+ {
+  "jp": "ポインター",
+  "en": "Pointer",
+  "note": "vintage motorcycle (Shin Meiwa)"
+ },
+ {
+  "jp": "新明和",
+  "en": "Shin Meiwa",
+  "note": "maker"
+ },
+ {
+  "jp": "リラック",
+  "en": "Lilac",
+  "note": "shaft-drive motorcycle"
+ },
+ {
+  "jp": "限定解除",
+  "en": "big-bike license",
+  "note": ""
+ },
+ {
+  "jp": "桜町ショッピングモール",
+  "en": "Sakuramachi Shopping Mall",
+  "note": "kernel place name: Sakuramachi Mall (space limited)"
+ },
+ {
+  "jp": "五月雨神社",
+  "en": "Samidare Shrine",
+  "note": "Megumi's family shrine"
+ },
+ {
+  "jp": "本牧",
+  "en": "Honmoku",
+  "note": ""
+ },
+ {
+  "jp": "港の７番倉庫",
+  "en": "Warehouse 7",
+  "note": "at the port; balloon workshop"
+ },
+ {
+  "jp": "シルフィール",
+  "en": "Sylphide",
+  "note": "name of Kamijo's hot-air balloon"
+ },
+ {
+  "jp": "ツェヴェルブ",
+  "en": "Zwolf",
+  "note": "ice-cream chain (German \"twelve\")"
+ },
+ {
+  "jp": "システム５",
+  "en": "System 5",
+  "note": ""
+ },
+ {
+  "jp": "ベイブリッジ",
+  "en": "Bay Bridge",
+  "note": ""
+ },
+ {
+  "jp": "ハヤト・フライヤー３世",
+  "en": "Hayato Flyer III",
+  "note": "Hayato's paper airplane"
+ },
+ {
+  "jp": "司馬院長",
+  "en": "Dr. Shiba",
+  "note": ""
+ },
+ {
+  "jp": "長寿庵",
+  "en": "Choju-an",
+  "note": "Mika's family soba shop"
+ },
+ {
+  "jp": "黄金横町",
+  "en": "Golden Alley",
+  "note": ""
+ },
+ {
+  "jp": "菩久沙亜",
+  "en": "Boxer",
+  "note": "karaoke snack bar (ateji)"
+ },
+ {
+  "jp": "小丸坂",
+  "en": "Komarusaka",
+  "note": ""
+ },
+ {
+  "jp": "山ノ下",
+  "en": "Yamanoshita",
+  "note": ""
+ },
+ {
+  "jp": "ランドマーク",
+  "en": "Landmark Tower",
+  "note": ""
+ },
+ {
+  "jp": "ヒヒ島",
+  "en": "Hihi Island",
+  "note": ""
+ },
+ {
+  "jp": "赤石学園",
+  "en": "Akaishi Academy",
+  "note": "Ryu's school; 赤石 read Akaishi"
+ },
+ {
+  "jp": "桜亭",
+  "en": "Sakuratei",
+  "note": ""
+ },
+ {
+  "jp": "大黄帝",
+  "en": "Daikotei",
+  "note": "reading uncertain"
+ },
+ {
+  "jp": "ジュラシックパーラー",
+  "en": "Jurassic Parlor",
+  "note": ""
+ },
+ {
+  "jp": "中華飯店",
+  "en": "Chinese Restaurant",
+  "note": ""
+ },
+ {
+  "jp": "白いカラス",
+  "en": "White Crow",
+  "note": "Ryu's motorcycle nickname"
+ },
+ {
+  "jp": "シネマロージュ",
+  "en": "Cinema Rouge",
+  "note": "Movie theater in Honmotomachi (map list, half-width in the game)"
+ },
+ {
+  "jp": "スポーツグラフィックス",
+  "en": "Sports Graphics",
+  "note": "Shop on the Honmotomachi map"
+ }
+]

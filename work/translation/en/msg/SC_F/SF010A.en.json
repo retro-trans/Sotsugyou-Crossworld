@@ -1,0 +1,161 @@
+{
+ "file": "SF010A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF010A.MSG#0.0",
+   "en": "Hey, if it isn't Nishikawa.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#0.1",
+   "en": "Oh, it's you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#0.2",
+   "en": "Hot again today, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#0.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#1.0",
+   "en": "There's a nice breeze here.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#2.0",
+   "en": "Nishikawa's Trans Am is parked over there.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#2.1",
+   "en": "By the way, do you always get around by car, Nishikawa?",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#2.2",
+   "en": "...Is that a problem?",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#2.3",
+   "en": "Nope, not at all. I just couldn't picture you riding trains or buses.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#2.4",
+   "en": "...Moving around on a schedule somebody else made? No thanks.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#3.0",
+   "en": "The Bay Bridge really does look better at night.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#4.0",
+   "en": "Nishikawa's in her usual black leather driving getup.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#4.1",
+   "en": "That outfit really suits you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#4.2",
+   "en": "...Didn't I tell you I hate being stared at?",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#5.0",
+   "en": "...It'd be perfect if she'd smile at that.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#6.0",
+   "en": "What are you up to?",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#6.1",
+   "en": "...What are you doing, more like?",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#6.2",
+   "en": "Me? Just taking a walk.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#6.3",
+   "en": "Aren't you flying your paper airplanes?",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#6.4",
+   "en": "Not now. I'm sorting through the data on all the paper airplanes I've flown so far.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#6.5",
+   "en": "...Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#7.0",
+   "en": "You're asking about paper airplanes, so are you interested in my dream?",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#7.1",
+   "en": "W-where'd you get that idea? It's just...",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#7.2",
+   "en": "But?",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#7.3",
+   "en": "People who start something and quit right away, all talk, are the thing I hate most.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#7.4",
+   "en": "I'll fly for sure.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#7.5",
+   "en": "...Will you, though?",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#7.6",
+   "en": "No point saying more. I'll show you by actually flying, soon.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#7.7",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#8.0",
+   "en": "Well, I'm off.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010A.MSG#8.1",
+   "en": "...You don't have to announce it to me. Do whatever you want.",
+   "status": "edited"
+  }
+ ]
+}

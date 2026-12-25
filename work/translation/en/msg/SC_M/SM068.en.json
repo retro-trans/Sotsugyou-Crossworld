@@ -1,0 +1,401 @@
+{
+ "file": "SM068.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM068.MSG#0.0",
+   "en": "S-so this is... Unc's balloon...",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#0.1",
+   "en": "I'm going to fly into the sky in this thing...",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#0.2",
+   "en": "Huh, so this thing flies?",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#1.0",
+   "en": "Kiyomi? What the heck, so suddenly?",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#1.1",
+   "en": "Nah, I went to your place and Reiko told me you were here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#1.2",
+   "en": "So you came to see how it's going?",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#1.3",
+   "en": "Yeah, something like that. Huh, the burner runs on a gasoline engine?",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#1.4",
+   "en": "You seem interested.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#1.5",
+   "en": "A little.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#1.6",
+   "en": "Want to help out, then?",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#1.7",
+   "en": "Too bad. I've got stuff to do now.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#1.8",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#1.9",
+   "en": "Later. Make sure you finish it properly.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#2.0",
+   "en": "S-so this is... Unc's balloon...",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#2.1",
+   "en": "I'm going to fly into the sky in this thing...",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#2.2",
+   "en": "Hayato... are you here?",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#3.0",
+   "en": "Oh... Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#3.1",
+   "en": "Yeah. Wow, so this is a hot-air balloon!",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#3.2",
+   "en": "Is this your first time seeing one?",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#3.3",
+   "en": "It's the first time I've seen one this close up.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#3.4",
+   "en": "Well, I guess that's normal.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#3.5",
+   "en": "Are all the parts here?",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#3.6",
+   "en": "The most important thing is missing.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#3.7",
+   "en": "What is it? What's missing?",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#3.8",
+   "en": "The gas cylinder for flying... I've ordered it as a rush job, but I don't know if it'll make it in time for the contest...",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#3.9",
+   "en": "Hey, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#3.10",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#3.11",
+   "en": "Could you leave it to Yurika?",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#3.12",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#3.13",
+   "en": "I'll make sure the cylinder gets here in time, for sure.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#3.14",
+   "en": "Are you sure?",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#3.15",
+   "en": "Yeah. I know somebody who can help.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#3.16",
+   "en": "Okay then, I'm counting on you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#3.17",
+   "en": "If that's settled, I have to arrange it right away. See you, Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#3.18",
+   "en": "Hey, you're leaving already?",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#3.19",
+   "en": "They say there's no time like the present, right? Bye-bye!",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#4.0",
+   "en": "S-so this is... Unc's balloon...",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#4.1",
+   "en": "I'm going to fly into the sky in this thing...",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#4.2",
+   "en": "Wow, so this will become a hot-air balloon!",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#5.0",
+   "en": "Maina? What are you doing here?",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#5.1",
+   "en": "I heard from Mr. Kamijo that you'd be here, so I came.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#5.2",
+   "en": "That blabbermouth bear...",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#5.3",
+   "en": "But now your dream is going to come true, Hayato, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#5.4",
+   "en": "Yeah, it'll still take some work to finish, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#5.5",
+   "en": "Um...",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#5.6",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#5.7",
+   "en": "May I see the blueprints?",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#5.8",
+   "en": "Sure. Here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#5.9",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#5.10",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#5.11",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#5.12",
+   "en": "What's going on... she's looking at them so seriously.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#5.13",
+   "en": "Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#5.14",
+   "en": "Yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#5.15",
+   "en": "May I borrow these blueprints?",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#5.16",
+   "en": "Yeah, sure. That's a copy.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#5.17",
+   "en": "Thank you very much.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#5.18",
+   "en": "What are you going to do with them?",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#5.19",
+   "en": "...I'll come to talk with you about it later, so could you keep it a secret until then...? Would that be all right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#5.20",
+   "en": "Well, if you say so, Maina, I don't mind.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#5.21",
+   "en": "Thank you, Hayato. I'll excuse myself for today.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#5.22",
+   "en": "Huh, you're leaving already?",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#5.23",
+   "en": "Yes. I'm going straight home to pore over the blueprints.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#6.0",
+   "en": "S-so this is... Unc's balloon...",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#6.1",
+   "en": "I'm going to fly into the sky in this thing...",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#6.2",
+   "en": "Huh, the warehouse is open for once, so I figured it was you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#7.0",
+   "en": "Maki? You show up out of nowhere and that's what you say?",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#7.1",
+   "en": "So these are the parts of a hot-air balloon.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#7.2",
+   "en": "Are you impressed?",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#7.3",
+   "en": "It looks like a summer vacation craft project.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#7.4",
+   "en": "Hey, hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#7.5",
+   "en": "Do you have enough people to put it together?",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#7.6",
+   "en": "Honestly, I could use some help.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#7.7",
+   "en": "Want me to ask around? I'll bring someone who looks good at this kind of thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#7.8",
+   "en": "Really? That'd be a big help.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#7.9",
+   "en": "Then I'll get in touch right away.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#7.10",
+   "en": "Thanks, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#7.11",
+   "en": "...It's nothing to thank me for.",
+   "status": "edited"
+  },
+  {
+   "id": "SM068.MSG#8.0",
+   "en": "Maki was embarrassed... she's got a cute side.",
+   "status": "edited"
+  }
+ ]
+}

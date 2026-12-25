@@ -1,0 +1,206 @@
+{
+ "file": "SD015A.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD015A.MSG#0.0",
+   "en": "The shopping street around here may look new, but it actually has a very long history.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#0.1",
+   "en": "For example, the sign on the greengrocer in front of me says it was founded in 1897.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#0.2",
+   "en": "Still... there are hardly any customers.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#0.3",
+   "en": "Are they losing customers to the Sakuramachi Shopping Mall, after all?",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#0.4",
+   "en": "Huh? Yurika's here.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#1.0",
+   "en": "Right, I didn't come here to shop anyway... Better go somewhere else.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#2.0",
+   "en": "Yurika's there.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#2.1",
+   "en": "She's sweating but shopping hard.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#2.2",
+   "en": "She's picking out each item carefully.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#3.0",
+   "en": "Yurika is right in front of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#3.1",
+   "en": "There's nothing else here but shoppers and a bustling, motley shopping street.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#4.0",
+   "en": "Yurika is scrutinizing the vegetables with all her might.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#4.1",
+   "en": "There's a big shopping basket at her feet.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#5.0",
+   "en": "She still doesn't seem to have noticed me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#5.1",
+   "en": "Or is she too busy for that?",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#6.0",
+   "en": "What's going on?",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#6.1",
+   "en": "Shopping at a time like this...",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#6.2",
+   "en": "Did they run out of ingredients or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#7.0",
+   "en": "Helping out the family business, how admirable.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#8.0",
+   "en": "Maybe I'll talk to her.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#9.0",
+   "en": "It's less than usual.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#9.1",
+   "en": "Maybe it's not for the restaurant.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#10.0",
+   "en": "It's full of ingredients Yurika carefully selected.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#10.1",
+   "en": "I bet this will turn into some delicious dish.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#11.0",
+   "en": "Even at a glance, the vegetables have a different shine.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#11.1",
+   "en": "It proves she picks good stuff.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#12.0",
+   "en": "Oh, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#13.0",
+   "en": "Hey. Shopping at this hour, that's rare.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#13.1",
+   "en": "Oh, this? Papa miscalculated how many ingredients we needed.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#13.2",
+   "en": "So it's an emergency supply run.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#13.3",
+   "en": "That's right.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#14.0",
+   "en": "Still, you always buy a ton.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#14.1",
+   "en": "I know! Even with this much, we run out.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#14.2",
+   "en": "Which means business is booming.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#14.3",
+   "en": "That's why I have to hurry back home.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#14.4",
+   "en": "Then there's no time to chat.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#14.5",
+   "en": "Oh no! Is it that late already?!",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#14.6",
+   "en": "Huh? What?",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#14.7",
+   "en": "Okay, see you later, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015A.MSG#15.0",
+   "en": "Right, I didn't come here to shop anyway... I should go somewhere else.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,401 @@
+{
+ "file": "SM030.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM030.MSG#0.0",
+   "en": "Hello, is anybody here?",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#0.1",
+   "en": "Hm, you need something? Machine giving you trouble?",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#1.0",
+   "en": "No, that's not it. I just stopped by to take a look.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#1.1",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#1.2",
+   "en": "Did I make him mad...?",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#1.3",
+   "en": "With a face like that, you're not here for my daughter. That idiot girl is probably at the circuit right now, or sleeping it off somewhere on the pier.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#2.0",
+   "en": "He's the classic grumpy craftsman type.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#2.1",
+   "en": "He gives off a real mechanic vibe.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#2.2",
+   "en": "If your bike was in really bad shape, I bet he'd take care of it even if you brought it in after closing time.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#3.0",
+   "en": "He must have been quite the hellraiser when he was young.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#3.1",
+   "en": "And he's got a past he can't tell anyone about, I bet.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#3.2",
+   "en": "So cool...",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#4.0",
+   "en": "I'd better stop staring. I'm not in that crowd.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#5.0",
+   "en": "It feels kind of deserted in here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#6.0",
+   "en": "I don't see any bikes that look like they're for sale.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#7.0",
+   "en": "An idiot girl?",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#7.1",
+   "en": "Her name's Kiyomi, but she hasn't turned out anything like it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#7.2",
+   "en": "What kind of girl is she?",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#7.3",
+   "en": "She loves bikes, probably takes after me. Then again, maybe it's because I raised her all by myself.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#8.0",
+   "en": "No point standing around making small talk with this old guy.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#9.0",
+   "en": "Well, I'd better get going.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#9.1",
+   "en": "Yeah, watch out for cars, kid.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#10.0",
+   "en": "Hello, is anybody here?",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#10.1",
+   "en": "Hm, you need something? Machine giving you trouble?",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#11.0",
+   "en": "Is Kiyomi here?",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#11.1",
+   "en": "That idiot girl is probably at the circuit right now, or sleeping it off somewhere on the pier.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#12.0",
+   "en": "He's the classic grumpy craftsman type.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#12.1",
+   "en": "He gives off a real mechanic vibe.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#12.2",
+   "en": "If your bike was in really bad shape, I bet he'd take care of it even if you brought it in after closing time.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#13.0",
+   "en": "He must have been quite the hellraiser when he was young.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#13.1",
+   "en": "And he's got a past he can't tell anyone about, I bet.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#13.2",
+   "en": "So cool...",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#14.0",
+   "en": "So Kiyomi takes after her mother.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#14.1",
+   "en": "I wonder if she got her personality from her dad?",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#14.2",
+   "en": "I'd better stop staring. I'm not in that crowd.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#15.0",
+   "en": "It feels kind of deserted in here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#16.0",
+   "en": "I don't see any bikes that look like they're for sale.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#17.0",
+   "en": "By the way, is Kiyomi around?",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#17.1",
+   "en": "What's this? You're here for Kiyomi, too?",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#17.2",
+   "en": "No, definitely not like that...",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#17.3",
+   "en": "No need to hide it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#17.4",
+   "en": "Ha ha ha...",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#17.5",
+   "en": "You should be honest. Especially when you're seeing a woman.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#17.6",
+   "en": "Thanks for the advice.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#18.0",
+   "en": "My daughter is no pushover, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#18.1",
+   "en": "I'll keep that in mind.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#19.0",
+   "en": "Well, I'd better get going.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#19.1",
+   "en": "Yeah, watch out for cars, kid.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#20.0",
+   "en": "Hello, is anybody here?",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#21.0",
+   "en": "Well, look who's back.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#21.1",
+   "en": "Is Kiyomi in?",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#21.2",
+   "en": "That idiot girl is probably wandering around somewhere...",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#22.0",
+   "en": "He's the classic grumpy craftsman type.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#22.1",
+   "en": "He gives off a real mechanic vibe.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#22.2",
+   "en": "If your bike was in really bad shape, I bet he'd take care of it even if you brought it in after closing time.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#22.3",
+   "en": "I wonder if this is Kiyomi's type.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#23.0",
+   "en": "He must have been quite the hellraiser when he was young.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#23.1",
+   "en": "And he's got a past he can't tell anyone about, I bet.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#23.2",
+   "en": "So cool...",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#24.0",
+   "en": "So Kiyomi takes after her mother.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#24.1",
+   "en": "I wonder if she got her personality from her dad?",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#24.2",
+   "en": "I'd better stop staring. I'm not in that crowd.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#25.0",
+   "en": "It feels kind of deserted in here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#26.0",
+   "en": "I don't see any bikes that look like they're for sale.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#27.0",
+   "en": "What, Kiyomi's out?",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#27.1",
+   "en": "Too bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#27.2",
+   "en": "No, definitely not like that...",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#27.3",
+   "en": "No need to hide it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#27.4",
+   "en": "Ha ha ha...",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#27.5",
+   "en": "You should be honest. Especially when you're seeing a woman.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#27.6",
+   "en": "Thanks for the advice.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#28.0",
+   "en": "Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#28.1",
+   "en": "What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#28.2",
+   "en": "Take care of my daughter, will you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#28.3",
+   "en": "You can't just spring that on me...",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#28.4",
+   "en": "I'd trust you to handle our little hellion, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#28.5",
+   "en": "Come on, you're giving me way too much credit.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#29.0",
+   "en": "Well, I'd better get going.",
+   "status": "edited"
+  },
+  {
+   "id": "SM030.MSG#29.1",
+   "en": "Yeah, watch out for cars, kid.",
+   "status": "edited"
+  }
+ ]
+}

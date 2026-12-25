@@ -1,0 +1,266 @@
+{
+ "file": "SA021D.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA021D.MSG#0.0",
+   "en": "Yo, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#0.1",
+   "en": "Huh? What's up, Kiyomi?",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#0.2",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#0.3",
+   "en": "It's rare for you to come to a library, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#0.4",
+   "en": "I had something to look up.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#1.0",
+   "en": "The building towering in front of me is officially called the \"Sakuramachi Neighborhood Center.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#1.1",
+   "en": "The library is on the second floor.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#1.2",
+   "en": "They sometimes carry surprisingly specialized books.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#2.0",
+   "en": "The air conditioning inside is blasting.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#2.1",
+   "en": "It's kind of rough on people who can't stand artificial cold.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#2.2",
+   "en": "Isn't air conditioning that goes past cool and into freezing bad for your body?",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#3.0",
+   "en": "The inside uses an open atrium for a three-dimensional layout, so it's far bigger than it looks.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#3.1",
+   "en": "This layout is a lot like the Sakuramachi Shopping Mall, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#4.0",
+   "en": "The wind rushing through this courtyard feels really nice.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#4.1",
+   "en": "The feeling of wind running between my shirt and my skin... I could really refresh here.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#5.0",
+   "en": "The blue sky seen from here is a square sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#5.1",
+   "en": "A city sky shut in a frame called concrete... or so I like to say.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#6.0",
+   "en": "Yep, this courtyard really is a path for the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#7.0",
+   "en": "I wonder what genre of books Kiyomi reads.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#7.1",
+   "en": "...It must be motorcycle magazines.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#8.0",
+   "en": "The chest of her uniform is swelling in the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#8.1",
+   "en": "Wind isn't the only thing that fills a girl's heart. It's hope for tomorrow...",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#8.2",
+   "en": "Standing in front of the library makes me kind of a poet.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#9.0",
+   "en": "Did she come to read, maybe?",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#9.1",
+   "en": "There's a parking lot, so why didn't she come by bike?",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#10.0",
+   "en": "You're a big reader, aren't you, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#10.1",
+   "en": "Yep.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#10.2",
+   "en": "About how many books a month?",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#10.3",
+   "en": "Well, around five, I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#10.4",
+   "en": "Wow, that many?",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#10.5",
+   "en": "You've got to build up knowledge, not just your body.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#11.0",
+   "en": "Amazing. I could never do that.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#11.1",
+   "en": "No need to copy me. Kiyomi has her own strengths.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#11.2",
+   "en": "You're the only one who says that to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#12.0",
+   "en": "What did you come to look up, Kiyomi?",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#12.1",
+   "en": "Airplanes.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#12.2",
+   "en": "What?!",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#13.0",
+   "en": "Sorry for doing something that doesn't suit me.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#13.1",
+   "en": "That's not it at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#14.0",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#14.1",
+   "en": "What about you, Shinjo? Why'd you come?",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#14.2",
+   "en": "I came to feel the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#14.3",
+   "en": "This place does get a good breeze.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#15.0",
+   "en": "Well, guess I'd better get going.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#15.1",
+   "en": "Off to the circuit now?",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#16.0",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#16.1",
+   "en": "Post a good time.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#16.2",
+   "en": "You don't need to tell me. I will.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#17.0",
+   "en": "Well, I'm heading out.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#17.1",
+   "en": "Yeah, see you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#18.0",
+   "en": "Well, time to read a book.",
+   "status": "edited"
+  },
+  {
+   "id": "SA021D.MSG#18.1",
+   "en": "Later, Shinjo.",
+   "status": "edited"
+  }
+ ]
+}

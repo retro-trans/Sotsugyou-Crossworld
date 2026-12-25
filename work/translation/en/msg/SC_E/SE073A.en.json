@@ -1,0 +1,51 @@
+{
+ "file": "SE073A.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE073A.MSG#0.0",
+   "en": "Oh, Hayato, hello.",
+   "status": "edited"
+  },
+  {
+   "id": "SE073A.MSG#0.1",
+   "en": "Oh, are you going out?",
+   "status": "edited"
+  },
+  {
+   "id": "SE073A.MSG#0.2",
+   "en": "Yes. Shopping with Osamu.",
+   "status": "edited"
+  },
+  {
+   "id": "SE073A.MSG#0.3",
+   "en": "I see, you're going out...",
+   "status": "edited"
+  },
+  {
+   "id": "SE073A.MSG#0.4",
+   "en": "Is there something you need?",
+   "status": "edited"
+  },
+  {
+   "id": "SE073A.MSG#0.5",
+   "en": "No, nothing important.",
+   "status": "edited"
+  },
+  {
+   "id": "SE073A.MSG#0.6",
+   "en": "Hey, Maina, is it going to take much longer?",
+   "status": "edited"
+  },
+  {
+   "id": "SE073A.MSG#0.7",
+   "en": "Oh, coming now! ...Sorry, but I'll have to excuse myself today.",
+   "status": "edited"
+  },
+  {
+   "id": "SE073A.MSG#0.8",
+   "en": "Yeah. See you, then.",
+   "status": "edited"
+  }
+ ]
+}

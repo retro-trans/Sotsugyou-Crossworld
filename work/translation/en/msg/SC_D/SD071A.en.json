@@ -1,0 +1,36 @@
+{
+ "file": "SD071A.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD071A.MSG#0.0",
+   "en": "Oh, it's Hayato. Hi there.",
+   "status": "edited"
+  },
+  {
+   "id": "SD071A.MSG#0.1",
+   "en": "Hi. On your way home from school?",
+   "status": "edited"
+  },
+  {
+   "id": "SD071A.MSG#0.2",
+   "en": "I'm just heading there now.",
+   "status": "edited"
+  },
+  {
+   "id": "SD071A.MSG#0.3",
+   "en": "Oh, club activities or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SD071A.MSG#0.4",
+   "en": "Something like that. Well, see you.",
+   "status": "edited"
+  },
+  {
+   "id": "SD071A.MSG#0.5",
+   "en": "Yeah. Do your best.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,386 @@
+{
+ "file": "SK006.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SK006.MSG#0.0",
+   "en": "Well, since I came all the way to Golden Alley, shall I knock back a drink?",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#1.0",
+   "en": "What are you saying? Underage drinking is prohibited.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#1.1",
+   "en": "Obviously I'm joking. More importantly, what are you doing in a place like this at this hour, and in uniform at that? The student guidance teacher will catch you.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#1.2",
+   "en": "What I do is none of your business, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#1.3",
+   "en": "No! I, who stand in the position of protecting Japan's schoolgirls, cannot overlook this outrage!",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#1.4",
+   "en": "What are you saying. If you're in such a position, let's hear your name.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#1.5",
+   "en": "My name is Hayato Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#1.6",
+   "en": "...Uh, listen, normally you'd apologize and go home without giving your name. And you... Well, fine. Since you introduced yourself, I should too.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#1.7",
+   "en": "Yes, it's only polite.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#1.8",
+   "en": "Don't say it to me! ...I'm Saori Inuzuka, a Seika second-year. But man, you're funny.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#2.0",
+   "en": "Inuzuka... right? What are you doing at this hour?",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#2.1",
+   "en": "What do you think? It's obvious, right? Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#2.2",
+   "en": "...Nice. Invite me too.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#2.3",
+   "en": "Seriously, you...",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#3.0",
+   "en": "Golden Alley feels kind of dim.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#3.1",
+   "en": "That's what's good about it. This darkness is super convenient for us.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#3.2",
+   "en": "Convenient?",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#3.3",
+   "en": "Even if you gamble around there, it's no big deal, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#3.4",
+   "en": "It is a big deal! In the street?!",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#3.5",
+   "en": "Well, don't worry about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#4.0",
+   "en": "There are quite a lot of little pubs. Which one to go into... I can't decide.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#4.1",
+   "en": "Like I said! Underage drinking is prohibited!",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#4.2",
+   "en": "I'm kidding.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#4.3",
+   "en": "Kanto guys' jokes are too serious.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#4.4",
+   "en": "So what's this gambling thing, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#5.0",
+   "en": "A contest is a contest! It's nothing else!",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#5.1",
+   "en": "O-okay! A contest, a contest!",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#6.0",
+   "en": "That's right, a contest. Good, you get it.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#7.0",
+   "en": "I smell yakitori.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#7.1",
+   "en": "Oh, the yakitori place over there? The hearts and gizzards are good.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#7.2",
+   "en": "Really? Ugh, I wanna eat!",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#7.3",
+   "en": "So eat.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#7.4",
+   "en": "I'm out of money!",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#7.5",
+   "en": "Want me to lend you some? Let's see, interest of 60 percent of the total per day is fine. How's that, reasonable, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#8.0",
+   "en": "It feels like the kind of place with a \"madam\" whose age you can never tell.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#8.1",
+   "en": "What? You wanna say stuff like \"Madam, the usual\" or \"Hey, how about we go out after the shop closes? Hm?\" Old man.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#9.0",
+   "en": "...How about it, Inuzuka? Wanna have a drink with me?",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#9.1",
+   "en": "W-well, Shinjo. That sounds good. Shall we go?",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#9.2",
+   "en": "When it's cold, nothing beats a hot one, straight down in one gulp.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#9.3",
+   "en": "That's right... And?",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#9.4",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#9.5",
+   "en": "What's the punchline?",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#9.6",
+   "en": "The punchline is... there isn't one.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#10.0",
+   "en": "Hey, you, you toss out a setup and think you can get away with that?!",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#11.0",
+   "en": "So that's where the punch comes in...",
+   "status": "reviewed"
+  },
+  {
+   "id": "SK006.MSG#12.0",
+   "en": "Glad it landed so nicely.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SK006.MSG#12.1",
+   "en": "And I'm about to land flat on my face...",
+   "status": "reviewed"
+  },
+  {
+   "id": "SK006.MSG#13.0",
+   "en": "Are a lot of the pubs around here for salarymen on their way home from work?",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#13.1",
+   "en": "Hm? Well, a funny person's been coming around lately.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#13.2",
+   "en": "A funny person?",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#13.3",
+   "en": "Wanna hear?",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#13.4",
+   "en": "Definitely!",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#13.5",
+   "en": "Yokohama's mayor, Seiichi Hoshina. That man's a good-looking guy.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#13.6",
+   "en": "The mayor of Yokohama! What is he even doing here?",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#14.0",
+   "en": "Ichiro Yamada? Sounds like a made-up name. Is he a politician or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#14.1",
+   "en": "Hm? That's not it.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#14.2",
+   "en": "Huh? Then what is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#14.3",
+   "en": "This is... an ad for a cake class.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#14.4",
+   "en": "Huh? Where on this... Ah! You're right, it's written small under the face!",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#14.5",
+   "en": "If he's embarrassed, he shouldn't write it, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#15.0",
+   "en": "What's that underneath...? A phone number with an illustration...",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#15.1",
+   "en": "Stop! Don't say any more.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#15.2",
+   "en": "Why? Why can't I say it?",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#15.3",
+   "en": "Say it and you'll be bound by the law of \"finger to the dial, phone to the ear.\"",
+   "status": "reviewed"
+  },
+  {
+   "id": "SK006.MSG#15.4",
+   "en": "Ugh! I don't want that... I don't wanna turn into a dirty old man!",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#15.5",
+   "en": "...The ones who say that are the ones who turn into one fastest.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#16.0",
+   "en": "Her way of talking is harsh, but her personality is straightforward, like split bamboo. She seems to dislike men, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#17.0",
+   "en": "Well, what should I do? There's no point wandering around like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#18.0",
+   "en": "I'd build a ridiculously huge airfield right here in Naka Ward, Yokohama.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#18.1",
+   "en": "And then?",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#18.2",
+   "en": "Fly dozens of planes... and fly myself, too. I want to make a big dream like that come true.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#18.3",
+   "en": "I see, well, do your best.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#18.4",
+   "en": "T-that's it?",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#18.5",
+   "en": "You've got no choice but to make your own dream come true yourself. So do your best.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#18.6",
+   "en": "Got it. I'll do my best.",
+   "status": "edited"
+  },
+  {
+   "id": "SK006.MSG#19.0",
+   "en": "Well, see ya again... did I just catch her accent again?",
+   "status": "edited"
+  }
+ ]
+}

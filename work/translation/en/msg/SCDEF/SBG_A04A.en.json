@@ -1,0 +1,61 @@
+{
+ "file": "SBG_A04A.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_A04A.MSG#0.0",
+   "en": "What a cozy little movie theater. What's playing now?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A04A.MSG#1.0",
+   "en": "Let's see... \"Rider's Heaven\"? Looks like a motorcycle action flick. That title screams B-movie, and it's kind of touching.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A04A.MSG#2.0",
+   "en": "What else is showing... oh, \"The Rest of the Dream.\" I think it's an artsy movie about a girl's fantasies. Not really my thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A04A.MSG#3.0",
+   "en": "A preview for a new release... \"Lovely Harmony.\" Looks like a slapstick movie set in a school.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A04A.MSG#4.0",
+   "en": "Doesn't look like there are any other new releases.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A04A.MSG#5.0",
+   "en": "What should I do? Should I buy a ticket?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A04A.MSG#6.0",
+   "en": "But it's not like there's any movie I especially want to see.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A04A.MSG#7.0",
+   "en": "1,300 yen really hurts. If the movie turns out to be bad, I'd be too miserable to even cry. I'll pass this time.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A04A.MSG#8.0",
+   "en": "To see, or not to see, that is the question.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A04A.MSG#9.0",
+   "en": "No point making small talk with the lady at the ticket booth.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A04A.MSG#10.0",
+   "en": "Looks like the movie changes at night.",
+   "status": "edited"
+  }
+ ]
+}

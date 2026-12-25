@@ -1,0 +1,651 @@
+{
+ "file": "SC088A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC088A.MSG#0.0",
+   "en": "Hey, wake up. Shin-chan, I said wake up...",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#0.1",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#0.2",
+   "en": "Come on, already...",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#0.3",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#0.4",
+   "en": "What's wrong, Shin-chan...? Are you just knocked out?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#0.5",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#0.6",
+   "en": "What if... you died?! No way! Don't leave Mami all alone!",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#0.7",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#0.8",
+   "en": "And there's no pulse...",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#0.9",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#0.10",
+   "en": "Waaah! No, Shin-chan! Wake up! Wake up already!",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#0.11",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#0.12",
+   "en": "......Take that!",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#1.0",
+   "en": "Mm... uuugh...",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#1.1",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#1.2",
+   "en": "...Ow, that hurts...",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#1.3",
+   "en": "...Eeeeeek!",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#1.4",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#2.0",
+   "en": "Zo-zo-zo-zombie! Aaaaah, Mami doesn't taste good, even if you eat her!",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#2.1",
+   "en": "Huh? Mami... what's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#2.2",
+   "en": "Waaah, don't come near me!",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#2.3",
+   "en": "Hey, hey, what's the matter?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#2.4",
+   "en": "But your pulse stopped, and your body was cold...",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#2.5",
+   "en": "My pulse stopped? Where did you check it?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#2.6",
+   "en": "Your arm, right around here...",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#2.7",
+   "en": "Pfft. You can't take a pulse at the elbow.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#2.8",
+   "en": "But your body temperature...",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#2.9",
+   "en": "I'm soaking wet. Of course my temperature dropped.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#2.10",
+   "en": "So you're not a zombie.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#2.11",
+   "en": "Of course not. I'm perfectly alive.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#2.12",
+   "en": "Oh, thank goodness...",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#2.13",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#2.14",
+   "en": "Now that I'm relieved, I got hungry...",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#2.15",
+   "en": "Hahaha. Looks like you're fine, Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#2.16",
+   "en": "Kyahaha! Mami's the picture of health!",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#2.17",
+   "en": "Then let's find somewhere to rest right away. We might catch a cold like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#3.0",
+   "en": "Where are we, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#3.1",
+   "en": "For now, we both need a place to rest.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#4.0",
+   "en": "We found a cave not far from the shore and decided to take shelter there.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#4.1",
+   "en": "Here, we won't get soaked even if it rains, and we can see the shore, so we can head out right away if a rescue team shows up.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#4.2",
+   "en": "But... where are we, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#5.0",
+   "en": "Hey, don't look this way!",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#5.1",
+   "en": "Got it. I won't look.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#5.2",
+   "en": "You really won't? Maybe you actually want to?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#5.3",
+   "en": "I'd be lying if I said I didn't want to. But I won't look!",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#5.4",
+   "en": "Why? Is Mami not attractive enough?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#5.5",
+   "en": "That's not the point. As far as attractive goes, I think nobody compares to you, Mami, and if anything, I do want to see you like this.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SC088A.MSG#5.6",
+   "en": "Then you do want to look after all?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#5.7",
+   "en": "If I could, I'd turn around right this second. But...",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#5.8",
+   "en": "But?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#5.9",
+   "en": "I said I wouldn't look, didn't I? So I won't turn around.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#5.10",
+   "en": "Is that how it works?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#5.11",
+   "en": "That's how it works. I'm a guy, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#5.12",
+   "en": "Because you're a guy?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#5.13",
+   "en": "Yeah. A man shouldn't go back on something he's decided so easily.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#5.14",
+   "en": "Wow, Shin-chan, you're surprisingly old-fashioned.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#5.15",
+   "en": "Is that weird?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#5.16",
+   "en": "No, I think it suits you, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#5.17",
+   "en": "Good. I was worried you might hate me for it.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#5.18",
+   "en": "Mami wouldn't hate you over something like this, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#5.19",
+   "en": "Is that so.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#5.20",
+   "en": "Hey, Shin-chan. Did you find any food?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#5.21",
+   "en": "...There's one thing I wanted to ask you about that...",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#5.22",
+   "en": "What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#5.23",
+   "en": "Why is the ballast for weight control stuffed with snacks...?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#5.24",
+   "en": "Hehe, don't dig into it, nooo!",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#5.25",
+   "en": "I think I just figured out why we crashed...",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#6.0",
+   "en": "Luckily, we've secured a place to rest, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#6.1",
+   "en": "Well, we do have the snacks Mami brought along for food.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#6.2",
+   "en": "I guess we can get through tonight somehow.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#7.0",
+   "en": "There! It's done! It's done!",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#7.1",
+   "en": "Is that really any good?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#7.2",
+   "en": "Of course it's good. Mami made it!",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#7.3",
+   "en": "But I've never heard of snack stew.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#7.4",
+   "en": "Potato chips are potatoes to begin with, so they should be good boiled. And the seasoning sprinkled on them turns into a nicely flavored soup...",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#7.5",
+   "en": "...Enough. I feel like we've entered a world where cucumber with honey tastes like melon...",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#7.6",
+   "en": "That sounds delicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#7.7",
+   "en": "...It does?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#7.8",
+   "en": "Totally delicious. And cucumber and honey is cheaper than buying a melon. Oh, I wonder if that melon is a Prince melon or an Amus melon...",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#7.9",
+   "en": "I don't know... Anyway, I'm eating this.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#7.10",
+   "en": "What's that?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#7.11",
+   "en": "Emergency rations. Boiled beef in soy sauce, corned beef, mineral water...",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#7.12",
+   "en": "Aaah! No fair! That looks way tastier!",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#7.13",
+   "en": "Hey! Don't stand up!",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#7.14",
+   "en": "CRASH-BANG-CLATTER!",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#8.0",
+   "en": "Good?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#8.1",
+   "en": "Yeah. It's super yummy.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#8.2",
+   "en": "But that's all there was, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#8.3",
+   "en": "Which means?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#9.0",
+   "en": "What you just ate was the last of it...",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#9.1",
+   "en": "Waaah, I'm hungry!",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#9.2",
+   "en": "Don't cry! Crying only makes you hungrier!",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#9.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#9.4",
+   "en": "There, you stopped crying.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#9.5",
+   "en": "I hate being hungry.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#9.6",
+   "en": "That's the spirit. Rescue will surely come by tomorrow morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#9.7",
+   "en": "How can you be so sure?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#9.8",
+   "en": "We crashed early on, so no matter how far it was, we must be somewhere in Tokyo Bay.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#9.9",
+   "en": "Then we'll get to eat plenty of food at lunchtime tomorrow!",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#9.10",
+   "en": "Exactly.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#9.11",
+   "en": "...I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#9.12",
+   "en": "What's wrong, all of a sudden?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#9.13",
+   "en": "When I think about it, Mami does nothing but cause you trouble, Shin-chan. Crashing the balloon, eating up all the emergency food...",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#9.14",
+   "en": "True, it's been nothing but disasters...",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#9.15",
+   "en": "Waaah! I'm sorry! It's all, all Mami's fault! Waaah!",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#9.16",
+   "en": "I said don't cry! Listen, why do you think we're here right now?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#10.0",
+   "en": "Because the balloon crashed.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#10.1",
+   "en": "And why was that balloon able to take off?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#10.2",
+   "en": "Because Shin-chan overcame his fear of heights.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#10.3",
+   "en": "And why do you think I was able to overcome it?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#10.4",
+   "en": "Hmm. I don't know.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#10.5",
+   "en": "Because you were there, Mami. If you hadn't encouraged me back then, I couldn't have flown, and we couldn't be talking like this now.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#10.6",
+   "en": "But we crashed.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#10.7",
+   "en": "Failure is the mother of success. I know, let's make a promise.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#10.8",
+   "en": "A promise?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#10.9",
+   "en": "To thank you for today, when I become a pilot, I'll bring you back the tastiest food from all over the world. How about it?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#10.10",
+   "en": "Then Mami will cheer Shin-chan on so he can become a pilot.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#10.11",
+   "en": "All right, it's a promise.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#10.12",
+   "en": "Yeah! Mami will cheer for Shin-chan to become a pilot!",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#10.13",
+   "en": "Now we just have to make sure we don't catch cold.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#10.14",
+   "en": "Hehe, don't worry. Mami's always healthy!",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#10.15",
+   "en": "Hahahaha!",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#11.0",
+   "en": "msg",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#12.0",
+   "en": "Doesn't look like a very big island.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#13.0",
+   "en": "I wonder if the balloon washed ashore.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#14.0",
+   "en": "We're definitely somewhere in Tokyo Bay.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#15.0",
+   "en": "So after all that, I never did swim this year.",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#16.0",
+   "en": "The balloon... Where is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SC088A.MSG#16.1",
+   "en": "The gondola has an emergency kit on board. I hope it washed up in one piece somehow...",
+   "status": "edited"
+  }
+ ]
+}

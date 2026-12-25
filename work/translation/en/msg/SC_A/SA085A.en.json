@@ -1,0 +1,766 @@
+{
+ "file": "SA085A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA085A.MSG#0.0",
+   "en": "Yo, Shinjo? It's me, me. Ki-yo-mi. Good, you're actually up. Impressive, impressive. Now don't be late for our meeting time.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#0.1",
+   "en": "Kiyomi said her piece and hung up on me.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#0.2",
+   "en": "We're meeting at ten at Arai Motors, if I remember right.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#1.0",
+   "en": "Good, you actually showed up.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#1.1",
+   "en": "No telling what'd happen to me later if I were late.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#2.0",
+   "en": "Oh, okay.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#2.1",
+   "en": "Huh, you're not mad?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#2.2",
+   "en": "Well then, let's get going.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#3.0",
+   "en": "Going where?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#3.1",
+   "en": "The pool. I haven't swum yet this year.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#3.2",
+   "en": "What about swimming class at school?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#3.3",
+   "en": "That's an exception.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#3.4",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#4.0",
+   "en": "All right, let's go. Hop on the back.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#4.1",
+   "en": "Okay.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.0",
+   "en": "...What, you've got that lecherous look on your face again?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.1",
+   "en": "Do I?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.2",
+   "en": "Seriously, if you don't do something about that sleazy side of you, you'll never get even one girlfriend.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.3",
+   "en": "Mind your own business. What about you? Do you even have a lover?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.4",
+   "en": "Yeah, I do.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.5",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.6",
+   "en": "Wanna know what kind of guy it is?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.7",
+   "en": "No, not really.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.8",
+   "en": "Don't force yourself. You wanna hear it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.9",
+   "en": "...Yeah, I wanna hear it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.10",
+   "en": "...Why the serious face?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.11",
+   "en": "Your lover, what kind of guy is he... no, knowing you, maybe it's a girl... I got it! That quiet classmate with the glasses!",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.12",
+   "en": "Bzzt! Wrong!",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.13",
+   "en": "Then who is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.14",
+   "en": "An awesome 1100cc one.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.15",
+   "en": "...Oh, a bike.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.16",
+   "en": "Don't say \"oh\" like that. To me, it's more dependable than any guy out there.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.17",
+   "en": "Yeah, yeah... Anyway, we came all the way to the pool, so how about a swim?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.18",
+   "en": "Sure... Hey, how about trying that high dive?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.19",
+   "en": "...Thanks, but I'll pass.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.20",
+   "en": "What? You chickening out?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.21",
+   "en": "No, that's not it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.22",
+   "en": "Then why won't you try... Hmm. I get it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.23",
+   "en": "...What's with that look?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.24",
+   "en": "You can't swim, can you?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.25",
+   "en": "How rude! I'll have you know I'm a man with the code name 8823!",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.26",
+   "en": "...What's that?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.27",
+   "en": "It's from my name. \"Hayabusa,\" falcon, as a number pun: ha-ya-bu-sa, 8-8-2-3.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SA085A.MSG#5.28",
+   "en": "What the heck... What's a falcon got to do with not diving?! ...Don't tell me you're afraid of heights.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.29",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.30",
+   "en": "Could that be... the right answer?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.31",
+   "en": "...Ding-dong.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.32",
+   "en": "Heh heh heh... Then you definitely have to jump, don't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.33",
+   "en": "W-why does it work out like that?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.34",
+   "en": "For the sake of your dream.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.35",
+   "en": "My dream?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.36",
+   "en": "A guy who says he wants to fly but is afraid of heights? That's no joke.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.37",
+   "en": "Ugh! You hit a sore spot.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.38",
+   "en": "Might as well cure it while you've got the chance, don't you think? Shock therapy, y'know!",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.39",
+   "en": "That's just the excuse. Honestly, aren't you just planning to enjoy watching me get scared?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.40",
+   "en": "...You know me too well.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#5.41",
+   "en": "...You really do have a rotten personality, you know that?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#6.0",
+   "en": "All right, go on, jump in with a bang!",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#6.1",
+   "en": "Y-you're so pushy all of a sudden. Dragging me all the way up here!",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#6.2",
+   "en": "If you don't like it, you can climb back down. Coward.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#6.3",
+   "en": "What did you just say?!",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#6.4",
+   "en": "I said coward.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#6.5",
+   "en": "Gaaah! That's the one thing I can't stand being called!",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#6.6",
+   "en": "Then show me you can jump.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#6.7",
+   "en": "Ngh, that's a different matter...",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#6.8",
+   "en": "Co-ward!",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#6.9",
+   "en": "Uwaaaaah! I'll d-o-o-o-o-o it!",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#6.10",
+   "en": "Whoa! He jumped, he jumped... Man, belly flop.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#7.0",
+   "en": "Ugh, that was awful.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#7.1",
+   "en": "Don't say that. I'll treat you to a meal.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#7.2",
+   "en": "A meal won't smooth this over.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#7.3",
+   "en": "Yeah, yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#8.0",
+   "en": "This is the spot. The view from here is the best.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#8.1",
+   "en": "Hmm, is that so.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#8.2",
+   "en": "...A guy who wants to fly says something that dumb? If you cry uncle over this little thing, \"flying\" is just a dream of a dream.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#8.3",
+   "en": "Flying takes something more important than that.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#8.4",
+   "en": "Oh yeah? Like what? Don't tell me it's something corny like dreams and romance...",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#8.5",
+   "en": "Ngh, a preemptive strike... Annoying, but you're right.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#8.6",
+   "en": "Charging ahead on guts alone won't get you results, will it, Mr. Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#8.7",
+   "en": "...Damn. Just watch. I'll be flying before you ever make it to your Paris-Dakar.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#8.8",
+   "en": "Hmph, what are you talking about? A pilot afraid of heights is like an F1 driver afraid of speed.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#8.9",
+   "en": "Ugh, I've got no comeback.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#8.10",
+   "en": "If you're mad, look down at the city from here. Though I guess that's impossible for acrophobic Mr. Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#8.11",
+   "en": "You said it. A height like this is nothing...",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#8.12",
+   "en": "Hm? What's wrong? You froze up.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#8.13",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#8.14",
+   "en": "Hey... Shinjo? What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#8.15",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#8.16",
+   "en": "...Don't tell me you fainted. Come on, give me a break.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#8.17",
+   "en": "...I haven't fainted.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#8.18",
+   "en": "You... aren't scared?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#8.19",
+   "en": "Well, that's the thing. For some reason, this height doesn't feel scary.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#9.0",
+   "en": "...If this height doesn't scare you, there's no problem, is there? You did it, Shinjo!",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#9.1",
+   "en": "...Don't tell me you made me mad on purpose?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#9.2",
+   "en": "Huh, w-what are you talking about, Mr. Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#9.3",
+   "en": "...Thanks, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#9.4",
+   "en": "I-idiot, don't get the wrong idea. I didn't do anything! M-more importantly, let's hurry up and eat. It's no good once it gets cold!",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#10.0",
+   "en": "Where are we going next?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#10.1",
+   "en": "Somewhere with a bit of a grown-up mood.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.0",
+   "en": "So, what do you think? Pretty stylish place, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.1",
+   "en": "It's stylish, but the other customers... kind of...",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.2",
+   "en": "What? Bothering you?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.3",
+   "en": "It's impossible not to let it bother me.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.4",
+   "en": "It's fine. They're not that bad of people.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.5",
+   "en": "If you say so. What's gotten into you, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.6",
+   "en": "Huh, what?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.7",
+   "en": "This isn't like you, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.8",
+   "en": "Isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.9",
+   "en": "No... Isn't this your first time in this place?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.10",
+   "en": "Does it look that way?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.11",
+   "en": "Yeah. Looks like you're forcing yourself to loosen up your nerves.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.12",
+   "en": "You're one to talk. You've been drinking nothing but water this whole time.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.13",
+   "en": "Underage drinking is against the law, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.14",
+   "en": "What's with you? Getting all formal all of a sudden. You're the one who's probably never been in a place like this, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.15",
+   "en": "Nope.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.16",
+   "en": "You're serious in weird places.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.17",
+   "en": "If never having been in a place like this makes someone serious, I guess that's how it is.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.18",
+   "en": "...I don't hate that about you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.19",
+   "en": "Meaning you like it?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.20",
+   "en": "Huh? N-no, it's not like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.21",
+   "en": "Why so flustered?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.22",
+   "en": "B-because you say dumb stuff!",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.23",
+   "en": "You think? I like you, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.24",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.25",
+   "en": "Your single-mindedness, how you don't sugarcoat things... how do I put it, how you're not pretentious. That's what I like about you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.26",
+   "en": "...Sorry for not being girly.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.27",
+   "en": "No, that's not what I meant. I mean...",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#11.28",
+   "en": "Heh heh, I know. Thanks, Shinjo...",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#12.0",
+   "en": "...Hey, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#12.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#12.2",
+   "en": "Make sure you fly someday, no matter what.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#12.3",
+   "en": "Of course. You do your best too, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#12.4",
+   "en": "Obviously. My dream lies beyond Dakar.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#12.5",
+   "en": "All right, that's the spirit!",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#12.6",
+   "en": "Then, to both our dreams... cheers!",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#12.7",
+   "en": "Cheers!",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#13.0",
+   "en": "Thanks. Hayato, today was fun.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#13.1",
+   "en": "I'm the one who should be thanking you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#13.2",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#13.3",
+   "en": "Thanks to you, I got over my fear of heights.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#13.4",
+   "en": "Is that all?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#13.5",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#13.6",
+   "en": "Hahaha, never mind.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#13.7",
+   "en": "Want me to see you home?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#13.8",
+   "en": "No need.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#13.9",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#13.10",
+   "en": "See ya, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#14.0",
+   "en": "I wonder how Unc is doing.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#15.0",
+   "en": "Don't I need to see Unc?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#16.0",
+   "en": "I'm tired today.",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#17.0",
+   "en": "Don't I need to see Unc?",
+   "status": "edited"
+  },
+  {
+   "id": "SA085A.MSG#18.0",
+   "en": "Yeah, the night is still young.",
+   "status": "edited"
+  }
+ ]
+}

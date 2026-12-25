@@ -1,0 +1,401 @@
+{
+ "file": "SK008.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SK008.MSG#0.0",
+   "en": "So this is... this is the maidens' garden! Gaah, if only it weren't summer vacation!",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#1.0",
+   "en": "What are you yelling about, you?",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#1.1",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#1.2",
+   "en": "Shouting all fired up in front of a girls' school isn't normal.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#1.3",
+   "en": "Ha ha ha. Well, you know, it's just in my nature. I'm Hayato Shinjo. And you?",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#1.4",
+   "en": "I'm Saori Inuzuka. A second-year here... wait, why do I have to introduce myself to you?",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#1.5",
+   "en": "Well, you know, they say a journey of a thousand miles begins with a single step.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#1.6",
+   "en": "What? That makes no sense.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#2.0",
+   "en": "Oh, Inuzuka. Is it an attendance day today?",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#2.1",
+   "en": "Nope.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#2.2",
+   "en": "Then club activities?",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#2.3",
+   "en": "Not that either.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#2.4",
+   "en": "Then what are you here for?",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#2.5",
+   "en": "Well, who cares. Don't sweat the small stuff.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#2.6",
+   "en": "Even so...",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#3.0",
+   "en": "It doesn't seem to be an attendance day. I don't see any other students. Or did everybody already go home?",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#3.1",
+   "en": "I told you, it's not an attendance day.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#3.2",
+   "en": "Then what for?",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#4.0",
+   "en": "You're better off not knowing.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#4.1",
+   "en": "I-is it that scary? Something so awful it's not of this world? Like, having every single hair on my body tied up one by one, or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#5.0",
+   "en": "Why would I have to have every hair on my body tied up! I wouldn't come here for that! I came for remedial classes!",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#5.1",
+   "en": "Remedial classes?",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#6.0",
+   "en": "Aw, I said it. Ugh, well, it can't be helped now. I'm on a teacher's bad side. It's more like student guidance than studying.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#6.1",
+   "en": "I see. So they're giving the night-owl girl a good scolding.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#7.0",
+   "en": "Gaah, harsh. I can't stand it.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#8.0",
+   "en": "A school building towering in the dusk... A scene where an airplane would look great.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#8.1",
+   "en": "Then ride one, why don't you.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#8.2",
+   "en": "Sure, but you need a license to be a pilot.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#8.3",
+   "en": "Then get one.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#8.4",
+   "en": "You make it sound so easy. Well, you're right, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#8.5",
+   "en": "Is there some problem?",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#9.0",
+   "en": "But there really is nobody here. I'm starting to feel uneasy.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#9.1",
+   "en": "Ha ha, that's a pretty tiny-guts thing to say, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#10.0",
+   "en": "Seika has an old building and a new building, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#10.1",
+   "en": "Yeah. The old one's the wooden old school building. There are even rumors of ghosts.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#10.2",
+   "en": "Ha ha ha, th-that's a harsh joke, Inuzuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#10.3",
+   "en": "Joke or not, go check with your own eyes. Though sneaking into a school at night is a crime.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#10.4",
+   "en": "Then I'll pass.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#11.0",
+   "en": "Is the new building easy to use?",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#11.1",
+   "en": "Easy to use, my foot. I was already using the new building when I enrolled.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#11.2",
+   "en": "I see. So you hardly ever go into the old one.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#12.0",
+   "en": "Well, hardly ever...",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#12.1",
+   "en": "\"Hardly ever\"? Sounds like there's a catch.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#13.0",
+   "en": "Nothing special. I just use it as a playground now and then.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#13.1",
+   "en": "A playground, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#14.0",
+   "en": "I bet you run a betting pool on which team wins the sports festival or something.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#14.1",
+   "en": "W-we wouldn't do that! Wh-what are you saying?",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#14.2",
+   "en": "No need to hide it. It's not like I've never done it.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#14.3",
+   "en": "You, Shinjo? You don't look it.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#15.0",
+   "en": "Cherry trees. They must be beautiful in spring.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#15.1",
+   "en": "Yeah. When I started here, there was a huge cherry blossom blizzard.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#15.2",
+   "en": "A cherry blossom blizzard, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#16.0",
+   "en": "...You're not about to pull some period-drama gag, are you?",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#16.1",
+   "en": "Ugh, no good?",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#17.0",
+   "en": "Listen, even so, that's way too cliche.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#17.1",
+   "en": "My bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#18.0",
+   "en": "You know, the reason cherry blossoms bloom so beautifully...",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#18.1",
+   "en": "What? Gonna say they turn red by sucking people's blood?",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#18.2",
+   "en": "Ugh! H-how do you know what I'm thinking? You don't have some special power, do you?",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#18.3",
+   "en": "Idiot! Anyone could tell, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#18.4",
+   "en": "You think? Under the cherry tree, her body is buried...",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#18.5",
+   "en": "Shut up already!",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#19.0",
+   "en": "A row of cherry trees...",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#19.1",
+   "en": "What, you gonna sing a song this time? Hm?",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#19.2",
+   "en": "She sees right through me... completely.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#20.0",
+   "en": "Her hair's shaggy-cut. She can't just have naturally curly hair she's growing out, can she?",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#21.0",
+   "en": "Maybe I shouldn't come here too often. It's a girls' school, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#22.0",
+   "en": "How's going to Seika, or a girls' school in general?",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#22.1",
+   "en": "How? ...It's a relief, no noisy guys around.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#22.2",
+   "en": "I see. But I'm a guy too, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#22.3",
+   "en": "Huh? Oh, right. Ha ha ha.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#23.0",
+   "en": "Do you ever go to the beach, Inuzuka?",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#23.1",
+   "en": "The sea? I don't hate it, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#23.2",
+   "en": "You don't like it either?",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#23.3",
+   "en": "No, if anything, I like it. But I wondered why you're asking... Ah! Swimsuits? That's it, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#23.4",
+   "en": "Well, that too... N-no! Not that, I just thought, since it's summer vacation.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#23.5",
+   "en": "Pervert! That's why guys are such creatures.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#23.6",
+   "en": "My bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SK008.MSG#24.0",
+   "en": "Well, see ya again... huh?",
+   "status": "edited"
+  }
+ ]
+}

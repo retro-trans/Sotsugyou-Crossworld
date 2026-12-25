@@ -1,0 +1,246 @@
+{
+ "file": "SA002A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA002A.MSG#0.0",
+   "en": "Huh? Isn't that Kiyomi?",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#0.1",
+   "en": "What's she doing in her uniform in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#1.0",
+   "en": "It's the fitness club a lot of Seika Girls' students use.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#1.1",
+   "en": "It's on the first floor of a building, which gives it a very members-only feel.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#2.0",
+   "en": "State-of-the-art training, and you too can have an amazing body... huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#2.1",
+   "en": "I'd probably turn into a total muscle-head.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#3.0",
+   "en": "At first glance, it could almost pass for the entrance to a love hotel.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#3.1",
+   "en": "Incidentally, the entrance to an underground parking garage is on the left.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#4.0",
+   "en": "The road is wide and well maintained.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#4.1",
+   "en": "I guess they're expecting customers to drive here.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#4.2",
+   "en": "Plenty of parking seems to be one of this fitness club's selling points, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#5.0",
+   "en": "They probably repaved it to match the building.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#5.1",
+   "en": "It's neatly paved with fine-grained asphalt.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#6.0",
+   "en": "Not a scrap of trash.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#6.1",
+   "en": "Since it's in front of a store, the contractors must be careful.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#7.0",
+   "en": "A little way down the street, you come out in front of Honmotomachi Station.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#8.0",
+   "en": "This area was redeveloped recently.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#8.1",
+   "en": "Look around, and what you see isn't the old-fashioned Motomachi but a cluster of brand-new office buildings.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#8.2",
+   "en": "There's no charm to it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#9.0",
+   "en": "I should quit gawking.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#9.1",
+   "en": "Kiyomi's going to think I'm some suspicious character.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#10.0",
+   "en": "What's wrong? She's acting strange.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#10.1",
+   "en": "She seems more fidgety than usual.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#11.0",
+   "en": "She's gripping a sports bag behind her back.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#11.1",
+   "en": "One of those Velcro bags you hardly see anymore.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#12.0",
+   "en": "What are you staring at?",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#12.1",
+   "en": "Nothing, I just wondered what was up.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#12.2",
+   "en": "Nothing's up! You idiot!",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#12.3",
+   "en": "...Foul-mouthed girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#13.0",
+   "en": "Working out?",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#13.1",
+   "en": "It's not like I'm here because I want to be.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#13.2",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#13.3",
+   "en": "It's a special arrangement to make up for my lack of attendance days, supposedly.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#13.4",
+   "en": "Oh, like those summer swimming classes.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#13.5",
+   "en": "Yeah, something like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#14.0",
+   "en": "But normally they'd do that at school, wouldn't they?",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#14.1",
+   "en": "Apparently the owner of this club is our school's chairman.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#14.2",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#14.3",
+   "en": "And they open it up to students during the day, when there aren't many members.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#14.4",
+   "en": "The Seika chairman does everything, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#14.5",
+   "en": "They were a conglomerate to begin with, supposedly. Well, it's got nothing to do with commoners like us.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#15.0",
+   "en": "Shouldn't you be going in soon?",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#15.1",
+   "en": "I don't want any peepers around. I'm not going in till you're gone.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#15.2",
+   "en": "Hey, that's rude! Do I look like that kind of guy...",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#15.3",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#15.4",
+   "en": "...Oh, okay.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#16.0",
+   "en": "Got it. I'll go somewhere else, then.",
+   "status": "edited"
+  },
+  {
+   "id": "SA002A.MSG#16.1",
+   "en": "Good, you get it.",
+   "status": "edited"
+  }
+ ]
+}

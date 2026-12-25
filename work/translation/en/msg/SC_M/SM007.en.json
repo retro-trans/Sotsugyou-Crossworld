@@ -1,0 +1,276 @@
+{
+ "file": "SM007.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM007.MSG#0.0",
+   "en": "Huh? There's some weird guy wandering around.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#0.1",
+   "en": "Oh, u-um, you there!",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#0.2",
+   "en": "Hm? Could that be me?",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#0.3",
+   "en": "Have you seen a Seika girl named Maina Yasuda? Oh, I haven't introduced myself, I'm this person.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#0.4",
+   "en": "Masahiro Inoue? A scout?",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#1.0",
+   "en": "As expected of Yamanote. Houses worth who-knows-how-many hundred million yen are a dime a dozen.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#1.1",
+   "en": "Which one is Yasuda's house, I wonder?",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#1.2",
+   "en": "You don't even know the address of the girl you're trying to scout?",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#1.3",
+   "en": "What! I could find out easily by hiring a detective, but then Yasuda wouldn't trust me. That's why I'm doing everything on my own like this!",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#1.4",
+   "en": "So that's why you're out until midnight... It's a tear-jerker, but once people call you a creep, it's all over.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#2.0",
+   "en": "Isn't that it? Yasuda's house.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#2.1",
+   "en": "W-which one?",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#2.2",
+   "en": "There, look, the one with a figure in the window.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#2.3",
+   "en": "Oh, I see... wait, that's a church!",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#2.4",
+   "en": "Oh, really? My mistake. See, Yamanote has lots of Western-style buildings.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#2.5",
+   "en": "How could anyone mistake that?!",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#3.0",
+   "en": "You go on staring at churches like that. Excuse me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#3.1",
+   "en": "Okay. Then I guess I'll go to Yasuda's house.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#3.2",
+   "en": "What? You know where it is?",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#3.3",
+   "en": "Who knows.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#3.4",
+   "en": "Please! Tell me!",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#3.5",
+   "en": "If you're begging that hard, I can't refuse. Apparently she takes a walk around here early in the morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#3.6",
+   "en": "I've been staking it out every morning...",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#4.0",
+   "en": "Huh? Isn't that car from some news crew?",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#4.1",
+   "en": "Hm? That one?",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#4.2",
+   "en": "Maybe another agency's tailing you, Mr. Inoue.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#4.3",
+   "en": "Don't be ridiculous.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#5.0",
+   "en": "Look, a guy with a camera just got in.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#5.1",
+   "en": "No, that's not an entertainment reporter.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#5.2",
+   "en": "Then maybe something happened nearby?",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#5.3",
+   "en": "I don't know, but they don't seem like pros.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#5.4",
+   "en": "Then maybe an amateur film club or something.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#6.0",
+   "en": "Oh, they're leaving.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#6.1",
+   "en": "Well, doesn't look like anything to worry about.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#6.2",
+   "en": "Maybe they're actually zooming in on Yasuda's bath...",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#6.3",
+   "en": "Ha ha, there's no way that's the case.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#6.4",
+   "en": "You never know!",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#6.5",
+   "en": "D-don't say things that make me nervous.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#7.0",
+   "en": "When he said \"scout,\" I figured he'd be some total weirdo, but he's surprisingly decent.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#8.0",
+   "en": "You really want to scout Yasuda that badly?",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#8.1",
+   "en": "I do!",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#8.2",
+   "en": "No matter what?",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#8.3",
+   "en": "No matter what!",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#8.4",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#9.0",
+   "en": "So why are you in a ritzy residential area?",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#9.1",
+   "en": "Well, Yasuda's home is here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#9.2",
+   "en": "At this hour, they'll take you for a creep.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#9.3",
+   "en": "Now that you mention it, that's true.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#10.0",
+   "en": "I heard she goes to the shopping mall a lot.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#10.1",
+   "en": "Is that so? Maybe she shops there.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#10.2",
+   "en": "Rumor is she's a regular at the computer shop, so staking that place out is a surer bet, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#10.3",
+   "en": "Then tomorrow I'll go try Sakuramachi.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#11.0",
+   "en": "That girl, a celebrity, huh. I don't really get it, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SM007.MSG#12.0",
+   "en": "\"Hmm, Yasuda, huh?\"",
+   "status": "edited"
+  }
+ ]
+}

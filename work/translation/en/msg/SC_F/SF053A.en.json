@@ -1,0 +1,101 @@
+{
+ "file": "SF053A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF053A.MSG#0.0",
+   "en": "Hey, Nishikawa.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053A.MSG#0.1",
+   "en": "Shinjo...",
+   "status": "edited"
+  },
+  {
+   "id": "SF053A.MSG#1.0",
+   "en": "The shop behind her is a coffee shop called 'Twilight.'",
+   "status": "edited"
+  },
+  {
+   "id": "SF053A.MSG#2.0",
+   "en": "Looks like it's doing pretty good business with high school girls.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053A.MSG#3.0",
+   "en": "It's Nishikawa, in her usual driver getup.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053A.MSG#4.0",
+   "en": "Hm, is she on foot...?",
+   "status": "edited"
+  },
+  {
+   "id": "SF053A.MSG#4.1",
+   "en": "Oh, the Trans Am is parked over there.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053A.MSG#5.0",
+   "en": "How about some tea?",
+   "status": "edited"
+  },
+  {
+   "id": "SF053A.MSG#5.1",
+   "en": "No can do. I just came out of there.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053A.MSG#5.2",
+   "en": "Oh, I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053A.MSG#6.0",
+   "en": "Then how about next time?",
+   "status": "edited"
+  },
+  {
+   "id": "SF053A.MSG#6.1",
+   "en": "...I'll think about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053A.MSG#6.2",
+   "en": "Okay.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053A.MSG#7.0",
+   "en": "Well, see you here, then.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053A.MSG#7.1",
+   "en": "Goodbye.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053A.MSG#7.2",
+   "en": "...What a curt answer, man...",
+   "status": "edited"
+  },
+  {
+   "id": "SF053A.MSG#8.0",
+   "en": "I'm going into Twilight. How about it, Nishikawa, want to come with me?",
+   "status": "edited"
+  },
+  {
+   "id": "SF053A.MSG#8.1",
+   "en": "...I'll pass.",
+   "status": "edited"
+  },
+  {
+   "id": "SF053A.MSG#8.2",
+   "en": "Then I'll go in alone.",
+   "status": "edited"
+  }
+ ]
+}

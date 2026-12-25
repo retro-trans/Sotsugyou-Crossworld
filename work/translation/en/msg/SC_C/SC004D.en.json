@@ -1,0 +1,291 @@
+{
+ "file": "SC004D.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC004D.MSG#0.0",
+   "en": "Hm! This theme song...",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#1.0",
+   "en": "Yahoo! Shin-chan!",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#1.1",
+   "en": "I figured...",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#1.2",
+   "en": "What do you mean, \"I knew it\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#2.0",
+   "en": "Wasn't there a ramen place around here?",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#2.1",
+   "en": "You mean Daikotei, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#2.2",
+   "en": "I wonder if anyone's ever finished that Ultra Super Jumbo there.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#2.3",
+   "en": "Hehe, the first champion was Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#2.4",
+   "en": "...I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#3.0",
+   "en": "It really does feel like a seedy neighborhood.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#4.0",
+   "en": "If I keep looking around, I feel like I'll get dragged into something weird.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#5.0",
+   "en": "It's a narrow, filthy street.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#6.0",
+   "en": "If I collapsed here, I'd get pretty grimy.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#6.1",
+   "en": "There's not even a sign that anyone has ever cleaned this street.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#7.0",
+   "en": "Do you really like roads that much?",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#8.0",
+   "en": "Club Love...",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#8.1",
+   "en": "...What kind of club is that, exactly?",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#8.2",
+   "en": "...There's no Japanese on it besides that.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#9.0",
+   "en": "Karaoke Snack Countach... Why do bars write their names on their signs in kanji?",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#10.0",
+   "en": "Staring at signs won't get me anywhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#11.0",
+   "en": "She's wearing a frilly, fairy-tale-style apron dress -- I think that's what it's called.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#11.1",
+   "en": "Where do you even buy those?",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#12.0",
+   "en": "She's looking at me with a smile.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#12.1",
+   "en": "Girls look better when they're smiling.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#13.0",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#13.1",
+   "en": "Oh, I was just thinking you're cute...",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#13.2",
+   "en": "Mami? Oh no, you shouldn't say such true things!",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#13.3",
+   "en": "Right, I'll keep that to myself in public.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#14.0",
+   "en": "What are you doing in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#14.1",
+   "en": "Karaoke with friends.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#14.2",
+   "en": "Oh?",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#14.3",
+   "en": "This area and Blues Alley are full of karaoke places.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#14.4",
+   "en": "They sprang up everywhere for a while.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#14.5",
+   "en": "Do you do karaoke, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#14.6",
+   "en": "Yeah, sort of.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#15.0",
+   "en": "By the way, where do you buy clothes like that?",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#15.1",
+   "en": "Mami didn't buy this.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#15.2",
+   "en": "You made it?",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#15.3",
+   "en": "Nope. Mami's dad's shop carries them.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#15.4",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#15.5",
+   "en": "Does it suit me? It's Mami's favorite.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#15.6",
+   "en": "I think it's very you, Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#16.0",
+   "en": "Hehe. Thanks.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#17.0",
+   "en": "Anyway, you'd better head home soon.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#17.1",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#17.2",
+   "en": "I saw a teacher from your school wandering around.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#17.3",
+   "en": "Could it be Mr. Akagi?",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#17.4",
+   "en": "Dunno. But I saw a student in a Seika uniform getting scolded.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#17.5",
+   "en": "Probably Mr. Akagi. Mami hates that teacher.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#17.6",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#17.7",
+   "en": "Because his lectures are so long.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#17.8",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#17.9",
+   "en": "You hate lectures too, right, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#17.10",
+   "en": "Of course. So hurry home.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#18.0",
+   "en": "Okay.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#19.0",
+   "en": "Well, I'm off.",
+   "status": "edited"
+  },
+  {
+   "id": "SC004D.MSG#19.1",
+   "en": "See ya!",
+   "status": "edited"
+  }
+ ]
+}

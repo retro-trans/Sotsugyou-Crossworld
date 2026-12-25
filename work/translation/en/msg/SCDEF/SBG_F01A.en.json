@@ -1,0 +1,121 @@
+{
+ "file": "SBG_F01A.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_F01A.MSG#0.0",
+   "en": "My uncle's senior from his school days runs this hospital in a corner of Sakuramachi.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01A.MSG#0.1",
+   "en": "It's mainly surgery, but they also see internal medicine and pediatrics patients.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01A.MSG#0.2",
+   "en": "They've even got full inpatient facilities.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01A.MSG#1.0",
+   "en": "The white two-story ward gleams in the sunlight.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01A.MSG#1.1",
+   "en": "Come to think of it, why are hospitals white?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01A.MSG#1.2",
+   "en": "Nurses' uniforms are basically white, too...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01A.MSG#1.3",
+   "en": "Oh well.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01A.MSG#2.0",
+   "en": "Behind the ward there's a walled garden.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01A.MSG#2.1",
+   "en": "Apparently it's used for patients' rehab and stuff.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01A.MSG#3.0",
+   "en": "The sign reads \"Shiba Clinic.\"",
+   "status": "reviewed"
+  },
+  {
+   "id": "SBG_F01A.MSG#3.1",
+   "en": "The sign says open 9 AM to 1 PM and 3 to 6 PM, closed Saturday afternoons, Sundays, and holidays.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01A.MSG#4.0",
+   "en": "It's a big double door.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01A.MSG#4.1",
+   "en": "Emergency patients can be taken straight to the exam room.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01A.MSG#5.0",
+   "en": "The door next to it is the after-hours entrance.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01A.MSG#6.0",
+   "en": "I just can't get used to that disinfectant smell in hospitals.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01A.MSG#6.1",
+   "en": "I wonder why?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01A.MSG#6.2",
+   "en": "Maybe it's because I don't have any good memories of hospitals.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01A.MSG#7.0",
+   "en": "No use thinking about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01A.MSG#8.0",
+   "en": "Hey, hey, there's nothing wrong with me.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01A.MSG#9.0",
+   "en": "You really want to go in?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01A.MSG#10.0",
+   "en": "Okay, let's go in.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01A.MSG#11.0",
+   "en": "Shizuka is in the hospital here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F01A.MSG#12.0",
+   "en": "While I'm at it, maybe I can talk to my uncle, too.",
+   "status": "edited"
+  }
+ ]
+}

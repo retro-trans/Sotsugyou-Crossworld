@@ -1,0 +1,216 @@
+{
+ "file": "SM099.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM099.MSG#0.0",
+   "en": "Listen, Cindy. Hear me out.",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#0.1",
+   "en": "OK! Ready!",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#0.2",
+   "en": "I love you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#0.3",
+   "en": "Me too, I like Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#0.4",
+   "en": "Not \"like.\" Love.",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#0.5",
+   "en": "Wow!",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#0.6",
+   "en": "I want to be Cindy's lover.",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#0.7",
+   "en": "Let me hear your answer.",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#1.0",
+   "en": "Oh! A confession to me! This is so sudden, Cindy is very surprised. An answer? Hmm, I'm sorry. But I want to stay good friends with Hayato... so nothing more than that. Oh, don't be so down. Cindy wants to be good friends with you forever.",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#2.0",
+   "en": "I waited for Cindy to come back to Japan and called her out to 'Think 1215.'",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#3.0",
+   "en": "Oh! Hayato, is that true? Cindy is very, very happy! Cindy has to go back to Brazil again, but I will definitely come back, so please don't forget me and wait for me!",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#4.0",
+   "en": "Oh! Cindy loves Hayato too! From now on, forever and ever, please take care of me!",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#5.0",
+   "en": "Oh! This is so sudden, Cindy is very surprised. But, hmm, I'm sorry, I want to stay good friends with Hayato... so nothing more than that! Oh, but don't be so down! Cindy will be your good friend forever!",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#6.0",
+   "en": "Sorry. Cindy is happy about Hayato's feelings, but Cindy doesn't feel like going out with Hayato at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#7.0",
+   "en": "Oh! Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#7.1",
+   "en": "Hey, Cindy! Long time no see!",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#7.2",
+   "en": "Why are you in a place like this? I'm surprised!",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#7.3",
+   "en": "I came all the way to America for my pilot's license, so I thought I'd stop by.",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#7.4",
+   "en": "Oh, America and Brazil, that's not a little distance, you know?",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#7.5",
+   "en": "Ugh, was that too much of a stretch? Actually, I was worried you might be down. How's your grandma's illness?",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#7.6",
+   "en": "Oh! So you came all this way for that! It's okay. Grandma is totally healthy now!",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#7.7",
+   "en": "Great! That's a relief!",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#7.8",
+   "en": "Thank you, Hayato! Cindy is very happy!",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#7.9",
+   "en": "I'm relieved to see your cheerful face too, Cindy. Well then, I guess I'd better head back to America.",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#7.10",
+   "en": "You go home already?",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#7.11",
+   "en": "Yeah. But I should get my license soon, and then I'll go back to Japan. What about you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#7.12",
+   "en": "I go back to Japan soon too.",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#7.13",
+   "en": "I see. Then the next time we meet will be in Japan.",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#7.14",
+   "en": "Cindy is looking forward to that day! Oh, right! Tonight there's a carnival! I want you to dance with me!",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#7.15",
+   "en": "Huh, is there?",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#7.16",
+   "en": "Yes! A very big festival! Hayato, you like festivals, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#7.17",
+   "en": "Yeah! Hear the word festival and my blood starts pumping!",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#7.18",
+   "en": "Then it's decided, we go to my house. I want you to meet Grandma too.",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#7.19",
+   "en": "Now that you mention it, you're right. I should say hello to Cindy's grandma too.",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#7.20",
+   "en": "Then, let's go!",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#8.0",
+   "en": "Yeah! Hayato, you feeling it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#8.1",
+   "en": "Whoa, Cindy! W-what a risque outfit!",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#8.2",
+   "en": "Risque? No no, not at all! This is normal!",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#8.3",
+   "en": "I-is it? The real deal is something else.",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#8.4",
+   "en": "More importantly, if you don't dance, you lose out! Hayato, let's dancing together!",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#8.5",
+   "en": "All right, let's enjoy ourselves to the max tonight, Cindy!",
+   "status": "edited"
+  },
+  {
+   "id": "SM099.MSG#8.6",
+   "en": "Yeah! I love Haya-to!",
+   "status": "edited"
+  }
+ ]
+}

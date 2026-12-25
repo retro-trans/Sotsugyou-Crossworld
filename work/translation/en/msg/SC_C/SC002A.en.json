@@ -1,0 +1,251 @@
+{
+ "file": "SC002A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC002A.MSG#0.0",
+   "en": "Yahoo! Shin-chan!",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#0.1",
+   "en": "Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#1.0",
+   "en": "Takoyaki, akashiyaki, obanyaki, okonomiyaki... There are all kinds of stalls.",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#1.1",
+   "en": "I wonder how many stalls there are, exactly?",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#1.2",
+   "en": "There are lots!",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#2.0",
+   "en": "It's pretty crowded.",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#2.1",
+   "en": "Did you find a stall that looks yummy?",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#3.0",
+   "en": "Food stalls and red lanterns... That image is way outdated.",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#4.0",
+   "en": "Beside Komarusaka, there's a small park.",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#4.1",
+   "en": "A big zelkova tree is swaying in the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#5.0",
+   "en": "Looks like it's well maintained.",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#5.1",
+   "en": "The sign above the trash can says \"No dumping stall trash.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#6.0",
+   "en": "Let's make sure to clean up our trash properly.",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#7.0",
+   "en": "There are lots of girls in sailor uniforms.",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#7.1",
+   "en": "...Wait a second.",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#7.2",
+   "en": "Isn't it summer vacation right now?",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#8.0",
+   "en": "It's lunchtime, so the guys running the stalls are working at full power.",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#9.0",
+   "en": "Mami's looking this way.",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#9.1",
+   "en": "I can't treat her right now.",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#10.0",
+   "en": "She's stuffing her face with takoyaki, looking like she loves it.",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#10.1",
+   "en": "...Didn't she just eat about five in one breath?",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#11.0",
+   "en": "In an instant, the tray of takoyaki was empty...",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#11.1",
+   "en": "If there were a Miss Naka Ward speed-eating contest, she'd win for sure.",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#12.0",
+   "en": "What's wrong, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#12.1",
+   "en": "Oh, I was just thinking that's a crazy pace...",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#12.2",
+   "en": "It's normal, totally normal!",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#13.0",
+   "en": "Is there something going on at school today?",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#13.1",
+   "en": "Why not?",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#13.2",
+   "en": "Because I saw some Seika girls.",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#13.3",
+   "en": "Aren't they here for clubs?",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#13.4",
+   "en": "Oh, right, that makes sense.",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#14.0",
+   "en": "What club are you in, Mami?",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#14.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#15.0",
+   "en": "Oh, you're a third-year, so you've already retired from your club.",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#15.1",
+   "en": "...Mami isn't in any club.",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#15.2",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#15.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#15.4",
+   "en": "I'm not in a club either.",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#16.0",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#16.1",
+   "en": "I'm not lying.",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#17.0",
+   "en": "Why did you go quiet?",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#17.1",
+   "en": "Shin-chan... I thought maybe you don't like girls who aren't in any club...",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#17.2",
+   "en": "I wouldn't dislike someone over something like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#17.3",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#17.4",
+   "en": "Whether you're in a club or not doesn't matter.",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#17.5",
+   "en": "Phew. Then you don't dislike Mami, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#17.6",
+   "en": "Of course not.",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#18.0",
+   "en": "Well, I've got somewhere else to be.",
+   "status": "edited"
+  },
+  {
+   "id": "SC002A.MSG#18.1",
+   "en": "Okay. See ya!",
+   "status": "edited"
+  }
+ ]
+}

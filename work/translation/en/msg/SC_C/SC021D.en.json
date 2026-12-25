@@ -1,0 +1,441 @@
+{
+ "file": "SC021D.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC021D.MSG#0.0",
+   "en": "Oh, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#0.1",
+   "en": "Hey!",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#1.0",
+   "en": "This place has an amazing interior every time I come.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#1.1",
+   "en": "Chinese restaurant interiors have a style all their own.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#1.2",
+   "en": "Which is probably why it works, I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#2.0",
+   "en": "The scent of spices drifts through the air.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#2.1",
+   "en": "It makes me hungry.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#3.0",
+   "en": "It's a little cooler inside the shop than outside.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#4.0",
+   "en": "It's a rotating turntable.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#4.1",
+   "en": "Why do I always want to spin it at top speed?",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#5.0",
+   "en": "Doesn't the turntable look like a dance podium?",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#5.1",
+   "en": "If you were naming it as a podium, it'd be something like the Chinese Exciting Spin Stand.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#5.2",
+   "en": "That's too long to remember, so Spinning Podium is fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#5.3",
+   "en": "Hmm, true enough.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#6.0",
+   "en": "Do you know why the table's so big?",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#6.1",
+   "en": "To seat lots of customers, right? Isn't that it?",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#6.2",
+   "en": "To fit lots of dishes.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#7.0",
+   "en": "I seeee!",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#7.1",
+   "en": "You'll be fine with this one, Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#8.0",
+   "en": "Yeah. With a table this big, you can fit lots of food on it.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#9.0",
+   "en": "Well, let's take a look at the menu.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#9.1",
+   "en": "Mami recommends the gyoza and fried rice.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#10.0",
+   "en": "Gyoza and fried rice...",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#10.1",
+   "en": "They're the basics of Chinese food.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#10.2",
+   "en": "They say you can judge a restaurant by its fried rice.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#10.3",
+   "en": "Mami, you're a gourmet after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#10.4",
+   "en": "What did you think I was until now?",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#10.5",
+   "en": "Just an indiscriminate eater.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#11.0",
+   "en": "That's so mean!",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#11.1",
+   "en": "It's my treat, so don't be mad.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#11.2",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#11.3",
+   "en": "Really.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#12.0",
+   "en": "Lucky!",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#13.0",
+   "en": "Hehe. It's Shin-chan's treat, remember.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#13.1",
+   "en": "Sure, eat as much as you want.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#13.2",
+   "en": "No holding back, okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#13.3",
+   "en": "OK.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#14.0",
+   "en": "She's happily eating a giant dumpling.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#14.1",
+   "en": "She's got a big appetite, no matter when I see her.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#15.0",
+   "en": "Beside her are the empty plates.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#15.1",
+   "en": "The empty plates are already piled up like a tower.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#16.0",
+   "en": "Mami looks so happy when she's eating.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#17.0",
+   "en": "Do you like Chinese food too, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#17.1",
+   "en": "I don't love it that much, but sometimes I just get a craving.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#17.2",
+   "en": "Mami wants to eat them all the time.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#17.3",
+   "en": "You'll get fat.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#17.4",
+   "en": "It's okay, Mami doesn't gain weight.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#17.5",
+   "en": "Apparently you won't gain weight if you eat a balanced diet.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#17.6",
+   "en": "That's why Mami doesn't get fat.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#17.7",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#18.0",
+   "en": "Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#18.1",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#18.2",
+   "en": "The recommendation here is the fried rice.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#18.3",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#18.4",
+   "en": "It was so good that Mami ate three bowls!",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#18.5",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#18.6",
+   "en": "And the Chinese soup is the best, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#18.7",
+   "en": "Now I'm looking forward to it.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#19.0",
+   "en": "Mami, you really love eating, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#19.1",
+   "en": "Jeez, don't make me sound like some kind of bottomless pickle.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SC021D.MSG#19.2",
+   "en": "You mean \"bottomless pit.\"",
+   "status": "reviewed"
+  },
+  {
+   "id": "SC021D.MSG#19.3",
+   "en": "Nyahaha, Mami got it wrong.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#19.4",
+   "en": "But being able to eat delicious food is the greatest luxury, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#19.5",
+   "en": "Mami thinks so too.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#20.0",
+   "en": "Let's see. Pepper steak, eggplant with garlic, and then almond tofu.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#20.1",
+   "en": "Fried rice and Chinese soup.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#20.2",
+   "en": "It's Shin-chan's treat.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#20.3",
+   "en": "I know, I know. Leave it to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#20.4",
+   "en": "Hee hee.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#21.0",
+   "en": "Thanks for the meal.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#21.1",
+   "en": "That's enough?",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#21.2",
+   "en": "Even Mami can only eat that much after a whole meal.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#21.3",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#22.0",
+   "en": "Whaaat?! You said you'd treat me!",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#22.1",
+   "en": "Sorry. Actually...",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#22.2",
+   "en": "Actually?",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#22.3",
+   "en": "I forgot my wallet.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#23.0",
+   "en": "It's okay. You can pay by card, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#23.1",
+   "en": "Sadly, I don't have a card. I'm a pay-in-cash-with-a-smile kind of guy.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#23.2",
+   "en": "Without the cash, there's nothing to be done.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#23.3",
+   "en": "Boo-hoo.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#23.4",
+   "en": "Then Mami will look forward to next time.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#23.5",
+   "en": "Yeah, you do that. Look forward to the next chance.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#24.0",
+   "en": "Well, I'm heading out ahead of you.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#24.1",
+   "en": "Yeah. Mami's going to eat a little more.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#24.2",
+   "en": "See you.",
+   "status": "edited"
+  },
+  {
+   "id": "SC021D.MSG#24.3",
+   "en": "Bye-bye!",
+   "status": "edited"
+  }
+ ]
+}

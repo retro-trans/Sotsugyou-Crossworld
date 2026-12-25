@@ -1,0 +1,46 @@
+{
+ "file": "SBG_E05B.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_E05B.MSG#0.0",
+   "en": "This is the house where Maina Yasuda lives.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E05B.MSG#1.0",
+   "en": "In this upscale neighborhood with hardly a soul around, this house is about the only one with lights on late at night.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E05B.MSG#2.0",
+   "en": "Sometimes they're on all night.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E05B.MSG#3.0",
+   "en": "Maina apparently stays up pretty late.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E05B.MSG#4.0",
+   "en": "Still, hanging around in front of her house in the middle of the night is a bit much...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E05B.MSG#5.0",
+   "en": "Loitering in front of a house where a girl her age lives is way too suspicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E05B.MSG#6.0",
+   "en": "Maybe I should come back some other time?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E05B.MSG#7.0",
+   "en": "Hanging around here is a waste of time. Let's try somewhere else.",
+   "status": "edited"
+  }
+ ]
+}

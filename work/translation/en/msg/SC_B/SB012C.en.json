@@ -1,0 +1,261 @@
+{
+ "file": "SB012C.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB012C.MSG#0.0",
+   "en": "Oh, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#0.1",
+   "en": "Hi. Hot again today, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#0.2",
+   "en": "Yes, it is.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#0.3",
+   "en": "It's summer.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#1.0",
+   "en": "What an old-fashioned movie theater.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#1.1",
+   "en": "Maybe it used to be a bowling alley?",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#2.0",
+   "en": "It's a mini-theater that looks like a second-run house.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#2.1",
+   "en": "I'm a little worried whether it can stay in business on movies alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#3.0",
+   "en": "But you can't judge a theater by its looks. That's the best part about them.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#3.1",
+   "en": "Theaters like this are exactly the ones with great interior facilities.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#4.0",
+   "en": "It's a signboard painted by a traditional craftsman.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#4.1",
+   "en": "Look closely and you can see the old signboard showing through.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#4.2",
+   "en": "They've painted layer upon layer over it.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#5.0",
+   "en": "But when the sign differs this blatantly from what's actually showing, I'm speechless.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#6.0",
+   "en": "Wait, looking closely, this sign...",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#6.1",
+   "en": "\"Blazing Wild West\"! Isn't that the legendary gun-action Western nobody can find?!",
+   "status": "reviewed"
+  },
+  {
+   "id": "SB012C.MSG#6.2",
+   "en": "Dammit! If I'd come to Naka Ward two years earlier, I could have seen it!",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#6.3",
+   "en": "Incidentally, this is a phantom masterpiece that still hasn't been released on video.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#7.0",
+   "en": "There's hardly anyone around here.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#7.1",
+   "en": "Can a theater really turn a profit in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#8.0",
+   "en": "Seika Girls' High School is on the other side of this road.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#9.0",
+   "en": "What's wrong? Why are you looking around so much?",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#9.1",
+   "en": "Oh, you caught me.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#9.2",
+   "en": "I think I said hello first, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#9.3",
+   "en": "On purpose.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#9.4",
+   "en": "Good. For a second there, I was worried you'd lost it, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#9.5",
+   "en": "Come on...",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#10.0",
+   "en": "Is something wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#10.1",
+   "en": "Your hair looks beautiful every time I see it.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#11.0",
+   "en": "Honestly, no girl these days would fall for a line like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#11.1",
+   "en": "You think so?",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#12.0",
+   "en": "Shizuka is peering at the showtimes board.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#12.1",
+   "en": "Oh, she turned this way.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#13.0",
+   "en": "The blue sky reflected in her glasses is a little dazzling.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#13.1",
+   "en": "The sun's strong.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#14.0",
+   "en": "It's summer, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#14.1",
+   "en": "True enough.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#15.0",
+   "en": "What brings you here, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#15.1",
+   "en": "I'm on my way home from school.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#15.2",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#16.0",
+   "en": "Do you think this theater makes any money?",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#16.1",
+   "en": "Who knows. These days it's mostly videos...",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#16.2",
+   "en": "I figured...",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#16.3",
+   "en": "But the curator here is a good person.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#16.4",
+   "en": "Huh?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SB012C.MSG#16.5",
+   "en": "The curator lends equipment to Seiryu High's film club and supports the drama festival, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#16.6",
+   "en": "Huh, sounds like a real enthusiast.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#16.7",
+   "en": "I suppose that's one way to put it?",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#17.0",
+   "en": "Where are you headed from here, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#17.1",
+   "en": "I haven't decided yet.",
+   "status": "edited"
+  },
+  {
+   "id": "SB012C.MSG#18.0",
+   "en": "Well, I've decided where to go for now.",
+   "status": "edited"
+  }
+ ]
+}

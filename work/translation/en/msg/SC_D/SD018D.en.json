@@ -1,0 +1,311 @@
+{
+ "file": "SD018D.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD018D.MSG#0.0",
+   "en": "Hello, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#0.1",
+   "en": "Whoa! I've been spotted.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#0.2",
+   "en": "Why are you so surprised?",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#0.3",
+   "en": "Just making a show of Yurika's grand entrance...",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#0.4",
+   "en": "Honestly, you're such a goof.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#1.0",
+   "en": "The library is on the second floor.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#1.1",
+   "en": "They sometimes carry surprisingly specialized books.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#2.0",
+   "en": "The air conditioning is cranked up pretty high.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#2.1",
+   "en": "Some people who don't like artificial cold air might find it a bit harsh.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#3.0",
+   "en": "The inside uses an open atrium for a three-dimensional layout, so it's far bigger than it looks.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#4.0",
+   "en": "The wind rushing through this courtyard feels really nice.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#4.1",
+   "en": "The feeling of wind running between my shirt and my skin... I could really refresh here.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#5.0",
+   "en": "The blue sky seen from here is a square sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#5.1",
+   "en": "A city sky shut in a frame called concrete... or so I like to say.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#6.0",
+   "en": "Sure enough, this courtyard is a path for the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#6.1",
+   "en": "Looks like my prediction was right.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#7.0",
+   "en": "Hello, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#7.1",
+   "en": "I've been spotted.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#8.0",
+   "en": "Yurika is among the library patrons.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#8.1",
+   "en": "Maybe she came to return a book.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#9.0",
+   "en": "She's looking this way, all relaxed.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#9.1",
+   "en": "Maybe she's taking a break today?",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#10.0",
+   "en": "What's wrong, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#10.1",
+   "en": "Hm, I was just thinking how cute you are.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#10.2",
+   "en": "Who is?",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#10.3",
+   "en": "Who else around here is cute besides Yurika?",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#10.4",
+   "en": "Honestly, Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#11.0",
+   "en": "If you keep looking around like that, you'll stand out for no reason.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#11.1",
+   "en": "Am I being noticed?",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#11.2",
+   "en": "Well, you do stand out, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#12.0",
+   "en": "Don't you have to help out at the restaurant today?",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#12.1",
+   "en": "It's the afternoon break.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#12.2",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#13.0",
+   "en": "You're one to talk, Hayato. Don't you have to help out?",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#13.1",
+   "en": "Ouch, you got me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#14.0",
+   "en": "Do you come to the library to look at girls, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#14.1",
+   "en": "Do I look like it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#14.2",
+   "en": "Well, you don't have a library card, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#14.3",
+   "en": "I just can't check books out. I can still read them inside the library.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#14.4",
+   "en": "Saying I'm here for the girls is kind of insulting.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#14.5",
+   "en": "Sorry. You're not that type, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#15.0",
+   "en": "What are you doing here?",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#15.1",
+   "en": "Oh, I was watching the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#15.2",
+   "en": "The wind?",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#15.3",
+   "en": "This is a path for the wind. The courtyard here is open to the sky, so either the architect knew that, or...",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#15.4",
+   "en": "Or else it's just a coincidence, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#15.5",
+   "en": "Exactly. Also, in the evening the wind direction changes, with this place as the starting point.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#15.6",
+   "en": "Air conditioning is nice, but I like natural wind better.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#15.7",
+   "en": "Right.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#15.8",
+   "en": "Yurika hates the heat, but this kind of heat is welcome.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SD018D.MSG#15.9",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#15.10",
+   "en": "Because it teaches you how nice nature feels, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#15.11",
+   "en": "That's a good point.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#15.12",
+   "en": "Well, you like this kind of thing, don't you, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#16.0",
+   "en": "I want to know more about what you like, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#16.1",
+   "en": "I'll tell you sometime.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#16.2",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#16.3",
+   "en": "Yeah, I promise.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#17.0",
+   "en": "Well, I'm going somewhere else.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#17.1",
+   "en": "I'll head home, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SD018D.MSG#18.0",
+   "en": "Maybe I'll read a book.",
+   "status": "edited"
+  }
+ ]
+}

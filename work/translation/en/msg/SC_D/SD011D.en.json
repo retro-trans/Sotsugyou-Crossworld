@@ -1,0 +1,206 @@
+{
+ "file": "SD011D.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD011D.MSG#0.0",
+   "en": "Yurika is here, in her street clothes.",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#1.0",
+   "en": "She's right here, so it'd be a waste to look at anything else.",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#1.1",
+   "en": "The only others around are the guy at the food stall and a few shoppers...",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#1.2",
+   "en": "If I keep looking around, they might think I'm some kind of weirdo.",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#2.0",
+   "en": "What are you looking around for?",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#2.1",
+   "en": "Ah, so you did think I was weird?",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#2.2",
+   "en": "Well, you were so fidgety.",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#3.0",
+   "en": "That soft summer sweater really suits you.",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#3.1",
+   "en": "She seems to be having fun. Taking a break?",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#3.2",
+   "en": "Well, she always seems to be having fun.",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#4.0",
+   "en": "If I keep staring, she'll just get suspicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#5.0",
+   "en": "What's wrong, Hayato? Is there something funny about Yurika?",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#5.1",
+   "en": "No, nothing like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#6.0",
+   "en": "Taking a break again today?",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#6.1",
+   "en": "But I thought Sakuratei was open today.",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#7.0",
+   "en": "What's wrong, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#7.1",
+   "en": "Oh, nothing. Nothing at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#8.0",
+   "en": "I should save the deep thinking for when I'm alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#9.0",
+   "en": "Don't you have to help at the shop today?",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#9.1",
+   "en": "Hee hee, Papa told me to go take a little break.",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#9.2",
+   "en": "Well, Yurika is a hard worker.",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#9.3",
+   "en": "Oh stop it. It's embarrassing when you say that to my face!",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#9.4",
+   "en": "A break, huh... Taking it easy once in a while might be nice.",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#9.5",
+   "en": "But actually, it's not really a break.",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#9.6",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#9.7",
+   "en": "The truth is... the akashiyaki here is delicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#10.0",
+   "en": "It's really, really good.",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#10.1",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#10.2",
+   "en": "If you try it once, you'll see, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#10.3",
+   "en": "Is that so? Then maybe I'll give it a try.",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#10.4",
+   "en": "I'd really like to show you the way, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#10.5",
+   "en": "You won't?",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#10.6",
+   "en": "I'm sorry. I don't have time.",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#10.7",
+   "en": "Too bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#11.0",
+   "en": "Okay, see you later, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#11.1",
+   "en": "Huh, you're leaving already?",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#11.2",
+   "en": "I have to help out at the restaurant right after this.",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#11.3",
+   "en": "Good luck.",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#12.0",
+   "en": "She's gone now.",
+   "status": "edited"
+  },
+  {
+   "id": "SD011D.MSG#13.0",
+   "en": "Yeah, I'll try wandering somewhere else.",
+   "status": "edited"
+  }
+ ]
+}

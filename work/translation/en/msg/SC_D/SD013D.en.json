@@ -1,0 +1,291 @@
+{
+ "file": "SD013D.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD013D.MSG#0.0",
+   "en": "Blues Alley is one of the three main streets of Sakaemachi, and along with Golden Alley it's the entertainment district of Naka Ward.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#1.0",
+   "en": "Deep down this street is Blue Label... a place rumored to be packed lately with American soldiers who make the trip all the way from Yokosuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#2.0",
+   "en": "It's a bit of a dangerous place.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#2.1",
+   "en": "Better stay away from it while I'm still a student.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#3.0",
+   "en": "A pretty lady is beckoning me over.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#3.1",
+   "en": "I don't know where to look.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#4.0",
+   "en": "It's a narrow, filthy street.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#4.1",
+   "en": "There's a slightly dangerous air about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#5.0",
+   "en": "Wouldn't it be pretty filthy to collapse here?",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#5.1",
+   "en": "There's not even a sign anyone has ever cleaned this road.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#6.0",
+   "en": "There's no point just staring at the road.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#7.0",
+   "en": "A corner of Naka Ward with a slightly adult atmosphere: that's Blues Alley.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#7.1",
+   "en": "Snack bars and clubs line a lane so narrow a single car barely fits through.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#7.2",
+   "en": "If I can help it, I'd rather not go near it.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#8.0",
+   "en": "There's a stale, musty smell.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#9.0",
+   "en": "Huh? Yurika's here.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#10.0",
+   "en": "Yurika is in the corner of the motley street.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#10.1",
+   "en": "Maybe because it's summer vacation... the place is full of girls out having fun.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#11.0",
+   "en": "There's a karaoke place around here, so maybe she came to hang out with friends.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#12.0",
+   "en": "She seems relaxed today.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#13.0",
+   "en": "Yurika is at the entrance of the karaoke place.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#13.1",
+   "en": "There are all kinds of shops around here, but the karaoke place is about the only one a girl would go into.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#13.2",
+   "en": "Oh, she looked this way.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#13.3",
+   "en": "Hiya, Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#14.0",
+   "en": "Did you come for karaoke too, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#14.1",
+   "en": "Do I look like it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#14.2",
+   "en": "Hmm. Well, I can't imagine you coming here for any other reason...",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#14.3",
+   "en": "You think so?",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#14.4",
+   "en": "Yurika thinks that because she doesn't know you very well, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#14.5",
+   "en": "True, we've only just met.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#14.6",
+   "en": "So, if you're up for it, Hayato, I was wondering if you'd sing a duet with Yurika...",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#15.0",
+   "en": "That was fun! You're good, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#15.1",
+   "en": "You think so?",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#15.2",
+   "en": "Yes! You've got a really great voice.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#15.3",
+   "en": "By the way, is the time okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#15.4",
+   "en": "Oh no! Is it that late already?",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#15.5",
+   "en": "Yeah, it's about that time.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#15.6",
+   "en": "Oh no, Papa's out today, so I have to get home early.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#15.7",
+   "en": "And if you're out this late, the discipline teachers will pick you up.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#15.8",
+   "en": "Then I'll get out of it by blaming you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#15.9",
+   "en": "That's harsh.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#15.10",
+   "en": "Ha ha ha!",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#16.0",
+   "en": "But for Yurika's sake, I wouldn't mind being the bad guy.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#16.1",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#16.2",
+   "en": "Really.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#16.3",
+   "en": "Thanks.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#17.0",
+   "en": "Okay, Yurika's going now.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#17.1",
+   "en": "Be careful getting home.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#17.2",
+   "en": "I'll head home too.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#18.0",
+   "en": "Right. Yurika didn't think about your schedule, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#18.1",
+   "en": "No, I didn't mean it like that...",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#18.2",
+   "en": "No, it's okay. I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#18.3",
+   "en": "Next time I'm free, I'll call you.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#18.4",
+   "en": "Okay. Let's sing together then.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#19.0",
+   "en": "Okay, Yurika's going now.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#19.1",
+   "en": "Be careful getting home.",
+   "status": "edited"
+  },
+  {
+   "id": "SD013D.MSG#19.2",
+   "en": "I'll head home too.",
+   "status": "edited"
+  }
+ ]
+}

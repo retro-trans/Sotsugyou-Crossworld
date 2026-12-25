@@ -1,0 +1,306 @@
+{
+ "file": "SD021D.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD021D.MSG#0.0",
+   "en": "Hello, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#0.1",
+   "en": "Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#1.0",
+   "en": "Yurika is standing with the arcade of the big shopping center behind her.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#1.1",
+   "en": "She's already noticed me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#2.0",
+   "en": "She came over to talk to me, so it's rude to keep looking around.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#2.1",
+   "en": "Stop gawking around and look at her.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#3.0",
+   "en": "From comics to history books, PBC Shopping Mall Store",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#3.1",
+   "en": "A bookstore, huh. Come to think of it, I haven't read that novel I bought recently.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#4.0",
+   "en": "I've heard sign design fees can be pretty expensive.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#5.0",
+   "en": "There's no point staring at signs.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#6.0",
+   "en": "It's summer vacation, so the place is packed with people enjoying some window-shopping.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#7.0",
+   "en": "With the huge open atrium in the middle, the view is great.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#7.1",
+   "en": "Supposedly the light coming in is 100% natural.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#8.0",
+   "en": "Yurika in front of me interests me more than what's next door.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#9.0",
+   "en": "She seems happy about something.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#9.1",
+   "en": "Well, Yurika always seems to be having fun.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#9.2",
+   "en": "That's what's great about Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#9.3",
+   "en": "A girl who makes things fun just by being with her is the best.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#10.0",
+   "en": "She's looking at me with those big, sparkling eyes.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#10.1",
+   "en": "What a charming gaze.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#11.0",
+   "en": "It seems like she's waiting for me to talk to her.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#11.1",
+   "en": "Let's go talk to her.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#12.0",
+   "en": "Maybe she came to enjoy some window-shopping today.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#12.1",
+   "en": "If I remember right, her hobby is collecting stuffed animals.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#13.0",
+   "en": "Standing here lost in thought won't get me anywhere with Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#13.1",
+   "en": "Since I'm here, I may as well talk to her.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#14.0",
+   "en": "Is this your first time here, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#15.0",
+   "en": "This place used to be an old shopping street, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#15.1",
+   "en": "You'd never know it.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#15.2",
+   "en": "Right? But if you look closely, there are some traces left.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#15.3",
+   "en": "Traces, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#15.4",
+   "en": "Can you tell?",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#15.5",
+   "en": "Let's see...",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#15.6",
+   "en": "Got it yet?",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#15.7",
+   "en": "Got it! A bunch of little shops came together to make one big shopping center!",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#15.8",
+   "en": "Ding-ding!",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#15.9",
+   "en": "A new shopping mall that keeps the feel of an old shopping street.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#15.10",
+   "en": "Pretty amazing, right? The company that redeveloped it is called ONO International.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#15.11",
+   "en": "By the way, what are you doing here, Yurika?",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#15.12",
+   "en": "Window-shopping!",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#15.13",
+   "en": "\"Window-shopping\" sounds nice, but it's really just a stroll, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#15.14",
+   "en": "You got me... wait, Hayato! That's so mean!",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#16.0",
+   "en": "Hahaha, sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#16.1",
+   "en": "Hmph, I'm done talking to you!",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#17.0",
+   "en": "See you.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#17.1",
+   "en": "Hmph!",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#18.0",
+   "en": "Then you know the company that redeveloped this place is ONO International, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#18.1",
+   "en": "Sort of.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#18.2",
+   "en": "Do you know they have a racing team?",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#18.3",
+   "en": "Sure. The F1 team, Ono Racing, right? I think they have a Japanese driver named Osamu Hamada as their top guy.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#18.4",
+   "en": "You know a lot of stuff, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#18.5",
+   "en": "Call me a trivia buff.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#18.6",
+   "en": "Okay! I'll remember that.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#18.7",
+   "en": "By the way, what are you doing here, Yurika?",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#18.8",
+   "en": "Window-shopping!",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#18.9",
+   "en": "\"Window-shopping\" sounds nice, but it's really just a stroll, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#18.10",
+   "en": "You got me... wait, Hayato! That's so mean!",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#19.0",
+   "en": "Hahaha, sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#19.1",
+   "en": "Hmph, I'm done talking to you!",
+   "status": "edited"
+  },
+  {
+   "id": "SD021D.MSG#20.0",
+   "en": "I'll get out of here, too.",
+   "status": "edited"
+  }
+ ]
+}

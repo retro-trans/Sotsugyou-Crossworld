@@ -1,0 +1,366 @@
+{
+ "file": "SM091.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM091.MSG#0.0",
+   "en": "Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#0.1",
+   "en": "Oh, R-Reiko?",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#0.2",
+   "en": "Tomorrow's finally the day. How is it? Is the balloon finished?",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#0.3",
+   "en": "...No, well, not yet...",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#1.0",
+   "en": "Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#1.1",
+   "en": "Oh, R-Reiko?",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#1.2",
+   "en": "\"Oh, Reiko?\" is not an answer. What are you doing in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#1.3",
+   "en": "Nothing, really...",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#1.4",
+   "en": "Shinjo, is the balloon finished?",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#1.5",
+   "en": "N-no, not yet... I'm afraid.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#1.6",
+   "en": "Then you shouldn't be in a place like this! Hurry to the warehouse and build that balloon!",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#1.7",
+   "en": "Y-you're right. Sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#1.8",
+   "en": "This race isn't only your dream. Kamijo's dream, my dream, everyone's dream is riding on it, you know? I need you to be a lot more reliable...",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#1.9",
+   "en": "Got it. I'll head to the warehouse right away.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#1.10",
+   "en": "...Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#1.11",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#1.12",
+   "en": "Do your best.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#1.13",
+   "en": "Y-yeah...",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#2.0",
+   "en": "After that, I built the balloon in a mad rush.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#2.1",
+   "en": "...It's cutting it close, but I should still make it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#3.0",
+   "en": "But I wasn't able to finish the balloon by the day of the race...",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#3.1",
+   "en": "My dream had come to nothing...",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#4.0",
+   "en": "...Oh, right, the balloon festival is tomorrow.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#4.1",
+   "en": "The balloon still isn't finished.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#4.2",
+   "en": "I have to go to the warehouse and finish it, even if I have to pull an all-nighter...",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#5.0",
+   "en": "Shinjo...",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#5.1",
+   "en": "I know. If I pull an all-nighter starting now, I can somehow make it. No, I'll make it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#6.0",
+   "en": "I see. Then fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#6.1",
+   "en": "Phew.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#7.0",
+   "en": "Did you say something?",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#7.1",
+   "en": "No, no, nothing at all. Well then, time to get to work.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#8.0",
+   "en": "Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#8.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#8.2",
+   "en": "Do your best.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#8.3",
+   "en": "Y-yeah...",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#9.0",
+   "en": "It's this late already...",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#9.1",
+   "en": "Tomorrow is balloon festival day... No matter how hard I work from here on, the balloon won't be finished.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#9.2",
+   "en": "I'll rest for tonight. I've been worn out by all the stuff that's happened lately...",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#10.0",
+   "en": "Today is August 25th. Balloon festival day.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#10.1",
+   "en": "For now, I'm minding the shop. My uncle is in the hospital, and Reiko doesn't come to help either.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#10.2",
+   "en": "Why am I not in the balloon festival?",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#10.3",
+   "en": "The answer is simple. The moment I got the key from Reiko and opened the warehouse door, it hit me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#10.4",
+   "en": "That the balloon would never be finished.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#10.5",
+   "en": "No matter how much my uncle said it'd be done in thirty more hours, there's no way an amateur like me could put it together.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#10.6",
+   "en": "So I didn't touch the balloon at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#10.7",
+   "en": "My dream is to fly as an airplane pilot, not to get blown around by the wind in a giant balloon.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#10.8",
+   "en": "I feel bad about my uncle, but I think this was for the best.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#10.9",
+   "en": "And what exactly was for the best, Shinjo?!",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#11.0",
+   "en": "Hey, Reiko.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#11.1",
+   "en": "\"Hey, Reiko\" is not an answer. What happened to the balloon?",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#11.2",
+   "en": "It didn't get finished.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#11.3",
+   "en": "......And so you're minding the shop, I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#11.4",
+   "en": "I'm sorry to Unc, but I figured using someone else's dream wouldn't be fair.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#12.0",
+   "en": "It seems both Kamijo and I badly misjudged you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#12.1",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#12.2",
+   "en": "Poor Kamijo. Having to entrust a dream to such a sloppy man.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#12.3",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#12.4",
+   "en": "Kamijo's hospital stay looks like it'll be a long one.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#12.5",
+   "en": "What do you mean by that?",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#12.6",
+   "en": "Summer vacation is almost over, too... You'd better pack your things, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#13.0",
+   "en": "And so my summer came to an end. It leaves a bad taste that I ended up betraying Reiko's trust and my uncle's faith at the very last moment... But I got to go on a date with a cute girl, so it wasn't such a bad summer vacation.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#13.1",
+   "en": "At least, that's what I want to think...",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#13.2",
+   "en": "That was my summer this year...",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#14.0",
+   "en": "It's this late already. Come to think of it, today is the day of the balloon festival.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#14.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#14.2",
+   "en": "There's no way I can finish the balloon now...",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#14.3",
+   "en": "Okay!",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#14.4",
+   "en": "I'll take it easy today.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#15.0",
+   "en": "It's this late already. Come to think of it, today is the day of the balloon festival.",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#15.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#15.2",
+   "en": "Will I make it in time...",
+   "status": "edited"
+  },
+  {
+   "id": "SM091.MSG#15.3",
+   "en": "Okay! Let's give it everything anyway!",
+   "status": "edited"
+  }
+ ]
+}

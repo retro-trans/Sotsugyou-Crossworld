@@ -1,0 +1,191 @@
+{
+ "file": "SG016D.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG016D.MSG#0.0",
+   "en": "Seika Girls' School.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#0.1",
+   "en": "...Oh, it's Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#0.2",
+   "en": "Hey!",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#1.0",
+   "en": "Oh, Shinjo. Hello.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#1.1",
+   "en": "Committee again?",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#1.2",
+   "en": "Yes, that's right.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#2.0",
+   "en": "Looks like quite a few students are here. Even though it's summer break, that's rough.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#2.1",
+   "en": "They're all practicing for the autumn tournaments.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#2.2",
+   "en": "So they're all in sports clubs?",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#2.3",
+   "en": "Yes. Most of them are.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#2.4",
+   "en": "Hmm...",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#3.0",
+   "en": "I'm in the go-home club, myself. I'm in awe of all this dedication.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#3.1",
+   "en": "You should join a club too, Shinjo. I think you'd enjoy it.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#3.2",
+   "en": "What about you, Megumi? Do you do anything?",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#3.3",
+   "en": "I can't, because of my shrine maiden duties.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#3.4",
+   "en": "Oh, right.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#3.5",
+   "en": "Since I can't do club activities, I try to do my best with the committee instead.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#4.0",
+   "en": "If you're here, is the committee over already?",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#4.1",
+   "en": "No, there's a little more. I was just going to buy a drink.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#4.2",
+   "en": "Then I can't just stand around here, can I?",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#4.3",
+   "en": "Oh, please don't worry about it. I have plenty of time.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#5.0",
+   "en": "How far are you going to buy it?",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#5.1",
+   "en": "There's a vending machine nearby.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#5.2",
+   "en": "I see. Then it's not far enough to bother tagging along.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#6.0",
+   "en": "Still, it's great to have something to pour yourself into.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#6.1",
+   "en": "Oh, but it's not like I'm doing anything that important.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#6.2",
+   "en": "It's not how big the thing is, it's how much you put into it that matters. Being able to throw yourself into anything seriously is a good thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#6.3",
+   "en": "...You're right. I'm having a lot of fun, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#6.4",
+   "en": "That \"fun\" part is what's important. If you can't enjoy it, there's no point.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#6.5",
+   "en": "Hee hee, you're right, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#7.0",
+   "en": "Do you come to school every day, by any chance?",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#7.1",
+   "en": "No, not at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#8.0",
+   "en": "Oh, I really should be going now.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#8.1",
+   "en": "Oh, sorry for holding you up...",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#8.2",
+   "en": "No, I'm the one who's sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#8.3",
+   "en": "Well, I'm off, too. Good luck.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016D.MSG#8.4",
+   "en": "Thank you, Shinjo.",
+   "status": "edited"
+  }
+ ]
+}

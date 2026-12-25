@@ -1,0 +1,201 @@
+{
+ "file": "SE008A.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE008A.MSG#0.0",
+   "en": "Good afternoon, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#0.1",
+   "en": "Hey!",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#1.0",
+   "en": "Maina is standing in front of the antique-looking school gate.",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#1.1",
+   "en": "It looks like it could be a painting.",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#2.0",
+   "en": "Speaking of school gates, every morning I used to vault over one like a hurdle and have a heated battle with the hall monitor on duty... It was only about a month ago, but it feels like ages.",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#2.1",
+   "en": "Is that because I'm a stranger to this town?",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#2.2",
+   "en": "What are you grinning about?",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#2.3",
+   "en": "Ha ha! It's nothing. Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#2.4",
+   "en": "You're trying to dodge the question, aren't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#2.5",
+   "en": "She saw right through me...",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#3.0",
+   "en": "A magnificent row of cherry trees stretches on.",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#4.0",
+   "en": "The school building sits on a hill overlooking Naka Ward... It's impressive.",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#5.0",
+   "en": "They say that clock tower was moved here from the old school building.",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#5.1",
+   "en": "Are you looking at the clock tower?",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#5.2",
+   "en": "How did you know?",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#5.3",
+   "en": "I can tell by where you're looking.",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#6.0",
+   "en": "I'd better not look at anything weirder than this.",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#7.0",
+   "en": "She's in her uniform, unlike the casual clothes I'm used to seeing her in.",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#7.1",
+   "en": "The scarf at her chest flutters in the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#8.0",
+   "en": "Funny how green doesn't make you feel hot when you look at it like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#8.1",
+   "en": "Still, the Seika uniform looks so different depending on the girl wearing it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#8.2",
+   "en": "On Maina, it looks the very picture of neat and pure.",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#9.0",
+   "en": "Being stared at so much is embarrassing.",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#9.1",
+   "en": "Oh, sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#9.2",
+   "en": "Maybe it's rude to keep staring.",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#10.0",
+   "en": "It's rare to run into you here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#10.1",
+   "en": "I had my career counseling today.",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#10.2",
+   "en": "Oh yeah, there was something like that...",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#10.3",
+   "en": "Maina doesn't know what to do with herself.",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#11.0",
+   "en": "...What should I do?",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#11.1",
+   "en": "I don't think there's any need to rush.",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#11.2",
+   "en": "Yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#11.3",
+   "en": "You're only a second-year in high school, so you can spend this next year looking for what you want to do. You've got plenty of time.",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#11.4",
+   "en": "...Hayato, you say exactly what my father says.",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#12.0",
+   "en": "Feeling less anxious now?",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#12.1",
+   "en": "Yes. Thanks to you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#12.2",
+   "en": "Glad to hear it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#13.0",
+   "en": "Well, I've got somewhere to be...",
+   "status": "edited"
+  },
+  {
+   "id": "SE008A.MSG#13.1",
+   "en": "Yes. Thank you very much.",
+   "status": "edited"
+  }
+ ]
+}

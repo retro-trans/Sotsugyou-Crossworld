@@ -1,0 +1,201 @@
+{
+ "file": "SB020A.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB020A.MSG#0.0",
+   "en": "Hey, Nakamoto. Hello.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#0.1",
+   "en": "Oh, Shinjo. Hello.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#1.0",
+   "en": "There's a faint 60s atmosphere hanging around the place.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#1.1",
+   "en": "In the middle of the rotary in front of the station there's a small park, often used by couples as a meeting spot.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#2.0",
+   "en": "This station building will apparently be torn down soon for renovations.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#3.0",
+   "en": "This is the last year I'll get to see this nostalgic station.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#4.0",
+   "en": "There's a small plaza in the middle of the rotary where the local buses stop.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#4.1",
+   "en": "It's the area around the statue on the right side of the screen.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#4.2",
+   "en": "It's known among the young people of Naka Ward as a place where couples meet up.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#5.0",
+   "en": "For the record, there's no legend about the statue or anything.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#6.0",
+   "en": "The trees are swaying in the pleasant breeze.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#6.1",
+   "en": "When there's a lot of greenery, you can see the flow of the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#7.0",
+   "en": "I wonder if she's meeting someone.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#7.1",
+   "en": "Or maybe she's about to go out somewhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#8.0",
+   "en": "Nakamoto's uniform is totally standard.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#8.1",
+   "en": "A completely unaltered uniform even feels kind of fresh.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#9.0",
+   "en": "Is she waiting for someone?",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#9.1",
+   "en": "If she is, it'd be rude to interrupt.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#10.0",
+   "en": "Going out somewhere?",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#10.1",
+   "en": "Yes, I'm on my way to summer prep-school classes.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#10.2",
+   "en": "That sounds rough.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#10.3",
+   "en": "Aren't you taking anything like that, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#10.4",
+   "en": "Nope, I'm not.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#10.5",
+   "en": "You must be confident in yourself.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#10.6",
+   "en": "What am I supposed to do, not believe in my own ability?",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#11.0",
+   "en": "You're quite self-assured, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#11.1",
+   "en": "No. I'm just an idiot.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#11.2",
+   "en": "Just an idiot?",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#11.3",
+   "en": "Right. I might be a Don Quixote who blows his own abilities way out of proportion.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#11.4",
+   "en": "I envy that.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#11.5",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#11.6",
+   "en": "Even if it's Don Quixote, I'd like to have that kind of courage.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#11.7",
+   "en": "If I could give it to you, I'd gladly make you a present of it.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#12.0",
+   "en": "Thank you, Shinjo. I'll gladly accept the thought, at least.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#13.0",
+   "en": "Well, I'll be going.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#13.1",
+   "en": "...Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#13.2",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#13.3",
+   "en": "Thank you. You helped me relax.",
+   "status": "edited"
+  },
+  {
+   "id": "SB020A.MSG#14.0",
+   "en": "Well, where should I go now?",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "file": "SI071.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SI071.MSG#0.0",
+   "en": "Oh, Shinjo, is that you?",
+   "status": "edited"
+  },
+  {
+   "id": "SI071.MSG#0.1",
+   "en": "Hey, Mika. Came to the gym?",
+   "status": "edited"
+  },
+  {
+   "id": "SI071.MSG#0.2",
+   "en": "Yep. How about it, want to join me, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SI071.MSG#0.3",
+   "en": "I'll pass.",
+   "status": "edited"
+  },
+  {
+   "id": "SI071.MSG#0.4",
+   "en": "Okay. See you later, then.",
+   "status": "edited"
+  }
+ ]
+}

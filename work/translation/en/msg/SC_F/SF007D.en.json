@@ -1,0 +1,201 @@
+{
+ "file": "SF007D.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF007D.MSG#0.0",
+   "en": "Oh, Hayato, is that you?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#1.0",
+   "en": "Hey, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#1.1",
+   "en": "Are you here for Blue Label?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#1.2",
+   "en": "If anything, I'm here for you... I guess?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#2.0",
+   "en": "Packed again today... I guess?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#2.1",
+   "en": "Yeah. Noisy as ever.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#2.2",
+   "en": "Same crowd?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#2.3",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#3.0",
+   "en": "Still, it's rare for a cafe to differ this much between day and night.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#3.1",
+   "en": "It's supposed to be a jazz cafe, you know, Blue Label.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#3.2",
+   "en": "It's definitely weird, American soldiers hanging out in a cafe at night.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#3.3",
+   "en": "Heh, you're right.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#4.0",
+   "en": "You're a little sweaty. Is that from the heat inside?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#4.1",
+   "en": "Oh, probably. The air conditioning inside doesn't work very well...",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#4.2",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#5.0",
+   "en": "It's better outside. There's a breeze, so it's cooler.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#5.1",
+   "en": "It's cooler than usual today, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#6.0",
+   "en": "Are you heading home already, Maki?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#6.1",
+   "en": "I just came out to get some fresh air. Fred's too loud inside.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#6.2",
+   "en": "That guy... Want me to go in and put him in his place?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#7.0",
+   "en": "Oh, you say that, but wouldn't you be the one getting put in your place, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#7.1",
+   "en": "...That would be pretty brutal.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#7.2",
+   "en": "Ha ha, just kidding. Sorry if I offended you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#8.0",
+   "en": "Thank you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#8.1",
+   "en": "Huh, for what?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#8.2",
+   "en": "...Never mind.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#9.0",
+   "en": "Are you going into the shop, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#9.1",
+   "en": "What should I do?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#9.2",
+   "en": "I wonder if Fred's still in there... He did say something about going home, so I'm not sure.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#9.3",
+   "en": "Nah, I'm not going in to see him, so it doesn't matter whether he's there or not.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#9.4",
+   "en": "He's really not liked much, is he, Fred?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#9.5",
+   "en": "He's especially stifling. I can't exactly welcome him during the summer.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#10.0",
+   "en": "Are you going into the shop?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#10.1",
+   "en": "Yeah. How about you, Maki?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#10.2",
+   "en": "Hmm, I'll pass.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#10.3",
+   "en": "I see. See you later, then.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#11.0",
+   "en": "Are you leaving?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#11.1",
+   "en": "Yeah. I got to see you, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007D.MSG#11.2",
+   "en": "See you, Hayato.",
+   "status": "edited"
+  }
+ ]
+}

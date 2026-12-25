@@ -1,0 +1,266 @@
+{
+ "file": "SE019D.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE019D.MSG#0.0",
+   "en": "Good afternoon, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#0.1",
+   "en": "Hey!",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#1.0",
+   "en": "Maina is standing in front of the antique-looking school gate.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#1.1",
+   "en": "The sight stirs up a strange nostalgia.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#2.0",
+   "en": "Speaking of school gates, I used to vault over mine every morning like a hurdle and get into heated battles with the weekly duty students... That was only about a month ago, but it feels like ages.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#2.1",
+   "en": "Is that because I'm a stranger to this town?",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#2.2",
+   "en": "Or is it because these past two weeks have been so full?",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#3.0",
+   "en": "A magnificent row of cherry trees stretches on.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#3.1",
+   "en": "I'll have to wait another half year for them to be in full bloom.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#4.0",
+   "en": "The school building sits on a hill overlooking Naka Ward... It's impressive.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#5.0",
+   "en": "They say that clock tower was moved here from the old school building.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#5.1",
+   "en": "Are you looking at the clock tower?",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#5.2",
+   "en": "How did you know?",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#5.3",
+   "en": "I can tell by where you're looking.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#6.0",
+   "en": "I'd better not look at anything weirder than this.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#6.1",
+   "en": "Maina sees right through me.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#7.0",
+   "en": "She's in her uniform, unlike the casual clothes I'm used to seeing her in.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#7.1",
+   "en": "The scarf at her chest flutters in the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#8.0",
+   "en": "Maina is smiling gently in the slanting sunlight.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#8.1",
+   "en": "Why does the Seika uniform look so different depending on the girl wearing it?",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#8.2",
+   "en": "On Maina, it's the very picture of elegance.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#9.0",
+   "en": "Being stared at so much is embarrassing.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#9.1",
+   "en": "Oh, sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#9.2",
+   "en": "Please don't apologize.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#9.3",
+   "en": "What should I do, then?",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#9.4",
+   "en": "Look at me, but not so much that you're staring.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#9.5",
+   "en": "That's a tough one.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#10.0",
+   "en": "It's rare to run into you here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#10.1",
+   "en": "Maina thought she might see you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#10.2",
+   "en": "Huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#11.0",
+   "en": "I was sure you'd come.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#11.1",
+   "en": "I had a feeling.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#12.0",
+   "en": "Were you surprised?",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#12.1",
+   "en": "I was.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#12.2",
+   "en": "Hee hee, truthfully, I saw you coming up the hill, so I waited.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#12.3",
+   "en": "Why would you do that?",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#12.4",
+   "en": "I wanted to ask you something.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#12.5",
+   "en": "What kind?",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#12.6",
+   "en": "Hayato, have you made any good memories this summer vacation? If you have, I'd really like you to tell me.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#12.7",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#12.8",
+   "en": "I just do!",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#13.0",
+   "en": "I have some, but I think it's too early to call them memories.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#13.1",
+   "en": "What do you mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#13.2",
+   "en": "Meeting you, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#14.0",
+   "en": "That's... that's cheating.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#14.1",
+   "en": "I promise you, Maina. I'll come back to this city.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#14.2",
+   "en": "When will you come back?",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#14.3",
+   "en": "In the spring. To see you...",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#14.4",
+   "en": "And to make my dream come true.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#14.5",
+   "en": "...I'll be waiting for that day to come.",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#15.0",
+   "en": "Well, I've got somewhere to be...",
+   "status": "edited"
+  },
+  {
+   "id": "SE019D.MSG#15.1",
+   "en": "Okay...",
+   "status": "edited"
+  }
+ ]
+}

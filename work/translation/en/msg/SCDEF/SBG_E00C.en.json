@@ -1,0 +1,131 @@
+{
+ "file": "SBG_E00C.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_E00C.MSG#0.0",
+   "en": "The wooden floor feels so warm.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00C.MSG#1.0",
+   "en": "The furnishings all have a consistent European feel, which is reassuring.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00C.MSG#2.0",
+   "en": "The whole place is relaxing. Eating at an unpretentious place like this has to be a really precious way to spend time...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00C.MSG#3.0",
+   "en": "Huh? It's written in French. I can't read this.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00C.MSG#4.0",
+   "en": "Oh, they've got a Japanese menu, too. Good.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00C.MSG#5.0",
+   "en": "Now, what should I eat...?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00C.MSG#6.0",
+   "en": "There's an antique clock hanging there. I bet that's the kind of clock the song \"My Grandfather's Clock\" is about.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SBG_E00C.MSG#7.0",
+   "en": "There's a painting hanging up. It's not watercolor or oil, though... looks sort of like an icon.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00C.MSG#8.0",
+   "en": "I like the soft colors. If the walls were purple, I'd get sick.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00C.MSG#9.0",
+   "en": "A pure white tablecloth. I bet they change it for every customer.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00C.MSG#10.0",
+   "en": "A silver vase, huh. First time I've ever seen one. They must pick flowers with a gentle scent, too. There's a faint sweet fragrance in the air.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00C.MSG#11.0",
+   "en": "I love it. I can't believe a place this nice was here all along... Now it just comes down to the price.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00C.MSG#12.0",
+   "en": "What should I do? Even if I order, a high schooler's wallet only goes so far.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00C.MSG#13.0",
+   "en": "Excuse me.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00C.MSG#13.1",
+   "en": "Have you decided on your order?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00C.MSG#13.2",
+   "en": "Um, I don't really know what's good, so I'll leave it up to you. My budget is 2,000 yen.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00C.MSG#13.3",
+   "en": "Certainly.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00C.MSG#13.4",
+   "en": "I wonder if this'll be okay. It won't be just one cup of tea, will it?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00C.MSG#14.0",
+   "en": "Excuse me.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00C.MSG#14.1",
+   "en": "Yes, can I help you?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00C.MSG#14.2",
+   "en": "What kind of meal will it be?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00C.MSG#14.3",
+   "en": "Sauteed chicken in tomato sauce, a shimeji mushroom salad, and dessert.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00C.MSG#14.4",
+   "en": "Wow, that's a really fair deal for the price.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00C.MSG#15.0",
+   "en": "Delicious! I can't believe I get to eat food this good for this price... I'm moved.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00C.MSG#16.0",
+   "en": "It's a great place. I'll come again.",
+   "status": "edited"
+  }
+ ]
+}

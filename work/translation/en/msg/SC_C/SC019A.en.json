@@ -1,0 +1,241 @@
+{
+ "file": "SC019A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC019A.MSG#0.0",
+   "en": "At this hour, the place really starts to feel sketchy.",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#0.1",
+   "en": "Good kids should be heading to bed about now.",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#1.0",
+   "en": "Deep in this street is Blue Label... a place rumored to be packed lately with American servicemen who come all the way from Yokosuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#1.1",
+   "en": "It's probably best not to go there.",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#1.2",
+   "en": "I couldn't handle it if something happened.",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#2.0",
+   "en": "It's a bit of a dangerous place.",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#2.1",
+   "en": "Best not to stop by there while you're still a student.",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#3.0",
+   "en": "A pretty lady is beckoning me over.",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#4.0",
+   "en": "It's a narrow, filthy street.",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#5.0",
+   "en": "If I collapsed here, I'd get pretty grimy.",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#5.1",
+   "en": "There's not even a sign that anyone has ever cleaned this street.",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#6.0",
+   "en": "Do you really like roads that much?",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#7.0",
+   "en": "The people loitering around here are punks in loud-colored slacks, or ladies in heavy, gaudy makeup, and that's about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#7.1",
+   "en": "And then there are the groupies chasing after the American soldiers, I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#8.0",
+   "en": "There's a stale smell in the air, too. It feels like blues or jazz might come drifting out.",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#8.1",
+   "en": "That's \"blooze,\" not \"bloose.\" A guy's got to have standards.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SC019A.MSG#9.0",
+   "en": "Huh, isn't that Mami over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#10.0",
+   "en": "Come to think of it, I heard a Seika girl works part-time around here...",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#10.1",
+   "en": "Surely not Mami...",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#10.2",
+   "en": "Should I call out to her?",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#11.0",
+   "en": "Mami's cute, frilly outfit creates a strange atmosphere in the neon of Blues Alley.",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#11.1",
+   "en": "...Well, better than walking around in her uniform.",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#12.0",
+   "en": "Even if she's out for a walk, this is too far from Mami's house.",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#12.1",
+   "en": "And is this an hour for a girl to be taking a walk?",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#13.0",
+   "en": "Why is Mami in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#13.1",
+   "en": "Frankly, this isn't a place for her.",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#13.2",
+   "en": "It's too dangerous here for a girl like Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#14.0",
+   "en": "Hey! Mami!",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#14.1",
+   "en": "Oh!",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#15.0",
+   "en": "Who's she talking to?",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#15.1",
+   "en": "Mami isn't here anymore.",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#16.0",
+   "en": "Where did she go?",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#16.1",
+   "en": "I hope she hasn't gotten mixed up in anything dangerous.",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#16.2",
+   "en": "With that hairstyle, I'll spot her right away.",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#17.0",
+   "en": "Where did she go?",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#17.1",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#17.2",
+   "en": "She's not here.",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#18.0",
+   "en": "It's no good. I can't find her.",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#19.0",
+   "en": "Why did she disappear when she saw my face?",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#19.1",
+   "en": "Maybe she hates me...",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#19.2",
+   "en": "Let's not think dark. Stay positive, positive!",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#20.0",
+   "en": "Okay... Thinking positive...",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#20.1",
+   "en": "Hmm...",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#20.2",
+   "en": "It's no good! I've got nothing to be positive about!",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#21.0",
+   "en": "Forget it.",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#21.1",
+   "en": "Thinking deeply about things isn't like me. She probably just didn't feel like seeing me today, that's all.",
+   "status": "edited"
+  },
+  {
+   "id": "SC019A.MSG#22.0",
+   "en": "Well, time to get going.",
+   "status": "edited"
+  }
+ ]
+}

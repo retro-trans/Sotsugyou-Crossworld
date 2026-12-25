@@ -1,0 +1,321 @@
+{
+ "file": "SA023D.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA023D.MSG#0.0",
+   "en": "At this hour, Blues Alley is a haven for salarymen.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#0.1",
+   "en": "The places that run as bars at night turn into set-meal diners around now.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#0.2",
+   "en": "The shops around here are supposedly cheap and tasty.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#1.0",
+   "en": "Deep down this street is Blue Label... a place rumored to be packed lately with American soldiers who make the trip all the way from Yokosuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#1.1",
+   "en": "It probably isn't open yet at this hour...",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#2.0",
+   "en": "A set-meal diner with cheap, hefty portions.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#2.1",
+   "en": "Looks like a favorite among students.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#2.2",
+   "en": "Though by \"students,\" I mean college students, mostly.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#2.3",
+   "en": "High schoolers usually eat at the school store at lunch.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#3.0",
+   "en": "I think the ramen shops around here have a good reputation.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#3.1",
+   "en": "Apparently they don't do deliveries.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#3.2",
+   "en": "That's kind of a shame.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#4.0",
+   "en": "A narrow, dirty street.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#4.1",
+   "en": "If a car came through, there'd be no way to dodge it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#4.2",
+   "en": "Then again, cars probably can't even get in here...",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#5.0",
+   "en": "Wouldn't it be pretty filthy to collapse here?",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#5.1",
+   "en": "No, it really is dirty...",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#5.2",
+   "en": "I can't tell at night, but in the daytime it's obvious.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#6.0",
+   "en": "No use staring at the road.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#7.0",
+   "en": "The people wandering around here are mostly worn-out salarymen or students with nowhere to go.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#8.0",
+   "en": "It smells stale. Like blues or jazz might come drifting out any moment.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#8.1",
+   "en": "Rockers love to say \"our roots are the bloose,\" but they've got it wrong. Rock comes from the blooz, not the bloose.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SA023D.MSG#9.0",
+   "en": "Huh, isn't that Kiyomi over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#10.0",
+   "en": "Come to think of it, I heard a Seika girl works part-time around here...",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#10.1",
+   "en": "No way. Kiyomi?",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#10.2",
+   "en": "Should I call out to her?",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#11.0",
+   "en": "She's in her uniform.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#12.0",
+   "en": "Is Kiyomi eating out, too?",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#12.1",
+   "en": "If so, that would be rare.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#13.0",
+   "en": "Just watching isn't good.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#13.1",
+   "en": "But if I make a move, I'll probably just get punched...",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#13.2",
+   "en": "What should I do?",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#14.0",
+   "en": "Hey! Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#14.1",
+   "en": "Hey, Shinjo...",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#14.2",
+   "en": "What's up with you?",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#14.3",
+   "en": "What do you mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#14.4",
+   "en": "In your uniform in broad daylight. Did you have something at school?",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#14.5",
+   "en": "It's summer vacation.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#14.6",
+   "en": "Then why the uniform?",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#14.7",
+   "en": "Want to know?",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#14.8",
+   "en": "Yeah. I'd really like to.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#15.0",
+   "en": "Actually, I heard some Seika student has been working a part-time job around here lately.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#15.1",
+   "en": "I know about that rumor, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#15.2",
+   "en": "Then this'll be quick.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#15.3",
+   "en": "I figured I'd warn her before the student guidance people find her...",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#15.4",
+   "en": "You're a pretty good friend, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#15.5",
+   "en": "It's not like that. Nobody wants their precious summer vacation ruined, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#15.6",
+   "en": "Is that all?",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#15.7",
+   "en": "That's all.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#15.8",
+   "en": "Heh, you really look out for your friends, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#15.9",
+   "en": "You're the same, aren't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#15.10",
+   "en": "Friends can't be bought with money.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#16.0",
+   "en": "Thanks, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#16.1",
+   "en": "I didn't do anything to be thanked for.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#16.2",
+   "en": "No, that's not true.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#17.0",
+   "en": "Honestly, I was starting to wonder if what I'm doing is just forcing my friendship on people.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#17.1",
+   "en": "You're not the kind of girl who would do that.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#18.0",
+   "en": "It's nice, having someone who gets you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#18.1",
+   "en": "Even if the whole world turned against you, I'd believe in you, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#19.0",
+   "en": "Cheesy line.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#19.1",
+   "en": "Leave me alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#20.0",
+   "en": "See you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA023D.MSG#20.1",
+   "en": "Yeah. See you.",
+   "status": "edited"
+  }
+ ]
+}

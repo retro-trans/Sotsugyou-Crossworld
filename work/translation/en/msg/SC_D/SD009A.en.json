@@ -1,0 +1,191 @@
+{
+ "file": "SD009A.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD009A.MSG#0.0",
+   "en": "Yurika is here, in her school uniform.",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#0.1",
+   "en": "Is she on her way home from school?",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#1.0",
+   "en": "She's right there, so it'd be a waste to look at anything else.",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#1.1",
+   "en": "Besides Yurika, there's only the guy at the food stall and a few shoppers.",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#2.0",
+   "en": "If I keep looking around, they might think I'm some kind of weirdo...",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#3.0",
+   "en": "What are you looking around for?",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#3.1",
+   "en": "Ah, so she did think I was weird.",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#4.0",
+   "en": "Yurika, in her school uniform, is looking this way.",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#5.0",
+   "en": "Yurika, in her Seika uniform, is looking this way.",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#5.1",
+   "en": "Her skirt might be a little short.",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#6.0",
+   "en": "If I keep staring, she'll just get suspicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#6.1",
+   "en": "What's wrong, Hayato? Is there something funny about Yurika?",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#7.0",
+   "en": "If I just stand here staring at her, they'll call me \"Creepy! The Schoolgirl-Gawking Man.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#8.0",
+   "en": "Taking a break today?",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#8.1",
+   "en": "But I thought Sakuratei was open today.",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#9.0",
+   "en": "What's wrong, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#9.1",
+   "en": "Oh, nothing. Nothing at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#10.0",
+   "en": "I should save the deep thinking for when I'm alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#11.0",
+   "en": "I got the day off from helping at the restaurant.",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#11.1",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#11.2",
+   "en": "Well, once in a while I can just wander around eating without a care in the world, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#11.3",
+   "en": "Right.",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#12.0",
+   "en": "But it's already past eight p.m.",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#12.1",
+   "en": "Oh no! Is it that late already?",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#12.2",
+   "en": "The sun sets late in summer, so if you think it's still evening and let your guard down, it's suddenly night.",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#12.3",
+   "en": "This is bad. I have to hurry home.",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#12.4",
+   "en": "Want me to walk you home?",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#12.5",
+   "en": "No, that's okay.",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#12.6",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#12.7",
+   "en": "Yeah. It would worry Papa.",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#12.8",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#13.0",
+   "en": "See you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#13.1",
+   "en": "You'll trip if you run in a panic.",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#13.2",
+   "en": "I'll be fine! I've got great reflexes!",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#13.3",
+   "en": "Be careful.",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#14.0",
+   "en": "She's gone now.",
+   "status": "edited"
+  },
+  {
+   "id": "SD009A.MSG#15.0",
+   "en": "Yeah, I'll try wandering somewhere else.",
+   "status": "edited"
+  }
+ ]
+}

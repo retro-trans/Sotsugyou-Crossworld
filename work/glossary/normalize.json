@@ -1,0 +1,49 @@
+{
+ "note": "Post-pass term fixes applied by tools/normalize.py to all dialogue 'en' fields (regex -> replacement). Keeps agent output consistent with terms.json.",
+ "rules": [
+  [
+   "\\bHon-Motomachi\\b",
+   "Honmotomachi"
+  ],
+  [
+   "\\bunrestricted license\\b",
+   "big-bike license"
+  ],
+  [
+   "\\bTasogaredoki\\b",
+   "Twilight"
+  ],
+  [
+   "\\bChojuan\\b",
+   "Choju-an"
+  ],
+  [
+   "\\bOgon Alley\\b",
+   "Golden Alley"
+  ],
+  [
+   "\\bKomaru Slope\\b",
+   "Komarusaka"
+  ],
+  [
+   "\\bSylphield\\b",
+   "Sylphide"
+  ],
+  [
+   "\\bKomaru Hill\\b",
+   "Komarusaka"
+  ],
+  [
+   "\\bSakura-tei\\b",
+   "Sakuratei"
+  ],
+  [
+   "\\bThink1215\\b",
+   "Think 1215"
+  ],
+  [
+   "\\bAkashi Academy\\b",
+   "Akaishi Academy"
+  ]
+ ]
+}

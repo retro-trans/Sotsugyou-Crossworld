@@ -1,0 +1,91 @@
+{
+ "file": "SBG_A05B.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_A05B.MSG#0.0",
+   "en": "With the old-looking station building at its center, there's a hint of the sixties in the air here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A05B.MSG#0.1",
+   "en": "In the middle of the rotary in front of the station there's a little park, and apparently it's popular for couples to meet up.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A05B.MSG#1.0",
+   "en": "With the old-looking station building at its center, there's a hint of the sixties in the air here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A05B.MSG#1.1",
+   "en": "In the middle of the rotary in front of the station there's a little park, and apparently it's popular for couples to meet up.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A05B.MSG#2.0",
+   "en": "Unlike Sakuramachi Station near the entertainment district, the area around Honmotomachi Station seems to empty out all at once at night.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A05B.MSG#3.0",
+   "en": "The retro-looking station building towers in front of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A05B.MSG#4.0",
+   "en": "It's an old-looking station.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A05B.MSG#5.0",
+   "en": "At least the ticket gates are automatic.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A05B.MSG#5.1",
+   "en": "Looks like the whole thing is going to be renovated soon.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A05B.MSG#6.0",
+   "en": "A Chinese restaurant that's every bit the classic station-front place.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A05B.MSG#7.0",
+   "en": "I bet it's usually packed with salarymen and such.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A05B.MSG#8.0",
+   "en": "They call it a plaza, but it's barely bigger than a cat's forehead.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A05B.MSG#9.0",
+   "en": "There's a small fountain and benches next to the statue.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A05B.MSG#10.0",
+   "en": "This place bustles with couples meeting up in the daytime, but it feels a little lonely at night.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A05B.MSG#10.1",
+   "en": "Meeting in front of the station feels kind of retro, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A05B.MSG#11.0",
+   "en": "Why do so many couples meet up here?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A05B.MSG#12.0",
+   "en": "Maybe they just like it better because it's quieter than Sakuramachi Station.",
+   "status": "edited"
+  }
+ ]
+}

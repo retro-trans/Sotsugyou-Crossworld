@@ -1,0 +1,346 @@
+{
+ "file": "SH005.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SH005.MSG#0.0",
+   "en": "Good afternoon, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#0.1",
+   "en": "Hey, are you having a meal here?",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#0.2",
+   "en": "More or less. And you?",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#0.3",
+   "en": "It's a secret.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#0.4",
+   "en": "Well, you're surely just wandering around with no purpose, aren't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#0.5",
+   "en": "It's a se-cret!",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#1.0",
+   "en": "The interior isn't lavish, but it gives off an elegant atmosphere.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#1.1",
+   "en": "It's filled with enough charm to convince you why Sakuratei is such a popular restaurant.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#1.2",
+   "en": "Is the interior really that unusual to you?",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#1.3",
+   "en": "No, it's always nice here, whenever I come.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#1.4",
+   "en": "From the way you say that, it sounds like you've been here several times.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#2.0",
+   "en": "The furnishings imported straight from France give it a great atmosphere.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#2.1",
+   "en": "In everything, the original is best.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#2.2",
+   "en": "No argument there.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#2.3",
+   "en": "For once, we agree.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#3.0",
+   "en": "A maid-style costume: a skirt and blouse with a slightly retro arrangement.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#3.1",
+   "en": "Is that your taste?",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#3.2",
+   "en": "Maids are one of men's dreams.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#3.3",
+   "en": "My, what a cheap dream.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#4.0",
+   "en": "I'd better stop looking at her.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#4.1",
+   "en": "It'd be no joke if she thought I was a creep.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#4.2",
+   "en": "Don't worry.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#4.3",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#4.4",
+   "en": "I'm not about to start thinking you're a creep now, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#5.0",
+   "en": "Isn't it rude to look at another woman when I'm right in front of you?",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#5.1",
+   "en": "You're right, sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#5.2",
+   "en": "As long as you understand.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#6.0",
+   "en": "She's kind of high and mighty.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#6.1",
+   "en": "Every employee in the place bows as she passes.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#6.2",
+   "en": "Maybe rich young ladies really are different.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#6.3",
+   "en": "Maybe they're held in some kind of respect.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#7.0",
+   "en": "Why is she wearing a sailor uniform even in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#7.1",
+   "en": "Should I ask?",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#8.0",
+   "en": "A moment ago she was giving some kind of instructions to the chef.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#8.1",
+   "en": "What is she up to?",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#8.2",
+   "en": "Running into this sort of thing makes me really not want to believe she's still in high school.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#9.0",
+   "en": "Do you like French food, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#9.1",
+   "en": "I don't love it, but I figure I'll have some once in a while.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#9.2",
+   "en": "Hmm. So that's the extent of it.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#9.3",
+   "en": "Yep, that's the extent of it.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#9.4",
+   "en": "It looks like it will be a long time before French cuisine reaches the common people's palate.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#9.5",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#9.6",
+   "en": "Are you going to eat here, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#10.0",
+   "en": "Let's see, maybe I'll have a light bite.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#11.0",
+   "en": "...That's quite an appetite.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#11.1",
+   "en": "I always give it my all.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#11.2",
+   "en": "Keep up that spirit when you support Kamijo.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#11.3",
+   "en": "You sure are fixated on my uncle.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#12.0",
+   "en": "I-I am not fixated at all!",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#12.1",
+   "en": "The way you get so worked up is suspicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#13.0",
+   "en": "That's not true...",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#14.0",
+   "en": "No, I'll pass today.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#14.1",
+   "en": "Then why did you even come?",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#14.2",
+   "en": "For now, I'll just have tea.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#14.3",
+   "en": "Well, that's about the limit of your wallet.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#15.0",
+   "en": "That uniform of yours is a regular uniform, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#16.0",
+   "en": "Do you think so?",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#16.1",
+   "en": "Huh? I mean, the length of the skirt, the way the scarf is attached...",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#16.2",
+   "en": "Believe it or not, the fabric and tailoring of my uniform are different.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#16.3",
+   "en": "Oh?",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#16.4",
+   "en": "Spending money where it can't be seen is what makes a true bourgeois.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#16.5",
+   "en": "Is that how it works?",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#17.0",
+   "en": "That's how it works. You do know the difference between the bourgeoisie and the proletariat, don't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#17.1",
+   "en": "The proletariat can't even get enough bread to eat, and the bourgeoisie are the ones who say, \"Then let them eat cake,\" right?",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#17.2",
+   "en": "...That's a bit off.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#18.0",
+   "en": "Well, I'll head out first.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#18.1",
+   "en": "You needn't ask my permission.",
+   "status": "edited"
+  },
+  {
+   "id": "SH005.MSG#18.2",
+   "en": "It's my style, you know.",
+   "status": "edited"
+  }
+ ]
+}

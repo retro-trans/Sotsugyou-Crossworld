@@ -1,0 +1,106 @@
+{
+ "file": "SBG_F04B.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_F04B.MSG#0.0",
+   "en": "The ward office on the first floor seems to be open even at this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04B.MSG#0.1",
+   "en": "Looks like someone's working hard.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04B.MSG#1.0",
+   "en": "Sure enough, there's nobody around.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04B.MSG#2.0",
+   "en": "Modern architecture starts to look like a gravestone when you see it like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04B.MSG#3.0",
+   "en": "The lights are off. It's pitch black.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04B.MSG#4.0",
+   "en": "Ah! A suspicious figure...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04B.MSG#4.1",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04B.MSG#4.2",
+   "en": "Oh, it's just my own reflection.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04B.MSG#5.0",
+   "en": "The lights are on on the first floor.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04B.MSG#6.0",
+   "en": "I can't see well, but bugs are flying around the streetlight.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04B.MSG#6.1",
+   "en": "Better not get too close.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04B.MSG#7.0",
+   "en": "Staring at dark windows won't get me anywhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04B.MSG#8.0",
+   "en": "If I keep looking, nothing's going to happen.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04B.MSG#8.1",
+   "en": "The most I'll get is a warning from the staff on the first floor.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04B.MSG#9.0",
+   "en": "Should I take another careful look?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04B.MSG#9.1",
+   "en": "I don't think anything will change.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04B.MSG#10.0",
+   "en": "If I come during the day, someone might be here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04B.MSG#11.0",
+   "en": "Hanging around here is a waste of time.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04B.MSG#12.0",
+   "en": "The library is closed.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04B.MSG#12.1",
+   "en": "Let's go somewhere livelier.",
+   "status": "edited"
+  }
+ ]
+}

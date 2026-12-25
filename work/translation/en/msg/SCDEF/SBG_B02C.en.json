@@ -1,0 +1,131 @@
+{
+ "file": "SBG_B02C.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_B02C.MSG#0.0",
+   "en": "This is Fieldscape, the shop my uncle runs to indulge his hobbies.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02C.MSG#1.0",
+   "en": "They've got everything from oil to mountain bikes. You can get everything you need here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02C.MSG#2.0",
+   "en": "Now we just need customers to come in. It really is a staff problem, I guess. If only we had a cute girl working here...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02C.MSG#3.0",
+   "en": "This hat is pretty good. It looks good on girls, and I think it'd work on a stylish older guy too.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02C.MSG#4.0",
+   "en": "This one! This is the one! Our number one star product is definitely the Jungle King by Aitor! The refined design of the blade, the fit in your hand when you grip it... Still, a price over 40,000 yen might be too steep.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02C.MSG#5.0",
+   "en": "We've got trekking shoes with some pretty nice designs too, but they don't sell well.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02C.MSG#6.0",
+   "en": "Huh? There's a little stain. It better not be a water leak.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02C.MSG#7.0",
+   "en": "Looking at it like this, I think a bare ceiling has a nice atmosphere.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02C.MSG#8.0",
+   "en": "Maybe the ceiling's lower than you'd think, and that makes the place feel oppressive? But there's nothing I can do about that.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02C.MSG#9.0",
+   "en": "Unc has really gotten a belly, hasn't he? Well, he looks like a bear, which suits an outdoor shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02C.MSG#10.0",
+   "en": "I guess a cute girl clerk would be better than a bear-looking old guy. But hiring one would be hard. Especially with me crashing here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02C.MSG#11.0",
+   "en": "An outdoor shop, huh. Someday, owning a place like this might be nice. With a beautiful wife... no, no. Right now I have to make my dream of flying come true first. Owning a shop can wait until after that.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02C.MSG#12.0",
+   "en": "He seems to be busy with a customer. I'll wait.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02C.MSG#13.0",
+   "en": "Unc.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02C.MSG#13.1",
+   "en": "Oh? Hayato? What, did you come to help out?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02C.MSG#13.2",
+   "en": "No, not exactly. I just wanted to talk to you about the shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02C.MSG#13.3",
+   "en": "Hm? You're going to say you want to put up a stylish sign, aren't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02C.MSG#13.4",
+   "en": "How'd you know?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02C.MSG#13.5",
+   "en": "How could I not know what you're thinking? Anyway, we don't need a sign. Customers are best when there aren't too many or too few.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02C.MSG#13.6",
+   "en": "I don't really get it, but if you say so, Unc, I'll drop the sign thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02C.MSG#13.7",
+   "en": "Yeah. So, are you going to help out?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02C.MSG#13.8",
+   "en": "What should I do?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02C.MSG#14.0",
+   "en": "I'll help out a little.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02C.MSG#15.0",
+   "en": "Maybe I'll rest in my room.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02C.MSG#16.0",
+   "en": "Well, time to head out.",
+   "status": "edited"
+  }
+ ]
+}

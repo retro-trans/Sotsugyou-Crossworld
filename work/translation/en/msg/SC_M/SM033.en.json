@@ -1,0 +1,116 @@
+{
+ "file": "SM033.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM033.MSG#0.0",
+   "en": "Hey, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM033.MSG#0.1",
+   "en": "Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SM033.MSG#1.0",
+   "en": "Takoyaki, yakisoba, Osaka-yaki, taiyaki, okonomiyaki... Anything you can get at a food stall, you can get all of it here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM033.MSG#1.1",
+   "en": "It's a great place. I like it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM033.MSG#2.0",
+   "en": "For the record, I like stall yakisoba. That distinctive cheap taste is what makes it good.",
+   "status": "edited"
+  },
+  {
+   "id": "SM033.MSG#2.1",
+   "en": "For me, it's takoyaki all the way.",
+   "status": "edited"
+  },
+  {
+   "id": "SM033.MSG#3.0",
+   "en": "You seem kind of fidgety. What's up, Ryu?",
+   "status": "edited"
+  },
+  {
+   "id": "SM033.MSG#3.1",
+   "en": "Nah, I'm just hungry. It smells so good around here, doesn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM033.MSG#4.0",
+   "en": "Man, I'm hungry...",
+   "status": "edited"
+  },
+  {
+   "id": "SM033.MSG#5.0",
+   "en": "So how's the sky stuff going, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SM033.MSG#5.1",
+   "en": "I'm not planning to rush it. I want to take my time and do it right.",
+   "status": "edited"
+  },
+  {
+   "id": "SM033.MSG#5.2",
+   "en": "True. Rushing just makes you screw up over dumb mistakes.",
+   "status": "edited"
+  },
+  {
+   "id": "SM033.MSG#6.0",
+   "en": "Anyway, hang in there.",
+   "status": "edited"
+  },
+  {
+   "id": "SM033.MSG#6.1",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SM033.MSG#7.0",
+   "en": "Later, Hayato. I think I'll go grab something to eat somewhere...",
+   "status": "edited"
+  },
+  {
+   "id": "SM033.MSG#8.0",
+   "en": "Oh, Ryu.",
+   "status": "edited"
+  },
+  {
+   "id": "SM033.MSG#8.1",
+   "en": "...Hmph.",
+   "status": "edited"
+  },
+  {
+   "id": "SM033.MSG#9.0",
+   "en": "Hey, wait, Ryu! Hear me out!",
+   "status": "edited"
+  },
+  {
+   "id": "SM033.MSG#10.0",
+   "en": "...It's no use. Ryu's gone.",
+   "status": "edited"
+  },
+  {
+   "id": "SM033.MSG#11.0",
+   "en": "Ryu's not here anymore...",
+   "status": "edited"
+  },
+  {
+   "id": "SM033.MSG#12.0",
+   "en": "I've got to settle things with him somehow...",
+   "status": "edited"
+  },
+  {
+   "id": "SM033.MSG#13.0",
+   "en": "...There's no point in staying here...",
+   "status": "edited"
+  }
+ ]
+}

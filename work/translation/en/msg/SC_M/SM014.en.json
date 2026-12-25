@@ -1,0 +1,281 @@
+{
+ "file": "SM014.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM014.MSG#0.0",
+   "en": "Not many customers. Well, I guess it'd be a problem if it were packed all the time, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#0.1",
+   "en": "None of your business, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#0.2",
+   "en": "Oh, you were here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#0.3",
+   "en": "Who else would be here besides me?",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#1.0",
+   "en": "Still, the selection's good and the shop's atmosphere is good too...",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#1.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#1.2",
+   "en": "I just thought there were few customers. Isn't Takagi, your investor, getting impatient?",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#1.3",
+   "en": "It's fine. Reiko says she likes this shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#2.0",
+   "en": "What's this for?",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#2.1",
+   "en": "Oh, that's a fitting that supports a tent.",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#2.2",
+   "en": "Oh. I thought it was a spear for fighting beasts.",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#2.3",
+   "en": "I see. All right! Our catchphrase will be \"Can serve as a weapon in a pinch.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#2.4",
+   "en": "Hey, hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#3.0",
+   "en": "Unc, wouldn't customers come if you put photos of girls on this shelf?",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#3.1",
+   "en": "Don't be ridiculous... Anyway, whose photos would I put out?",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#3.2",
+   "en": "Miss Reiko Takagi. And how about from birth all the way through high school?",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#3.3",
+   "en": "Fool!",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#4.0",
+   "en": "Huh? What happened to the Jungle King that was here?",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#4.1",
+   "en": "Oh, that sold.",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#4.2",
+   "en": "Huh? Who bought it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#4.3",
+   "en": "Reiko.",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#4.4",
+   "en": "What?! What's she going to use it for?!",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#4.5",
+   "en": "Who knows. Maybe she's going camping.",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#4.6",
+   "en": "...It's a mystery.",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#5.0",
+   "en": "Anyway, it's all thanks to Reiko. Why not give her this hat or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#5.1",
+   "en": "A cheap thing like that won't do.",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#5.2",
+   "en": "You dummy, it's the thought that counts.",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#6.0",
+   "en": "Huh? Did we have these boots before?",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#6.1",
+   "en": "Oh, those were given to us by Reiko. They're not for sale.",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#6.2",
+   "en": "Aren't they a bit big for you, Unc?",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#6.3",
+   "en": "They're for you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#6.4",
+   "en": "Me?",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#6.5",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#6.6",
+   "en": "Hmm. Then I'll gratefully take them. I can display them here, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#7.0",
+   "en": "He's gotten a bit chubbier compared to the old days.",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#8.0",
+   "en": "By the way, why don't you finally get a wife?",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#8.1",
+   "en": "What, all of a sudden?",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#8.2",
+   "en": "No, I just figured it must be tough on your own.",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#8.3",
+   "en": "It's fine. Being alone is easier.",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#9.0",
+   "en": "A younger wife... How about Reiko?",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#9.1",
+   "en": "Don't be ridiculous...! Oh, I see, you...",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#9.2",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#9.3",
+   "en": "You've fallen for Reiko, haven't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#9.4",
+   "en": "W-w-what?",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#10.0",
+   "en": "Still, you say some wild things, Unc.",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#10.1",
+   "en": "Must run in the family.",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#10.2",
+   "en": "But Reiko's a nice person, isn't she?",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#10.3",
+   "en": "Who knows.",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#10.4",
+   "en": "Oh, you sure you want to say that? Next time I see her, I'll spill it, you know?",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#10.5",
+   "en": "Let's go all out for dinner tonight.",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#10.6",
+   "en": "As expected, you catch on fast.",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#11.0",
+   "en": "Having a shop like this someday might not be bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#12.0",
+   "en": "Well, time to work.",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#13.0",
+   "en": "I'm heading out for a bit.",
+   "status": "edited"
+  },
+  {
+   "id": "SM014.MSG#14.0",
+   "en": "Let's take a short break.",
+   "status": "edited"
+  }
+ ]
+}

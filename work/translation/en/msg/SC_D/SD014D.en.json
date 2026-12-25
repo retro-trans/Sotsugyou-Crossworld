@@ -1,0 +1,261 @@
+{
+ "file": "SD014D.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD014D.MSG#0.0",
+   "en": "Komarusaka, shrouded in the morning mist... Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#0.1",
+   "en": "That's unusual. Yurika's here at this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#1.0",
+   "en": "This isn't the kind of place a girl would walk around first thing in the morning, is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#1.1",
+   "en": "At this hour, there should still be few food stalls open...",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#2.0",
+   "en": "Oh, good morning, Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#2.1",
+   "en": "Good morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#2.2",
+   "en": "You're looking around... Is something there?",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#2.3",
+   "en": "I'm checking whether there are any other cute girls like you around, Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#2.4",
+   "en": "Honestly. You get weirdly middle-aged sometimes.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#2.5",
+   "en": "You really have to say that?",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#2.6",
+   "en": "Well, it's true!",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#2.7",
+   "en": "You always take jokes seriously...",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#3.0",
+   "en": "Yurika has left.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#4.0",
+   "en": "Yurika, right in front of me, doesn't look sleepy at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#5.0",
+   "en": "She's looking this way with her usual cheerful expression.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#6.0",
+   "en": "Why is she here so early in the morning?",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#6.1",
+   "en": "I thought she'd usually be shopping at the Shin-Motomachi shopping street at this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#7.0",
+   "en": "You're brooding again, aren't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#7.1",
+   "en": "Can you tell?",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#7.2",
+   "en": "Well, Hayato, you start brooding so easily. Yurika can tell, na-na-na!",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#7.3",
+   "en": "I can't hide anything from you, Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#8.0",
+   "en": "No more brooding for now.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#9.0",
+   "en": "Good morning, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#9.1",
+   "en": "Hey, Yurika. Out for a walk?",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#9.2",
+   "en": "I meant to take a walk, but... I got lured over by a delicious smell.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#9.3",
+   "en": "Ha ha, that's so you.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#9.4",
+   "en": "What does that mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#9.5",
+   "en": "Don't get mad. I'm praising your sense of smell as a cook.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#10.0",
+   "en": "No shopping run today?",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#10.1",
+   "en": "Nope. Papa said he'd do the shopping himself today.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#10.2",
+   "en": "Then you got to take it easy this morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#10.3",
+   "en": "Well, no. Out of habit...",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#10.4",
+   "en": "You woke up early anyway.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#10.5",
+   "en": "That's right.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#10.6",
+   "en": "Well, they do say the early bird gets the worm.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#10.7",
+   "en": "Yeah. Does just running into you count as getting something, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#10.8",
+   "en": "You say the nicest things.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#11.0",
+   "en": "Do you have the day off today?",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#11.1",
+   "en": "From what?",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#11.2",
+   "en": "Waitressing at Sakuratei.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#11.3",
+   "en": "No, not that. Papa is really strict about that kind of thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#11.4",
+   "en": "A chef is a craftsman too, so maybe being strict is only natural.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#11.5",
+   "en": "You think so too, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#11.6",
+   "en": "Being able to be that strict with his own daughter means your dad's a good chef, Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#11.7",
+   "en": "Thanks, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#11.8",
+   "en": "You're welcome. I'll stop by Sakuratei later.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#11.9",
+   "en": "Think about what's in your wallet and don't overdo it, okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#12.0",
+   "en": "Well, I'll get going.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#12.1",
+   "en": "You're leaving already?",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#12.2",
+   "en": "Yeah. See you.",
+   "status": "edited"
+  },
+  {
+   "id": "SD014D.MSG#13.0",
+   "en": "Yurika's not here either, so I'll go somewhere.",
+   "status": "edited"
+  }
+ ]
+}

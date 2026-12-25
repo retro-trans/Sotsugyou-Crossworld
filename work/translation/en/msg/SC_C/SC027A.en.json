@@ -1,0 +1,301 @@
+{
+ "file": "SC027A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC027A.MSG#0.0",
+   "en": "Hm! This theme song...",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#1.0",
+   "en": "Good morning, Shin-chan!",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#1.1",
+   "en": "Hey!",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#2.0",
+   "en": "There are a lot of newly built houses.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#2.1",
+   "en": "They're all such pretty houses, aren't they?",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#3.0",
+   "en": "Doesn't a row of old mansions feel more like a high-class residential area?",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#3.1",
+   "en": "Mami likes the European style better.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#3.2",
+   "en": "Do you know Europe has lots of countries?",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#3.3",
+   "en": "I know! France, Germany, Italy, England...",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#3.4",
+   "en": "What else?",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#3.5",
+   "en": "...Mami doesn't know.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#4.0",
+   "en": "I wonder if anyone actually lives in them.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#4.1",
+   "en": "Reiko's house is around here.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#4.2",
+   "en": "...I figured.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#5.0",
+   "en": "The asphalt runs on without a single patched seam.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#5.1",
+   "en": "Which means they don't dig up the roads around here.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#6.0",
+   "en": "It's wide enough to play catch.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#6.1",
+   "en": "Mami would rather play volleyball.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#6.2",
+   "en": "We don't have enough people, and what about the net?",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#6.3",
+   "en": "...Don't take a little joke so seriously!",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#7.0",
+   "en": "Not a speck of trash anywhere. What a clean street.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#7.1",
+   "en": "I wish there were a rice cracker lying around.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#7.2",
+   "en": "If you eat off the ground, you'll get a stomachache.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#7.3",
+   "en": "It's okay. Mami's stomach is made of steel.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#7.4",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#8.0",
+   "en": "What a refreshing blue sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#8.1",
+   "en": "I wonder if it'll be hot again today... I hate the heat...",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#8.2",
+   "en": "Because the ice cream melts right away.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#9.0",
+   "en": "The summery blue of the sky is easy on the eyes.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#9.1",
+   "en": "You really love the sky, don't you, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#9.2",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#9.3",
+   "en": "Because Mami always sees you looking up at it.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#9.4",
+   "en": "You think?",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#10.0",
+   "en": "Maybe I'll be up in it before long.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#11.0",
+   "en": "As always, she's wearing a fairy-tale pinafore dress with a ton of frills. Is that what you call it?",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#11.1",
+   "en": "Where do you even buy those?",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#12.0",
+   "en": "She's looking at me with a smile.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#13.0",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#13.1",
+   "en": "Oh, I was just thinking you're cute...",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#13.2",
+   "en": "Mami is?",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#13.3",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#14.0",
+   "en": "What are you doing out so early?",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#14.1",
+   "en": "Taking a walk. Before it gets hot, Mami picks breezy places to walk.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#14.2",
+   "en": "For your health?",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#14.3",
+   "en": "And for beauty.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#15.0",
+   "en": "Mami loves this town. How about you, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#15.1",
+   "en": "I like it too.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#15.2",
+   "en": "What do you like about it?",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#15.3",
+   "en": "The fact that there are energetic girls like you, maybe?",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#15.4",
+   "en": "Oh, Shin-chan, you're so smooth.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#15.5",
+   "en": "You can tell?",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#15.6",
+   "en": "Even if Mami is a silly girl, Mami can tell flattery from a compliment.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#16.0",
+   "en": "That wasn't flattery.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#16.1",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#16.2",
+   "en": "I really mean it.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#16.3",
+   "en": "...Shin-chan... if you keep saying stuff like that, Mami's going to take it seriously.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#17.0",
+   "en": "Well, I've got somewhere to be.",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#17.1",
+   "en": "Okay. Bye-bye!",
+   "status": "edited"
+  },
+  {
+   "id": "SC027A.MSG#18.0",
+   "en": "Maybe I'll go see Maina's house.",
+   "status": "edited"
+  }
+ ]
+}

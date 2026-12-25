@@ -1,0 +1,271 @@
+{
+ "file": "SB008C.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB008C.MSG#0.0",
+   "en": "Good morning, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#0.1",
+   "en": "G-good morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#0.2",
+   "en": "What's wrong, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#0.3",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#0.4",
+   "en": "This is the front gate of Seika Girls' High School. A man loitering around might cause an unwanted misunderstanding.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#1.0",
+   "en": "Shizuka is standing with the old school gate behind her.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#1.1",
+   "en": "It's totally the classic scene.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#2.0",
+   "en": "The cherry trees that bloom so beautifully in spring sway in the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#2.1",
+   "en": "Sunlight and shade make a beautiful contrast of white and black, with lovely shadows...",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#2.2",
+   "en": "...What am I looking at?",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#2.3",
+   "en": "If I stand in front of a girls' school gawking around, they'll take me for a suspicious character.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#3.0",
+   "en": "Cherry trees are a girls' school tradition.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#4.0",
+   "en": "The school building on the hill overlooking Naka Ward looks majestic.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#4.1",
+   "en": "The view from the roof must be amazing.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#5.0",
+   "en": "They say that clock tower was moved here from the old school building.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#6.0",
+   "en": "I'd better not look at anything weirder than this.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#7.0",
+   "en": "She looks well today.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#7.1",
+   "en": "Her eyes behind her glasses are smiling gently.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#7.2",
+   "en": "Is something wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#7.3",
+   "en": "No... nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#8.0",
+   "en": "She's in her school uniform, not the casual clothes I usually see.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#8.1",
+   "en": "The scarf at her chest flutters in the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#8.2",
+   "en": "Funny how green looks so cool in the heat.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#8.3",
+   "en": "And a Seika uniform looks different depending on who's wearing it.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#9.0",
+   "en": "Please don't stare at me like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#9.1",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#9.2",
+   "en": "Because it's embarrassing!",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#10.0",
+   "en": "It's rare to run into you here.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#10.1",
+   "en": "I have a career counseling session today.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#10.2",
+   "en": "What are you going to be, Shizuka?",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#10.3",
+   "en": "I want to be a doctor.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#11.0",
+   "en": "But...",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#11.1",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#11.2",
+   "en": "I might not make it at this rate...",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#11.3",
+   "en": "The real exams are still almost half a year away. Isn't it too early to decide?",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#12.0",
+   "en": "Come to think of it, why are you in front of my school, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#12.1",
+   "en": "I just happened to be passing by.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#12.2",
+   "en": "Really, just by chance?",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#12.3",
+   "en": "Or would it have been better if I'd said, \"I wanted to see you\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#13.0",
+   "en": "Honestly. Shinjo...",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#13.1",
+   "en": "Did you take me seriously?",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#13.2",
+   "en": "Honestly...",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#14.0",
+   "en": "But, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#14.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#14.2",
+   "en": "I think it would be wise to leave before the discipline teacher shows up.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#14.3",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#14.4",
+   "en": "A burglar broke into the school recently.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#14.5",
+   "en": "It'd be a pain to be mistaken for the culprit.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#14.6",
+   "en": "If it were just the principal, I think I could smooth things over with a word, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#14.7",
+   "en": "No, I don't want to cause trouble for you, Shizuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#14.8",
+   "en": "Better to retreat.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#15.0",
+   "en": "Thanks. See you later.",
+   "status": "edited"
+  },
+  {
+   "id": "SB008C.MSG#16.0",
+   "en": "Yes. See you.",
+   "status": "edited"
+  }
+ ]
+}

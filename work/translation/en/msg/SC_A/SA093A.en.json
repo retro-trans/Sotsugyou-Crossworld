@@ -1,0 +1,81 @@
+{
+ "file": "SA093A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA093A.MSG#0.0",
+   "en": "Sorry to call you out to a place like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SA093A.MSG#0.1",
+   "en": "Seriously. Couldn't you have done it by phone?",
+   "status": "edited"
+  },
+  {
+   "id": "SA093A.MSG#0.2",
+   "en": "I really wanted to tell you in person.",
+   "status": "edited"
+  },
+  {
+   "id": "SA093A.MSG#0.3",
+   "en": "Then say it quick. I'm busy.",
+   "status": "edited"
+  },
+  {
+   "id": "SA093A.MSG#0.4",
+   "en": "Okay, I'll say it straight.",
+   "status": "edited"
+  },
+  {
+   "id": "SA093A.MSG#0.5",
+   "en": "I like you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA093A.MSG#0.6",
+   "en": "Not just as a friend. As a partner chasing the same dream, and as a girl too...",
+   "status": "edited"
+  },
+  {
+   "id": "SA093A.MSG#0.7",
+   "en": "If there's a place for me in the dream you're chasing, say yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SA093A.MSG#0.8",
+   "en": "I love you, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA093A.MSG#0.9",
+   "en": "You mean you want to be more than friends?",
+   "status": "edited"
+  },
+  {
+   "id": "SA093A.MSG#0.10",
+   "en": "Yeah. Will you... give me your answer?",
+   "status": "edited"
+  },
+  {
+   "id": "SA093A.MSG#1.0",
+   "en": "I'm glad. I-- no, I like you too.",
+   "status": "edited"
+  },
+  {
+   "id": "SA093A.MSG#2.0",
+   "en": "Hey, hey, seriously? You mean it? Haah... The answer's yes. Don't make me say any more. It's embarrassing!",
+   "status": "edited"
+  },
+  {
+   "id": "SA093A.MSG#3.0",
+   "en": "I like you too. As a friend, though. Don't expect more than that!",
+   "status": "edited"
+  },
+  {
+   "id": "SA093A.MSG#4.0",
+   "en": "What are you thinking? Idiot! Go look in a mirror and try again!",
+   "status": "edited"
+  }
+ ]
+}

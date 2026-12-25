@@ -1,0 +1,406 @@
+{
+ "file": "SM059.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM059.MSG#0.0",
+   "en": "The girls I've met so far...",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#1.0",
+   "en": "Reiko Takagi. Born October 3. Libra, blood type AB.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#1.1",
+   "en": "Seika Girls' High School, class 3-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#1.2",
+   "en": "Heiress of the Takagi Group, with a slightly prim and proper air about her.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#1.3",
+   "en": "Owner of Fieldscape, and she chats with my uncle about one thing or another.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#2.0",
+   "en": "Reiko Takagi. Born October 3. Libra, blood type AB.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#2.1",
+   "en": "Seika Girls' High School, class 3-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#2.2",
+   "en": "Surprisingly, she's pretty kind and gentle.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#2.3",
+   "en": "She's funding the construction of the hot-air balloon my uncle has always dreamed of.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#3.0",
+   "en": "Kiyomi Arai. Born December 3. Sagittarius. Blood type O.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#3.1",
+   "en": "Seika Girls' High School, class 3-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#3.2",
+   "en": "The only daughter of Arai Motors in Sakaemachi. Flies off the handle at the drop of a hat.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#3.3",
+   "en": "A huge motorbike fan who goes to the racing circuit in Honmoku.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#4.0",
+   "en": "Kiyomi Arai. Born December 3. Sagittarius. Blood type O.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#4.1",
+   "en": "Seika Girls' High School, class 3-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#4.2",
+   "en": "The only daughter of Arai Motors in Sakaemachi. Has a big-sister streak and looks out for people.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#4.3",
+   "en": "Her dream is to enter the Paris-Dakar Rally.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#5.0",
+   "en": "Mami Shimura. Born January 4. Capricorn.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#5.1",
+   "en": "Seika Girls' High School, class 3-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#5.2",
+   "en": "A girl with a distinctive hairstyle, curled on both sides. Laughs a lot, no matter what.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#5.3",
+   "en": "I run into her when I go around the restaurants in Naka Ward.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#6.0",
+   "en": "Mami Shimura. Born January 4. Capricorn.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#6.1",
+   "en": "Seika Girls' High School, class 3-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#6.2",
+   "en": "Her mother runs a hair salon and her father runs a boutique.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#6.3",
+   "en": "She has a bright, fun, mischievous personality.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#7.0",
+   "en": "Mika Kato. Born July 23. Leo. Blood type A.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#7.1",
+   "en": "Seika Girls' High School, class 3-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#7.2",
+   "en": "The super refreshing poster girl of \"Choju-an.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#7.3",
+   "en": "Over the summer, she seems to be busy helping out at her family's place and with her school club.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#8.0",
+   "en": "Shizuka Nakamoto. Born September 18. Virgo.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#8.1",
+   "en": "Seika Girls' High School, class 3-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#8.2",
+   "en": "A shy, fragile-looking girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#8.3",
+   "en": "Sometimes I see her reading at the library in Sakuramachi.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#9.0",
+   "en": "Shizuka Nakamoto. Born September 18. Virgo.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#9.1",
+   "en": "Seika Girls' High School, class 3-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#9.2",
+   "en": "She loves reading, and studying itself seems to have become a hobby.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#9.3",
+   "en": "Her dream for the future seems to be becoming a doctor.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#10.0",
+   "en": "Misako Ishibashi. Born October 21. Libra.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#10.1",
+   "en": "Seika Girls' High School, class 2-B. A rare girl these days who values courtesy and good manners.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#10.2",
+   "en": "She seems to commute to school by train, and I sometimes see her in front of Honmotomachi Station.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#11.0",
+   "en": "Saori Inuzuka. Birthday is February 18. Aquarius.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#11.1",
+   "en": "Seika Girls' High School, class 2-B. Known for her Kansai dialect. Throws a powerful straight punch.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#11.2",
+   "en": "Has a part-time job selling takoyaki in Komarusaka.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#12.0",
+   "en": "Cindy Sakurai. Birthday is August 23. Virgo. Blood type AB.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#12.1",
+   "en": "Seika Girls' High School, class 2-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#12.2",
+   "en": "A cheerful, energetic returnee from Brazil who's always high.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#12.3",
+   "en": "A regular at Think 1215 in Yamanoshita.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#13.0",
+   "en": "Yurika Tani. Birthday is May 17. Taurus.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#13.1",
+   "en": "Seika Girls' High School, class 2-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#13.2",
+   "en": "The poster girl of the French restaurant \"Sakuratei\" in Yamanote.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#13.3",
+   "en": "A girl who laughs a lot and is brimming with energy.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#14.0",
+   "en": "Yurika Tani. Birthday is May 17. Taurus.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#14.1",
+   "en": "Seika Girls' High School, class 2-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#14.2",
+   "en": "The poster girl of the French restaurant \"Sakuratei\" in Yamanote.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#14.3",
+   "en": "Her cooking skills are already at a pro level.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#14.4",
+   "en": "A mystery novel maniac who visits the library all the time.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#15.0",
+   "en": "Maina Yasuda. Birthday is June 4. Gemini.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#15.1",
+   "en": "Seika Girls' High School, class 2-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#15.2",
+   "en": "A young lady from a proper, distinguished family, as they say. Quite easygoing and does things at her own pace.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#15.3",
+   "en": "Takes walks in the early morning through the upscale residential area of Yamanote.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#16.0",
+   "en": "Seika Girls' High School, class 2-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#16.1",
+   "en": "A young lady from a proper, distinguished Yamanote family, as they say. Good at operating computers.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#16.2",
+   "en": "Often says and does mysterious things, giving off a somewhat mystical feeling.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#17.0",
+   "en": "Maki Nishikawa. Born April 15. Aries.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#17.1",
+   "en": "Has a driver's license and drives around in a Trans Am.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#17.2",
+   "en": "Always cool in personality, the type who likes to keep her distance from others.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#17.3",
+   "en": "Seems to be a regular at the Sakaemachi jazz cafe \"Blue Label.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#18.0",
+   "en": "Maki Nishikawa. Born April 15. Aries.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#18.1",
+   "en": "Seika Girls' High School, class 3-A.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#18.2",
+   "en": "Her personality is cool, but her feelings about her dream are extremely passionate.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#18.3",
+   "en": "Has a driver's license and drives around in a Trans Am.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#18.4",
+   "en": "Her dream for the future is to become an F1 driver.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#19.0",
+   "en": "Megumi Yokoyama. Born November 17. Scorpio.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#19.1",
+   "en": "Seika Girls' High School, class 3-A. A quiet, reserved girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#19.2",
+   "en": "Works as a shrine maiden at Samidare Shrine in Yamanote.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#19.3",
+   "en": "She seems to run the household by herself, and I sometimes see her shopping at places like the Shin-Motomachi shopping street.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#20.0",
+   "en": "Megumi Yokoyama. Born November 17. Scorpio.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#20.1",
+   "en": "Seika Girls' High School, class 3-A. A girl who's the very picture of a Yamato Nadeshiko.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#20.2",
+   "en": "Works as a shrine maiden at Samidare Shrine in Yamanote.",
+   "status": "edited"
+  },
+  {
+   "id": "SM059.MSG#20.3",
+   "en": "She seems to defer to her grandfather, the shrine priest, but I feel like she could stand up for herself a little more.",
+   "status": "edited"
+  }
+ ]
+}

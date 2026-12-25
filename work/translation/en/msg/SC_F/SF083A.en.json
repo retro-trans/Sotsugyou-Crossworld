@@ -1,0 +1,1246 @@
+{
+ "file": "SF083A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF083A.MSG#0.0",
+   "en": "...This is Nishikawa's house.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#1.0",
+   "en": "Daytime aside, nights get pretty chilly here. Maybe it's all the trees?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#2.0",
+   "en": "The trees grow thick and dense. It's almost pitch dark.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#3.0",
+   "en": "It's quiet here in the daytime too, but at night there's really not a single sound.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#3.1",
+   "en": "...With this much greenery, you'd expect to hear at least some insects, but there's nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#4.0",
+   "en": "The gate is firmly shut... it seems.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#5.0",
+   "en": "I can't tell what it's made of, but it's a metal gate.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#6.0",
+   "en": "Like I said, the gate is closed... huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#6.1",
+   "en": "...The gate's open?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#7.0",
+   "en": "There's nobody around. I heard the place is packed with security systems, though?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#8.0",
+   "en": "...Huh, the security lamp is off?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#9.0",
+   "en": "Talk, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#9.1",
+   "en": "Maaa-kiii-chaaan, come out and plaaay!",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#9.2",
+   "en": "...No answer.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#9.3",
+   "en": "Not that I'd know what to do if there were one...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#10.0",
+   "en": "I don't really like talking to myself.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#10.1",
+   "en": "...You don't believe me, do you?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#11.0",
+   "en": "...Why is the gate open?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#11.1",
+   "en": "And on top of that, the security's been cut off.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#11.2",
+   "en": "I've got a bad feeling about this...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#11.3",
+   "en": "No matter how tough she acts, Nishikawa is still a girl, you know?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#11.4",
+   "en": "What if a burglar broke in, found Nishikawa, and switched to attacker mode...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#11.5",
+   "en": "...(A lewd, violent imagination)",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#12.0",
+   "en": "N-no good! This is bad, really bad!",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#12.1",
+   "en": "I-I-I've got to go save her!",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#12.2",
+   "en": "Listen, I'm going into this house to save Nishikawa, so this is absolutely not trespassing. Absolutely not!",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#12.3",
+   "en": "...Huh? Quit the speech and just get in there already?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#12.4",
+   "en": "You're not wrong, but I need to get mentally prepared first, you know...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#13.0",
+   "en": "What, the front door's open too. Couldn't be more careless...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#13.1",
+   "en": "Or wait, maybe a burglar's already inside?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#13.2",
+   "en": "Anyway, pardon the intrusion...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#14.0",
+   "en": "It's pitch black. I can't see a thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#14.1",
+   "en": "Anyway, the light switch...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#15.0",
+   "en": "Move forward, you say, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#16.0",
+   "en": "Yeowch!",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#17.0",
+   "en": "Sh-sh-shin... I whacked my shin!☆",
+   "status": "reviewed"
+  },
+  {
+   "id": "SF083A.MSG#17.1",
+   "en": "R-right. It's the step down in the entryway, the tataki...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#17.2",
+   "en": "First things first, I have to take my shoes off...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#18.0",
+   "en": "This time I'll watch my step and go slowly...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#19.0",
+   "en": "Guoh!!",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#20.0",
+   "en": "N-now it's... my head...!",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#21.0",
+   "en": "Rather than blunder around, I should do something about the light first...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#22.0",
+   "en": "Let me back up...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#22.1",
+   "en": "...Huh, what's this?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#22.2",
+   "en": "...Looks like slippers. Well, I'll just put them on for now.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#23.0",
+   "en": "Slowly, slowly...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#24.0",
+   "en": "Hm, is someone there?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#25.0",
+   "en": "...Was I imagining things?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#26.0",
+   "en": "...W-what is that?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#27.0",
+   "en": "Anyway, I need light. Where's the light switch?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#28.0",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#28.1",
+   "en": "M-missile launch?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#28.2",
+   "en": "I'm not some super-mecha or robot cop. I can't do that!",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#29.0",
+   "en": "Like I saaaid, I'm not Cyborg 004, so I don't have any missiles built in!",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#30.0",
+   "en": "...You're persistent, aren't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#30.1",
+   "en": "Fine, let's give it a try...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#30.2",
+   "en": "Missiiiles, launch!",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#30.3",
+   "en": "...Just kidding.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#31.0",
+   "en": "Whoa!",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#31.1",
+   "en": "W-what, what is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#32.0",
+   "en": "The switch, the switch is...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#32.1",
+   "en": "Huh, what's this?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#32.2",
+   "en": "...Wiggle wiggle...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#32.3",
+   "en": "...Squish, flop...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#32.4",
+   "en": "...Th-this is definitely not a switch.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#33.0",
+   "en": "...Ooh, there's something like a button on the wall?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#34.0",
+   "en": "...Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#35.0",
+   "en": "...Looks like it's a telephone.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#36.0",
+   "en": "...No good. There's nothing like a light switch anywhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#37.0",
+   "en": "Father? Or Grandpa? Are you home?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#37.1",
+   "en": "Th-this is bad!",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#37.2",
+   "en": "A-anyway, I've got to get out of here.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#38.0",
+   "en": "H-hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#38.1",
+   "en": "...Oh. It's you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#38.2",
+   "en": "What do you mean, \"oh, it's you\"... You're not surprised?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#38.3",
+   "en": "Being surprised wouldn't change anything, would it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#38.4",
+   "en": "I was hoping you'd be at least a little flustered...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#38.5",
+   "en": "If I panicked in this situation, wouldn't it only make things more confusing?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#38.6",
+   "en": "Well, you're right, but still...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#38.7",
+   "en": "If you wanted me to say \"No!\" or \"Eek!\" or something, I can say it now, if you like.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#38.8",
+   "en": "...No, that's okay...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#38.9",
+   "en": "Anyway, you came here for some reason, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#38.10",
+   "en": "...W-well, yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#38.11",
+   "en": "It's weird to talk here, so let's go to my room.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#38.12",
+   "en": "Nishikawa's room... it's at the end of the hall, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#38.13",
+   "en": "...How do you know that?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#38.14",
+   "en": "...Heh heh, it's one of my twenty-six special skills.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#39.0",
+   "en": "...Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#39.1",
+   "en": "...What?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#39.2",
+   "en": "How long are you going to stay dressed like that?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#39.3",
+   "en": "...You want me to change right in front of you?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#39.4",
+   "en": "I can wait outside the room, if you want.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#39.5",
+   "en": "...You could just go home like that, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#39.6",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#39.7",
+   "en": "And I'd rather not leave a total stranger alone in an empty house, if I can help it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#39.8",
+   "en": "Hey, why is nobody here? What about your family?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#39.9",
+   "en": "Typical workaholics... work addicts, you know. In my family, work matters more than home, every one of them.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#39.10",
+   "en": "Hmm, sounds a lot like my house...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#39.11",
+   "en": "I'm telling you now, if that's pity, cut it out. I hate that more than anything.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#39.12",
+   "en": "Did it sound that way? I didn't mean it like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#39.13",
+   "en": "So what did you actually come here for?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#39.14",
+   "en": "To talk with you, Nishikawa...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#39.15",
+   "en": "...You've got a lot of free time.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#39.16",
+   "en": "I'm not free. It's just, you've seemed kind of down lately.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#39.17",
+   "en": "That's not true.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#39.18",
+   "en": "If it's a problem you can't tell your friends, I'll listen.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#39.19",
+   "en": "Why would I tell you something I can't even tell my friends?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#39.20",
+   "en": "Not \"you.\" It's Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#39.21",
+   "en": "...Fine, I get it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#39.22",
+   "en": "...Still, as expected of Nishikawa's room.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#39.23",
+   "en": "What is?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#39.24",
+   "en": "It's packed with car stuff, formula-car goods especially. You really love cars, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#39.25",
+   "en": "...Well, it comes with the job.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#39.26",
+   "en": "The job?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.0",
+   "en": "Believe it or not, I'm an F-3000 driver. Only since this year, though. But I've been putting up pretty good records.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.1",
+   "en": "F-3000 is one step below F-1, right? The one even that pop idol Matchy races in?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SF083A.MSG#40.2",
+   "en": "Yeah, that's right.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.3",
+   "en": "\"Yeah, that's right\"? You're a pro driver, right? That's amazing!",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.4",
+   "en": "...Not really. I'm still only the second driver.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.5",
+   "en": "Don't be so modest... but why did you get into cars?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.6",
+   "en": "When you're in the machine, controlling it right at the limit, you can feel your senses getting sharper than usual. Your body and mind are honed to the edge. I want to know whether there's an end to that, or something beyond it...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.7",
+   "en": "Uh-huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.8",
+   "en": "It's like the machine becomes your own arms and legs, and you can feel every bump in the road and even the wind brushing over the body, as if on bare skin. Once you've tasted that feeling, you can't quit. You just want to go further, beyond that.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.9",
+   "en": "...I think I understand how you feel.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.10",
+   "en": "You do?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.11",
+   "en": "Beyond that, further beyond, faster, higher. My dream is the sky, but fundamentally it might be similar.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.12",
+   "en": "Yeah. In that we're both challenging what lies beyond speed, maybe we're the same.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.13",
+   "en": "Oh, we actually agree for once.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.14",
+   "en": "Because I've figured out you're not just some plane nut.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.15",
+   "en": "And I've figured out Nishikawa isn't just a prickly girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.16",
+   "en": "...Hmm, so that's what you thought of me?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.17",
+   "en": "Not anymore. After all, I found out that even if it's sky versus road, Nishikawa is a comrade chasing the same dream.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.18",
+   "en": "...Maki is fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.19",
+   "en": "Then I won't hold back... So, Maki, are you aiming for F-1, the pinnacle of motorsport?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.20",
+   "en": "Of course. It's still F-3000 for now, but I'll definitely move up to F-1 in the near future.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.21",
+   "en": "If that happens, Japan will have its first female F-1 driver.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.22",
+   "en": "That's not quite right.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.23",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.24",
+   "en": "These days, F-1 drivers are called pilots.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.25",
+   "en": "I see. Then Maki will become Japan's first female F-1 pilot.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.26",
+   "en": "Yeah. I'll definitely make it happen.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.27",
+   "en": "Let's both do our best.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.28",
+   "en": "...Hayato, step out of the room for a bit. I'll show you somewhere nice.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#40.29",
+   "en": "Somewhere nice?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#41.0",
+   "en": "...A-a private planetarium?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#41.1",
+   "en": "This planetarium was a present from Grandpa for my tenth birthday.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#41.2",
+   "en": "Wow, talk about bourgeois. All I got was a \"Good Kid's Glider Set\"...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#41.3",
+   "en": "Ha ha ha, that's so you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#41.4",
+   "en": "Don't laugh... I'm actually pretty fond of it, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#41.5",
+   "en": "Ha ha ha, sorry, sorry... Hey, Hayato, do you like looking at stars?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#41.6",
+   "en": "What's this, all of a sudden?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#41.7",
+   "en": "Just answer... do you?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#41.8",
+   "en": "...Yeah, the sky is my dream, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#41.9",
+   "en": "...Good. I like looking at stars.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#41.10",
+   "en": "But this is a planetarium. It's not the real thing, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#41.11",
+   "en": "True. But if I'm in here, I can look at the stars any time. Even when the weather's bad, even in the daytime...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#41.12",
+   "en": "...Right.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#41.13",
+   "en": "Hey, Hayato, why do you think stars shine?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#41.14",
+   "en": "What, an easy question like that?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#41.15",
+   "en": "Don't say \"because they glow.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#41.16",
+   "en": "Not even elementary school kids these days would say that... Anyway, here's my answer...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#41.17",
+   "en": "Stars shine because they shine by their own power. With their own unshakable strength, they tear through the darkness of the night sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#41.18",
+   "en": "...Just as I thought.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#41.19",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#41.20",
+   "en": "The same answer as mine.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#41.21",
+   "en": "Is that so?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#41.22",
+   "en": "I knew it. You're exactly who I thought you were. I'm glad...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#41.23",
+   "en": "Huh, so Maki thinks the same thing as me...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#42.0",
+   "en": "...Looks like I've stayed in your house a long time...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#42.1",
+   "en": "Do you think so? Well, it's fine, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#42.2",
+   "en": "Oh right, the front gate was open.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#42.3",
+   "en": "Huh, really?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#42.4",
+   "en": "And the security wasn't running either.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#42.5",
+   "en": "...I see. That's how you got in.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#42.6",
+   "en": "J-just so you know, I didn't come in with any funny ideas.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#42.7",
+   "en": "Heh, I'll believe you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#42.8",
+   "en": "Well, I'm heading off now.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#42.9",
+   "en": "Yeah... hey, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#42.10",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#42.11",
+   "en": "Let's do our best. To make both our dreams come true.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#42.12",
+   "en": "Yeah. Let's do our best.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#43.0",
+   "en": "...Okay, my eyes have finally adjusted to the dark.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#43.1",
+   "en": "...Looks like I ended up in some room.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#43.2",
+   "en": "As for lights in a room, normally the switch is near the door...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#43.3",
+   "en": "Oh, found it, found it. All right, flipping the switch.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#44.0",
+   "en": "...Could this possibly be...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#44.1",
+   "en": "Maki's room?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#45.0",
+   "en": "...Hm, it's strangely un-girly, but it seems to be Maki's room.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#45.1",
+   "en": "My reasoning?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#45.2",
+   "en": "It smells nice. It's the perfume Maki wears.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#45.3",
+   "en": "I smelled this scent in the Trans Am too.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#46.0",
+   "en": "The walls are covered with posters of F-1 drivers and formula machines. No stuffed animals, no flowers, no lace curtains...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#46.1",
+   "en": "But that somehow suits Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#47.0",
+   "en": "...Hey, isn't the man on this poster a driver who died in a crash a few years ago?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#47.1",
+   "en": "He had lots of fans in Japan too, didn't he? His name was, if I remember right...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#47.2",
+   "en": "...Oh, it's written right there. Senna, it's Senna.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#47.3",
+   "en": "It's a name I know even though I haven't followed F-1 lately. He must have been an amazing driver.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#48.0",
+   "en": "Why do today's F-1 cars only have four tires, I wonder?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#48.1",
+   "en": "I liked the Tyrrell P34 and stuff like that...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#49.0",
+   "en": "A simple-looking bed, but it looks comfortable to sleep in.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#50.0",
+   "en": "Maki sleeps here every night...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#50.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#50.2",
+   "en": "...Ugh, a nosebleed...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#51.0",
+   "en": "If this went by the usual pattern, I'd bounce and dive onto the bed, say \"Ooh, it smells like Maki!\" and rub my face all over it, rub rub rub rub rub rub rub rub...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#51.1",
+   "en": "But I won't do it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#51.2",
+   "en": "If I were going to do that, wouldn't it be better to do it to Maki herself?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#51.3",
+   "en": "...No, I wouldn't do that to Maki either.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#52.0",
+   "en": "A fabric-covered sofa. There's one cushion on it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#53.0",
+   "en": "...Why is it that there's always a cushion on a sofa, I wonder?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#54.0",
+   "en": "There are books lined up on the bookshelf.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#54.1",
+   "en": "What kind of books does Maki read? I'm kind of curious.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#54.2",
+   "en": "...Let's see.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#54.3",
+   "en": "Mostly motorcycle magazines.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#54.4",
+   "en": "F-1 books especially stand out...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#55.0",
+   "en": "A helmet and a steering wheel sit on top of the bookshelf.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#55.1",
+   "en": "That's a pretty small steering wheel. Is it from a formula machine?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#55.2",
+   "en": "The helmet is a formula-racing one too. The front face opening is smaller than a bike helmet's.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#56.0",
+   "en": "Incidentally, there are absolutely, positively no textbooks or study guides.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#56.1",
+   "en": "Come to think of it, what's Maki like at school?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#56.2",
+   "en": "Is she a full-on outlaw there too, with that attitude?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#57.0",
+   "en": "Tires are stacked up with a glass table on top. No ashtray.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#58.0",
+   "en": "There are a few stickers stuck on the table.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#58.1",
+   "en": "Elf, Michelin, Pirelli, all car-related stickers.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#59.0",
+   "en": "There's a cap on the table.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#59.1",
+   "en": "It seems to be from the team that Senna on the wall poster drove for.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#59.2",
+   "en": "...I wonder if it's real.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#60.0",
+   "en": "Whoa, a steel wardrobe!",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#60.1",
+   "en": "It looks more like a locker than a wardrobe.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#60.2",
+   "en": "...But there's a drawer on the bottom, so it must be a wardrobe.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#61.0",
+   "en": "Open the upper door?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#61.1",
+   "en": "Hmm, I'm not feeling it... should I open it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#61.2",
+   "en": "Opened it. Inside are a school uniform, a few sets of casual clothes, and this is...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#61.3",
+   "en": "...A racing suit?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#61.4",
+   "en": "Wow, amazing, it's really well broken in...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#62.0",
+   "en": "...You're saying open the bottom drawer too?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#62.1",
+   "en": "...I really have a lot of resistance to that.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#62.2",
+   "en": "I mean, in a place like this, you normally find... u-underwear, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#62.3",
+   "en": "This is bad, I'm telling you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#63.0",
+   "en": "...You really want me to open it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#63.1",
+   "en": "Man... fine, I'll open it, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#63.2",
+   "en": "Zzzip (the sound of a drawer opening)",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#64.0",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#64.1",
+   "en": "Zzzip, thud (the sound of the drawer closing)",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#65.0",
+   "en": "...It was in there. A-all sorts of things...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#65.1",
+   "en": "I mean, like, br-bras, and panties...",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#66.0",
+   "en": "L-let's stop now.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#66.1",
+   "en": "For the record, I like what's inside better than the underwear.",
+   "status": "edited"
+  },
+  {
+   "id": "SF083A.MSG#66.2",
+   "en": "...Hmm, was that something that could be misunderstood?",
+   "status": "edited"
+  }
+ ]
+}

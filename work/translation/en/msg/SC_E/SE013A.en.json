@@ -1,0 +1,256 @@
+{
+ "file": "SE013A.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE013A.MSG#0.0",
+   "en": "Hey, isn't that Maina?",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#0.1",
+   "en": "O-oh my, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#1.0",
+   "en": "Think 1215. A disco known for its interior that changes every month and its rotating music.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#1.1",
+   "en": "It's not a place for a girl like Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#2.0",
+   "en": "If I remember right, I heard a rumor that a Seika girl hangs out at this place...",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#2.1",
+   "en": "...No way.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#2.2",
+   "en": "That girl can't be Maina, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#2.3",
+   "en": "I can't imagine Maina dancing at a disco.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#3.0",
+   "en": "The disco itself is underground.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#3.1",
+   "en": "Underground... am I the only one who finds that kind of shady?",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#4.0",
+   "en": "Right now it's better to watch Maina than the place.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#5.0",
+   "en": "It looks like it's been cleaned, at least.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#5.1",
+   "en": "...Not as clean as Yamanote, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#6.0",
+   "en": "It's a road.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#6.1",
+   "en": "The aesthetics of asphalt seams...",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#6.2",
+   "en": "I bet there's no such thing, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#7.0",
+   "en": "The people who hang around here are rappers in gaudy-colored slacks and older sisters in flashy makeup, mostly.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#7.1",
+   "en": "And the DJ groupies, I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#7.2",
+   "en": "It used to be called a den of delinquents...",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#7.3",
+   "en": "...Times sure have changed.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#8.0",
+   "en": "Actually, Chinatown isn't far from here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#8.1",
+   "en": "So the smell of Chinese food sometimes drifts over on the wind...",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#8.2",
+   "en": "...sometimes.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#9.0",
+   "en": "If I look around too much, they might think I'm a tourist.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#10.0",
+   "en": "What's the matter?",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#10.1",
+   "en": "No, nothing...",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#10.2",
+   "en": "Being stared at like that makes me blush.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#10.3",
+   "en": "I don't think this is the time to be blushing.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#11.0",
+   "en": "She's been glancing around restlessly this whole time.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#11.1",
+   "en": "Is she looking for something?",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#12.0",
+   "en": "Why is Maina in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#12.1",
+   "en": "Frankly, this isn't a place for her.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#12.2",
+   "en": "A pure girl like Maina has no business in such a dangerous place.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#13.0",
+   "en": "What brings you here, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#13.1",
+   "en": "Um, I heard there's a dance hall around here...",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#13.2",
+   "en": "I don't think there's a dance hall... The only thing around here is a disco, Think 1215, right here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#13.3",
+   "en": "Oh, is that so? Honestly, Cindy, if she'd just told me that from the start, I would have understood.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#13.4",
+   "en": "Oh, a classmate of mine named Cindy Sakurai is a regular here, you see.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#14.0",
+   "en": "By the way, can you dance, Maina?",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#14.1",
+   "en": "I'm a little confident in ballroom dancing.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#15.0",
+   "en": "I was supposed to meet a friend here...",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#15.1",
+   "en": "And she hasn't shown up yet, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#15.2",
+   "en": "Yes. But you came instead, Hayato, so...",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#15.3",
+   "en": "Ha ha, it's a coincidence. Pure coincidence.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#16.0",
+   "en": "Well, I've got somewhere else to be.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#16.1",
+   "en": "If her friend's coming, she'll be okay on her own.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#17.0",
+   "en": "Feels like a little adventure.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#17.1",
+   "en": "Ogres or snakes... who knows what'll pop out.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SE013A.MSG#18.0",
+   "en": "There's still a \"Preparing to open\" sign hanging up.",
+   "status": "edited"
+  },
+  {
+   "id": "SE013A.MSG#18.1",
+   "en": "I'll come back later.",
+   "status": "edited"
+  }
+ ]
+}

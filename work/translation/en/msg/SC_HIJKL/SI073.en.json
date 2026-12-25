@@ -1,0 +1,41 @@
+{
+ "file": "SI073.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SI073.MSG#0.0",
+   "en": "Oh, welcome!",
+   "status": "edited"
+  },
+  {
+   "id": "SI073.MSG#0.1",
+   "en": "Is it still okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SI073.MSG#0.2",
+   "en": "Just barely, I guess?",
+   "status": "edited"
+  },
+  {
+   "id": "SI073.MSG#0.3",
+   "en": "Mika, you can clock out now.",
+   "status": "edited"
+  },
+  {
+   "id": "SI073.MSG#0.4",
+   "en": "Okay. Sorry, I have to do my homework now.",
+   "status": "edited"
+  },
+  {
+   "id": "SI073.MSG#0.5",
+   "en": "Oh, I don't mind.",
+   "status": "edited"
+  },
+  {
+   "id": "SI073.MSG#0.6",
+   "en": "Then excuse me. Enjoy your meal.",
+   "status": "edited"
+  }
+ ]
+}

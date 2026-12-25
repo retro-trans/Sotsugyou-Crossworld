@@ -1,0 +1,271 @@
+{
+ "file": "SD031D.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD031D.MSG#0.0",
+   "en": "Good morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#0.1",
+   "en": "Good morning, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#1.0",
+   "en": "The library is on the second floor.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#1.1",
+   "en": "They sometimes carry surprisingly specialized books.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#2.0",
+   "en": "The air conditioning is cranked up pretty high.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#2.1",
+   "en": "Someone who can't stand artificial cold air might find this a little rough, don't you think?",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#3.0",
+   "en": "The inside uses an open atrium for a three-dimensional layout, so it's far bigger than it looks.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#4.0",
+   "en": "The wind rushing through this courtyard feels really nice.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#4.1",
+   "en": "The feeling of wind running between my shirt and my skin... I could really refresh here.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#5.0",
+   "en": "The blue sky seen from here is a square sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#5.1",
+   "en": "A city sky shut in a frame called concrete... or so I like to say.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#6.0",
+   "en": "This courtyard really does seem to be a path for the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#6.1",
+   "en": "Looks like my guess wasn't wrong.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#7.0",
+   "en": "Good morning, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#7.1",
+   "en": "Oh, she found me. I must have really stood out.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#7.2",
+   "en": "Exactly. If you just stand there watching silently, you look like a suspicious person.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#8.0",
+   "en": "Yurika is among the library patrons.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#8.1",
+   "en": "Maybe she came to return a book.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#9.0",
+   "en": "She's looking this way, all relaxed.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#9.1",
+   "en": "Maybe she's taking a break today?",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#10.0",
+   "en": "What's wrong, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#10.1",
+   "en": "Hm, I was just thinking how cute you are.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#10.2",
+   "en": "Who is?",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#10.3",
+   "en": "Is there any other cute girl besides Yurika?",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#10.4",
+   "en": "Honestly, Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#11.0",
+   "en": "What kind of books does Yurika read, I wonder?",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#11.1",
+   "en": "I read mostly adventure novels, but anything goes.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#11.2",
+   "en": "Wide and shallow, I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#12.0",
+   "en": "If I remember right, Yurika likes mystery novels.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#12.1",
+   "en": "Every so often when we talk, that kind of stuff slips in.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#13.0",
+   "en": "Did you come to the library for something too, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#13.1",
+   "en": "No.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#13.2",
+   "en": "Yurika came to return a book.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#13.3",
+   "en": "I came to cool off.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#13.4",
+   "en": "The library has air conditioning, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#13.5",
+   "en": "But I can't stand AC.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#13.6",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#13.7",
+   "en": "What's with that surprised look?",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#13.8",
+   "en": "Heh, I just thought, so there's something you're bad at too, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#14.0",
+   "en": "What are you doing here?",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#14.1",
+   "en": "Oh, I was watching the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#14.2",
+   "en": "The wind?",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#14.3",
+   "en": "This is a path for the wind. The reason this courtyard is open to the sky is that the architect must have known that, or...",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#14.4",
+   "en": "Or else it's just a coincidence, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#14.5",
+   "en": "Pretty much.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#14.6",
+   "en": "Air conditioning is nice, but I like natural wind better.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#14.7",
+   "en": "You think so too, Yurika?",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#14.8",
+   "en": "Yurika hates the heat, but this kind of heat is welcome.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SD031D.MSG#14.9",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#14.10",
+   "en": "Because it teaches you how nice nature feels, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#14.11",
+   "en": "Good point.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#14.12",
+   "en": "Well then, Yurika's going to go return the book.",
+   "status": "edited"
+  },
+  {
+   "id": "SD031D.MSG#15.0",
+   "en": "Yurika seems to have business at the library, so I'll go somewhere else.",
+   "status": "edited"
+  }
+ ]
+}

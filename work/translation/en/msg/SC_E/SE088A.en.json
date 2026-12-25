@@ -1,0 +1,496 @@
+{
+ "file": "SE088A.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE088A.MSG#0.0",
+   "en": "Maina, are you okay?!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#0.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#0.2",
+   "en": "Damn, I'm not letting you die in a place like this! At a time like this, chest compressions...",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#0.3",
+   "en": "...Mmm...",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#0.4",
+   "en": "Hup!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#0.5",
+   "en": "Squish!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#0.6",
+   "en": "...Haaah...",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#0.7",
+   "en": "Yaaah!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#0.8",
+   "en": "Squeeze!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#0.9",
+   "en": "...A, ahn...",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#0.10",
+   "en": "Okay, one more push!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#0.11",
+   "en": "Boing!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#0.12",
+   "en": "Mmm. Haah, haah...",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#0.13",
+   "en": "Yes, her heart's beating somehow! Next is...",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#0.14",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#1.0",
+   "en": "Artificial respiration... mouth-to-mouth... But is this okay? Even if it's to save a life, I'd be stealing the lips of an unconscious girl...",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#1.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#1.2",
+   "en": "Sorry. Forgive me!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#2.0",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#2.1",
+   "en": "Ah!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#2.2",
+   "en": "Eeeeeeek!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#3.0",
+   "en": "Ah, Maina!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#3.1",
+   "en": "...That was bad, wasn't it, after all...",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#3.2",
+   "en": "...............",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#3.3",
+   "en": "This is no time to zone out. I've got to find Maina!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#4.0",
+   "en": "We decided to take shelter in a cave Maina discovered.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#4.1",
+   "en": "Here, even if it rains we won't get soaked, and since we can see the shore, we can head out right away if a rescue team comes.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#5.0",
+   "en": "Somebody help meeeee!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#5.1",
+   "en": "Maina!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#5.2",
+   "en": "Hold on! I'm coming!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#6.0",
+   "en": "Are you okay, Maina?",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#6.1",
+   "en": "Aaah. The wires...",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#6.2",
+   "en": "Wait a sec, I'll save you right now.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#6.3",
+   "en": "No, no, don't come!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#6.4",
+   "en": "Don't come, you say, but I'm already here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#6.5",
+   "en": "Eek. Please don't look. It's a little embarrassing!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#6.6",
+   "en": "...Pbwaah...",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#6.7",
+   "en": "W-what are you doing?!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#6.8",
+   "en": "I just need a moment to prepare myself.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#6.9",
+   "en": "Aaah. Don't just stand there staring, help me!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#6.10",
+   "en": "Like I said, I'm helping you right now.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#6.11",
+   "en": "But, but, please don't look!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#6.12",
+   "en": "I can't help you without looking!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#6.13",
+   "en": "Sniff. Please don't touch any strange places...",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#6.14",
+   "en": "I-I'll be as careful as I can...",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#7.0",
+   "en": "A-ah, n-no, that's not the right spot!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#8.0",
+   "en": "Eeek!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#9.0",
+   "en": "My neck...",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#10.0",
+   "en": "I-it hurts, ow, the wire's digging in...",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#11.0",
+   "en": "Aah!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#12.0",
+   "en": "I-it's a little easier now.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#13.0",
+   "en": "Isn't it actually worse now?",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#14.0",
+   "en": "Please don't stare at that spot!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#15.0",
+   "en": "What a terrible time I had.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#15.1",
+   "en": "That was a real disaster. But how did you end up like that?",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#15.2",
+   "en": "I was looking for something to use as a mat and got tangled up...",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#15.3",
+   "en": "How do you even get tangled up that much?",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#16.0",
+   "en": "Thank you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#16.1",
+   "en": "Hey, I only did what anyone would. Now, let's look for a place to rest.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#16.2",
+   "en": "You're right. It looks like it'll be dark soon, too...",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#16.3",
+   "en": "Isn't there a good spot somewhere?",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#16.4",
+   "en": "Come to think of it, Maina found a cave along the shore earlier.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#16.5",
+   "en": "Okay, let's go there.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#17.0",
+   "en": "Yes. Dinner is ready.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#17.1",
+   "en": "Thanks. I never imagined we'd end up camping.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#17.2",
+   "en": "I didn't either.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#17.3",
+   "en": "Hey, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#17.4",
+   "en": "Yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#17.5",
+   "en": "Aren't you anxious? Being all alone together in a place like this...",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#17.6",
+   "en": "Not at all. Help will surely come soon, and besides, you were the one who said it, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#17.7",
+   "en": "Huh? I did?",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#17.8",
+   "en": "Yes. \"If you think in a bad direction, you only get bad results.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#17.9",
+   "en": "Ha ha ha, you're right.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#17.10",
+   "en": "So I'm not anxious or worried at all. And besides...",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#17.11",
+   "en": "And besides...?",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#17.12",
+   "en": "Being like this is kind of fun, like Robinson Crusoe.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#17.13",
+   "en": "No matter the situation, the one who enjoys it wins, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#17.14",
+   "en": "Yes. Exactly.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#17.15",
+   "en": "All right! That's the spirit, Maina!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#17.16",
+   "en": "Yes!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#17.17",
+   "en": "Seconds! This is delicious. I could eat it every day.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#17.18",
+   "en": "Oh, stop it. Wanting to eat a thrown-together meal like this every day...",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#17.19",
+   "en": "I'm serious, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#17.20",
+   "en": "In that case, once we're rescued, I'll make you a real meal this time, not a thrown-together one. A meal with all of Maina's heart in it... Oh, I said it out loud!",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#17.21",
+   "en": "I'm looking forward to it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#17.22",
+   "en": "Please meet Father too.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#17.23",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#17.24",
+   "en": "He always says that if Maina ever finds a man she likes, he absolutely wants to meet him.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#17.25",
+   "en": "Hmm... Well, why not.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#17.26",
+   "en": "Hee hee.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#18.0",
+   "en": "msg",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#19.0",
+   "en": "msg",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#20.0",
+   "en": "msg",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#21.0",
+   "en": "msg",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#22.0",
+   "en": "Doesn't look like a very big island.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#23.0",
+   "en": "I wonder if the balloon washed ashore.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#24.0",
+   "en": "We're definitely somewhere in Tokyo Bay.",
+   "status": "edited"
+  },
+  {
+   "id": "SE088A.MSG#25.0",
+   "en": "So after all that, I never did swim this year.",
+   "status": "edited"
+  }
+ ]
+}

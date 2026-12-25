@@ -1,0 +1,541 @@
+{
+ "file": "SF084A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF084A.MSG#0.0",
+   "en": "...Huh, Maki's here?",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#0.1",
+   "en": "...Verhoeven, that jerk, is here too.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#0.2",
+   "en": "...Looks like they're arguing about something?",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#0.3",
+   "en": "You're so persistent, give it a rest already!",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#0.4",
+   "en": "Hey, don't be so cold, Maki. Today you're going out with me for sure, okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#0.5",
+   "en": "I said no. Do you not have ears?",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#0.6",
+   "en": "...Geez, be more honest. I know you like me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#0.7",
+   "en": "...Who said that?",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#0.8",
+   "en": "Your eyes, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#0.9",
+   "en": "...Don't talk nonsense.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#0.10",
+   "en": "Geez.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#0.11",
+   "en": "Hey, you there, Army boy! If you're going to hit on a girl, be smoother about it!",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#0.12",
+   "en": "What? I'm Navy!",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#0.13",
+   "en": "Oh, Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#1.0",
+   "en": "Hey, Maki. Looks like you're in a bind?",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#1.1",
+   "en": "He's so persistent, I'm sick of it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#1.2",
+   "en": "I bet. Get behind me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#1.3",
+   "en": "Okay. Thanks, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#2.0",
+   "en": "...What do you think you're doing, Japanese?",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#2.1",
+   "en": "This is what I'm doing. You shouldn't pester a lady who doesn't want it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#2.2",
+   "en": "...What did you say?",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#2.3",
+   "en": "Fred, no violence. Things are already rough for you guys right now, so don't blame me for whatever happens.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#2.4",
+   "en": "Damn, that's dirty, Maki!",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#2.5",
+   "en": "Isn't the one who tries to settle everything with violence the dirty one?",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#2.6",
+   "en": "You want to settle this, don't you, Fred?",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#2.7",
+   "en": "...What did you say?",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#2.8",
+   "en": "If you've got something other than violence, I'll take you on. Anything you like.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#2.9",
+   "en": "Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#2.10",
+   "en": "...Heh, heh heh heh, ha ha ha ha!",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#2.11",
+   "en": "What's so funny?",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#2.12",
+   "en": "Of course it's funny. This punk kid thinks he can stand up to me?",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#2.13",
+   "en": "You never know until you try.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#2.14",
+   "en": "...Interesting, let's do it. Hey, chicken race! Get ready!",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#2.15",
+   "en": "A chicken race?",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#2.16",
+   "en": "You said it. No backing out now, Japanese!",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#2.17",
+   "en": "Y-yeah... Hey Maki, what's a chicken race?",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#2.18",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#3.0",
+   "en": "Hey! Japanese boy! Back out now while you still can!",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#3.1",
+   "en": "Hmph, shut up, Yankee.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#3.2",
+   "en": "Listen up, Maki! If I win, you spend a night with me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#3.3",
+   "en": "Not just one night, I'll spend time with you until you're sick of it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#3.4",
+   "en": "H-hey. Are you sure about this?",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#3.5",
+   "en": "It's fine, I'm with you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#3.6",
+   "en": "But I'm the one who'll be holding the wheel.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#3.7",
+   "en": "Getting cold feet now?",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#3.8",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#3.9",
+   "en": "I'm betting on you, Hayato. I'm betting myself!",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#3.10",
+   "en": "All right, enough of the cozy chat, let's get started!",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#4.0",
+   "en": "Listen, Japanese. The rules are simple. We start from this pier at the same time and drive straight along the line to the sea, about 300 meters ahead. Whoever brakes and stops first loses.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#4.1",
+   "en": "Got it? Easy, right? All you have to do is step on the brake, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#4.2",
+   "en": "Hey, Maki... which one is the brake pedal?",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#4.3",
+   "en": "Let's go, Japanese! Chicken race, reeeady!",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#4.4",
+   "en": "Go!",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#5.0",
+   "en": "Anyway, all I can do is accelerate.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#6.0",
+   "en": "Approaching the 150-meter mark.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#6.1",
+   "en": "Not yet... it's not the braking point yet.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#7.0",
+   "en": "Hah. Sorry, Japanese! I'll be taking Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#7.1",
+   "en": "...I guess I was a fool to expect anything from you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#7.2",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#7.3",
+   "en": "Goodbye...",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#7.4",
+   "en": "\"Game Over\"",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#8.0",
+   "en": "Approaching the 100-meter mark... You're still fine. Stay calm.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#8.1",
+   "en": "Passed the halfway point.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#9.0",
+   "en": "Hah. Sorry, Japanese! I'll be taking Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#9.1",
+   "en": "...I guess I was a fool to expect anything from you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#9.2",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#9.3",
+   "en": "Goodbye...",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#9.4",
+   "en": "\"Game Over\"",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#10.0",
+   "en": "Approaching the 80-meter mark... Hayato, aren't your hands shaking?",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#10.1",
+   "en": "I'm fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#11.0",
+   "en": "Hah. Sorry, Japanese! I'll be taking Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#11.1",
+   "en": "...I guess I was a fool to expect anything from you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#11.2",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#11.3",
+   "en": "Goodbye...",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#11.4",
+   "en": "\"Game Over\"",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#12.0",
+   "en": "Approaching the 50-meter mark. You know where the brake point is, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#12.1",
+   "en": "...Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#13.0",
+   "en": "Hah. Sorry, Japanese! I'll be taking Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#13.1",
+   "en": "...I guess I was a fool to expect anything from you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#13.2",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#13.3",
+   "en": "Goodbye...",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#14.0",
+   "en": "Idiot! Brake!",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#14.1",
+   "en": "Waaaaaaah!",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#15.0",
+   "en": "Now! Full braking!",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#16.0",
+   "en": "You did it, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#16.1",
+   "en": "Nah, it's all thanks to you, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#16.2",
+   "en": "But you're the one who got the timing of the full brake right, Hayato. If it had gone wrong, someone would've ended up taking a swim, car and all.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#16.3",
+   "en": "A swim?",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#16.4",
+   "en": "I mean Fred.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#16.5",
+   "en": "Ah, I see...",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#17.0",
+   "en": "Phew, well, that settles things for now, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#17.1",
+   "en": "...Sorry for dragging you into such a crazy mess.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#17.2",
+   "en": "Don't worry about it. It's you and me, Maki, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#17.3",
+   "en": "...Thanks, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#17.4",
+   "en": "Anyway, I'm exhausted. Think I'll go home and sleep.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#17.5",
+   "en": "...Hayato, want to come over to my place?",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#17.6",
+   "en": "...That's a very tempting offer, but I'll pass today. I don't want to use the fact that I helped you as a way to get close to you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#17.7",
+   "en": "Heh, that's so you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#17.8",
+   "en": "Well, see you. Get home soon too, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#17.9",
+   "en": "Yeah, I will. See you, Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#18.0",
+   "en": "Thirty meters to go! Time it right!",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#18.1",
+   "en": "All right, here!",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#19.0",
+   "en": "HAHAHA! Japanese, you lose!",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#19.1",
+   "en": "Come on, hang on, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#19.2",
+   "en": "Oh... thank you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#19.3",
+   "en": "See ya, Japanese. I'll be taking Maki. You stay there and swim.",
+   "status": "edited"
+  },
+  {
+   "id": "SF084A.MSG#19.4",
+   "en": "\"Game Over\"",
+   "status": "edited"
+  }
+ ]
+}

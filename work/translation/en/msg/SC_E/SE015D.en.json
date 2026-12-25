@@ -1,0 +1,211 @@
+{
+ "file": "SE015D.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE015D.MSG#0.0",
+   "en": "Hi, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#0.1",
+   "en": "Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#1.0",
+   "en": "There's a faint 60s atmosphere hanging around the place.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#1.1",
+   "en": "There's a small park in the middle of the rotary in front of the station, and it seems to be a popular meeting spot for couples.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#2.0",
+   "en": "Apparently this station building is going to be torn down for renovations soon. Which means even if I come back here next year, I'll never see this view again.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#2.1",
+   "en": "I'll keep it in my heart so I don't forget.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#3.0",
+   "en": "So this is the last year for a station that makes me feel so nostalgic...",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#4.0",
+   "en": "There's a small plaza in the middle of the rotary where the local buses stop.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#4.1",
+   "en": "It's the area around the statue on the right side of the screen.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#4.2",
+   "en": "It's known among the young people of Naka Ward as a meeting spot for couples.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#5.0",
+   "en": "It's not a statue with any particular story behind it... or at least I don't think it is.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#6.0",
+   "en": "A pleasant breeze blowing through. Trees rustling softly...",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#7.0",
+   "en": "What's going on? She looks incredibly happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#7.1",
+   "en": "And she's in her uniform.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#8.0",
+   "en": "It's summer vacation right now, so she shouldn't need to wear a uniform without a special reason...",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#8.1",
+   "en": "What's wrong, I wonder?",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#9.0",
+   "en": "I wonder if she's meeting someone.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#10.0",
+   "en": "Hey, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#10.1",
+   "en": "Good afternoon, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#10.2",
+   "en": "Did something happen at school today?",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#10.3",
+   "en": "Hee hee, not today.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#10.4",
+   "en": "Then why are you wearing your uniform?",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#10.5",
+   "en": "I wore it so Father can tell it's me at a glance.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#10.6",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#10.7",
+   "en": "The photo of me that Father has... is from my entrance ceremony.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#10.8",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#11.0",
+   "en": "But will Father notice me, I wonder?",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#11.1",
+   "en": "Don't worry. Your dad will recognize you at a glance.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#12.0",
+   "en": "Just hearing you say that makes me feel a little more at ease.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#12.1",
+   "en": "By the way, what does your dad do?",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#12.2",
+   "en": "He makes music.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#12.3",
+   "en": "So he's a composer?",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#12.4",
+   "en": "You could say that.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#12.5",
+   "en": "Is he cool?",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#12.6",
+   "en": "He's a very dapper father.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#13.0",
+   "en": "Well, it would be rude to interrupt their reunion.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#13.1",
+   "en": "Okay, Maina, I'll be going.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#13.2",
+   "en": "Yes. Please take good care of your uncle too, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#13.3",
+   "en": "I can't refuse a request from you, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#13.4",
+   "en": "Families getting along is the best thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SE015D.MSG#14.0",
+   "en": "Now, where should I go?",
+   "status": "edited"
+  }
+ ]
+}

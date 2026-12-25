@@ -1,0 +1,731 @@
+{
+ "file": "SC085A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC085A.MSG#0.0",
+   "en": "Good moooorning! It's Mami-chaaan! Are you awake yet?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#0.1",
+   "en": "I'm wide awake now.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#0.2",
+   "en": "Do you remember what today is, Shin-chan? Mami remembers it perfectly!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#0.3",
+   "en": "I remember. The day I promised Mami a date.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#0.4",
+   "en": "Then I'll be waiting at the meeting place, so don't be late. If you're late, everything today is Shin-chan's treat! Bye-bye!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#1.0",
+   "en": "If I remember right, we're meeting at ten at Jurassic Parlor.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#2.0",
+   "en": "Did you wait long?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#2.1",
+   "en": "Nope. Mami hasn't been waiting at all!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#2.2",
+   "en": "Good. Then let's go.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#2.3",
+   "en": "Wait a sec.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#2.4",
+   "en": "Huh? Not inside the shop?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#2.5",
+   "en": "We'll stop by later. First, the amusement park!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#2.6",
+   "en": "The amusement park?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#3.0",
+   "en": "Look, look! That building looks kind of like a melon!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#3.1",
+   "en": "True, it does look sort of like a cut melon stuck upright.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#3.2",
+   "en": "I wonder how many people a melon that big would feed.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#3.3",
+   "en": "Seriously, you're appetite incarnate.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#3.4",
+   "en": "In-car-nate? What's \"incarnate\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#3.5",
+   "en": "Never mind...",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#3.6",
+   "en": "Huh, what's wrong, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#3.7",
+   "en": "Nothing. But where does that appetite of yours come from?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#3.8",
+   "en": "Hmm, Mami doesn't really know either. It's just that...",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#3.9",
+   "en": "But?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#3.10",
+   "en": "When Mami's with Shin-chan, her appetite doubles! Hahaha!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#3.11",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#4.0",
+   "en": "Whoa...",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#5.0",
+   "en": "Wow, that scared me. That was a huge shake, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#5.1",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#5.2",
+   "en": "Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#5.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#5.4",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#5.5",
+   "en": "It's nothing... I just feel a little...",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#5.6",
+   "en": "Are you okay? You look pale.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#5.7",
+   "en": "I'm fine... just a little...",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#5.8",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#5.9",
+   "en": "It's just that my body realized how high up we are.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#5.10",
+   "en": "Could it be that \"acky-fobby-uh\" thing?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SC085A.MSG#5.11",
+   "en": "You mean \"acrophobia\"... P-pretty funny, right? A guy who wants to fly, and he's scared of heights.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SC085A.MSG#5.12",
+   "en": "I've been like this forever. Past a certain height my legs freeze up. Just now, talking with you, Mami, I didn't feel scared, but... the shaking...",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#5.13",
+   "en": "You weren't scared because you were talking with Mami, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#5.14",
+   "en": "Probably... I think so.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#6.0",
+   "en": "Yeah. Then I'll do this. If Mami holds your hand, you won't be scared, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#6.1",
+   "en": "...Thanks... It feels like you're always cheering me up.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#6.2",
+   "en": "No, Mami's the one being cheered up. When Mami is with Shin-chan, she gets really energetic!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#6.3",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#6.4",
+   "en": "So Shin-chan always has to be full of energy!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#6.5",
+   "en": "Thanks, Mami...",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#6.6",
+   "en": "Hehe, no thanks needed!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#6.7",
+   "en": "By the way, there's one thing I want to ask...",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#7.0",
+   "en": "What is it? Mami's measurements? ...Honestly, you're so naughty. But for you, Shin-chan, I'll tell you. See, they're...",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#7.1",
+   "en": "That's not it!",
+   "status": "reviewed"
+  },
+  {
+   "id": "SC085A.MSG#7.2",
+   "en": "Then Mami's favorite food?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#7.3",
+   "en": "If I asked that, the sun would go down before you finished... I mean that thing. What happened to the ice cream you were holding a minute ago?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#7.4",
+   "en": "Oh, that.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#7.5",
+   "en": "Yeah, that.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#7.6",
+   "en": "It's in Mami's tummy, of course! I ate it all up!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#7.7",
+   "en": "That was fast.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#7.8",
+   "en": "Eating fast is one of Mami's specialties! Mami has, let's see, um, um, um, 48 specialties in all! Want to know the other ones?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#7.9",
+   "en": "I'll pass for now...",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#8.0",
+   "en": "Where to next?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#8.1",
+   "en": "Jurassic Parlor!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#8.2",
+   "en": "We stopped by this morning, didn't we?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#8.3",
+   "en": "From now on is time-sale hours!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#9.0",
+   "en": "Okay, let's go, Shin-chan!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#9.1",
+   "en": "Hey, wait up!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#10.0",
+   "en": "Yep, if it's not this big, it just doesn't satisfy Mami!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#10.1",
+   "en": "It really is... huge... Can you really finish all that?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#10.2",
+   "en": "This much is nothing! The fully recovered Mami is a good girl who eats anything! Hahaha!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#10.3",
+   "en": "If you say so...",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#10.4",
+   "en": "Besides, this is only the beginning. Next up is the Special Deluxe Chocolate Sundae with a little gateau au chocolat, iced cocoa, and a milkshake. And then, and then...",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#10.5",
+   "en": "You still have room after eating all that at the amusement park.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#10.6",
+   "en": "Ten or twenty ice creams don't even count!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#10.7",
+   "en": "Ugh... just hearing about it is making me queasy.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#10.8",
+   "en": "Next, I'll go for the Special Deluxe!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#10.9",
+   "en": "Hey, hey, are you okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#10.10",
+   "en": "No need to worry about Mami. The stomach of steel isn't just for show!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#10.11",
+   "en": "No, I'm not worried about your stomach, I'm worried about the bill...",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#10.12",
+   "en": "So mean! You're not worried about Mami at all!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#10.13",
+   "en": "No, that's not true... it's just... um...",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#10.14",
+   "en": "So mean. So mean. So mean. So mean. So meeean! Waaah!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#10.15",
+   "en": "Okay, okay. I'll treat you here, so cut it out. Okay?!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#10.16",
+   "en": "Lucky! Then, add two Jumbo Pudding a la Modes, and two each of the Fruit Mix and the iced tea! What about you, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#10.17",
+   "en": "One iced tea... Will I have enough money...",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#11.0",
+   "en": "Where next?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#11.1",
+   "en": "Chinatown!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#11.2",
+   "en": "Uwaaah...",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#12.0",
+   "en": "Okay, let's go, Shin-chan!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#12.1",
+   "en": "Hey, wait up!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#12.2",
+   "en": "Man, this is a total foodie tour, no question.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#13.0",
+   "en": "After all, a date has to end with a fancy dinner!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#13.1",
+   "en": "A d-date... that's what this was?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#13.2",
+   "en": "Of course it was. How rude! Mami spent all last night awake planning today's course!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#13.3",
+   "en": "Somehow... it feels like a foodie tour to me?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#13.4",
+   "en": "Huh? You're the one who asked Mami to show you around town, Shin-chan. So out of all the shops Mami knows, she picked the ones with a calm atmosphere!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#13.5",
+   "en": "Is that so? Sorry... Hayato Shinjo, the blunder of a lifetime! Next time, show me a different course.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#13.6",
+   "en": "Ahem! Leave any course to Mami!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#13.7",
+   "en": "Like I said before, how can you eat this much?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#13.8",
+   "en": "Dessert and dinner go to different places!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#13.9",
+   "en": "Don't tell me you have six stomachs or something.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#13.10",
+   "en": "Noooo, Mami's not a cow!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#13.11",
+   "en": "Hahaha.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#13.12",
+   "en": "But that might be nice, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#13.13",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#13.14",
+   "en": "Because cows have big boobs, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#13.15",
+   "en": "...I think you're fine just the way you are, Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#13.16",
+   "en": "Yay! I got a compliment!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#13.17",
+   "en": "Come on, let's eat before it gets cold.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#13.18",
+   "en": "Yaaay! Thanks for the food!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#14.0",
+   "en": "Man, I'm stuffed. I haven't eaten this much in ages.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#14.1",
+   "en": "Being able to enjoy all kinds of food is a sign you're healthy!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#14.2",
+   "en": "You think so?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#14.3",
+   "en": "Of course it is. Want to order some more?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#14.4",
+   "en": "Nah, I'm good.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#14.5",
+   "en": "Good, 'cause Mami's full too, and I was worried what I'd do if you ordered more.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#14.6",
+   "en": "Hahaha. Still, that's a crazy number of plates.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#14.7",
+   "en": "...The crystallization of our love.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#14.8",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#14.9",
+   "en": "Kyahaha! Did you take that seriously?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#14.10",
+   "en": "For a second there, my heart skipped a beat.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#14.11",
+   "en": "Mami's too! My heart started pounding just from saying it!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#14.12",
+   "en": "Hey now. Don't actually get all fluttery.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#14.13",
+   "en": "What if I did get fluttery?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#14.14",
+   "en": "...Well, I'd better go pay the bill.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#14.15",
+   "en": "Aaah! You're dodging the question!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#14.16",
+   "en": "That's my answer.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#14.17",
+   "en": "Mami doesn't really get it, but... oh well! Okay, thanks for the treat!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#14.18",
+   "en": "...I kind of regret it now.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#15.0",
+   "en": "Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#15.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#15.2",
+   "en": "Thanks for treating me today.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#15.3",
+   "en": "What's this, all of a sudden so formal?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#15.4",
+   "en": "Well, Mami hadn't thanked Shin-chan yet.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#15.5",
+   "en": "That smile is thanks enough.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#15.6",
+   "en": "Ahaha!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#15.7",
+   "en": "Well then, shall I walk you home?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#15.8",
+   "en": "Nope. Papa worries if I'm with a boy.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#15.9",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#15.10",
+   "en": "Yeah. Papa's a worrywart. See you, Shin-chan!",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#16.0",
+   "en": "I guess any father with a daughter that age ends up a worrywart...",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#17.0",
+   "en": "Well, back to my room.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#17.1",
+   "en": "But first, let me stop by the shop for a moment.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#18.0",
+   "en": "Don't I need to see Unc?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#19.0",
+   "en": "I'm tired today.",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#20.0",
+   "en": "Don't I need to see Unc?",
+   "status": "edited"
+  },
+  {
+   "id": "SC085A.MSG#21.0",
+   "en": "Yeah, the evening's still young.",
+   "status": "edited"
+  }
+ ]
+}

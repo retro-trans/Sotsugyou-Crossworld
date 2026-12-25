@@ -1,0 +1,551 @@
+{
+ "file": "SF003A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF003A.MSG#0.0",
+   "en": "Well, well, they're really going at it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#1.0",
+   "en": "...Wow. How can they run that fast?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#1.1",
+   "en": "......Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#1.2",
+   "en": "Isn't that Nishikawa over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#2.0",
+   "en": "...Yep. It's Nishikawa, all right. Hey!",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#3.0",
+   "en": "...Oh, it's you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#3.1",
+   "en": "You look awfully happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#3.2",
+   "en": "I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#3.3",
+   "en": "And you're being kind of gentle with me, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#3.4",
+   "en": "...Am I?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#3.5",
+   "en": "You usually don't smile at me like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#4.0",
+   "en": "...What's that supposed to mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#4.1",
+   "en": "Oh, if that rubbed you the wrong way, I apologize. Sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#5.0",
+   "en": "...Whatever. I'll forgive you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#5.1",
+   "en": "...She's acting kind of strange.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#6.0",
+   "en": "This is the far end of the pier. A fairly large lot has been turned into a circuit with tires and construction pylons... that's what you call those flashing things at construction sites, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#6.1",
+   "en": "Apparently there's another course on the other side. On this side, a bunch of bikes are running, competing in skill.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#6.2",
+   "en": "Honestly, there's nothing beyond zero...",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#6.3",
+   "en": "That's not true. There's got to be something beyond zero. Everyone's out here running because they believe that.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#6.4",
+   "en": "Is that so?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#7.0",
+   "en": "The course on the other side looks like four-wheelers only. They're doing something called zero-yon.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#7.1",
+   "en": "By the way, do you know what zero-yon is? Four cars take on a deadly level where life-support is zero. Zero, plus yon for four. Hence, zero-yon. It's a game of chicken against a wall. Scary stuff.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SF003A.MSG#7.2",
+   "en": "...It's a competition where you run from 0 to 400 meters and compete on time.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#7.3",
+   "en": "Huh, is that right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#7.4",
+   "en": "It is. And what the heck is a zero-yon with life-support zero, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#7.5",
+   "en": "...You don't know?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#7.6",
+   "en": "No, I don't know any such thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#7.7",
+   "en": "...I see, then I'll tell you. It's that frog figurine they used to put in front of drugstores. Its head goes boing, boing...",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#7.8",
+   "en": "...That's Keroyon.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#7.9",
+   "en": "You know that even at your age!",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#7.10",
+   "en": "Honestly, you...",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#7.11",
+   "en": "Anyway, that's how it is.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#7.12",
+   "en": "What's \"how it is\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#7.13",
+   "en": "It's a seeecret!",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#8.0",
+   "en": "It's a small course, but a really well-made one.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#8.1",
+   "en": "Here's the layout. Start on the home straight, then a chicane to the right, and right after that, a hairpin to the left.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#8.2",
+   "en": "Shift straight up to sixth and you hit a top speed of 500 km/h on the three-kilometer Mass Drive Straight. Then you brake all the way down to third gear and take a right-angle left corner...",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#8.3",
+   "en": "And past that is the terrifying 720-degree Double Typhoon Bank. Clear it with power and skill!",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#9.0",
+   "en": "...Ow. You actually hit me. With a fist, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#9.1",
+   "en": "...Of course I did.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#9.2",
+   "en": "...She's really angry. Joking about racing in front of her is a taboo.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#10.0",
+   "en": "...It's amazing.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#10.1",
+   "en": "...What is?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#10.2",
+   "en": "Everyone's running exactly the same route. The road is this wide, but every machine takes the very same line.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#10.3",
+   "en": "...When you want to go fast, the line decides itself.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#10.4",
+   "en": "The line? What's that?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#10.5",
+   "en": "...It's the path a machine follows around the circuit.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#10.6",
+   "en": "Where on the road you should run to cover the course most efficiently... After running this course dozens, hundreds of laps, the path for going fast becomes visible to the riders and drivers. That's the line.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#10.7",
+   "en": "Hmm, I kind of get it and kind of don't...",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#11.0",
+   "en": "There's a big crowd of spectators along the fence around the circuit.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#12.0",
+   "en": "Hey, Nishikawa, you'd rather race than watch, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#12.1",
+   "en": "...I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#12.2",
+   "en": "You seem pretty dedicated to being a spectator, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#12.3",
+   "en": "...There's no circuit for cars here.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#12.4",
+   "en": "Not interested in the zero-yon going on over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#12.5",
+   "en": "...Just running in a straight line doesn't really suit me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#12.6",
+   "en": "So if there were a car course, you'd be out there running?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#12.7",
+   "en": "Of course.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#13.0",
+   "en": "The crowd's pretty fired up, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#14.0",
+   "en": "...Everyone's dead serious.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#14.1",
+   "en": "...The riders and drivers who come here bring all sorts of things to this course.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#14.2",
+   "en": "Oh yeah? Like what?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#14.3",
+   "en": "To use your favorite word... \"dreams,\" I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#14.4",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#14.5",
+   "en": "From riders pouring their passion into being number one on this circuit, to drivers seriously aiming to go pro, everyone who runs here entrusts some kind of dream to their machine...",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#14.6",
+   "en": "Entrusting your dreams to a machine... That's a nice way to put it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#14.7",
+   "en": "...Not that anybody here is thinking something as fussy as that. They all just love to run.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#14.8",
+   "en": "I see. So that means your dream is here too, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#14.9",
+   "en": "...Who knows. It's got nothing to do with you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#15.0",
+   "en": "But I noticed while watching, this circuit has no start or finish, does it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#15.1",
+   "en": "...You jump in whenever you feel like running, and leave whenever you feel like stopping.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#15.2",
+   "en": "So there's no first place or second place or anything like that?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#15.3",
+   "en": "...If somebody wants to race a rival, they tell them so and go a few laps, but... if there's such a thing as number one, I guess it's whoever never loses, no matter who challenges them.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#15.4",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#16.0",
+   "en": "...By the way, who's the fastest rider on this circuit?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#17.0",
+   "en": "Who knows, I don't know the details either, but I hear it's a girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#17.1",
+   "en": "Huh, a girl?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#18.0",
+   "en": "That's an unpleasant way to put it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#18.1",
+   "en": "I didn't mean anything weird by it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#18.2",
+   "en": "...For the record, the fastest on four wheels is me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#18.3",
+   "en": "Wow, so that black Trans Am isn't just for show.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#18.4",
+   "en": "...Are you saying I'm fast because of the machine's performance?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#18.5",
+   "en": "N-no, I didn't mean it like that. If I offended you, please forgive me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#19.0",
+   "en": "...Fine. I'll forgive you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#20.0",
+   "en": "...She's in a much better mood than when I run into her anywhere else.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#20.1",
+   "en": "No glaring at me, and she actually answers when I talk to her.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#20.2",
+   "en": "Looks like she doesn't hate me after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#20.3",
+   "en": "...But then why is Nishikawa always angry... or rather, so distant, like she's pushing everything away?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#20.4",
+   "en": "Maki Nishikawa, huh... What kind of girl is she, I wonder...?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#21.0",
+   "en": "...She's cute.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#21.1",
+   "en": "...I couldn't help staring.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#22.0",
+   "en": "I think the usual cold Maki is attractive too, but still, a girl looks best when she's smiling.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#23.0",
+   "en": "...Wow, passing right there... Impressive.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#23.1",
+   "en": "...You really love it, don't you? Motorsports.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#23.2",
+   "en": "...I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#24.0",
+   "en": "...Mind if I ask you something?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#24.1",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#24.2",
+   "en": "Do you like motorsports too?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#24.3",
+   "en": "Sure. Though my specialty is more the kind of motorsport that takes place up there.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#24.4",
+   "en": "...The sky?",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#24.5",
+   "en": "Aerobatic planes. Motorsport played out in the big sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#24.6",
+   "en": "...Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#24.7",
+   "en": "But even though it's sky versus land, that's the only difference.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#24.8",
+   "en": "...Maybe... you're right.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#25.0",
+   "en": "...Well, I think I'll get going.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#25.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#25.2",
+   "en": "She's totally absorbed in the race.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#25.3",
+   "en": "See you, Nishikawa. I'm heading home.",
+   "status": "edited"
+  },
+  {
+   "id": "SF003A.MSG#25.4",
+   "en": "...Huh? Oh. See you...",
+   "status": "edited"
+  }
+ ]
+}

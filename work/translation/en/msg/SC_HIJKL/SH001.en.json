@@ -1,0 +1,356 @@
+{
+ "file": "SH001.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SH001.MSG#0.0",
+   "en": "Now, what should I do?",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#0.1",
+   "en": "Wandering around with no destination isn't much fun, either...",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#1.0",
+   "en": "It's a shop near Fieldscape.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#2.0",
+   "en": "A shop curtain out front, plastic food samples in the window...",
+   "status": "reviewed"
+  },
+  {
+   "id": "SH001.MSG#2.1",
+   "en": "Definitely a soba place.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#2.2",
+   "en": "There's even a tatami seating area.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#3.0",
+   "en": "They have a lot of unusual menu items, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#3.1",
+   "en": "Maybe I should try them sometime...",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#3.2",
+   "en": "...Then again, maybe I'd better not.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#4.0",
+   "en": "Compared to Yamanote and Sakuramachi, this feels ordinary.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#4.1",
+   "en": "That area feels like a tourist spot, so there's hardly any sense of people actually living there.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#5.0",
+   "en": "There's a delivery motorbike parked in the shadows.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#6.0",
+   "en": "There isn't a single piece of trash on the ground.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#6.1",
+   "en": "I bet everyone here keeps an eye on it.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#7.0",
+   "en": "This area is residential. Old-downtown style, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#7.1",
+   "en": "Huh? Isn't that Reiko over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#7.2",
+   "en": "What's wrong, I wonder?",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#8.0",
+   "en": "It's lunchtime, so the place is bustling with salarymen and the like.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#8.1",
+   "en": "Soba is quick to eat, I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#9.0",
+   "en": "It lacks the mood to make a good date spot...",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#9.1",
+   "en": "Then again, a date at a soba shop...",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#9.2",
+   "en": "Though as an idea, it might be kind of stylish.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#10.0",
+   "en": "She's still in her Seika uniform.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#10.1",
+   "en": "She seemed to be peering into Choju-an a moment ago. I wonder what she was doing.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#11.0",
+   "en": "But... why is a rich young lady walking around town in her school uniform?",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#11.1",
+   "en": "There's no one around her... Looks like she's alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#12.0",
+   "en": "Well, Shinjo. What a coincidence, running into you here.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#12.1",
+   "en": "I was only watching, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#12.2",
+   "en": "Did you come here for some soba at lunchtime?",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#12.3",
+   "en": "It's a secret.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#12.4",
+   "en": "You still love your secrets, I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#12.5",
+   "en": "I've always been like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#12.6",
+   "en": "I think you should fix that.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#12.7",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#13.0",
+   "en": "By the way, Reiko, what are you doing in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#14.0",
+   "en": "Well, this shop is the family home of one of my classmates.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#14.1",
+   "en": "So you came to see your friend?",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#14.2",
+   "en": "No. I only came to see how things are going.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#14.3",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#14.4",
+   "en": "Mika is so scatterbrained that I wondered whether she could even manage helping out at her family's shop...",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#14.5",
+   "en": "You care about your friends more than I expected, Reiko.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#15.0",
+   "en": "\"More than I expected\"? How rude!",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#15.1",
+   "en": "Ha ha, sorry, sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#16.0",
+   "en": "Oh, never mind. For Kamijo's sake, I will forgive you.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#17.0",
+   "en": "No car today?",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#17.1",
+   "en": "Once in a while, one must see things from the common people's point of view.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#17.2",
+   "en": "Oh, I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#17.3",
+   "en": "Still, walking for the first time in ages is quite tiring.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#17.4",
+   "en": "I walk everywhere, all the time.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#17.5",
+   "en": "And this heat on top of it. Can't something be done about it?",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#17.6",
+   "en": "It's summer. The heat can't be helped.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#17.7",
+   "en": "If it were going to be like this, I should have gone to the Cote d'Azur again this year.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#17.8",
+   "en": "Cote d'Azur, Teotihuacan, wherever -- go right ahead.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#17.9",
+   "en": "...Shinjo, did you say something?",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#17.10",
+   "en": "No, I didn't say anything.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#18.0",
+   "en": "Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#18.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#18.2",
+   "en": "Be quiet.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#18.3",
+   "en": "Yes, ma'am.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#19.0",
+   "en": "That's right, if you just keep quiet, you could pass for high society, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#19.1",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#19.2",
+   "en": "If you keep quiet, that is.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#20.0",
+   "en": "Does even someone like you, Reiko, eat soba?",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#20.1",
+   "en": "Now and then I eat it, to learn the tastes of the common people.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#20.2",
+   "en": "That was a bit thorny...",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#20.3",
+   "en": "Well, the prettiest roses have thorns, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#20.4",
+   "en": "...Is that so.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#21.0",
+   "en": "Well, I'll head somewhere else.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#21.1",
+   "en": "Don't spend all your time playing around. Help Kamijo with his work, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SH001.MSG#22.0",
+   "en": "Maybe I'll enjoy the taste of the common people.",
+   "status": "edited"
+  }
+ ]
+}

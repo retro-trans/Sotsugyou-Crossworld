@@ -1,0 +1,346 @@
+{
+ "file": "SM019.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM019.MSG#0.0",
+   "en": "At night, this place is totally a bar district.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#0.1",
+   "en": "Drinking by minors is prohibited by law... Oh well, never mind. I'm not the police, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#0.2",
+   "en": "Huh? Aren't you Seiichi Hoshina, the mayor of Yokohama?",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#1.0",
+   "en": "Ha ha, I'm glad you recognize my face. And you are?",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#1.1",
+   "en": "Oh, I'm Hayato Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#1.2",
+   "en": "Ah, I see. So you're the paper-airplane kid they talk about at Seika Girls'.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#2.0",
+   "en": "Golden Alley, huh... This isn't a place for someone like me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#2.1",
+   "en": "Hm? What do you mean by that?",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#2.2",
+   "en": "Well, I just thought it was more of a place for older people.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#2.3",
+   "en": "So what, are you saying I'm old? An old geezer?",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#2.4",
+   "en": "N-no, not at all!",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#3.0",
+   "en": "I was just thinking that you're young, Mayor Hoshina, so a place like this might not quite suit you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#3.1",
+   "en": "Ha ha, thank you. But flattering me won't get you anything.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#3.2",
+   "en": "I wasn't trying to get anything out of you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#3.3",
+   "en": "Yeah, I was just teasing you a little.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#4.0",
+   "en": "Mayor Hoshina, are you here alone?",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#4.1",
+   "en": "Please don't call me Mayor. It's embarrassing.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#4.2",
+   "en": "Sorry. Then, Mr. Hoshina.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#4.3",
+   "en": "Right. There's a reason I came alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#4.4",
+   "en": "A reason?",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#4.5",
+   "en": "Yes. It's about the bar over there.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#5.0",
+   "en": "The red-lantern place, that little eatery?",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#5.1",
+   "en": "Right. They're having a bit of a dispute over relocation right now.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#5.2",
+   "en": "Relocation? You mean eviction, or land sharks buying up the property? I haven't heard about that stuff lately.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#5.3",
+   "en": "Yes, well, to put it plainly, I suppose so.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#6.0",
+   "en": "Land sharks, huh... But didn't you become mayor to prevent exactly those kinds of problems, Mr. Hoshina?",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#6.1",
+   "en": "You're absolutely right. That's why I'm out here on foot like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#6.2",
+   "en": "What does an eatery getting pushed out have to do with you, Mr. Hoshina?",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#6.3",
+   "en": "It's a long story... How about we go into that little eatery and talk over drinks?",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#6.4",
+   "en": "Sounds great... wait, a mayor shouldn't be offering alcohol to a minor!",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#6.5",
+   "en": "Ha ha, my apologies.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#7.0",
+   "en": "It looks like a nice little place, though. You know, the kind where the regulars drop in on their way home from work and shake off the day's fatigue.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#7.1",
+   "en": "Oh ho, for someone so young, you seem to understand an old geezer's feelings.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#7.2",
+   "en": "I'm not so thrilled about the \"geezer\" part.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#7.3",
+   "en": "Sorry, sorry. But I think it's wonderful that you can appreciate a place like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#8.0",
+   "en": "There's something stuck on that utility pole.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#8.1",
+   "en": "Yes. Putting up fliers and ads around here without permission is prohibited, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#8.2",
+   "en": "Let's see, it says \"House for Sale.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#8.3",
+   "en": "So it does.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#9.0",
+   "en": "A house for sale, huh. With the times like they are, condos and houses that had crazy prices during the bubble are going on sale really cheap now.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#9.1",
+   "en": "Even so, the reality is that nobody's buying them.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#9.2",
+   "en": "Is that how it works?",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#9.3",
+   "en": "Nobody lets go of the cheap places with good conditions. The only ones for sale are those weirdly luxurious ones built in inconvenient locations.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#10.0",
+   "en": "So housing development is part of the mayor's job, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#10.1",
+   "en": "Exactly. But the house in this ad is surprisingly good. If it were just a little cheaper, I'd buy it.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#10.2",
+   "en": "How much cheaper, exactly?",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#10.3",
+   "en": "About 80 million yen more.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#10.4",
+   "en": "Then it'd only cost 230,000 yen!",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#10.5",
+   "en": "That's about the limit of what my salary can afford.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#10.6",
+   "en": "Yeah, right!",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#11.0",
+   "en": "His steps are floaty and he doesn't seem very dependable. They say he became mayor on luck alone... Maybe that's not entirely a lie.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#12.0",
+   "en": "No, no, no. They say he became mayor on luck alone, but he's seriously thinking about redevelopment. Hey, I might actually be able to count on him.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#13.0",
+   "en": "By the way, Mr. Hoshina, what exactly are you doing here?",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#13.1",
+   "en": "There's been talk of redeveloping Golden Alley since before I became mayor.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#13.2",
+   "en": "And?",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#13.3",
+   "en": "The previous plan was pretty outrageous. It was like the citizens' wishes didn't matter at all. But if I just went along with it, there'd be no point in my being mayor. So I'm being honest with everyone about the plans so far and asking for their opinions.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#14.0",
+   "en": "Redevelopment, huh. I had no idea.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#14.1",
+   "en": "Hm? Don't you live in Yokohama?",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#14.2",
+   "en": "No, I'm kind of staying with my uncle, sort of mooching, sort of visiting.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#14.3",
+   "en": "I see. That explains why you didn't know.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#15.0",
+   "en": "But will it all come together if you ask each person's opinion about redevelopment?",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#15.1",
+   "en": "It's quite a lot of work, yes. But I want to build a city that satisfies as many people as possible.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#15.2",
+   "en": "I see, so that's your dream.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#15.3",
+   "en": "Yes, it is. What about yours, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#15.4",
+   "en": "To... fly through the sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#15.5",
+   "en": "That's wonderful! When you fly, be sure to take me along.",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#15.6",
+   "en": "S-sure...",
+   "status": "edited"
+  },
+  {
+   "id": "SM019.MSG#16.0",
+   "en": "If you drink too late, it'll get in the way of work tomorrow.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "file": "SBG_D03B.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_D03B.MSG#0.0",
+   "en": "At night, this place has a really great atmosphere.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03B.MSG#1.0",
+   "en": "Inside, jazz is always playing, and the thin Master puts on records for you.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03B.MSG#2.0",
+   "en": "Jazz places really are best after the sun goes down.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03B.MSG#3.0",
+   "en": "A grove of trees at dusk is painted on the shop's wall.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03B.MSG#3.1",
+   "en": "Whoa, on the other side are the faces of the great musicians of the past. I love this kind of atmosphere.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03B.MSG#4.0",
+   "en": "Ron Carter, John Coltrane, and Art Pepper. Ah, I can hear Sarah Vaughan's voice in my ears again. Those were the days... how old am I supposed to be?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03B.MSG#4.1",
+   "en": "A wall that tells the grand history of jazz... I bet lots of fans confided their troubles to the faces that float up faintly out of the darkness of night.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03B.MSG#5.0",
+   "en": "I wonder if they stay open until morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03B.MSG#6.0",
+   "en": "The lighting is pretty dim. It probably makes for a calm atmosphere, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03B.MSG#7.0",
+   "en": "Does the clientele change completely at night?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03B.MSG#8.0",
+   "en": "Are some jazz fans pretty extreme? Well, I'm sure nobody gets into fistfights over liking or disliking a song.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03B.MSG#9.0",
+   "en": "My knowledge is nothing compared to the maniacs. Will I be okay? Will I be able to keep up with the conversation?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03B.MSG#10.0",
+   "en": "Anyway, I can't talk to anyone unless I go inside.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03B.MSG#11.0",
+   "en": "There's nobody around here. If I shouted, a cop would just come running.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03B.MSG#12.0",
+   "en": "All right, let's go in.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D03B.MSG#13.0",
+   "en": "I'll take the first step toward becoming a jazz maniac in the daytime. Yeah, that's the way to go.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "file": "SC093A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC093A.MSG#0.0",
+   "en": "What's up, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC093A.MSG#0.1",
+   "en": "I'll get straight to the point. Okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SC093A.MSG#0.2",
+   "en": "Yeah. What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SC093A.MSG#0.3",
+   "en": "Hayato Shinjo loves Mami Shimura.",
+   "status": "edited"
+  },
+  {
+   "id": "SC093A.MSG#0.4",
+   "en": "So, what's your answer?",
+   "status": "edited"
+  },
+  {
+   "id": "SC093A.MSG#1.0",
+   "en": "I'm so happy! You really want Mami? Mami loves Shin-chan too!",
+   "status": "edited"
+  },
+  {
+   "id": "SC093A.MSG#2.0",
+   "en": "Yeah, Mami likes you too. Let's go eat something together sometime.",
+   "status": "edited"
+  },
+  {
+   "id": "SC093A.MSG#3.0",
+   "en": "As friends, right? Then Mami loves Shin-chan too.",
+   "status": "edited"
+  },
+  {
+   "id": "SC093A.MSG#4.0",
+   "en": "Even if you say that, Mami doesn't know what to do...",
+   "status": "edited"
+  }
+ ]
+}

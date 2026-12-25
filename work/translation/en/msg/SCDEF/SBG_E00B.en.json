@@ -1,0 +1,96 @@
+{
+ "file": "SBG_E00B.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_E00B.MSG#0.0",
+   "en": "This place looks like it popped right out of a picture book.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00B.MSG#1.0",
+   "en": "Once you get up to Yamanote, there are a lot of places like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00B.MSG#2.0",
+   "en": "Romantic and nostalgic, right? It's got this warmth to it... yeah, a heartwarming feel.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00B.MSG#3.0",
+   "en": "It's small, but it's warm.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00B.MSG#4.0",
+   "en": "The shutters are closed.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00B.MSG#4.1",
+   "en": "But this place is sometimes open like this, so I can't let my guard down.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00B.MSG#4.2",
+   "en": "If you can't see any lights inside, it's hard to tell whether they're open or not.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00B.MSG#5.0",
+   "en": "Looks like it's two stories, but I don't see anyone in the upstairs windows.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00B.MSG#6.0",
+   "en": "What's that smell... oh, it's herbs! They must grow them in the garden. French cooking can't do without herbs, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00B.MSG#7.0",
+   "en": "On a warm spring afternoon, it might be nice to put a table out in the garden and eat there.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00B.MSG#8.0",
+   "en": "Maybe it's built so the wind blows through? It's surprisingly cool.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00B.MSG#9.0",
+   "en": "I can see a lot of stars. Yokohama's night sky isn't half bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00B.MSG#10.0",
+   "en": "Huh? That light... one white light and a blinking red one, so it's a plane.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00B.MSG#11.0",
+   "en": "Hmm, to eat or not to eat, that is the question.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00B.MSG#12.0",
+   "en": "There's nobody outside. There might be customers or staff inside, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00B.MSG#13.0",
+   "en": "Eating a meal and making friends with a stranger... that might be nice, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00B.MSG#14.0",
+   "en": "All right, then, let's treat ourselves to some fancy \"French cuisine.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E00B.MSG#15.0",
+   "en": "Guess I'll go somewhere else.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "file": "SBG_D00C.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_D00C.MSG#0.0",
+   "en": "It's more of a workshop than a shop floor.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00C.MSG#1.0",
+   "en": "On the shelves to the left there are motorbike parts and maintenance tools.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00C.MSG#2.0",
+   "en": "There's nobody in the shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00C.MSG#3.0",
+   "en": "The floor just turns into a tatami area right away.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00C.MSG#3.1",
+   "en": "It has an atmosphere reminiscent of an old-fashioned candy store from the good old days.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00C.MSG#4.0",
+   "en": "Nobody's here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00C.MSG#5.0",
+   "en": "Why is nobody here?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00C.MSG#6.0",
+   "en": "There aren't any bikes here either... I get it.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00C.MSG#6.1",
+   "en": "They must have gone out to deliver an order.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00C.MSG#7.0",
+   "en": "Nobody's here... leaving the place wide open like this is extremely careless.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00C.MSG#8.0",
+   "en": "There's nobody to talk to.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00C.MSG#9.0",
+   "en": "Talk, with nobody here?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00C.MSG#10.0",
+   "en": "Hellooo, is anybody here?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00C.MSG#10.1",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00C.MSG#10.2",
+   "en": "Looks like there really isn't anyone.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00C.MSG#11.0",
+   "en": "There's nobody here, so calling out is pointless.",
+   "status": "edited"
+  }
+ ]
+}

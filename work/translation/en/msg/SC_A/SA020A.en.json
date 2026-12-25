@@ -1,0 +1,281 @@
+{
+ "file": "SA020A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA020A.MSG#0.0",
+   "en": "Oh... Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#0.1",
+   "en": "Kiyomi? What are you doing out here at this hour?",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#1.0",
+   "en": "Arai Motors is the only motorcycle shop in Sakaemachi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#1.1",
+   "en": "Not counting the manufacturer-run dealerships, that is.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#2.0",
+   "en": "At this hour, it's completely shut, of course.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#2.1",
+   "en": "By the way, apparently \"Motors\" is properly pronounced \"Motorss,\" with an S, not a Z.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SA020A.MSG#3.0",
+   "en": "You got some business with our shop or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#3.1",
+   "en": "Not with the shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#3.2",
+   "en": "Then there's no point in looking at it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#4.0",
+   "en": "Compared to Yamanote or Sakuramachi, this is a pretty ordinary-looking street.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#4.1",
+   "en": "Even the road width is average.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#5.0",
+   "en": "At this hour, there's hardly any traffic.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#5.1",
+   "en": "It's pretty quiet.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#6.0",
+   "en": "Found a slogan! \"Let's all build a beautiful Naka Ward,\" it says.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#6.1",
+   "en": "Anything else...",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#6.2",
+   "en": "Nothing interesting here.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#7.0",
+   "en": "This area is a residential neighborhood with an old downtown feel.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#7.1",
+   "en": "If I listen closely, I can faintly hear the bustle of Sakaemachi Street from far off.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#7.2",
+   "en": "...Though I could do without the tone-deaf enka with no vibrato.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#8.0",
+   "en": "Even within Sakaemachi, this is a calm spot.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#8.1",
+   "en": "Goes to show Sakaemachi isn't just an entertainment district.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#9.0",
+   "en": "What are you looking around at?",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#9.1",
+   "en": "The scenery.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#9.2",
+   "en": "Oh, okay.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#10.0",
+   "en": "She seems a little down, somehow.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#10.1",
+   "en": "I wonder if something happened.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#11.0",
+   "en": "She looks like she could burst into tears any second.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#11.1",
+   "en": "If I said so straight out, I'd probably just get punched.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#12.0",
+   "en": "Still, I'm worried.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#12.1",
+   "en": "All right, let's ask her.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#13.0",
+   "en": "What are you doing out at this hour?",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#13.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#13.2",
+   "en": "Usually you'd be asleep or at the circuit by now, wouldn't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#13.3",
+   "en": "What's it to you?",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#13.4",
+   "en": "Believe it or not, I'm worried about you, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#14.0",
+   "en": "I don't remember asking you to worry.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#14.1",
+   "en": "There we go. That's the Kiyomi I know.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#14.2",
+   "en": "Shinjo... Don't tell me you...",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#14.3",
+   "en": "...I like you when you're full of energy.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#15.0",
+   "en": "You idiot...",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#16.0",
+   "en": "So, what's going on?",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#17.0",
+   "en": "Well, I've been out playing too late lately, so I came home early today.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#17.1",
+   "en": "Early, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#17.2",
+   "en": "It's early for me.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#17.3",
+   "en": "Yeah, yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#17.4",
+   "en": "Are you even planning to listen to me seriously?",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#17.5",
+   "en": "I am. Dead seriously.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#17.6",
+   "en": "Doesn't sound like it to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#18.0",
+   "en": "Come on, believe me.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#19.0",
+   "en": "Now then, the truth, please.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#20.0",
+   "en": "You sound so high and mighty.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#20.1",
+   "en": "Don't mind that. Look, I doubt it, but don't tell me you were simply locked out.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#21.0",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#21.1",
+   "en": "Looks like I hit the mark.",
+   "status": "edited"
+  },
+  {
+   "id": "SA020A.MSG#22.0",
+   "en": "Well, I'm off. Cheer up.",
+   "status": "edited"
+  }
+ ]
+}

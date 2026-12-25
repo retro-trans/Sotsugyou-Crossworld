@@ -1,0 +1,76 @@
+{
+ "file": "SBG_A07B.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_A07B.MSG#0.0",
+   "en": "This is the area of Honmotomachi with the newer buildings.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A07B.MSG#1.0",
+   "en": "There's a fitness club in the building in front of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A07B.MSG#2.0",
+   "en": "The sign says \"Sports Graphics\" fitness club.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A07B.MSG#3.0",
+   "en": "The place is full of girls in leotards.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A07B.MSG#3.1",
+   "en": "Given the hour, though, there are more office ladies on their way home from work.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A07B.MSG#4.0",
+   "en": "By this time of night, everyone's gone.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A07B.MSG#4.1",
+   "en": "The only one left is the security guard.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A07B.MSG#5.0",
+   "en": "I shouldn't stare too much.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A07B.MSG#6.0",
+   "en": "Should I talk to the security guard?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A07B.MSG#7.0",
+   "en": "Need something?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A07B.MSG#7.1",
+   "en": "No, nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A07B.MSG#7.2",
+   "en": "Then get lost!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A07B.MSG#8.0",
+   "en": "Still here?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A07B.MSG#9.0",
+   "en": "A fitness club in the middle of the night... a world that has nothing to do with me.",
+   "status": "edited"
+  }
+ ]
+}

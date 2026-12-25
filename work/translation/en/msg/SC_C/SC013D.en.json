@@ -1,0 +1,266 @@
+{
+ "file": "SC013D.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC013D.MSG#0.0",
+   "en": "Oh, Shin-chan. Morning!",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#0.1",
+   "en": "Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#1.0",
+   "en": "Yokohama's signature exotic spot: Yokohama Chinatown.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#1.1",
+   "en": "It has a long history.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#2.0",
+   "en": "The exotic neon and decorations glitter brilliantly.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#3.0",
+   "en": "Come to think of it, there's supposedly a Chinese restaurant around here run by Seika's chairman... Takagi, was it?",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#3.1",
+   "en": "Seika's board does a bit of everything, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#4.0",
+   "en": "At this hour it's mostly merchants coming home after a night's work, or people heading off to work.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#4.1",
+   "en": "In short, people who aren't ordinary salarymen.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#5.0",
+   "en": "If you listen closely, you can hear languages other than Japanese.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#5.1",
+   "en": "This is the century of the Neo-Dragons.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#5.2",
+   "en": "\"Neo-Dragons\" is the general term for the Southeast Asian countries that have been growing so fast lately.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#6.0",
+   "en": "As one of Yokohama's top tourist spots, all sorts of dialects are flying around.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#6.1",
+   "en": "Tourists come from all over Japan, after all...",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#7.0",
+   "en": "Could she be here for Chinese food first thing in the morning?",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#7.1",
+   "en": "With Mami, it's possible.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#7.2",
+   "en": "After all, she's supposedly known as Seika's Black Hole Stomach.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#8.0",
+   "en": "She eats that much every day and never gains weight. I don't think that's just her constitution...",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#9.0",
+   "en": "What's she here for?",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#9.1",
+   "en": "I'll ask, for now.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#10.0",
+   "en": "Hey, Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#10.1",
+   "en": "Shin-chan, morning!",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#10.2",
+   "en": "Chinese food in the morning?",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#10.3",
+   "en": "Yep, it's good for your complexion.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#10.4",
+   "en": "Isn't it greasy?",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#10.5",
+   "en": "Thinking Chinese food is greasy just proves that Shin-chan has only ever eaten lousy Chinese food.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#10.6",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#10.7",
+   "en": "Yep. There are light, delicious breakfast menus too, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#10.8",
+   "en": "As expected, 3,000 years of Chinese flavor is different.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#10.9",
+   "en": "Exactly. There's a saying, too: food and medicine come from the same source.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#10.10",
+   "en": "I see. That's pretty smart, for Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#10.11",
+   "en": "Mami isn't just a big airhead, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#11.0",
+   "en": "What did you come to Chinatown for, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#11.1",
+   "en": "To look for a good place to eat.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#11.2",
+   "en": "Mami recommends the Chinese Restaurant.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#11.3",
+   "en": "The Chinese Restaurant... what a straightforward name.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#11.4",
+   "en": "It's Mami's favorite.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#11.5",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#11.6",
+   "en": "Because it's easy to remember.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#11.7",
+   "en": "The name of the shop?",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#11.8",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#12.0",
+   "en": "Well, I'll be going.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#12.1",
+   "en": "Where to?",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#12.2",
+   "en": "Heh, ask the wind...",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#13.0",
+   "en": "So cool! Like an actor.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#13.1",
+   "en": "...Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#13.2",
+   "en": "Yeah. You were super cool.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#13.3",
+   "en": "Th-thanks.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#13.4",
+   "en": "Well, see you.",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#13.5",
+   "en": "Okay. Bye-bye, Shin-chan!",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#14.0",
+   "en": "Well, where should I go now?",
+   "status": "edited"
+  },
+  {
+   "id": "SC013D.MSG#15.0",
+   "en": "Well, let's give it a try.",
+   "status": "edited"
+  }
+ ]
+}

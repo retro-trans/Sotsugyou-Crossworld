@@ -1,0 +1,351 @@
+{
+ "file": "SA013A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA013A.MSG#0.0",
+   "en": "Maybe I'll have some coffee.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#1.0",
+   "en": "That bike's exhaust note!",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#1.1",
+   "en": "Could that be Kiyomi?",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#1.2",
+   "en": "What are you looking around for?",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#2.0",
+   "en": "Whoa! You scared me!",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#2.1",
+   "en": "...That was a fake-sounding surprise.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#2.2",
+   "en": "Busted?",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#3.0",
+   "en": "Nice shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#3.1",
+   "en": "You think? Looks like an ordinary coffee shop to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#3.2",
+   "en": "Can't you do something about that blunt way of talking?",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#3.3",
+   "en": "It's just how I am. Give up.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#3.4",
+   "en": "...Yes, ma'am. If you say so.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#4.0",
+   "en": "Why is it called \"Twilight,\" I wonder?",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#4.1",
+   "en": "How should I know?",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#5.0",
+   "en": "I shouldn't peek inside so much.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#5.1",
+   "en": "It looks bad, so cut it out.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#6.0",
+   "en": "The sidewalks are wide.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#6.1",
+   "en": "It's built to put pedestrians ahead of cars.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#7.0",
+   "en": "Why are the roads in Yamanote so wide?",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#7.1",
+   "en": "Dunno... but.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#7.2",
+   "en": "But?",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#7.3",
+   "en": "It means I can ride with peace of mind.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#7.4",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#7.5",
+   "en": "Wide roads widen your view too.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#7.6",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#8.0",
+   "en": "Not a speck of trash.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#8.1",
+   "en": "Street sweepers run around Yamanote twice a day.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#8.2",
+   "en": "...Only Yamanote?",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#8.3",
+   "en": "Only Yamanote.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#8.4",
+   "en": "Isn't that a misuse of tax money?",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#8.5",
+   "en": "I think so too.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#9.0",
+   "en": "What a refreshing blue sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#9.1",
+   "en": "You picked the word \"refreshing\" to forget the heat, didn't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#9.2",
+   "en": "Busted.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#9.3",
+   "en": "It's obvious.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#9.4",
+   "en": "Looks like I can't hide anything from you, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#9.5",
+   "en": "You're just simple.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#10.0",
+   "en": "That summer-sky blue is easy on the eyes.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#10.1",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#10.2",
+   "en": "Rare for us to agree.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#10.3",
+   "en": "Coincidence.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#11.0",
+   "en": "Keep staring at the sky and a car's going to hit you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#11.1",
+   "en": "The horn will honk before it does.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#11.2",
+   "en": "You really are an idiot.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#12.0",
+   "en": "She's wearing a riding suit...",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#12.1",
+   "en": "In plain terms, a leather jumpsuit.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#13.0",
+   "en": "It shows off your body line pretty clearly, so I've never seen a girl wear one. You'd have to be really obsessed with speed to put it on.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#14.0",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#14.1",
+   "en": "Nothing, really...",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#15.0",
+   "en": "Here for the coffee shop too?",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#15.1",
+   "en": "Nope. I was cruising town to tune up the bike, and I spotted a familiar idiot.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#15.2",
+   "en": "Where's this familiar idiot?",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#15.3",
+   "en": "Right in front of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#15.4",
+   "en": "Could that be me?",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#15.5",
+   "en": "What other idiot is there besides you, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#15.6",
+   "en": "Don't call people idiots so easily, Kiyomi...",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#15.7",
+   "en": "Ha ha, don't get mad.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#16.0",
+   "en": "Where were you headed, Kiyomi?",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#16.1",
+   "en": "Just cruising town to break in the engine.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#16.2",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#16.3",
+   "en": "And to look for the Trans Am while I'm at it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#16.4",
+   "en": "Trans Am?",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#16.5",
+   "en": "I hear some insanely fast foreign car has been running around here lately.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#16.6",
+   "en": "I'd like to see the real thing once...",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#16.7",
+   "en": "Exactly.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#17.0",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#17.1",
+   "en": "Aren't you going in? The coffee shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#18.0",
+   "en": "Not today. I'm not in the mood anymore.",
+   "status": "edited"
+  },
+  {
+   "id": "SA013A.MSG#19.0",
+   "en": "Well, what should I do today?",
+   "status": "edited"
+  }
+ ]
+}

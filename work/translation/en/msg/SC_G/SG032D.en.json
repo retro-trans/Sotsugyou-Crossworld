@@ -1,0 +1,141 @@
+{
+ "file": "SG032D.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG032D.MSG#0.0",
+   "en": "Hello, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032D.MSG#0.1",
+   "en": "Hey, Megumi. Shopping?",
+   "status": "edited"
+  },
+  {
+   "id": "SG032D.MSG#0.2",
+   "en": "No, I bought a washing machine here, but it isn't working right, so I'm going to have someone look at it...",
+   "status": "edited"
+  },
+  {
+   "id": "SG032D.MSG#0.3",
+   "en": "Washing machine?",
+   "status": "edited"
+  },
+  {
+   "id": "SG032D.MSG#0.4",
+   "en": "Yes. Something's wrong with it.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032D.MSG#1.0",
+   "en": "The place is packed with shoppers.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032D.MSG#2.0",
+   "en": "What's that you're holding?",
+   "status": "edited"
+  },
+  {
+   "id": "SG032D.MSG#2.1",
+   "en": "Oh, it's the receipt from when I bought the washing machine.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032D.MSG#2.2",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032D.MSG#3.0",
+   "en": "Want me to come along?",
+   "status": "edited"
+  },
+  {
+   "id": "SG032D.MSG#3.1",
+   "en": "No, I'll be fine. Thank you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032D.MSG#4.0",
+   "en": "Speaking of washing machines, there's an electronics store at the back of the mall. Did you buy it there?",
+   "status": "edited"
+  },
+  {
+   "id": "SG032D.MSG#4.1",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032D.MSG#4.2",
+   "en": "Huh, it looks like a solid shop, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032D.MSG#4.3",
+   "en": "I think it's the manufacturer's fault, not the store's, but I figured it'd be better to go to the store.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032D.MSG#4.4",
+   "en": "Right, that's probably the safest way.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032D.MSG#5.0",
+   "en": "It's acting up even though it's brand new?",
+   "status": "edited"
+  },
+  {
+   "id": "SG032D.MSG#5.1",
+   "en": "Yes, that's right.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032D.MSG#5.2",
+   "en": "But in that case, why not just call and have a repairman come out?",
+   "status": "edited"
+  },
+  {
+   "id": "SG032D.MSG#5.3",
+   "en": "I can't do that.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032D.MSG#5.4",
+   "en": "Why not?",
+   "status": "edited"
+  },
+  {
+   "id": "SG032D.MSG#5.5",
+   "en": "My grandfather is furious. If a repairman showed up now, he'd definitely get thrown.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032D.MSG#5.6",
+   "en": "I see, so that's why you came all the way here yourself, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032D.MSG#5.7",
+   "en": "Yes. What a mess...",
+   "status": "edited"
+  },
+  {
+   "id": "SG032D.MSG#6.0",
+   "en": "Well, I'm off. Good luck.",
+   "status": "edited"
+  },
+  {
+   "id": "SG032D.MSG#6.1",
+   "en": "Hee hee, \"good luck\" is a strange thing to say, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SG032D.MSG#6.2",
+   "en": "...Now that you mention it.",
+   "status": "edited"
+  }
+ ]
+}

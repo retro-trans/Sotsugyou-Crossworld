@@ -1,0 +1,21 @@
+{
+ "file": "SB092A.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB092A.MSG#0.0",
+   "en": "The rescue team found us soon after that.",
+   "status": "edited"
+  },
+  {
+   "id": "SB092A.MSG#0.1",
+   "en": "Because of the state Shizuka was in when they found her, it was hard explaining the situation to her parents when they rushed over, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SB092A.MSG#0.2",
+   "en": "...Well, we made it back safely, so I'll call it good.",
+   "status": "edited"
+  }
+ ]
+}

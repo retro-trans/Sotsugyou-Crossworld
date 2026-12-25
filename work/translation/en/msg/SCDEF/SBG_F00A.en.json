@@ -1,0 +1,201 @@
+{
+ "file": "SBG_F00A.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_F00A.MSG#0.0",
+   "en": "A modern arcade lined with all sorts of shops stretches out ahead.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#0.1",
+   "en": "A shopping center unaffected by the weather. That's the Sakuramachi Shopping Mall.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#1.0",
+   "en": "It's a pretty lively shopping district, and it spreads out both upward and downward, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#1.1",
+   "en": "There are fast-food places and pubs from big chains, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#2.0",
+   "en": "Whoa, it's \"Zwölf,\" the biggest ice cream chain!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#2.1",
+   "en": "\"Zwölf\" is ice cream born in Germany.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#3.0",
+   "en": "It's nice having all the fast-food places in one spot.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#4.0",
+   "en": "There's a beauty salon, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#4.1",
+   "en": "\"A unique hairstyle for you,\" huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#5.0",
+   "en": "Looks like you can get anything here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#6.0",
+   "en": "Could work as a date course.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#7.0",
+   "en": "Well, let's try talking to someone nearby.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#8.0",
+   "en": "Excuse me.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#8.1",
+   "en": "What do you want?!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#8.2",
+   "en": "...Oh, nothing, really...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#8.3",
+   "en": "Think of something to say before you talk to people!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#8.4",
+   "en": "Fair enough.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#8.5",
+   "en": "I'm busy, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#8.6",
+   "en": "Oh... and he's gone...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#9.0",
+   "en": "Should I talk to him again?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#10.0",
+   "en": "All right, let's ask if there are any interesting specialty shops around.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#11.0",
+   "en": "Um, excuse me.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#11.1",
+   "en": "What is it, sonny?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#11.2",
+   "en": "Whoa...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#11.3",
+   "en": "Heh heh, why so fidgety?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#11.4",
+   "en": "Huh? What happened to that scary old guy from before?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#11.5",
+   "en": "Oh, honey, it's just little old me here now.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#11.6",
+   "en": "That's wonderful. So, are there any interesting shops around here?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#11.7",
+   "en": "What kind of shop do you want to know about?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#11.8",
+   "en": "C-computers...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#11.9",
+   "en": "Oh, in that case, there's a second branch of \"System 5\" right here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#12.0",
+   "en": "And the girls from Seika come to System 5 now and then, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#12.1",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#12.2",
+   "en": "Bye-bye now!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#13.0",
+   "en": "System 5, huh... How do I get there?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#13.1",
+   "en": "I wish she'd told me all the way through.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#14.0",
+   "en": "Come to think of it, that lady (Passerby B) had a little stubble she missed shaving around her mouth...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#15.0",
+   "en": "Let's not think about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00A.MSG#16.0",
+   "en": "Right, I'm not here to window-shop anyway.",
+   "status": "edited"
+  }
+ ]
+}

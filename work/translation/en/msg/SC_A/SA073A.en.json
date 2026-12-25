@@ -1,0 +1,46 @@
+{
+ "file": "SA073A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA073A.MSG#0.0",
+   "en": "Welcome.",
+   "status": "edited"
+  },
+  {
+   "id": "SA073A.MSG#0.1",
+   "en": "Now, where should I sit... Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SA073A.MSG#0.2",
+   "en": "Thank you very much.",
+   "status": "edited"
+  },
+  {
+   "id": "SA073A.MSG#1.0",
+   "en": "Hey, if it isn't Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA073A.MSG#1.1",
+   "en": "Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SA073A.MSG#1.2",
+   "en": "We just missed each other. I'm heading home now.",
+   "status": "edited"
+  },
+  {
+   "id": "SA073A.MSG#1.3",
+   "en": "That's a shame.",
+   "status": "edited"
+  },
+  {
+   "id": "SA073A.MSG#1.4",
+   "en": "See you. Enjoy your meal.",
+   "status": "edited"
+  }
+ ]
+}

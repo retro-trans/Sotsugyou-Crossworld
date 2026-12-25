@@ -1,0 +1,176 @@
+{
+ "file": "SBG_G00A.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_G00A.MSG#0.0",
+   "en": "Brick warehouses stand in rows, giving a sense of the history of the port city of Yokohama.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#0.1",
+   "en": "It's a familiar view from TV shoots.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#1.0",
+   "en": "An old warehouse. The door hinges are all rusty... aren't they?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#2.0",
+   "en": "Only the hinges are new.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#3.0",
+   "en": "The door also has a sturdy padlock on it.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#4.0",
+   "en": "A man in a neat three-piece suit is standing there.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#5.0",
+   "en": "He doesn't look like he knows anything useful, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#6.0",
+   "en": "Should I talk to him?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#7.0",
+   "en": "I wonder what's inside here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#8.0",
+   "en": "On TV, places like this get used for shady deals.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#8.1",
+   "en": "Like, \"I hid the goods in Warehouse 7 at the port\"...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#9.0",
+   "en": "What could be in there?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#10.0",
+   "en": "Do you want something from me, boy?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#10.1",
+   "en": "What's inside this warehouse?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#10.2",
+   "en": "I am not the warehouse keeper.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#10.3",
+   "en": "Then why are you standing here?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#10.4",
+   "en": "Do not ask such tactless questions, boy.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#11.0",
+   "en": "Why are you wearing a suit in the middle of summer?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#11.1",
+   "en": "Because I am a \"Victorian Englishman at heart.\" Me and this warehouse... Do you not think we give off a wonderfully retro atmosphere, boy?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#11.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#11.3",
+   "en": "What is it? What is that look for?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#11.4",
+   "en": "Oh, nothing at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#11.5",
+   "en": "Then that is fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#12.0",
+   "en": "Have you seen anyone else around here?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#12.1",
+   "en": "Besides myself? Come to think of it, I may have seen a stout man and a girl who looked like a Seika Girls' High student go into the warehouse... I think.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#12.2",
+   "en": "...You \"think\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#12.3",
+   "en": "I told you, I am not the warehouse keeper, boy.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#13.0",
+   "en": "The door is locked.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#14.0",
+   "en": "An old warehouse. Inside is my uncle's dream... the Sylphide.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#15.0",
+   "en": "Thinking about it now, my uncle must have been the one who replaced the lock and hinges.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#16.0",
+   "en": "Unc, I'll make your dream come true, no matter what.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#17.0",
+   "en": "There's still time before the balloon race. Somehow, I should be able to finish it.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#18.0",
+   "en": "But the problem comes after that. If my fear of heights kicks in up there, the race is the least of my worries.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_G00A.MSG#19.0",
+   "en": "I've got to do something about that...",
+   "status": "edited"
+  }
+ ]
+}

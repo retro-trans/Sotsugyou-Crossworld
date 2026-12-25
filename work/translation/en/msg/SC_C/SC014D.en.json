@@ -1,0 +1,326 @@
+{
+ "file": "SC014D.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC014D.MSG#0.0",
+   "en": "Mornin'! Shin-chan!",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#0.1",
+   "en": "Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#1.0",
+   "en": "The only things open at this hour are the yakisoba stalls.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#1.1",
+   "en": "I wonder what time they start.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#1.2",
+   "en": "Supposedly the early ones open right at dawn.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#1.3",
+   "en": "Well, well.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#1.4",
+   "en": "That's why I came, on my morning walk.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#1.5",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#2.0",
+   "en": "Did you find a stall that looks yummy?",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#2.1",
+   "en": "What do you recommend, Mami?",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#2.2",
+   "en": "The yakisoba stand on that corner.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#2.3",
+   "en": "Made with Hiroshima yakisoba sauce, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#2.4",
+   "en": "It's so yummy!",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#3.0",
+   "en": "Food stalls first thing in the morning, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#4.0",
+   "en": "Beside Komarusaka, there's a small park.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#4.1",
+   "en": "A big zelkova tree sways in the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#5.0",
+   "en": "Looks like it's well maintained.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#5.1",
+   "en": "The sign above the trash can says \"No dumping stall trash.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#6.0",
+   "en": "Let's make sure to clean up our trash properly.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#7.0",
+   "en": "A group in track suits just ran past.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#7.1",
+   "en": "Maybe they're doing hill training.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#8.0",
+   "en": "The stall guys are charging up for lunchtime right now.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#9.0",
+   "en": "Mami's looking this way.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#9.1",
+   "en": "Why are you looking around?",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#9.2",
+   "en": "Looking at you makes me kind of embarrassed, see.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#9.3",
+   "en": "Geez, Shin-chan. You have to be honest!",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#10.0",
+   "en": "She's looking at me with a crisp, refreshed face, like any sleepiness has been blown away.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#11.0",
+   "en": "Maybe she's an early riser, surprisingly.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#12.0",
+   "en": "What's wrong, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#12.1",
+   "en": "You've got sauce on your mouth.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#12.2",
+   "en": "Geez, no way, Shin-chan!",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#12.3",
+   "en": "Here, a tissue.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#12.4",
+   "en": "Thanks.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#13.0",
+   "en": "You're up early this morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#13.1",
+   "en": "I was out for a walk and smelled the savory sauce...",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#13.2",
+   "en": "I see...",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#13.3",
+   "en": "Want some, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#13.4",
+   "en": "I'll pass for now.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#13.5",
+   "en": "Holding back is bad for your health.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#14.0",
+   "en": "But it's delicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#14.1",
+   "en": "I'm doing a morning detox, see.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SC014D.MSG#14.2",
+   "en": "Oh, I know that one. It's a French wine, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#14.3",
+   "en": "That's Hennessy. And it's cognac, not wine, by the way.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#14.4",
+   "en": "...Is that different?",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#14.5",
+   "en": "Different.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#14.6",
+   "en": "Then it's a little country town in America.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#14.7",
+   "en": "That's Tennessee.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#14.8",
+   "en": "Hmm...",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#14.9",
+   "en": "Don't actually stop and think about it!",
+   "status": "reviewed"
+  },
+  {
+   "id": "SC014D.MSG#15.0",
+   "en": "Mami, getting up this early... was there radio calisthenics or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#15.1",
+   "en": "Ding-dong! Bingo.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#15.2",
+   "en": "Mami and Mika-chan are going for perfect attendance, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#15.3",
+   "en": "Well, that's admirable.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#15.4",
+   "en": "Wanna join, Shin-chan? Though it's too late for perfect attendance now.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#15.5",
+   "en": "...Sorry, but I'll have to pass.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#15.6",
+   "en": "That's your second pass today.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#15.7",
+   "en": "...Sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#15.8",
+   "en": "No, Mami kind of pushed you.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#15.9",
+   "en": "Don't worry about it. By the way, what do you get for perfect attendance?",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#15.10",
+   "en": "A notebook and two pencils.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#15.11",
+   "en": "...Wow, how lavish.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#15.12",
+   "en": "Right? Right?",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#16.0",
+   "en": "Well, I've got somewhere else to be.",
+   "status": "edited"
+  },
+  {
+   "id": "SC014D.MSG#16.1",
+   "en": "Okay. Bye-bye!",
+   "status": "edited"
+  }
+ ]
+}

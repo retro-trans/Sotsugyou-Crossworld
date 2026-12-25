@@ -1,0 +1,391 @@
+{
+ "file": "SM021.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM021.MSG#0.0",
+   "en": "So this is Seika Girls' High School. It's got a real sense of history.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#0.1",
+   "en": "What are you doing here?",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#1.0",
+   "en": "Who are you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#1.1",
+   "en": "That's my line, young man. Why don't you state your name first?",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#1.2",
+   "en": "I'm Hayato Shinjo. I'm crashing at a shop called Fieldscape in Shin-Motomachi.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#1.3",
+   "en": "I see, so you're the paper-airplane boy I've heard about. I'm Keijiro Akagi, in charge of student discipline here at Seika Girls' High School.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#2.0",
+   "en": "Yep, it's Seika Girls' High School.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#2.1",
+   "en": "Why are you stating the obvious?",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#3.0",
+   "en": "I don't see any students. It's summer vacation, so it can't be helped, but you'd think a few would come in for club activities.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#3.1",
+   "en": "And what would you do if there were students here for club activities?",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#3.2",
+   "en": "Obviously, I'd spend a meaningful time with them, talking about classy, oh-so-French literature.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#3.3",
+   "en": "Oh? It's surprising that you know anything about French literature.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#3.4",
+   "en": "It's one of my twenty-six special skills.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#3.5",
+   "en": "And what are the other twenty-five?",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#3.6",
+   "en": "Uh... t-that's a secret!",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#4.0",
+   "en": "I figured it'd be popular since it's near Honmotomachi Station, but... it's pretty empty.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#4.1",
+   "en": "Please interpret that as students applying themselves to their studies in a quiet environment.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#4.2",
+   "en": "Well, you can put a spin on anything, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#4.3",
+   "en": "How rude!",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#5.0",
+   "en": "A gate.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#5.1",
+   "en": "Are you perhaps a bit slow in the head?",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#5.2",
+   "en": "How rude!",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#5.3",
+   "en": "Don't mimic me! How rude!",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#6.0",
+   "en": "As expected, it's a gate that makes you feel history and tradition. It's got a different presence.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#6.1",
+   "en": "Hmph, even you can appreciate the splendor of our school.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#6.2",
+   "en": "Hm? I wasn't praising you or anything.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#6.3",
+   "en": "Gr... No one said you were.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#7.0",
+   "en": "Huh? Isn't there a crack?",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#7.1",
+   "en": "What? A crack in the main gate of our venerable Seika Girls' High School?",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#7.2",
+   "en": "Look, right here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#7.3",
+   "en": "Where? Is this it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#7.4",
+   "en": "Made you look!",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM021.MSG#7.5",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#7.6",
+   "en": "Ha ha ha ha ha!",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#8.0",
+   "en": "Huh, they joined an old wooden building with a new steel-frame one.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#8.1",
+   "en": "Yes, making effective use of everything is the spirit of our school.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#8.2",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#8.3",
+   "en": "R-r-really!",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#8.4",
+   "en": "You're flustered, aren't you? You don't actually know whether that tradition exists or not, do you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#8.5",
+   "en": "H-how rude!",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#9.0",
+   "en": "Oh? There's a student.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#9.1",
+   "en": "What? Where?",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#9.2",
+   "en": "Look, at the edge of the second floor.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#9.3",
+   "en": "Hm? Hmm?! Who is it? Why would anyone be in a place like that?",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#9.4",
+   "en": "You've got bad eyes, old man. That's the janitor.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#9.5",
+   "en": "Grrr...",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#10.0",
+   "en": "Aw, can't it, like, transform into a robot or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#10.1",
+   "en": "Of course it can't.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#10.2",
+   "en": "Huh? It can't? I heard Akaishi Academy combines and transforms into a ship.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#10.3",
+   "en": "That's absurd... no, but for that school...",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#10.4",
+   "en": "Of course it doesn't. Use a little common sense, will you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#11.0",
+   "en": "It must be gorgeous around the entrance and graduation ceremonies.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#12.0",
+   "en": "The summer greenery on the cherry trees is nice too.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#12.1",
+   "en": "It's no exaggeration to say Seika's row of cherry trees is the best in Yokohama.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#12.2",
+   "en": "Best among high schools, you mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#12.3",
+   "en": "Well, yes, that's what I mean.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#12.4",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#13.0",
+   "en": "Cherry trees in summer get awful with caterpillars.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#13.1",
+   "en": "That's something our school struggles with as well.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#13.2",
+   "en": "Why not just spray insecticide?",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#13.3",
+   "en": "Considering the long-term effects, that's not a wise move.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#13.4",
+   "en": "Huh, you're more reasonable than I expected.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#13.5",
+   "en": "Well, a few caterpillars are only natural.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#14.0",
+   "en": "He's a stuffy guy, but he doesn't seem rigid. For a discipline teacher, he's actually pretty reasonable.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#15.0",
+   "en": "Damn, with a guy like this around, I can't get into the school building. Should I come back when he's not here? Or force my way in...",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#16.0",
+   "en": "You're the discipline teacher, right? Is it okay to be wasting time on someone like me here?",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#16.1",
+   "en": "There's no guarantee you won't sneak into the school building.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#17.0",
+   "en": "Then what about that? There's a guy trying to climb over the wall.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#17.1",
+   "en": "I won't fall for such an obvious trick.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#18.0",
+   "en": "Ha ha ha, well, if that's what you think, fine. Oh, he's heading toward the school building.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#18.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#18.2",
+   "en": "He's already gone inside. Don't blame me. He looked like a vagrant, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#18.3",
+   "en": "Gah, you mustn't go in from there!",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#19.0",
+   "en": "Phew. Now I can finally move around freely.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#20.0",
+   "en": "Not so fast.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#20.1",
+   "en": "...You win.",
+   "status": "edited"
+  },
+  {
+   "id": "SM021.MSG#21.0",
+   "en": "Now, where should I go?",
+   "status": "edited"
+  }
+ ]
+}

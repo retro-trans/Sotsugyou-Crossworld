@@ -1,0 +1,136 @@
+{
+ "file": "SF014A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF014A.MSG#0.0",
+   "en": "Hmm, as you'd expect, there's nobody here at this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SF014A.MSG#0.1",
+   "en": "...Huh, you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF014A.MSG#1.0",
+   "en": "Hey, if it isn't Nishikawa.",
+   "status": "edited"
+  },
+  {
+   "id": "SF014A.MSG#1.1",
+   "en": "What are you doing in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SF014A.MSG#2.0",
+   "en": "A shrine at night has a pretty great atmosphere, too. Brrr.",
+   "status": "edited"
+  },
+  {
+   "id": "SF014A.MSG#3.0",
+   "en": "There's not a soul around. This area is residential to begin with.",
+   "status": "edited"
+  },
+  {
+   "id": "SF014A.MSG#4.0",
+   "en": "It's Nishikawa. In her usual driving getup, looking this way.",
+   "status": "edited"
+  },
+  {
+   "id": "SF014A.MSG#5.0",
+   "en": "But why is she in a place like this at this hour?",
+   "status": "edited"
+  },
+  {
+   "id": "SF014A.MSG#6.0",
+   "en": "A girl all alone in a place like this. Isn't that dangerous?",
+   "status": "edited"
+  },
+  {
+   "id": "SF014A.MSG#6.1",
+   "en": "...Dangerous how, exactly?",
+   "status": "edited"
+  },
+  {
+   "id": "SF014A.MSG#6.2",
+   "en": "Isn't it obvious? Perverts and stuff...",
+   "status": "edited"
+  },
+  {
+   "id": "SF014A.MSG#6.3",
+   "en": "Like you...",
+   "status": "edited"
+  },
+  {
+   "id": "SF014A.MSG#6.4",
+   "en": "Right, right... Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF014A.MSG#6.5",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF014A.MSG#7.0",
+   "en": "Anyway, you should go home soon.",
+   "status": "edited"
+  },
+  {
+   "id": "SF014A.MSG#7.1",
+   "en": "It's got nothing to do with you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF014A.MSG#7.2",
+   "en": "Don't be silly. Of course it does. If anything happened to you, Nishikawa...",
+   "status": "edited"
+  },
+  {
+   "id": "SF014A.MSG#7.3",
+   "en": "...If anything happened, what?",
+   "status": "edited"
+  },
+  {
+   "id": "SF014A.MSG#7.4",
+   "en": "It'd give me nightmares.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SF014A.MSG#7.5",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF014A.MSG#8.0",
+   "en": "...Fine, I'll go home. But I'm not taking responsibility for your nightmares.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SF014A.MSG#8.1",
+   "en": "Yeah. Thanks.",
+   "status": "edited"
+  },
+  {
+   "id": "SF014A.MSG#9.0",
+   "en": "...But it's not because I listened to you. I was already planning to go home.",
+   "status": "edited"
+  },
+  {
+   "id": "SF014A.MSG#9.1",
+   "en": "Yeah, that's fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SF014A.MSG#10.0",
+   "en": "Well, I'd better go.",
+   "status": "edited"
+  },
+  {
+   "id": "SF014A.MSG#10.1",
+   "en": "...See you.",
+   "status": "edited"
+  }
+ ]
+}

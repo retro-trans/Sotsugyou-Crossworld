@@ -1,0 +1,281 @@
+{
+ "file": "SD015D.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD015D.MSG#0.0",
+   "en": "The shopping street around here may look new, but it actually has a very long history.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#0.1",
+   "en": "For example, the greengrocer right in front of me has a sign saying it was founded in the 30th year of Meiji.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#0.2",
+   "en": "The greengrocers around here supply ingredients to restaurants all over Naka Ward.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#0.3",
+   "en": "So you sometimes see the guy who runs the food stall on Komarusaka here too.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#0.4",
+   "en": "Huh... Yurika's there.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#1.0",
+   "en": "Right, I didn't come here to shop anyway... Better go somewhere else.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#2.0",
+   "en": "Yurika's there.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#2.1",
+   "en": "She's sweating but shopping hard.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#2.2",
+   "en": "She's picking out each item carefully.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#3.0",
+   "en": "Yurika is right in front of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#3.1",
+   "en": "There's nothing else here but shoppers and a bustling, motley shopping street.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#3.2",
+   "en": "I've got no business with the shoppers or the shopping street.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#4.0",
+   "en": "Yurika is scrutinizing the vegetables with all her might.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#4.1",
+   "en": "There's a big shopping basket at her feet.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#5.0",
+   "en": "She still doesn't seem to have noticed me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#5.1",
+   "en": "Or maybe she's too busy to notice.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#5.2",
+   "en": "Yurika's the type who stops looking around once she's absorbed in something.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#6.0",
+   "en": "What's going on?",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#6.1",
+   "en": "Shopping at a time like this...",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#6.2",
+   "en": "Did they run out of ingredients or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#7.0",
+   "en": "Helping out the family business, how admirable.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#8.0",
+   "en": "Maybe I'll talk to her.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#8.1",
+   "en": "We're not so distant that I'd hold back from calling out to her.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#9.0",
+   "en": "It's less than usual.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#10.0",
+   "en": "It's full of ingredients Yurika carefully selected.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#10.1",
+   "en": "I bet this will turn into some delicious dish.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#11.0",
+   "en": "Even at a glance, the vegetables have a different shine.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#11.1",
+   "en": "Yurika's really good at shopping, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#12.0",
+   "en": "Oh, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#13.0",
+   "en": "Hey. It's unusual to see you shopping at this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#13.1",
+   "en": "Oh, this? Papa miscalculated how many ingredients we needed.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#13.2",
+   "en": "So it's an emergency supply run.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#13.3",
+   "en": "Right? Dad's estimates are so sloppy.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#13.4",
+   "en": "Maybe he just trusts you that much?",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#13.5",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#13.6",
+   "en": "Well, you've been doing the shopping lately, haven't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#13.7",
+   "en": "Yep.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#13.8",
+   "en": "So maybe he wanted to leave the ingredient estimates to you, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#13.9",
+   "en": "You think so?",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#13.10",
+   "en": "That's why he let his guard down.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#13.11",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#14.0",
+   "en": "Still, that's a huge amount, as always.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#14.1",
+   "en": "I know. We had more customers than usual today.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#14.2",
+   "en": "If unexpected customers showed up, it doesn't sound like your dad was wrong.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#14.3",
+   "en": "I guess that means... he wasn't?",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#14.4",
+   "en": "You can figure that out with a little thought, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#14.5",
+   "en": "...Oh, I see. Yurika didn't think that far.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#14.6",
+   "en": "You should think a little before you act from now on.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#14.7",
+   "en": "Yeah, you're right.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#14.8",
+   "en": "But if you're short on ingredients, shouldn't you hurry back?",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#14.9",
+   "en": "Yeah. So I have to get back to the restaurant fast.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#14.10",
+   "en": "Then we can't waste time chatting.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#14.11",
+   "en": "Oh no! Is it that late already?!",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#14.12",
+   "en": "Okay, see you later, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD015D.MSG#15.0",
+   "en": "Right, I didn't come here to shop anyway... I should go somewhere else.",
+   "status": "edited"
+  }
+ ]
+}

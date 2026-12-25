@@ -1,0 +1,261 @@
+{
+ "file": "SC015D.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC015D.MSG#0.0",
+   "en": "Hiya, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#0.1",
+   "en": "Hey!",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#1.0",
+   "en": "Mami is standing in front of the old school gate.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#1.1",
+   "en": "It's totally the classic scene.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#2.0",
+   "en": "Speaking of school gates, I climb over them a lot when I'm late...",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#2.1",
+   "en": "What are you grinning about?",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#2.2",
+   "en": "Ha ha! It's nothing. Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#3.0",
+   "en": "Ahh, you're dodging the question.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#3.1",
+   "en": "Don't be mad, don't be mad. You'll ruin that cute face.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#3.2",
+   "en": "Hmph!",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#3.3",
+   "en": "Man...",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#4.0",
+   "en": "There are lots of cherry trees.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#4.1",
+   "en": "It's so pretty in spring.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#5.0",
+   "en": "The school building sits on a hill overlooking Naka Ward... It's impressive.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#5.1",
+   "en": "The view from the roof must be amazing.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#6.0",
+   "en": "They say that clock tower was moved here from the old school building.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#7.0",
+   "en": "I'd better not look at anything weirder than this.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#8.0",
+   "en": "It's a school uniform, not the casual clothes I usually see her in.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#8.1",
+   "en": "The scarf at her chest flutters in the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#9.0",
+   "en": "It's funny how green doesn't make you feel the heat when you look at it like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#9.1",
+   "en": "And the Seika uniform looks different depending on who's wearing it.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#9.2",
+   "en": "Honestly, I think the shortness of Mami's skirt has to be a dress code violation...",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#9.3",
+   "en": "Come to think of it, why do they nag you about skirts being too long but say nothing when they're short?",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#10.0",
+   "en": "Shin-chan, you perv.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#10.1",
+   "en": "What's that all of a sudden?",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#10.2",
+   "en": "Because you've been staring at Mami this whole time.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#10.3",
+   "en": "A cute girl catches the eye.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#11.0",
+   "en": "Geez... Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#11.1",
+   "en": "Maybe I shouldn't look.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#12.0",
+   "en": "It's rare to run into you here.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#12.1",
+   "en": "Today was my career counseling.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#12.2",
+   "en": "Oh yeah, there's that, isn't there... What are you going to be, Mami?",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#13.0",
+   "en": "Hmm. I haven't decided yet.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#14.0",
+   "en": "I don't think you need to rush deciding your path, anyway.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#15.0",
+   "en": "There's another one next week, so I can decide by then, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#15.1",
+   "en": "Exactly.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#15.2",
+   "en": "What are you going to be, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#15.3",
+   "en": "A pilot. And even if that's impossible, I want to work in the sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#15.4",
+   "en": "I think you can do it, Shin-chan. Yeah, you definitely can!",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#16.0",
+   "en": "By the way, Shin-chan...",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#16.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#16.2",
+   "en": "I think you should leave before the discipline teacher comes.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#16.3",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#16.4",
+   "en": "Lately a gym-clothes thief got into the school.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#16.5",
+   "en": "I see. It'd be a pain to be mistaken for the culprit.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#16.6",
+   "en": "Right? Right?",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#16.7",
+   "en": "I think saying \"right\" once is enough.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#16.8",
+   "en": "That's Mami's style!",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#16.9",
+   "en": "Got it.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#17.0",
+   "en": "Well, I'm off.",
+   "status": "edited"
+  },
+  {
+   "id": "SC015D.MSG#17.1",
+   "en": "Okay. Bye-bye!",
+   "status": "edited"
+  }
+ ]
+}

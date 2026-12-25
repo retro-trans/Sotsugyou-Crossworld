@@ -1,0 +1,71 @@
+{
+ "file": "SBG_E03B.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_E03B.MSG#0.0",
+   "en": "W-wow, that's creepy. Daytime is one thing, but once it gets dark it's totally a haunted house.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03B.MSG#1.0",
+   "en": "It feels like a monster could poke its head out from behind that corner.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03B.MSG#2.0",
+   "en": "Isn't she scared, being here all by herself?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03B.MSG#3.0",
+   "en": "An old Western mansion looming faintly in the dark... and a scream echoing from nowhere. The curtain rises on a third-rate mystery.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03B.MSG#4.0",
+   "en": "Huh? Didn't a shadow just move on the wall of the house?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03B.MSG#4.1",
+   "en": "...Must've been my imagination.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03B.MSG#5.0",
+   "en": "It's a designer gate, but floating in the dark like this, it's really creepy.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03B.MSG#6.0",
+   "en": "Nothing's lurking behind it, is there?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03B.MSG#7.0",
+   "en": "There might be a dog behind that white pillar. No wait, a guard dog would be fine, since it's alive. If it's something that isn't alive, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03B.MSG#8.0",
+   "en": "Maki Nishikawa wouldn't be here at this hour. Knowing her, she's probably off in Honmoku somewhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03B.MSG#9.0",
+   "en": "What should I do? Maybe I'll go to Honmoku to look for her.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03B.MSG#10.0",
+   "en": "If I shout at this hour, the neighbors will wonder what's going on.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E03B.MSG#11.0",
+   "en": "Maki Nishikawa... huh.",
+   "status": "edited"
+  }
+ ]
+}

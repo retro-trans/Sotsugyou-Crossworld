@@ -1,0 +1,51 @@
+{
+ "file": "SA074A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA074A.MSG#0.0",
+   "en": "Hey, afternoon.",
+   "status": "edited"
+  },
+  {
+   "id": "SA074A.MSG#0.1",
+   "en": "Oh, Shinjo. What are you doing in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SA074A.MSG#0.2",
+   "en": "Nothing in particular.",
+   "status": "edited"
+  },
+  {
+   "id": "SA074A.MSG#0.3",
+   "en": "Wow, still a lazybones as ever... See you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA074A.MSG#0.4",
+   "en": "\"See you\"? You're leaving already?",
+   "status": "edited"
+  },
+  {
+   "id": "SA074A.MSG#0.5",
+   "en": "Yeah. I'm in the middle of helping at the shop. Did you need something?",
+   "status": "edited"
+  },
+  {
+   "id": "SA074A.MSG#0.6",
+   "en": "No... nothing in particular.",
+   "status": "edited"
+  },
+  {
+   "id": "SA074A.MSG#0.7",
+   "en": "Then sorry, but I'll be going.",
+   "status": "edited"
+  },
+  {
+   "id": "SA074A.MSG#1.0",
+   "en": "She's not very sociable.",
+   "status": "edited"
+  }
+ ]
+}

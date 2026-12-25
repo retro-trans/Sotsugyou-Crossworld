@@ -1,0 +1,101 @@
+{
+ "file": "SE090A.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE090A.MSG#0.0",
+   "en": "...Huh, it's not lifting?",
+   "status": "edited"
+  },
+  {
+   "id": "SE090A.MSG#0.1",
+   "en": "...Right, I need to heat the air in the balloon a little more.",
+   "status": "edited"
+  },
+  {
+   "id": "SE090A.MSG#1.0",
+   "en": "...Damn, the burner's output won't go up!",
+   "status": "edited"
+  },
+  {
+   "id": "SE090A.MSG#1.1",
+   "en": "What in the world is going on?",
+   "status": "edited"
+  },
+  {
+   "id": "SE090A.MSG#2.0",
+   "en": "Could there have been a design error?",
+   "status": "edited"
+  },
+  {
+   "id": "SE090A.MSG#2.1",
+   "en": "No way. It's supposed to be perfect!",
+   "status": "edited"
+  },
+  {
+   "id": "SE090A.MSG#3.0",
+   "en": "There's absolutely no problem with the balloon!",
+   "status": "edited"
+  },
+  {
+   "id": "SE090A.MSG#4.0",
+   "en": "Why won't the burner's output go up?",
+   "status": "edited"
+  },
+  {
+   "id": "SE090A.MSG#5.0",
+   "en": "Damn, this is getting me nowhere!",
+   "status": "edited"
+  },
+  {
+   "id": "SE090A.MSG#6.0",
+   "en": "...There's plenty of gas.",
+   "status": "edited"
+  },
+  {
+   "id": "SE090A.MSG#7.0",
+   "en": "...Which means the problem is in the burner itself?",
+   "status": "edited"
+  },
+  {
+   "id": "SE090A.MSG#8.0",
+   "en": "It should be fine. I calculated the ballast exactly when I loaded it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE090A.MSG#9.0",
+   "en": "Let me check once more... It's fine. No abnormalities.",
+   "status": "edited"
+  },
+  {
+   "id": "SE090A.MSG#10.0",
+   "en": "Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SE090A.MSG#11.0",
+   "en": "Maina...",
+   "status": "edited"
+  },
+  {
+   "id": "SE090A.MSG#11.1",
+   "en": "What's wrong, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SE090A.MSG#11.2",
+   "en": "It won't rise... Even though the design should be perfect...",
+   "status": "edited"
+  },
+  {
+   "id": "SE090A.MSG#11.3",
+   "en": "What's the cause?",
+   "status": "edited"
+  },
+  {
+   "id": "SE090A.MSG#11.4",
+   "en": "I don't know. I'm out of ideas...",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,321 @@
+{
+ "file": "SE001D.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE001D.MSG#0.0",
+   "en": "Good morning, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#0.1",
+   "en": "Morning. What brings you out at this hour?",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#0.2",
+   "en": "Hee hee. For my health, Maina makes a point of going to bed early and getting up early.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#1.0",
+   "en": "Good morning, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#1.1",
+   "en": "Morning, Maina. Your smile's cute again today.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#2.0",
+   "en": "Oh, stop... how embarrassing.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#3.0",
+   "en": "There are a lot of newly built houses.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#3.1",
+   "en": "A lot of the houses here were rebuilt recently.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#3.2",
+   "en": "Wow, is there a new-house boom or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#3.3",
+   "en": "Apparently imported houses are all the rage.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#4.0",
+   "en": "Is this area what you'd call a posh residential district?",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#4.1",
+   "en": "I don't think the people who live here think of it as posh, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#5.0",
+   "en": "Wow, people actually live in places like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#5.1",
+   "en": "Maina's house is on this very street.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#5.2",
+   "en": "Come to think of it, Maina's a young lady from Yamanote.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#6.0",
+   "en": "The asphalt goes on and on without a single seam in the paving.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#6.1",
+   "en": "Are there seams in asphalt?",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#6.2",
+   "en": "There are.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#7.0",
+   "en": "It's wide enough to play catch.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#7.1",
+   "en": "A road is not a playground.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#7.2",
+   "en": "You may be right about that.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#8.0",
+   "en": "There's not a scrap of litter.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#8.1",
+   "en": "It's as clean as Singapore.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#9.0",
+   "en": "What a refreshing blue sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#9.1",
+   "en": "It looks like it'll be a nice day again today.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#9.2",
+   "en": "Then I guess it'll get hot, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#10.0",
+   "en": "The summer sky's clear blue is a pleasure to look at.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#10.1",
+   "en": "What have you been looking at all this time?",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#10.2",
+   "en": "...The sky...",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#10.3",
+   "en": "The stage for your dreams, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#11.0",
+   "en": "Can you see a UFO or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#11.1",
+   "en": "Huh? N-no, nothing's flying out there, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#11.2",
+   "en": "It would be fun if there were... what a shame.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#11.3",
+   "en": "Uh-huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#12.0",
+   "en": "Plain, but classy clothes.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#12.1",
+   "en": "This kind of outfit isn't cheap, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#13.0",
+   "en": "She's looking at me with a smile.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#13.1",
+   "en": "Girls look better when they're smiling.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#14.0",
+   "en": "What's the matter?",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#14.1",
+   "en": "Oh, I was just thinking how cute you are...",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#15.0",
+   "en": "Oh... stop it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#15.1",
+   "en": "Yeah, you're cute when you blush, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#15.2",
+   "en": "Oh, Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#16.0",
+   "en": "Out for a stroll this early?",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#16.1",
+   "en": "Could you be an ESPer, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#16.2",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#16.3",
+   "en": "Because you saw right through the fact that Maina's out for a walk...",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#16.4",
+   "en": "It was only a guess, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#17.0",
+   "en": "A morning stroll feels wonderful, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#17.1",
+   "en": "So it helps you blow off stress?",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#17.2",
+   "en": "And it's good for my health, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#17.3",
+   "en": "And your beauty.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#17.4",
+   "en": "And I get to run into you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#17.5",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#17.6",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#17.7",
+   "en": "N-no, that just makes me blush.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#18.0",
+   "en": "The breeze is nice around here, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#18.1",
+   "en": "Yeah. It really is a pleasant breeze.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#18.2",
+   "en": "Maina loves this atmosphere.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#18.3",
+   "en": "Sure I can.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#19.0",
+   "en": "Well, I've got somewhere to be.",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#19.1",
+   "en": "Please take care!",
+   "status": "edited"
+  },
+  {
+   "id": "SE001D.MSG#20.0",
+   "en": "Maybe I'll go see Maina's house.",
+   "status": "edited"
+  }
+ ]
+}

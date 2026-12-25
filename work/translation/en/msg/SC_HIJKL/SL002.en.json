@@ -1,0 +1,391 @@
+{
+ "file": "SL002.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SL002.MSG#0.0",
+   "en": "Well, then... I wonder if Cindy's here.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#1.0",
+   "en": "Oh, Hayato! Cindy was waiting!",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#2.0",
+   "en": "I don't come to places like this much. I'm kind of nervous.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#2.1",
+   "en": "Ha ha, no need to be so stiff.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#2.2",
+   "en": "Well, I know that, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#3.0",
+   "en": "The music's different from usual today.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#3.1",
+   "en": "This place changes its mood all the time. That's the selling point.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#3.2",
+   "en": "It changes depending on the music?",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#3.3",
+   "en": "For reggae it turns Jamaican, for hard rock it turns British. So when you dance, you can change your mood and enjoy yourself.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#4.0",
+   "en": "I bet everyone's having fun.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#5.0",
+   "en": "Isn't Hayato having fun?",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#5.1",
+   "en": "Not that I'm not.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#6.0",
+   "en": "Then let's dance now, OK!",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#6.1",
+   "en": "H-hey, hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#7.0",
+   "en": "I could go for some bourbon.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#7.1",
+   "en": "You can drink bourbon?!",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#7.2",
+   "en": "I said I'd like some. I didn't say I'd drink it.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#7.3",
+   "en": "For a Japanese warrior, that's not very noble. Like a samurai, cut your belly!",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#7.4",
+   "en": "Hey, hey, don't say crazy things.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#7.5",
+   "en": "Hara-kiri, hara-kiri!",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#7.6",
+   "en": "No, I mean...",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#8.0",
+   "en": "The dull-colored counter. It's exploding with understated cool, don't you think?",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#8.1",
+   "en": "Understated cool means a distinguished gray-haired gentleman, right? But then it wouldn't explode, would it?",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#8.2",
+   "en": "It's fine. It's just a figure of speech.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#8.3",
+   "en": "Figure? What is a figure of speech?",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#8.4",
+   "en": "Hmm, how do I explain it... This is tough.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#8.5",
+   "en": "At times like that, dance and forget about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#8.6",
+   "en": "No, I don't think that's the issue...",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#9.0",
+   "en": "Oh? Is the counter only for people drinking? There's a cool old guy in a trench coat drinking.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#9.1",
+   "en": "What? Oh, that one is different. He's only wearing a costume underneath.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#9.2",
+   "en": "A costume?",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#9.3",
+   "en": "Yes. Under the coat, he's wearing body armor that can withstand a 7,000-degree burner.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#9.4",
+   "en": "B-b-body armor?",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#9.5",
+   "en": "It's an American joke, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#9.6",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#10.0",
+   "en": "There are all kinds of ages here. I thought it'd be only young people.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#10.1",
+   "en": "Hm? Everybody likes dancing. In Brazil it's normal.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#10.2",
+   "en": "Like I said, this is Japan.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#10.3",
+   "en": "Japan and Brazil are the same.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#10.4",
+   "en": "They're on opposite sides of the globe, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#11.0",
+   "en": "Oh? That woman over there has pretty good taste.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#11.1",
+   "en": "Does Hayato like that kind of woman?",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#11.2",
+   "en": "Huh? Oh, no. I mean her clothes.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#12.0",
+   "en": "Fashion? You think that fashion is good taste?",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#12.1",
+   "en": "Yeah. I mean, a shocking pink hat, black leather pants, and a rider's jacket with anchors packed all over one arm. You hardly see that.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#12.2",
+   "en": "Then Cindy has something similar. That's a little different from good taste.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#12.3",
+   "en": "Then what? Are you saying the afro next to her is better?",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#13.0",
+   "en": "NO! What Cindy is saying is that today is reggae night, Jamaican night.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#13.1",
+   "en": "You mean she doesn't fit the vibe of the place.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#14.0",
+   "en": "Right? OK?",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#15.0",
+   "en": "But looking at it like this, everybody's dressed pretty wild.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#15.1",
+   "en": "Oh, Cindy is on the tame side.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#15.2",
+   "en": "You've got a point. Me, I'm beyond tame, I'm plain.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#15.3",
+   "en": "Plane? Where's the plane?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SL002.MSG#15.4",
+   "en": "Plain! P-L-A-I-N! Not an airplane!",
+   "status": "reviewed"
+  },
+  {
+   "id": "SL002.MSG#15.5",
+   "en": "Oh, sorry. A stain, you mean? If you don't wash it, it'll leave a mark, you know.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SL002.MSG#15.6",
+   "en": "That's not... Oh, never mind.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#16.0",
+   "en": "Still, Cindy's as out there as ever.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#17.0",
+   "en": "This place seems to stay open until morning... But I've got tomorrow to think about, so I can't stay long.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#18.0",
+   "en": "Dance... huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#18.1",
+   "en": "For the slow dance, please.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#18.2",
+   "en": "S-s-slow dance? No way, I can't do that.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#18.3",
+   "en": "No problem, Hayato. Cindy will lead.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#19.0",
+   "en": "Oh? The music changed.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#19.1",
+   "en": "This is \"Lovin' You\"... It's the signal for the slow dance. Come on, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#19.2",
+   "en": "H-hey! I told you I can't!",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#20.0",
+   "en": "Cindy...",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#21.0",
+   "en": "Sorry, Hayato. Cindy forced you...",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#21.1",
+   "en": "Once in a while, something like this isn't so bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#21.2",
+   "en": "Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#22.0",
+   "en": "Oops! Hayato stepped on Cindy's foot!",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#22.1",
+   "en": "S-sorry!",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#22.2",
+   "en": "It was my first time... How cruel! I'm going home to Mother, thank you very much!",
+   "status": "reviewed"
+  },
+  {
+   "id": "SL002.MSG#22.3",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#23.0",
+   "en": "? Grandma taught me that's what Japanese women say when they're angry?",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#23.1",
+   "en": "...Just who is Cindy's grandma?",
+   "status": "edited"
+  },
+  {
+   "id": "SL002.MSG#24.0",
+   "en": "I'm heading home first. Cindy, don't stay out too late.",
+   "status": "edited"
+  }
+ ]
+}

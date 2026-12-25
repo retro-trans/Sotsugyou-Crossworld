@@ -1,0 +1,251 @@
+{
+ "file": "SB023A.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB023A.MSG#0.0",
+   "en": "Good morning, Nakamoto.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#0.1",
+   "en": "Good morning, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#1.0",
+   "en": "In the middle of the rotary in front of the station there's a small park, often used by couples as a meeting spot.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#1.1",
+   "en": "At this hour, there are lots of salarymen heading to work.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#2.0",
+   "en": "They say this station building will be torn down soon for renovations. Next year, I won't be able to see this view anymore.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#3.0",
+   "en": "This is the last year I'll get to see this nostalgic station.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#3.1",
+   "en": "I don't think newer is always better, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#4.0",
+   "en": "A shabby ramen shop, the kind every station front has.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#5.0",
+   "en": "Places like this are always either good or terrible, nothing in between.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#6.0",
+   "en": "When the station gets renovated, will this ramen shop get torn down too?",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#6.1",
+   "en": "That's enough ramen-shop gazing.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#7.0",
+   "en": "It's a beautiful day. Looks like it'll top 30 degrees again today.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#7.1",
+   "en": "It's already 26 degrees.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#7.2",
+   "en": "Really? No wonder it feels so hot.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#8.0",
+   "en": "There's no sky in Tokyo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#8.1",
+   "en": "To be exact, it's \"Tokyo has no real sky.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#8.2",
+   "en": "Exactly. You knew it right away.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#9.0",
+   "en": "Do you like the sky that much?",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#9.1",
+   "en": "Yeah, I love it. The sky holds infinite possibilities.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#9.2",
+   "en": "You're a romantic, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#10.0",
+   "en": "I wonder if she's meeting someone.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#10.1",
+   "en": "Or maybe she's about to go out somewhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#11.0",
+   "en": "Nakamoto is dressed neatly and properly.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#11.1",
+   "en": "Isn't she hot?",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#12.0",
+   "en": "Is she waiting for someone?",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#12.1",
+   "en": "If she is, it'd be rude to interrupt.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#13.0",
+   "en": "Going out somewhere?",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#13.1",
+   "en": "No.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#13.2",
+   "en": "Then are you meeting someone?",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#13.3",
+   "en": "Not exactly.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#13.4",
+   "en": "Then you're seeing someone off?",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#13.5",
+   "en": "Yes. I came to see my father off.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#13.6",
+   "en": "Wow, if a girl like you is there to see him off, Nakamoto, your dad must find his work all the more rewarding.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#14.0",
+   "en": "Hee hee, I hope so.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#15.0",
+   "en": "Are you meeting someone, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#15.1",
+   "en": "Nope.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#15.2",
+   "en": "Then are you going out somewhere?",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#15.3",
+   "en": "No.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#15.4",
+   "en": "Hmm...",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#15.5",
+   "en": "I came here because I spotted you, Nakamoto.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#15.6",
+   "en": "No... You're joking.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#15.7",
+   "en": "I'm not lying.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#15.8",
+   "en": "Thank you, Shinjo. I'll gladly accept the thought, at least.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#16.0",
+   "en": "Well, I'll be going. Say hi to your dad.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#16.1",
+   "en": "...Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#16.2",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#16.3",
+   "en": "Thank you.",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#16.4",
+   "en": "That's embarrassing...",
+   "status": "edited"
+  },
+  {
+   "id": "SB023A.MSG#17.0",
+   "en": "Now then, where should I go?",
+   "status": "edited"
+  }
+ ]
+}

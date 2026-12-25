@@ -1,0 +1,116 @@
+{
+ "file": "SB091A.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB091A.MSG#0.0",
+   "en": "Look. This is the sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SB091A.MSG#0.1",
+   "en": "It's kind of scary.",
+   "status": "edited"
+  },
+  {
+   "id": "SB091A.MSG#0.2",
+   "en": "It's okay. Open your eyes and look around.",
+   "status": "edited"
+  },
+  {
+   "id": "SB091A.MSG#1.0",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SB091A.MSG#2.0",
+   "en": "How is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SB091A.MSG#2.1",
+   "en": "So this is the view you wanted to see, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SB091A.MSG#2.2",
+   "en": "Yeah. This blue sky is exactly the view I wanted to show you, Shizuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SB091A.MSG#2.3",
+   "en": "Your dream came true, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SB091A.MSG#2.4",
+   "en": "Yeah. Next is your turn, Shizuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SB091A.MSG#2.5",
+   "en": "I'll have to do my best too.",
+   "status": "edited"
+  },
+  {
+   "id": "SB091A.MSG#3.0",
+   "en": "W-what? What happened?",
+   "status": "edited"
+  },
+  {
+   "id": "SB091A.MSG#3.1",
+   "en": "The burner's acting up...",
+   "status": "edited"
+  },
+  {
+   "id": "SB091A.MSG#3.2",
+   "en": "No way... We're going to crash!",
+   "status": "edited"
+  },
+  {
+   "id": "SB091A.MSG#3.3",
+   "en": "I know. I've got to do something...",
+   "status": "edited"
+  },
+  {
+   "id": "SB091A.MSG#4.0",
+   "en": "I know! Maybe we can drop the weights?",
+   "status": "edited"
+  },
+  {
+   "id": "SB091A.MSG#4.1",
+   "en": "Yeah, let's do that...",
+   "status": "edited"
+  },
+  {
+   "id": "SB091A.MSG#5.0",
+   "en": "It's no use. We keep dropping!",
+   "status": "edited"
+  },
+  {
+   "id": "SB091A.MSG#5.1",
+   "en": "Damn, forget the race, this is bad!",
+   "status": "edited"
+  },
+  {
+   "id": "SB091A.MSG#5.2",
+   "en": "It's over.",
+   "status": "edited"
+  },
+  {
+   "id": "SB091A.MSG#5.3",
+   "en": "Damn, here goes nothing!",
+   "status": "edited"
+  },
+  {
+   "id": "SB091A.MSG#6.0",
+   "en": "Eeek!",
+   "status": "edited"
+  },
+  {
+   "id": "SB091A.MSG#6.1",
+   "en": "Waaaah!!",
+   "status": "edited"
+  }
+ ]
+}

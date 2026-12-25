@@ -1,0 +1,131 @@
+{
+ "file": "SBG_D00B.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_D00B.MSG#0.0",
+   "en": "This is a calm part of Sakaemachi.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00B.MSG#1.0",
+   "en": "There's a motorbike shop mixed in with old-fashioned fruit stores and diners. Everything's closed right now, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00B.MSG#2.0",
+   "en": "The shutter's down, but I can sense someone inside.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00B.MSG#2.1",
+   "en": "Shops like this work pretty late for customers who rush in all of a sudden.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00B.MSG#2.2",
+   "en": "For their regulars, they're always a powerful help.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00B.MSG#3.0",
+   "en": "The side service entrance stays open late.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00B.MSG#4.0",
+   "en": "There's a man in a black coat, in the middle of summer.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00B.MSG#4.1",
+   "en": "Way too suspicious...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00B.MSG#5.0",
+   "en": "I wonder what he does for a living.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00B.MSG#6.0",
+   "en": "Maybe I shouldn't stare too much.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00B.MSG#7.0",
+   "en": "Do you need something from me?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00B.MSG#7.1",
+   "en": "Who are you?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00B.MSG#7.2",
+   "en": "...It's a secret.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00B.MSG#8.0",
+   "en": "Should I ask this suspicious guy a little more?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00B.MSG#9.0",
+   "en": "If Kiyomi Arai isn't at home, try the racing circuit at dawn. Going to the Bay Bridge might not be bad either.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00B.MSG#9.1",
+   "en": "Dawn?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00B.MSG#9.2",
+   "en": "Just before sunrise is ideal.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00B.MSG#9.3",
+   "en": "How do you know that?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00B.MSG#9.4",
+   "en": "It's a secret.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00B.MSG#10.0",
+   "en": "If you want to get close to her, you shouldn't get close to the other girls.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00B.MSG#10.1",
+   "en": "Chase two rabbits and you catch neither, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00B.MSG#10.2",
+   "en": "Exactly.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00B.MSG#11.0",
+   "en": "I have nothing more to tell you. I'll keep saying the same thing no matter how many times you ask.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00B.MSG#12.0",
+   "en": "The hustle and bustle of Sakaemachi feels like a lie here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_D00B.MSG#13.0",
+   "en": "Doesn't look like anything is going to happen if I stay here.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "file": "SG006D.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG006D.MSG#0.0",
+   "en": "Oh, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#0.1",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#1.0",
+   "en": "Hey, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#1.1",
+   "en": "Oh, good evening, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#2.0",
+   "en": "Most of the stores are closed already. Did you manage your shopping today?",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#2.1",
+   "en": "Yes. I already finished.",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#3.0",
+   "en": "Hey, you don't have your shopping basket...",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#3.1",
+   "en": "Oh, I finished my shopping while it was still light out.",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#4.0",
+   "en": "Oh, do I have something on me?",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#4.1",
+   "en": "Yeah. This is a bit of thread... I think?",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#4.2",
+   "en": "Squish.",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#4.3",
+   "en": "Eek!",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#4.4",
+   "en": "Oops, my hand slipped. S-sorry!",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#5.0",
+   "en": "W-what do you think you're doing?! Honestly, I'm not talking to you!",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#5.1",
+   "en": "Wah, s-sorry! I'm sorry! Please forgive me!",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#5.2",
+   "en": "I'm not listening!",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#5.3",
+   "en": "I'm really, truly sorry! I'm begging you!",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#5.4",
+   "en": "...Do you promise never to do it again?",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#5.5",
+   "en": "I promise. I swear on heaven itself. Never again.",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#6.0",
+   "en": "...Please don't do that again.",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#7.0",
+   "en": "I won't lay a hand on you, so take it off yourself. There's a bit of thread on the edge of your collar, near your chest.",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#7.1",
+   "en": "Huh... oh, you're right.",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#7.2",
+   "en": "Do you think you can believe me that touching your chest was an accident?",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#7.3",
+   "en": "All right. I forgive you.",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#7.4",
+   "en": "Phew, thank goodness...",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#8.0",
+   "en": "Out shopping at this hour?",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#8.1",
+   "en": "No, I'd already finished my shopping, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#8.2",
+   "en": "But?",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#8.3",
+   "en": "The fishmonger seems to have given me too much change, so I went back to return it.",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#8.4",
+   "en": "Huh, nice. Why not think of it as a lucky break and keep it?",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#8.5",
+   "en": "I c-can't do something like that!",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#9.0",
+   "en": "The fishmonger has been making a lot of mistakes with change lately. I wonder if something happened.",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#10.0",
+   "en": "Well, I'm heading home.",
+   "status": "edited"
+  },
+  {
+   "id": "SG006D.MSG#10.1",
+   "en": "Oh, I'm going home, too. Goodbye, Shinjo.",
+   "status": "edited"
+  }
+ ]
+}

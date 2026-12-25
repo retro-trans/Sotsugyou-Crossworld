@@ -1,0 +1,356 @@
+{
+ "file": "SB085A.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB085A.MSG#0.0",
+   "en": "Good morning. It's Shizuka. What a refreshing morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#0.1",
+   "en": "Mm... morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#0.2",
+   "en": "Hayato, are you awake?",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#0.3",
+   "en": "Yeah, I'm up. That's a lovely wake-up call.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#0.4",
+   "en": "Do you remember what today is?",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#0.5",
+   "en": "Of course. It's our date.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#0.6",
+   "en": "Hee hee... Then I'll be waiting.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#0.7",
+   "en": "We're meeting at ten in the morning, in front of the library.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#1.0",
+   "en": "Did you wait long?",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#1.1",
+   "en": "No, I just got here.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#1.2",
+   "en": "I see. ...But I'm glad.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#1.3",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#1.4",
+   "en": "That you're feeling better, Shizuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#1.5",
+   "en": "It's thanks to you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#1.6",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#1.7",
+   "en": "Shall we go?",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#1.8",
+   "en": "Where to?",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#1.9",
+   "en": "The art museum. There's a painting I want to show you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#2.0",
+   "en": "...Don't you think it's a beautiful painting?",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#2.1",
+   "en": "Yeah, it's a good one. Best of all, they painted the sky a deep azure.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#2.2",
+   "en": "The sky, azure?",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#2.3",
+   "en": "The sky isn't just blue, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#2.4",
+   "en": "The sky is blue because dust in the air reflects the light, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#2.5",
+   "en": "Not quite. The sky is blue because the dreams of everyone looking up at it spread out wide.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#2.6",
+   "en": "Hee hee... You're quite the romantic, aren't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#2.7",
+   "en": "Was that too corny?",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#2.8",
+   "en": "No, I think it's wonderful. You always keep a part of your heart in your dreams. That's why you're always so bright and positive.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#2.9",
+   "en": "I think you're quite the romantic yourself, Shizuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#2.10",
+   "en": "...Maybe we're a lot alike.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#2.11",
+   "en": "In what ways?",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#2.12",
+   "en": "We're stubborn, we get fixed ideas in our heads, and we're lonely, I suppose...",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#2.13",
+   "en": "Lonely, huh. Maybe that's not a bad thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#2.14",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#2.15",
+   "en": "Being lonely means you know how painful it is to be all alone, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#2.16",
+   "en": "So you mean that's why we can be kind to other people?",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#2.17",
+   "en": "Maybe.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#2.18",
+   "en": "...I'm not kind at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#2.19",
+   "en": "That's not true.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#2.20",
+   "en": "Why do you think so?",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#2.21",
+   "en": "Easy. You'd have to be kind to put up with someone like me. Anyway, that's the part of you I like.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#2.22",
+   "en": "...Oh stop... that's embarrassing...",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#3.0",
+   "en": "...Don't you ever feel sad when you watch the sunset?",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#3.1",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#3.2",
+   "en": "You know, sometimes I feel like the setting sun is just like me. No matter how hard I try, no matter how much effort I make, I'm pulled along by a force I can't resist... That's how it feels.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#3.3",
+   "en": "That's a heavy thing to say.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#3.4",
+   "en": "I'm sorry. But have you never felt that way?",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#3.5",
+   "en": "Never.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#3.6",
+   "en": "You're strong. I could never do that.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#3.7",
+   "en": "I think that's the problem.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#3.8",
+   "en": "...You say hard things so plainly.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#3.9",
+   "en": "I don't want to hide anything from you, Shizuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#3.10",
+   "en": "I'm sorry...",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#3.11",
+   "en": "You don't have to apologize. Just smile instead.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#4.0",
+   "en": "Smile instead of saying \"I'm sorry\"... You really are a romantic. But just hearing you say that makes me feel better.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#5.0",
+   "en": "!",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#5.1",
+   "en": "Shizuka! Hey! Shizuka!",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#6.0",
+   "en": "...Mm...",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#6.1",
+   "en": "Hang in there!",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#6.2",
+   "en": "...Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#6.3",
+   "en": "Damn it! I have to get her to the hospital.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#7.0",
+   "en": "Shizuka's condition wasn't that serious. She collapsed from overwork, in other words, from pushing herself too hard.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#7.1",
+   "en": "I hadn't noticed that she'd slipped out of the hospital.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#7.2",
+   "en": "She's at Shiba Clinic now.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#8.0",
+   "en": "I took her to the hospital and came back.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#8.1",
+   "en": "Now, what should I do next?",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#9.0",
+   "en": "I wonder how Unc is doing.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#10.0",
+   "en": "Don't I need to see Unc?",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#11.0",
+   "en": "I'm tired today.",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#12.0",
+   "en": "Don't I need to see Unc?",
+   "status": "edited"
+  },
+  {
+   "id": "SB085A.MSG#13.0",
+   "en": "Yeah, the evening's still young.",
+   "status": "edited"
+  }
+ ]
+}

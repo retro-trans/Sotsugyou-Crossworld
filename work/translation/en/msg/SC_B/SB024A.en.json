@@ -1,0 +1,321 @@
+{
+ "file": "SB024A.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB024A.MSG#0.0",
+   "en": "Good afternoon, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#0.1",
+   "en": "You look well today.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#1.0",
+   "en": "Honestly. Even I'm not always feeling poorly, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#1.1",
+   "en": "Ha ha, sorry, sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#1.2",
+   "en": "Do I really look that sickly?",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#1.3",
+   "en": "Sorry. I was just a little worried.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#1.4",
+   "en": "Heh.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#2.0",
+   "en": "Bookshelves that go on forever. Now that's what I call a library.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#3.0",
+   "en": "On the right side of the nearest shelf, there's a sofa where you can take your time reading.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#3.1",
+   "en": "Not that many people use it.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#4.0",
+   "en": "Nakamoto's right in front of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#4.1",
+   "en": "No chatting in the library.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#5.0",
+   "en": "Huge books are packed in tightly here.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#5.1",
+   "en": "This is the reference section. There are photo books too.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#5.2",
+   "en": "Photo books... like the swimsuit kind?",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#5.3",
+   "en": "We don't keep those in libraries.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#6.0",
+   "en": "Is this the historical fiction section?",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#6.1",
+   "en": "It's more the history section than historical fiction. Some of them even claim things like \"Ancient Japan was the capital of Mu.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#6.2",
+   "en": "That's already science-fantasy history novel territory.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#6.3",
+   "en": "But it would be amazing if it were true.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#6.4",
+   "en": "That's kind of scary...",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#7.0",
+   "en": "There's an \"Encyclopedia of the World's Poisons.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#7.1",
+   "en": "The roots of lily of the valley are poisonous.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#7.2",
+   "en": "Wow... you know a lot.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#7.3",
+   "en": "There are surprisingly few antidotes for natural poisons.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#7.4",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#8.0",
+   "en": "She looks slender, but she actually has a great figure.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#8.1",
+   "en": "A swimsuit might look good on her.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#8.2",
+   "en": "She'd take off her glasses to swim, wouldn't she?",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#9.0",
+   "en": "Girls with glasses are nice, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#10.0",
+   "en": "What's wrong, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#10.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#10.2",
+   "en": "Could it be... you're imagining something dirty?",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#10.3",
+   "en": "I'm not.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#11.0",
+   "en": "I can see her slender ankles.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#11.1",
+   "en": "If I keep looking, she might get mad at me.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#11.2",
+   "en": "Why have you been staring at my ankles this whole time?",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#11.3",
+   "en": "You have pretty legs.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#11.4",
+   "en": "...You're an interesting person, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#11.5",
+   "en": "Am I?",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#12.0",
+   "en": "Nakamoto doesn't wear stockings.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#12.1",
+   "en": "Okay, no more looking.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#13.0",
+   "en": "Quiet, please. This is a library.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#13.1",
+   "en": "Sorry. I wanted to talk with you, Nakamoto.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#13.2",
+   "en": "Then let's talk a little more quietly.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#13.3",
+   "en": "OK.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#14.0",
+   "en": "Come to think of it, why did you come to this library, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#14.1",
+   "en": "Thought I'd read a book or something.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#14.2",
+   "en": "What kind of books do you read, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#14.3",
+   "en": "Adventure novels, I guess. Though I watch them more than I read them.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#14.4",
+   "en": "Heh.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#15.0",
+   "en": "What kind of books do you read, Nakamoto?",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#15.1",
+   "en": "I read poetry collections a lot.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#15.2",
+   "en": "Rilke, or Poe, I bet?",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#15.3",
+   "en": "Translated poems lose the atmosphere of the original... so I mostly read Japanese authors.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#15.4",
+   "en": "Foreign works live or die by the quality of the translation.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#15.5",
+   "en": "Do you read books in the original, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#15.6",
+   "en": "With a dictionary in hand, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#15.7",
+   "en": "You really work hard.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#15.8",
+   "en": "That's not it at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#16.0",
+   "en": "Well, I'm heading out.",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#16.1",
+   "en": "Isn't it hot outside?",
+   "status": "edited"
+  },
+  {
+   "id": "SB024A.MSG#16.2",
+   "en": "I'm fine. I'm used to the heat.",
+   "status": "edited"
+  }
+ ]
+}

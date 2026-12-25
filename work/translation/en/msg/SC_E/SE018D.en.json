@@ -1,0 +1,291 @@
+{
+ "file": "SE018D.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE018D.MSG#0.0",
+   "en": "Good evening, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#0.1",
+   "en": "Hey, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#1.0",
+   "en": "What's the matter, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#1.1",
+   "en": "You were on my mind, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#2.0",
+   "en": "...Oh, you.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#3.0",
+   "en": "There's a lonely feel to this place.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#3.1",
+   "en": "It feels a little lonely at this hour, doesn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#3.2",
+   "en": "I was thinking the same thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#4.0",
+   "en": "The lights are on, so someone must live here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#5.0",
+   "en": "There's really no sense of people's daily lives here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#5.1",
+   "en": "I guess you can't tell unless you actually live here?",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#6.0",
+   "en": "Looking at it like this, it looks just like the sea at night.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#7.0",
+   "en": "This road's wide enough that I could probably break-dance on it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#7.1",
+   "en": "This isn't a pedestrian paradise, you know. But...",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#7.2",
+   "en": "But?",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#7.3",
+   "en": "I suppose you could do some street performing, though?",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#7.4",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#8.0",
+   "en": "The road almost looks wet.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#8.1",
+   "en": "Did a street-sprinkler truck pass through?",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#9.0",
+   "en": "It's not quite a winter sky, but the sky is full of stars.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#10.0",
+   "en": "Oh! A shooting star!",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#10.1",
+   "en": "Make a wish... Ah, it's gone.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#11.0",
+   "en": "Wishing upon a star, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#11.1",
+   "en": "Is there something in the night sky?",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#11.2",
+   "en": "The twinkle of the stars. The glimmer of the moon.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#11.3",
+   "en": "How romantic.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#12.0",
+   "en": "Her chestnut hair is swaying in the night breeze.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#13.0",
+   "en": "She looks different in the moonlight...",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#13.1",
+   "en": "...How different, exactly? Well...",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#13.2",
+   "en": "...Argh! I can't put it into words.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#14.0",
+   "en": "Is something the matter?",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#14.1",
+   "en": "Nah, it's nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#14.2",
+   "en": "Hee hee. You're so funny, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#14.3",
+   "en": "Ha ha ha...",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#14.4",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#14.5",
+   "en": "Nothing, I just got swept up in your mood, Maina...",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#15.0",
+   "en": "Hey, Maina. Out for a walk this late at night?",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#15.1",
+   "en": "Yes, exactly! How did you know?",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#15.2",
+   "en": "I can see right through whatever you're thinking, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#15.3",
+   "en": "Hayato, are you perhaps psychic?",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#15.4",
+   "en": "Nope. But when it comes to you, Maina, I can tell anything.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#16.0",
+   "en": "Oh, by the way, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#16.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#16.2",
+   "en": "Did you see the shooting star?",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#16.3",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#16.4",
+   "en": "Maina made a wish just now.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#16.5",
+   "en": "What kind of wish?",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#16.6",
+   "en": "It's a secret.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#17.0",
+   "en": "It's dangerous to walk around alone in the middle of the night.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#17.1",
+   "en": "I'll be fine. I live nearby.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#17.2",
+   "en": "Want me to see you home?",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#17.3",
+   "en": "Thank you. But...",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#17.4",
+   "en": "But...?",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#17.5",
+   "en": "The thought alone is more than enough.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#18.0",
+   "en": "Well, I've got somewhere else to be.",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#18.1",
+   "en": "Please take care!",
+   "status": "edited"
+  },
+  {
+   "id": "SE018D.MSG#19.0",
+   "en": "I'm worried. Maybe I should get ahead of her?",
+   "status": "edited"
+  }
+ ]
+}

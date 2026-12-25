@@ -1,0 +1,91 @@
+{
+ "file": "SBG_A06C.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_A06C.MSG#0.0",
+   "en": "Wh-what an incredible interior. I've never seen a shop like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06C.MSG#1.0",
+   "en": "It really looks like the Jurassic. But weren't Tyrannosaurus and Pteranodon from the Cretaceous?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06C.MSG#2.0",
+   "en": "Wouldn't it be hard to eat in peace like this?... Or maybe the tension of being stared at by dinosaurs is the whole appeal?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06C.MSG#3.0",
+   "en": "They're well made. They look like they could start moving any second.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06C.MSG#4.0",
+   "en": "If a direct-hit earthquake came, that T. rex wouldn't stand a chance...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06C.MSG#5.0",
+   "en": "They've got a lot more than I thought. Mostly drinks, fruit, and sweets, it looks like.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06C.MSG#6.0",
+   "en": "Oh, they've got a shaker. It doesn't look like they serve cocktails, so maybe they use it to make mixed juice.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06C.MSG#7.0",
+   "en": "Maybe I'll order something.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06C.MSG#8.0",
+   "en": "A parfait... I'm tempted, but a guy eating a parfait all alone... as a situation, that's...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06C.MSG#9.0",
+   "en": "Parfait, parfait... I want one, but I'm worried about the calories. I've gotten a bit heavier lately, so I should cut back. Maybe I'll just have an orange juice.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06C.MSG#10.0",
+   "en": "Are you ready to order?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06C.MSG#10.1",
+   "en": "Um, a chocolate parfait.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06C.MSG#10.2",
+   "en": "Yes! One chocolate parfait, correct?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06C.MSG#10.3",
+   "en": "Oh, uh, yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06C.MSG#10.4",
+   "en": "Certainly, one chocolate parfait coming right up. Table two, chocolate parfait, one!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06C.MSG#10.5",
+   "en": "You don't have to repeat it so many times... I feel like they're laughing at me.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06C.MSG#11.0",
+   "en": "Phew. Still, dinosaurs in a cafe. What a place.",
+   "status": "edited"
+  }
+ ]
+}

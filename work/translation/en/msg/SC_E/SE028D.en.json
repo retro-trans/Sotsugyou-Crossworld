@@ -1,0 +1,306 @@
+{
+ "file": "SE028D.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE028D.MSG#0.0",
+   "en": "Oh, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#0.1",
+   "en": "Hey, Maina. Hot again today, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#0.2",
+   "en": "It really is. But summer ought to be like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#0.3",
+   "en": "Hahaha.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#1.0",
+   "en": "It's an old movie theater.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#1.1",
+   "en": "Could it have been converted from a bowling alley?",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#2.0",
+   "en": "It's a mini-theater that looks like a second-run house.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#2.1",
+   "en": "I seriously doubt whether it can make a living on movies alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#3.0",
+   "en": "What are you looking at?",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#3.1",
+   "en": "A movie theater.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#3.2",
+   "en": "The manager of this theater really understands film. He lends equipment and space to the high school film club!",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#3.3",
+   "en": "So basically, a man with a hobby?",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#4.0",
+   "en": "It's an old-style signboard, hand-painted by a craftsman.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#4.1",
+   "en": "Looking closer, you can see an older sign showing through.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#5.0",
+   "en": "What's showing now and the signboard are blatantly different. So different I'm speechless.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#5.1",
+   "en": "Maybe the old saying is right: \"When unreason gets its way, reason steps aside.\"",
+   "status": "reviewed"
+  },
+  {
+   "id": "SE028D.MSG#6.0",
+   "en": "Looking closer, this sign...",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#6.1",
+   "en": "\"Blazing Wild West\"! Isn't that the legendary gun-action Western nobody can find?!",
+   "status": "reviewed"
+  },
+  {
+   "id": "SE028D.MSG#7.0",
+   "en": "It's an extremely quiet spot.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#7.1",
+   "en": "Can a theater make money in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#8.0",
+   "en": "Across the road is Seika Girls' High School.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#9.0",
+   "en": "What are you looking around at?",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#9.1",
+   "en": "Oh, you caught me.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#9.2",
+   "en": "I'm pretty sure I greeted you first, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#9.3",
+   "en": "Just being a little silly.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#9.4",
+   "en": "That's a relief.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#9.5",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#9.6",
+   "en": "I thought the heat had gotten to you.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#10.0",
+   "en": "Is something the matter?",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#10.1",
+   "en": "Nothing... I was just thinking you look cute, as always.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#11.0",
+   "en": "...It's embarrassing.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#12.0",
+   "en": "Maina is peering at the program schedule.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#12.1",
+   "en": "Oh, she turned this way.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#13.0",
+   "en": "If I stare too much, she might say \"Please don't look.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#13.1",
+   "en": "Being stared at that much embarrasses me.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#13.2",
+   "en": "Yup, just as I thought.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#14.0",
+   "en": "But from you, Hayato... it's still embarrassing...",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#15.0",
+   "en": "What brings you here, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#15.1",
+   "en": "I came to check the showing schedule.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#15.2",
+   "en": "Showtimes?",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#15.3",
+   "en": "This theater changes its program every week.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#15.4",
+   "en": "Every week, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#15.5",
+   "en": "Apparently it's the owner's hobby.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#15.6",
+   "en": "Don't you think living off your hobby is the best?",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#15.7",
+   "en": "Do you think so too, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#16.0",
+   "en": "What did the schedule have on it?",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#16.1",
+   "en": "On Sundays in August, it's Special Action Day, with three action movies.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#16.2",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#16.3",
+   "en": "Advance tickets are already sold out, apparently.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#16.4",
+   "en": "Did you want to see them?",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#16.5",
+   "en": "I'd rather see the European romance series scheduled for September.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#16.6",
+   "en": "I see. That's so you, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#17.0",
+   "en": "Do you have any recommendations, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#17.1",
+   "en": "Let's see... \"Love Is a Many-Splendored Thing,\" \"And Then,\" and \"Island Day,\" I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#17.2",
+   "en": "That's the film noir line.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#17.3",
+   "en": "It might be fun to watch them by director.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#17.4",
+   "en": "Next time, I'll check the video rental shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#18.0",
+   "en": "Well, I've decided where to go for now.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#18.1",
+   "en": "Yes. Thank you very much.",
+   "status": "edited"
+  },
+  {
+   "id": "SE028D.MSG#18.2",
+   "en": "Don't mention it.",
+   "status": "edited"
+  }
+ ]
+}

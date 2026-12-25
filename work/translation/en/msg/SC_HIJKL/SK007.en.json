@@ -1,0 +1,381 @@
+{
+ "file": "SK007.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SK007.MSG#0.0",
+   "en": "I don't have enough money to eat here.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#1.0",
+   "en": "Quit loitering in front of the shop. It's pathetic.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#1.1",
+   "en": "And you are?",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#1.2",
+   "en": "I'm Saori Inuzuka. I'm a friend of Yurika Tani, the only daughter of this place.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#1.3",
+   "en": "And? Why are you here?",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#1.4",
+   "en": "I just happened to come to eat. But I can't ignore a guy loitering in front of my friend's house.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#1.5",
+   "en": "Ha, I see. I was a little short on cash, so I was hesitating.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#1.6",
+   "en": "You can't even spare about 800 yen?",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#1.7",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#1.8",
+   "en": "Lunch here costs about that.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#2.0",
+   "en": "Huh? Inuzuka, is that you? What a coincidence.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#2.1",
+   "en": "Shinjo! Here for lunch?",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#2.2",
+   "en": "Yeah. But I don't have much money.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#2.3",
+   "en": "So Sakuratei, then. Well, this is about the only place you can eat good food cheap. A classmate of mine, Yurika Tani, is the poster girl here. Though if you laid a hand on her, her dad would flatten you.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#3.0",
+   "en": "Sakuratei feels like a fairy garden.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#3.1",
+   "en": "A fairy garden? Sounds all fairy-tale, but doesn't that not suit you?",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#3.2",
+   "en": "You sure say it plainly.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#3.3",
+   "en": "I'm not lying.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#4.0",
+   "en": "All kinds of customers must come here, but is it okay for someone like me to go in?",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#4.1",
+   "en": "That's got nothing to do with eating, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#4.2",
+   "en": "Well, you know, it feels like you're not allowed to eat French food unless you're wearing a tuxedo or something.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#5.0",
+   "en": "Pfft, then someone like me could never eat there in my whole life. Well, this place is casual, so don't worry about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#6.0",
+   "en": "Okay. Then I'll eat without worrying.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#7.0",
+   "en": "That's the way.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#8.0",
+   "en": "Living in a house like this, living a leisurely life might be nice. Buying a private Cessna and all.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#9.0",
+   "en": "A private Cessna? What are you thinking? Do you know how much a plane costs? More to the point, do you even have a license?",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#9.1",
+   "en": "I don't have a license. But I want to fly! That's my dream.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#10.0",
+   "en": "You say that so strongly, but I can't do anything about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#10.1",
+   "en": "Sorry. I got carried away. But flying is my dream. My dad being a pilot is part of it, but I want to see what's on the other side of the blue sky. The world my dad wanted to show me.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#11.0",
+   "en": "You're serious about it. Then your dream should come true. Well, do your best.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#11.1",
+   "en": "Are you cheering me on?",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#11.2",
+   "en": "It's not cheering. I just thought that if you're serious, I'd like you to make it happen.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#11.3",
+   "en": "Thanks. I'll take it as cheering.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#12.0",
+   "en": "Oh? I've seen that plant growing over there in a field guide or something. Are they growing herbs?",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#12.1",
+   "en": "Yep. Sakuratei uses homegrown herbs. Of course they're probably in today's lunch menu too.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#12.2",
+   "en": "I wonder what today's lunch menu is.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#12.3",
+   "en": "Herb-roasted young chicken, probably. One of Sakuratei's standard popular dishes.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#12.4",
+   "en": "No sauteed African bullfrog with Hatcho miso flavor?",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#12.5",
+   "en": "What the heck is that!",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#13.0",
+   "en": "Herbal tea's popular these days, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#13.1",
+   "en": "They serve herbal tea after the meal here.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#13.2",
+   "en": "Homemade?",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#13.3",
+   "en": "Of course. They serve only homemade stuff here... wait, why am I bragging about it?",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#14.0",
+   "en": "Eating outside in the daytime would be stylish and nice, wouldn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#14.1",
+   "en": "Might be nice once in a while.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#14.2",
+   "en": "Doesn't Sakuratei do that?",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#14.3",
+   "en": "I don't know. But well, I'll mention it to Yurika next time.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#14.4",
+   "en": "Eating outside is nice, like Paris. Hmm...",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#14.5",
+   "en": "Don't go off into your own world, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#15.0",
+   "en": "Four windows. A small two-story restaurant.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#16.0",
+   "en": "Is the second floor living quarters? Or maybe it's an open atrium. Saying stuff like \"To raise a big shot, make the ceiling high.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#16.1",
+   "en": "I don't know if it's for raising a big shot, but it's an atrium.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#16.2",
+   "en": "Honma? ...Oops, I mean, really?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SK007.MSG#16.3",
+   "en": "Heh, Shinjo, pretty soon you won't be able to get the Kansai dialect out of your ears either.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#16.4",
+   "en": "Huh? Ah, no... in that case, I'll move to Kansai.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#17.0",
+   "en": "It gives off a gingerbread-house image. It doesn't really look like a French restaurant. More like a cake shop or a bakery.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#18.0",
+   "en": "Her way of talking is harsh, but she's a good-natured girl. Refreshing, with an older-sister vibe.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#19.0",
+   "en": "I wonder what dinner at Sakuratei is like. Pricier than lunch? And going in alone as a guy is kind of...",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#20.0",
+   "en": "Are you here to eat too, Inuzuka?",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#20.1",
+   "en": "Yeah. Is it weird for me to eat French?",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#20.2",
+   "en": "No, I didn't say that. It's just...",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#20.3",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#20.4",
+   "en": "Hmm, how about: \"Since you're here anyway, won't you dine with me? Along with a million roses.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#20.5",
+   "en": "What're you spouting, idiot.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#21.0",
+   "en": "Thump!",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#22.0",
+   "en": "C-cough.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#22.1",
+   "en": "Oh, you okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#22.2",
+   "en": "What a savage comeback...",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#23.0",
+   "en": "Um, so, is the poster girl cute?",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#23.1",
+   "en": "Yeah, unlike me, she's super cute.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#23.2",
+   "en": "I-is that so!",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#23.3",
+   "en": "What are you getting all goofy-faced about? Pathetic.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#23.4",
+   "en": "Terribly sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#24.0",
+   "en": "Well then, time to eat.",
+   "status": "edited"
+  },
+  {
+   "id": "SK007.MSG#25.0",
+   "en": "Well, see ya again... huh?",
+   "status": "edited"
+  }
+ ]
+}

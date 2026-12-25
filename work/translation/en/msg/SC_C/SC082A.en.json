@@ -1,0 +1,361 @@
+{
+ "file": "SC082A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC082A.MSG#0.0",
+   "en": "Hm! This theme song...",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#1.0",
+   "en": "Yahoo! Shin-chan!",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#1.1",
+   "en": "I figured...",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#1.2",
+   "en": "What's the \"just as I thought\" about?",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#2.0",
+   "en": "Isn't there a ramen place around here?",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#2.1",
+   "en": "You mean Daikotei, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#2.2",
+   "en": "I wonder if anyone's ever finished that Ultra Super Jumbo there.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#2.3",
+   "en": "Mami's right in front of you, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#2.4",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#3.0",
+   "en": "It really does feel like a seedy neighborhood.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#4.0",
+   "en": "If I keep looking around, I feel like I'll get dragged into something weird.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#5.0",
+   "en": "It's a narrow, filthy street.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#5.1",
+   "en": "Frankly, it has a danger-zone vibe.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#6.0",
+   "en": "If I collapsed here, I'd get pretty grimy.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#6.1",
+   "en": "There's not even a sign that anyone has ever cleaned this street.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#7.0",
+   "en": "Do you really like roads that much?",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#8.0",
+   "en": "Club Love...",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#8.1",
+   "en": "...What kind of club is that, exactly?",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#8.2",
+   "en": "...There's no Japanese on it besides that.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#9.0",
+   "en": "Karaoke Snack Charade... Why do bar signs always write their names in kanji?",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#10.0",
+   "en": "Staring at signs isn't getting me anywhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#11.0",
+   "en": "She's wearing a frilly, storybook-style apron dress? I guess that's what you call it.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#11.1",
+   "en": "Where do you even buy those?",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#12.0",
+   "en": "She's looking at me with a smile.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#13.0",
+   "en": "What are you doing in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#13.1",
+   "en": "Karaoke with friends.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#13.2",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#13.3",
+   "en": "This area and Blues Alley are full of karaoke places.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#13.4",
+   "en": "They sprang up everywhere for a while.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#13.5",
+   "en": "But Mami still hasn't sung enough!",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#13.6",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#13.7",
+   "en": "Shin-chan, are you free?",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#13.8",
+   "en": "If you're free, let's do karaoke together with Mami!",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#14.0",
+   "en": "Sorry, I'm kind of busy right now.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#15.0",
+   "en": "Oh. Too bad... Mami wanted to sing a duet with Shin-chan...",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#16.0",
+   "en": "Did I... screw up?",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#17.0",
+   "en": "I'll go somewhere else, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#18.0",
+   "en": "Next, next! Put in RX number 78, put it in!",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#18.1",
+   "en": "You're still singing? That's five songs in a row already.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#18.2",
+   "en": "Huh, did Mami sing that much? Sorry, sorry! Do you want to sing next?",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#18.3",
+   "en": "N-no, I'm good...",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#18.4",
+   "en": "Why not? Shin-chan, you haven't sung a single song, have you?",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#18.5",
+   "en": "Gulp!",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#18.6",
+   "en": "Ah! Don't tell me, Shin-chan...",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#18.7",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#18.8",
+   "en": "You're so good that you can't sing in a place like this, and some idol agency has been calling you, but you hate the idea of debuting, so you're mooching off your uncle's place, right?!",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#18.9",
+   "en": "No! Absolutely not! Not even a little!",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#18.10",
+   "en": "Aw, too bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#18.11",
+   "en": "What's there to be disappointed about...",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#18.12",
+   "en": "Then, will you sing too, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#18.13",
+   "en": "No, I'll pass.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#18.14",
+   "en": "Then Mami can sing more, right? Right, right, right, riiight?",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#18.15",
+   "en": "S-sure. Do whatever you like.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#18.16",
+   "en": "Yaaay! Mami's gonna do whatever she likes! Okay, okay, so hurry up and put it in! RX number 78!!",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#18.17",
+   "en": "...Yes, yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#19.0",
+   "en": "Thanks, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#19.1",
+   "en": "Wow, I never thought you'd sing that much, Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#19.2",
+   "en": "Were you surprised?",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#19.3",
+   "en": "A little.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#19.4",
+   "en": "Hahaha!",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#19.5",
+   "en": "But is it okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#19.6",
+   "en": "What is?",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#19.7",
+   "en": "The time.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#19.8",
+   "en": "What time is it now?",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#19.9",
+   "en": "One-seven-hundred hours. Five o'clock.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#19.10",
+   "en": "Oh no, Mami has to hurry home!",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#19.11",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#19.12",
+   "en": "Bye-bye, Shin-chan!",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#20.0",
+   "en": "She's gone.",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#20.1",
+   "en": "She's pretty fast on her feet, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SC082A.MSG#21.0",
+   "en": "I'll go somewhere else, too.",
+   "status": "edited"
+  }
+ ]
+}

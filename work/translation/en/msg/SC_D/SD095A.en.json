@@ -1,0 +1,26 @@
+{
+ "file": "SD095A.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD095A.MSG#0.0",
+   "en": "Welcome!",
+   "status": "edited"
+  },
+  {
+   "id": "SD095A.MSG#0.1",
+   "en": "Oh, Yurika-chan. Listen, I...",
+   "status": "edited"
+  },
+  {
+   "id": "SD095A.MSG#0.2",
+   "en": "Sorry, I'm busy right now. No browsing, please. What's your order?",
+   "status": "edited"
+  },
+  {
+   "id": "SD095A.MSG#0.3",
+   "en": "...The lunch special A...",
+   "status": "edited"
+  }
+ ]
+}

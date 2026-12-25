@@ -1,0 +1,111 @@
+{
+ "file": "SBG_B02B.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_B02B.MSG#0.0",
+   "en": "It's on the edge of the Shin-Motomachi shopping street. If it were a little closer to the busy part of town, it'd get more customers.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02B.MSG#1.0",
+   "en": "The shop's clean, the selection's good, so the only thing left is the staff.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02B.MSG#2.0",
+   "en": "Well, customers drifting away at night can't be helped.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02B.MSG#2.1",
+   "en": "Looking at it like this, I think we've got some pretty good merchandise.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02B.MSG#3.0",
+   "en": "At night, we do light up the place, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02B.MSG#4.0",
+   "en": "The dust really stands out in the light. I'll clean it next time.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02B.MSG#5.0",
+   "en": "A place that's hard for customers to walk into... there's no way that's it.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02B.MSG#6.0",
+   "en": "Okay, it's small and doesn't stand out, that's true. But what good would flashy neon do?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02B.MSG#6.1",
+   "en": "Yeah, putting up a stylish sign might help. The problem is how to make it glow.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02B.MSG#6.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02B.MSG#6.3",
+   "en": "Why am I so hung up on making it glow?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02B.MSG#7.0",
+   "en": "I'll save the thinking for another time.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02B.MSG#8.0",
+   "en": "Even at night, people do walk by. Then again, outdoor gear isn't something people need all the time.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02B.MSG#9.0",
+   "en": "If we stayed open 24 hours, we could probably make a bit more money.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02B.MSG#9.1",
+   "en": "Well, then again, he basically runs it as a hobby.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02B.MSG#10.0",
+   "en": "I only get to stay here during summer vacation. If possible, I'd like to find at least one girlfriend... Is that inappropriate?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02B.MSG#11.0",
+   "en": "I can't pretend to be a barker. This isn't that kind of shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02B.MSG#12.0",
+   "en": "Better not. If I talk to someone out of the blue, they might think I'm dangerous.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02B.MSG#13.0",
+   "en": "Maybe I'll drop by the shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02B.MSG#14.0",
+   "en": "I'm tired. I think I'll go lie down in my room.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B02B.MSG#15.0",
+   "en": "For the night, this is just the beginning.",
+   "status": "edited"
+  }
+ ]
+}

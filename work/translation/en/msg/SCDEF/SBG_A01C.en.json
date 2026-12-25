@@ -1,0 +1,76 @@
+{
+ "file": "SBG_A01C.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_A01C.MSG#0.0",
+   "en": "So this is a girls' school. The atmosphere is totally different from my school.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A01C.MSG#1.0",
+   "en": "Nobody's here. Well, of course, it's summer vacation.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A01C.MSG#2.0",
+   "en": "I wonder if I'll get yelled at for walking in on my own. \"I got lost\" isn't going to work as an excuse... Huh, nobody's around.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A01C.MSG#3.0",
+   "en": "Should I go upstairs?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A01C.MSG#4.0",
+   "en": "Climbing stairs is a pain. Maybe I'll go around to the courtyard.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A01C.MSG#5.0",
+   "en": "Opening your shoe locker every morning always makes your heart pound. Maybe there's a love letter in there... Oh, right, it's a girls' school, so no.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A01C.MSG#6.0",
+   "en": "Mika Kato, huh? Sorry, just gonna open this for a sec... Huh? Isn't this a love letter?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A01C.MSG#6.1",
+   "en": "A love letter at a girls' school? D-does that mean...? No, no, some brave boy from a boys' school must have risked his life to deliver it. Yeah, let's go with that.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A01C.MSG#7.0",
+   "en": "It must be packed in the morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A01C.MSG#8.0",
+   "en": "The front of the shoe lockers is a battlefield on school mornings.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A01C.MSG#9.0",
+   "en": "Now, what should I do? Doesn't look like anyone's here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A01C.MSG#10.0",
+   "en": "Huh? There's a courtyard over there. Let's go take a look.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A01C.MSG#11.0",
+   "en": "Should I go in? I hope I don't run into anybody.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A01C.MSG#12.0",
+   "en": "I walked in on my own, so I'd better not stay too long.",
+   "status": "edited"
+  }
+ ]
+}

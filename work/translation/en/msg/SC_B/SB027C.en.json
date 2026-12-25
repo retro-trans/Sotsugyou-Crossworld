@@ -1,0 +1,296 @@
+{
+ "file": "SB027C.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB027C.MSG#0.0",
+   "en": "Hello, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#0.1",
+   "en": "Hey, shopping?",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#0.2",
+   "en": "Yes, it's my turn to cook today.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#1.0",
+   "en": "The shopping street around here is known as a tourist spot, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#1.1",
+   "en": "It's even listed in travel guides as a shopping street that keeps the charm of good old Yokohama.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#2.0",
+   "en": "Fieldscape is in a corner of this shopping street too.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#3.0",
+   "en": "I didn't come here to shop, so I'll stop looking around.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#4.0",
+   "en": "I can almost hear the trees rustling in the gentle cool breeze.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#5.0",
+   "en": "Lots of greenery is a good thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#6.0",
+   "en": "Don't you think the sound of the wind rushing through the trees is pleasant?",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#6.1",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#7.0",
+   "en": "What a refreshing blue sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#7.1",
+   "en": "It looks like it'll be hot again today.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#7.2",
+   "en": "It's summer, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#8.0",
+   "en": "Just looking at a blue sky makes you feel cooler.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#8.1",
+   "en": "It's a cool color, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#8.2",
+   "en": "For once you're not going with the imagery, are you?",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#8.3",
+   "en": "I tried switching up my pattern. How is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#8.4",
+   "en": "I don't think you should change it.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#8.5",
+   "en": "Oh... okay.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#9.0",
+   "en": "Someday I want to reach that sky...",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#9.1",
+   "en": "Don't worry, you can get there, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#9.2",
+   "en": "How did you know what I was thinking?!",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#9.3",
+   "en": "Because you said so when we first met.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#9.4",
+   "en": "Did I?",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#9.5",
+   "en": "You did. You said that someday you'd fly in the sky...",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#10.0",
+   "en": "Maybe she came shopping...",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#11.0",
+   "en": "Shizuka is dressed neatly and properly.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#11.1",
+   "en": "Isn't she hot?",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#12.0",
+   "en": "What's the matter? Staring at me like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#12.1",
+   "en": "Well, I was thinking that's a cute outfit.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#12.2",
+   "en": "Only the outfit is cute?",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#13.0",
+   "en": "...Well... um...",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#14.0",
+   "en": "Are you shopping too, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#14.1",
+   "en": "Pretty much the same thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#14.2",
+   "en": "You say that, but I bet you were just wandering around.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#14.3",
+   "en": "Busted.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#14.4",
+   "en": "Oh, was I right on the money?",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#14.5",
+   "en": "Ha ha, yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#15.0",
+   "en": "It's okay. You can be honest with me.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#15.1",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#16.0",
+   "en": "What's your specialty dish, Shizuka?",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#16.1",
+   "en": "Curry, I suppose.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#16.2",
+   "en": "What else?",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#16.3",
+   "en": "Stew and other simple things, mostly.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#16.4",
+   "en": "That's not true. It's impressive.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#16.5",
+   "en": "I've been making both since home ec in elementary school, so...",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#16.6",
+   "en": "So you're used to it.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#16.7",
+   "en": "I guess that's it.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#17.0",
+   "en": "How do you handle your meals, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#17.1",
+   "en": "Whatever works.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#17.2",
+   "en": "Eating out, I bet?",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#17.3",
+   "en": "Yeah, pretty much.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#17.4",
+   "en": "Do you think about nutritional balance?",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#17.5",
+   "en": "More or less.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#17.6",
+   "en": "You have to eat properly.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#18.0",
+   "en": "Well, I'm off somewhere else.",
+   "status": "edited"
+  },
+  {
+   "id": "SB027C.MSG#18.1",
+   "en": "Okay, take care.",
+   "status": "edited"
+  }
+ ]
+}

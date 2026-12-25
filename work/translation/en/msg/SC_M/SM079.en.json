@@ -1,0 +1,46 @@
+{
+ "file": "SM079.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM079.MSG#0.0",
+   "en": "Hello, Shinjo residence.",
+   "status": "edited"
+  },
+  {
+   "id": "SM079.MSG#0.1",
+   "en": "Oh! Hayato, perfect timing, ne! Actually, August 23rd is Cindy's birthday, ne.",
+   "status": "edited"
+  },
+  {
+   "id": "SM079.MSG#0.2",
+   "en": "Well, congratulations. I'll have to get you a present.",
+   "status": "edited"
+  },
+  {
+   "id": "SM079.MSG#0.3",
+   "en": "Thank you! But the story goes on, ne. For the first time in a long time, Mama and Papa will be there too, so we're having a party. And I want you to come to the party too, Hayato, ne!",
+   "status": "edited"
+  },
+  {
+   "id": "SM079.MSG#0.4",
+   "en": "You mean you want to introduce me to your parents?",
+   "status": "edited"
+  },
+  {
+   "id": "SM079.MSG#0.5",
+   "en": "Yes, of course! If it's OK, please wait in front of the station at ten o'clock on the 23rd. Cindy will definitely come to pick you up, ne!",
+   "status": "edited"
+  },
+  {
+   "id": "SM079.MSG#0.6",
+   "en": "Got it. In front of the station at ten hundred hours.",
+   "status": "edited"
+  },
+  {
+   "id": "SM079.MSG#0.7",
+   "en": "Thank you, Hayato! See you on the 23rd, ne!",
+   "status": "edited"
+  }
+ ]
+}

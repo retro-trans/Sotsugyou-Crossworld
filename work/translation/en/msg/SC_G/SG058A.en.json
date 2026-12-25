@@ -1,0 +1,281 @@
+{
+ "file": "SG058A.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG058A.MSG#0.0",
+   "en": "Oh, Shinjo, hello.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#0.1",
+   "en": "Hey, afternoon.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#0.2",
+   "en": "Shinjo, are you about to have a meal?",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#0.3",
+   "en": "Hmm, I was wondering what to do and ended up here...",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#1.0",
+   "en": "Choju-an... a soba shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#1.1",
+   "en": "This place is actually pretty good.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#1.2",
+   "en": "I've heard that, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#2.0",
+   "en": "When it comes to soba, you can't beat plain hot kake or cold mori. Just broth and noodles, and that's plenty.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#3.0",
+   "en": "I can't eat green onions...",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#3.1",
+   "en": "Don't worry about it. Onions are just a condiment. With soba, the broth and noodles are what count.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#4.0",
+   "en": "R-right?",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#4.1",
+   "en": "It's not that I can't eat onions, but I never put them in when I eat soba.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#5.0",
+   "en": "Megumi is in her school uniform.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#6.0",
+   "en": "Hey, Megumi, mind if I ask a simple question?",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#6.1",
+   "en": "Yes, what is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#6.2",
+   "en": "How many uniforms do you have, Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#6.3",
+   "en": "Uniforms?",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#6.4",
+   "en": "Yep.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#6.5",
+   "en": "Um, just the summer ones?",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#6.6",
+   "en": "Just the summer ones is fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#6.7",
+   "en": "For summer ones only, four.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#6.8",
+   "en": "I figured you'd have about that many.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#6.9",
+   "en": "Yes. I wear my uniform all the time, so without that many they'd get dirty right away...",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#6.10",
+   "en": "You always wear a clean uniform, so I figured you must have several. Sorry, was that a weird question?",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#7.0",
+   "en": "Come to think of it, Megumi, have you eaten? Want to join me?",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#8.0",
+   "en": "I'm sorry, I'm full.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#8.1",
+   "en": "I see. Then let's do it another time.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#8.2",
+   "en": "I'm really sorry. Will you ask me again?",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#8.3",
+   "en": "Of course.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#9.0",
+   "en": "Hee hee, I'll be waiting.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#10.0",
+   "en": "Come to think of it, there's something I've been wondering about...",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#10.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#10.2",
+   "en": "Shinjo, are you eating properly?",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#10.3",
+   "en": "I eat, as long as you don't ask what.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#10.4",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#10.5",
+   "en": "I'm staying with my uncle, and his cooking is terrible. It's a rotation of curry, stew, and fried noodles, I swear.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#10.6",
+   "en": "Oh my...",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#10.7",
+   "en": "Well, it's not like I can't eat it, so it's fine, but I'm sick of it.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#10.8",
+   "en": "...Don't you cook, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#10.9",
+   "en": "I do sometimes. But I hate cleaning up afterward. And I hate leaving a mess for someone else to clean up, too. So I don't cook much.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#10.10",
+   "en": "...Hayato, you should get yourself a wife.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#10.11",
+   "en": "Hmm, Megumi, would you come?",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#10.12",
+   "en": "Wh... what?! B-but, you can't just say that suddenly. I need to prepare myself, and I'd have to talk to my grandfather, and besides, besides...",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#10.13",
+   "en": "Ha ha ha. Just kidding.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#10.14",
+   "en": "...Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#10.15",
+   "en": "Having you as a wife would be too good for a guy like me.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#10.16",
+   "en": "That's not true at all...",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#11.0",
+   "en": "Well, I guess I'll go eat some soba.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#11.1",
+   "en": "Then I'll be going.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#11.2",
+   "en": "Yeah. See you later.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#12.0",
+   "en": "Well, I'm off.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#12.1",
+   "en": "Aren't you going to eat?",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#12.2",
+   "en": "Hmm, not yet.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#12.3",
+   "en": "You really should eat properly.",
+   "status": "edited"
+  },
+  {
+   "id": "SG058A.MSG#12.4",
+   "en": "Yeah, I'll watch it.",
+   "status": "edited"
+  }
+ ]
+}

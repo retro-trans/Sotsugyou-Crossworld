@@ -1,0 +1,306 @@
+{
+ "file": "SC008A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC008A.MSG#0.0",
+   "en": "Good evening, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#0.1",
+   "en": "Hey!",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#1.0",
+   "en": "The shop has a calm atmosphere.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#2.0",
+   "en": "Some high-school guys walking by were saying the waitresses here are cute.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#3.0",
+   "en": "Mixed in with the old regulars, I can see some office ladies, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#3.1",
+   "en": "Well, it's already after five.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#4.0",
+   "en": "The tables are polished clean.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#4.1",
+   "en": "Even the small details are taken care of.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#5.0",
+   "en": "Looking closely, there are repair marks where it was scratched.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#6.0",
+   "en": "Behind the counter, someone who looks like the owner is polishing cups.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#6.1",
+   "en": "Nothing like the big bear who runs our shop.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SC008A.MSG#7.0",
+   "en": "Speaking of counters, I'm reminded of a classic Western scene.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#7.1",
+   "en": "Yep, a shootout over the counter.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#8.0",
+   "en": "The counter is the prime seat for cool guys.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#9.0",
+   "en": "...!",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#9.1",
+   "en": "Did she just eat that cheesecake in one bite?",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#9.2",
+   "en": "I'll just pray it was an optical illusion.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#10.0",
+   "en": "There are already ten empty cake saucers.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#10.1",
+   "en": "Which means the one she just ate makes eleven...",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#11.0",
+   "en": "She's smiling and looking my way.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#11.1",
+   "en": "Maybe I'm doing something Mami finds funny...",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#12.0",
+   "en": "Oh, this place has plenty of mood. A real grown-up atmosphere.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#12.1",
+   "en": "Can you tell?",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#12.2",
+   "en": "Kind of.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#12.3",
+   "en": "Glad to hear it.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#13.0",
+   "en": "Twilight and jazz...",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#13.1",
+   "en": "...What a good combination.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#13.2",
+   "en": "Well, the shop's name is Twilight, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#14.0",
+   "en": "Is it true that the director's daughter is having a secret rendezvous at a warehouse in Honmoku?",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#14.1",
+   "en": "If you want the truth, it'll cost you another 200,000.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#14.2",
+   "en": "You're really taking advantage of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#14.3",
+   "en": "Fine by me. I don't have to tell you anything.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#14.4",
+   "en": "Hmm. It's like some incident I know nothing about is unfolding somewhere I can't see...",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#15.0",
+   "en": "I hear ONO is going to strengthen its racing team.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#15.1",
+   "en": "I see... So that's why Hamada was invited to the Far East branch...",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#15.2",
+   "en": "What are they talking about?",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#16.0",
+   "en": "Enough of that. Eavesdropping isn't my hobby.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#17.0",
+   "en": "It's unusual to see you in a cafe, Mami.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#17.1",
+   "en": "Right? Usually it's the Chinese restaurant or Jurassic Parlor.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#17.2",
+   "en": "So what brought this on?",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#17.3",
+   "en": "Hehe, Mami just wanted to eat a ton of cheesecake.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#17.4",
+   "en": "That's all?",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#17.5",
+   "en": "That's all.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#17.6",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#18.0",
+   "en": "Mami has a favor to ask you, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#19.0",
+   "en": "What is it? Go on, say it.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#19.1",
+   "en": "Actually, Mami...",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#19.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#19.3",
+   "en": "What?! You lost your wallet?!",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#19.4",
+   "en": "Aaah! Don't say it so loud!",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#19.5",
+   "en": "Well, for now, I'll cover the bill here.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#19.6",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#19.7",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#19.8",
+   "en": "Yay!",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#20.0",
+   "en": "So in the end, it took a whole hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#20.1",
+   "en": "Thanks for the treat, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#20.2",
+   "en": "Sure thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#21.0",
+   "en": "Well then, Mami is heading home now.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#21.1",
+   "en": "Okay. Be careful.",
+   "status": "edited"
+  },
+  {
+   "id": "SC008A.MSG#22.0",
+   "en": "Well, I'll head home too.",
+   "status": "edited"
+  }
+ ]
+}

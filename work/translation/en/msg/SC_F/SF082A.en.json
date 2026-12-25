@@ -1,0 +1,391 @@
+{
+ "file": "SF082A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF082A.MSG#0.0",
+   "en": "Hey, if it isn't Nishikawa.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#0.1",
+   "en": "...Get out of my way!",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#1.0",
+   "en": "Ow!",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#2.0",
+   "en": "Hey, what's all this so suddenly... Ah, she's gone.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#3.0",
+   "en": "I wonder if something happened... Hey, Master, did something happen?",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#3.1",
+   "en": "Who knows.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#3.2",
+   "en": "I'm worried about her... Master, do you have any idea where Nishikawa went?",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#3.3",
+   "en": "Hmm, I can't say for sure, but maybe that place...",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#3.4",
+   "en": "Tell me, quick!",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#4.0",
+   "en": "...Huh, where did she go?",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#4.1",
+   "en": "Seriously, she just vanished all of a sudden. Did I say something that rubbed her the wrong way... huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#4.2",
+   "en": "...No doubt about it. A black Trans Am. That's her. Heeey...",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#4.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#4.4",
+   "en": "...She looks kind of lonely. What happened?",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.0",
+   "en": "Hey, I've been looking for you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.2",
+   "en": "You slap me across the cheek, then suddenly disappear... What's going on?",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.4",
+   "en": "Wow, the sea is beautiful here.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.5",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.6",
+   "en": "Do you come here often?",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.7",
+   "en": "...You talk a lot, you know that?",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.8",
+   "en": "Do I?",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.9",
+   "en": "...What do you want?",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.10",
+   "en": "Nothing, you just seemed to be brooding about something...",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.11",
+   "en": "...It's none of your business, is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.12",
+   "en": "If you say that, that's the end of the conversation, isn't it? I might not be much help, but if something's troubling you, even just talking about it would make a big difference, wouldn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.13",
+   "en": "...It's none of your business.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.14",
+   "en": "...That's all you've got again?",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.15",
+   "en": "Whatever... what does it matter?",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.16",
+   "en": "Why not be a little more honest? At this rate, pretty soon there won't be anyone left to worry about you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.17",
+   "en": "Maki...",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.18",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.19",
+   "en": "Maki Nishikawa... that's my name...",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.20",
+   "en": "Maki Nishikawa...",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.21",
+   "en": "I think I told you before, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.22",
+   "en": "...Right, you did.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.23",
+   "en": "...You said just now you'd listen to my troubles, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.24",
+   "en": "Y-yeah. If you're okay with me, that is.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.25",
+   "en": "Then keep me company for a bit.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.26",
+   "en": "Keep you company? Where?",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.27",
+   "en": "...The passenger seat's unlocked. Hurry up.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#5.28",
+   "en": "Y-yeah...",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#6.0",
+   "en": "...Hey, how fast are we going right now?",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#6.1",
+   "en": "Ninety miles.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#6.2",
+   "en": "Ninety miles... one mile is 1.6 kilometers, so... 144 kilometers an hour? H-hey. Slow down a little.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#6.3",
+   "en": "...A guy who says he wants to fly through the sky is scared?",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#6.4",
+   "en": "I-I'm not scared, but, ugh...",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#6.5",
+   "en": "...The servicemen at Blue Label don't cry uncle at this speed, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#6.6",
+   "en": "Of course not. They're pilots, right? The carrier planes they fly go at Mach speeds. Mach 1 is 1,200 kilometers an hour!",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#6.7",
+   "en": "...Don't you want to ride in one of those planes that fly at Mach speeds?",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#6.8",
+   "en": "Ngh!",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#6.9",
+   "en": "...You're a strange guy.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#6.10",
+   "en": "Leave me alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#6.11",
+   "en": "...I like you, just a tiny bit.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#6.12",
+   "en": "I wonder what part of me you like.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#6.13",
+   "en": "The part that's just like my gramps.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#6.14",
+   "en": "Do I seem like an old man?",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#6.15",
+   "en": "It's the vibe, it's similar. And there's something about you I can't bring myself to hate, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#6.16",
+   "en": "What does Maki's gramps do?",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#6.17",
+   "en": "He's a chemist... I think his job is working out the composition of unknown substances. I don't know the details.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#6.18",
+   "en": "Wow, Maki's gramps is amazing.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#6.19",
+   "en": "He's a typical workaholic who neglects his family.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#6.20",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#6.21",
+   "en": "...Look, we're almost at your place.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#7.0",
+   "en": "Well, see you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#7.1",
+   "en": "Hey, by the way, what happened with the consultation?",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#7.2",
+   "en": "...Oh, never mind that now.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#7.3",
+   "en": "What do you mean never mind? You haven't told me anything.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#7.4",
+   "en": "It's already solved. Thanks to you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#7.5",
+   "en": "...I don't know what's going on, but if I was useful, that's all that matters.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#7.6",
+   "en": "Well, I'm off.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#7.7",
+   "en": "Yeah... oh, hey, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#7.8",
+   "en": "...What?",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#7.9",
+   "en": "You should drive a bit more safely. You never know what could happen.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#7.10",
+   "en": "...Heh, you're right. I'll think about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF082A.MSG#8.0",
+   "en": "...Maki Nishikawa... huh.",
+   "status": "edited"
+  }
+ ]
+}

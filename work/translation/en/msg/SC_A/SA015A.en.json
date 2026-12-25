@@ -1,0 +1,311 @@
+{
+ "file": "SA015A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA015A.MSG#0.0",
+   "en": "This late, a seriously shady vibe starts creeping in.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#1.0",
+   "en": "Deep down this street is Blue Label... a place rumored to be packed lately with American soldiers who make the trip all the way from Yokosuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#2.0",
+   "en": "It's a bit of a dangerous place.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#2.1",
+   "en": "Better not stop by while I'm still a student.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#3.0",
+   "en": "A pretty lady is beckoning me over.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#4.0",
+   "en": "It's a narrow, filthy street.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#5.0",
+   "en": "Wouldn't it be pretty filthy to collapse here?",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#5.1",
+   "en": "There's not even a sign anyone has ever cleaned this road.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#6.0",
+   "en": "No point just staring at the road.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#7.0",
+   "en": "The people loitering around here are punks in loud-colored slacks, or ladies in heavy, gaudy makeup, and that's about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#7.1",
+   "en": "Oh, and the soldiers' groupies... the ones who chase them around, I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#8.0",
+   "en": "It smells stale. Like blues or jazz might come drifting out any moment.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#8.1",
+   "en": "And it's \"blooz,\" with a Z sound, not \"bloose.\"",
+   "status": "reviewed"
+  },
+  {
+   "id": "SA015A.MSG#8.2",
+   "en": "But this street is called Blues Alley, after all...",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#9.0",
+   "en": "Huh, isn't that Kiyomi over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#10.0",
+   "en": "Come to think of it, I heard a Seika girl works part-time around here...",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#10.1",
+   "en": "No way. Kiyomi?",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#10.2",
+   "en": "Should I call out to her?",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#11.0",
+   "en": "She's wandering around town in her school uniform at this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#11.1",
+   "en": "Isn't that dangerous, even for her?",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#12.0",
+   "en": "She looks kind of lonely.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#13.0",
+   "en": "Am I just going to stand here watching?",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#14.0",
+   "en": "Hey, boy, you handsome, yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#14.1",
+   "en": "Miss, your intonation is off.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#14.2",
+   "en": "Oh, sorry, me from the north, so my Nihongo little bit bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#14.3",
+   "en": "The north? Like Aomori?",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#14.4",
+   "en": "Farther north, yes!",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#14.5",
+   "en": "Then Hokkaido.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#14.6",
+   "en": "A little more west.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#14.7",
+   "en": "Nakhodka, then.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#14.8",
+   "en": "Wow, big correct, yes!",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#15.0",
+   "en": "You guess where I come from, so you get service, service!",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#15.1",
+   "en": "Sorry, but I'm underage. I can't go into places like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#15.2",
+   "en": "Aww, too bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#15.3",
+   "en": "Too bad for me too.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#15.4",
+   "en": "Come back when you grow up.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#15.5",
+   "en": "What am I, a salmon?",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#16.0",
+   "en": "Is that your girlfriend over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#16.1",
+   "en": "Huh, isn't that Kiyomi over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#17.0",
+   "en": "Come to think of it, I heard a Seika girl works part-time around here...",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#17.1",
+   "en": "Don't tell me that's Kiyomi...",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#17.2",
+   "en": "Should I call out to her?",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#18.0",
+   "en": "Hey! Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#18.1",
+   "en": "Oh, Shinjo...",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#18.2",
+   "en": "What's wrong? You look down.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#18.3",
+   "en": "Do I look that way?",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#18.4",
+   "en": "You do. Want to talk about it?",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#18.5",
+   "en": "Shinjo...",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#19.0",
+   "en": "Truth is, my dad isn't doing well. I'm kind of worried...",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#19.1",
+   "en": "So you couldn't settle down and ended up out here.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#19.2",
+   "en": "I guess that's about it...",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#19.3",
+   "en": "You should head home for now. Wandering around here won't solve anything.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#19.4",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#19.5",
+   "en": "Stay by your dad's side while he's still doing okay. If something happens and you're not there, he'd be in trouble too.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#19.6",
+   "en": "You're right... You're right, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#20.0",
+   "en": "Thanks, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#20.1",
+   "en": "I didn't do anything to be thanked for.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#20.2",
+   "en": "No, you did.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#21.0",
+   "en": "Oh, there's the smile. Kiyomi's cuter when she's smiling.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#21.1",
+   "en": "You idiot.",
+   "status": "edited"
+  },
+  {
+   "id": "SA015A.MSG#22.0",
+   "en": "Okay, I'm off. Get home soon, Kiyomi.",
+   "status": "edited"
+  }
+ ]
+}

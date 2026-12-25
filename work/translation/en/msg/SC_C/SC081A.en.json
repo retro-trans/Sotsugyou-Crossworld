@@ -1,0 +1,196 @@
+{
+ "file": "SC081A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC081A.MSG#0.0",
+   "en": "Hey, hey, did you throw this paper airplane?",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#0.1",
+   "en": "Yeah, that was me. Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#0.2",
+   "en": "It flies really far, this thing!",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#0.3",
+   "en": "It ought to. I built it to fly. By the way, where did you pick it up?",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#0.4",
+   "en": "If I tell you, will you give this paper airplane to Mami?",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#0.5",
+   "en": "Sure, sure. So tell me, would you?",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#0.6",
+   "en": "Okay, so...",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#0.7",
+   "en": "Uh-huh, uh-huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#0.8",
+   "en": "Sorry! I forgot!",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#0.9",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#0.10",
+   "en": "Are you maybe mad?",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#0.11",
+   "en": "............A little.",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#0.12",
+   "en": "Aww! Don't be mad!",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#0.13",
+   "en": "Oh, come on, I won't be mad. Can't you at least remember roughly where you picked it up?",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#0.14",
+   "en": "Um, over there somewhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#0.15",
+   "en": "I can't really tell...",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#0.16",
+   "en": "Hey. I told you properly, so give it to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#0.17",
+   "en": "...Oh well. It's yours.",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#0.18",
+   "en": "Lucky! This thing flies super well, right? Mami really wanted one!",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#0.19",
+   "en": "But one you make yourself flies even better.",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#0.20",
+   "en": "Really? Really, really?",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#0.21",
+   "en": "Yeah, really. A paper airplane made with the wish to fly in the sky flies well.",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#0.22",
+   "en": "Will you teach Mami how to make one?",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#0.23",
+   "en": "Sure. I've still got paper, so come over here.",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#0.24",
+   "en": "Yaaay!",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#1.0",
+   "en": "It flew! Awesome! Mami is so moved!",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#1.1",
+   "en": "See? Told you.",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#1.2",
+   "en": "You're right. ...Um",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#1.3",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#1.4",
+   "en": "Come to think of it, Mami hasn't asked your name yet. Ahaha!",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#1.5",
+   "en": "Right. My name is Hayato Shinjo. What's your name, Mami-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#1.6",
+   "en": "Mami is Mami!",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#1.7",
+   "en": "Hahaha, can't argue with that.",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#1.8",
+   "en": "Ahahaha!",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#1.9",
+   "en": "Well, I'd better get going. I have to put together the flight data on this paper airplane.",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#2.0",
+   "en": "Now, what should I do?",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#2.1",
+   "en": "First, let's try talking with Unc.",
+   "status": "edited"
+  },
+  {
+   "id": "SC081A.MSG#2.2",
+   "en": "At this time of day, Unc should be at the shop.",
+   "status": "edited"
+  }
+ ]
+}

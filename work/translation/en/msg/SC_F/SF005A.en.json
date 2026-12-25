@@ -1,0 +1,216 @@
+{
+ "file": "SF005A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF005A.MSG#0.0",
+   "en": "The Bay Bridge at night... Not a place to come alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#0.1",
+   "en": "...Hey, isn't that car parked over there Nishikawa's?",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#0.2",
+   "en": "...There's nobody in the Trans Am.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#0.3",
+   "en": "...Which means she might be somewhere nearby.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#0.4",
+   "en": "...What should I do? Should I look for Nishikawa?",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#1.0",
+   "en": "Look for her... but shouting her name at the top of my lungs would be awkward.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#1.1",
+   "en": "Anyway, I'll wander around the area.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#2.0",
+   "en": "...Seriously, everywhere I look there are couples.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#3.0",
+   "en": "Should I check inside the cars parked along the road?",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#3.1",
+   "en": "...But there'd be nothing but couples in the cars, and Nishikawa isn't the type to sit in some guy's passenger seat.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#4.0",
+   "en": "...Right. There's no point in searching.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#4.1",
+   "en": "Go somewhere else, or head home... Either way, no reason to hang around here.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#5.0",
+   "en": "Nishikawa's not here...",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#5.1",
+   "en": "That Trans Am is definitely Nishikawa's. I don't think she's the type to leave her car and wander off, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#5.2",
+   "en": "Hey, who's that over there...?",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#5.3",
+   "en": "...There she is. It's Nishikawa.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#5.4",
+   "en": "She's gazing at the sea alone... What should I do, should I call out to her?",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#6.0",
+   "en": "Hey, if it isn't Nishikawa.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#7.0",
+   "en": "...Do you need something?",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#8.0",
+   "en": "What are you doing in a place like this at this hour?",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#8.1",
+   "en": "...What are you doing, for that matter?",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#8.2",
+   "en": "Ha ha, I can't say anything about anyone else, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#8.3",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#9.0",
+   "en": "Did something happen?",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#9.1",
+   "en": "...It's got nothing to do with you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#9.2",
+   "en": "True, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#9.3",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#9.4",
+   "en": "Nishikawa really does have to be curt with me, huh... Oh, did that make you mad? Sorry, sorry... Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#9.5",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#9.6",
+   "en": "What's really wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#9.7",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#9.8",
+   "en": "You look totally down.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#9.9",
+   "en": "...Leave me alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#9.10",
+   "en": "...I see. Then...",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#9.11",
+   "en": "...Wait.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#9.12",
+   "en": "Hm? What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#9.13",
+   "en": "...Never mind.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#9.14",
+   "en": "If anything happens, don't hesitate to tell me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#9.15",
+   "en": "It's nothing... Go home.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#9.16",
+   "en": "...Yeah. See you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#9.17",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SF005A.MSG#10.0",
+   "en": "...Right. She seems to be thinking about something, so maybe it's better to leave her alone.",
+   "status": "edited"
+  }
+ ]
+}

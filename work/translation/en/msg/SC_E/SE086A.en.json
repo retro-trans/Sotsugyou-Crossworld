@@ -1,0 +1,161 @@
+{
+ "file": "SE086A.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE086A.MSG#0.0",
+   "en": "Good afternoon, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#0.1",
+   "en": "Hey, Maina. If you come over here, you'll get dirty.",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#0.2",
+   "en": "Actually, there's something I wanted to talk to you about.",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#1.0",
+   "en": "Sorry, I'm busy right now.",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#2.0",
+   "en": "I see... Then I'll be going.",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#3.0",
+   "en": "What is it? Go ahead and tell me.",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#3.1",
+   "en": "Actually...",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#4.0",
+   "en": "What?! What do you mean by that?",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#4.1",
+   "en": "Please look at this part of the blueprint.",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#4.2",
+   "en": "Where?",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#4.3",
+   "en": "Right here. Doesn't the force balance between the base of the burner and the wires supporting the balloon look off?",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#4.4",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#4.5",
+   "en": "If it stays like this, the burner's flame will hit the balloon directly.",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#4.6",
+   "en": "Oh, you're right. Weird, it should meet the standards.",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#4.7",
+   "en": "Since we're at it, I think we should revise the blueprint. What do you think?",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#4.8",
+   "en": "You'll help me?",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#4.9",
+   "en": "Yes! Actually, I made a new blueprint.",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#4.10",
+   "en": "Didn't you think I might turn down a blueprint revision?",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#4.11",
+   "en": "I didn't.",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#4.12",
+   "en": "Why not?",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#4.13",
+   "en": "Because you're someone who's honest about his dreams. And this hot-air balloon is the crystallization of your dream of wanting to fly, and Kamijo's dream. You'd never turn down the best way to get it flying.",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#4.14",
+   "en": "Heh, looks like you've seen right through me.",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#4.15",
+   "en": "I'm not seeing through you. You're showing me.",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#4.16",
+   "en": "I'm showing you?",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#4.17",
+   "en": "Yes. That's why I want to help too. If it's not an inconvenience, that is...",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#4.18",
+   "en": "Inconvenience? Not at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#4.19",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#4.20",
+   "en": "Count on you from here on too. If you notice anything I've missed, tell me.",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#4.21",
+   "en": "Yes!",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#5.0",
+   "en": "I never expected Maina to help out like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SE086A.MSG#5.1",
+   "en": "Well, I'd better work hard for Maina's share too, since she went home ahead of me.",
+   "status": "edited"
+  }
+ ]
+}

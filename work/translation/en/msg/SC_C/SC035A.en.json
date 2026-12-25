@@ -1,0 +1,441 @@
+{
+ "file": "SC035A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC035A.MSG#0.0",
+   "en": "It feels good when you have a clear view.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#0.1",
+   "en": "Overflowing light, a sea reflecting the blue sky, and a gentle breeze",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#0.2",
+   "en": "Seeking a moment's cool at the Bay Bridge in summer",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#0.3",
+   "en": "...Yeah, that might be a bit lame... of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#0.4",
+   "en": "What's not okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#1.0",
+   "en": "What a huge bridge...",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#1.1",
+   "en": "It really is huge, isn't it? If this were all wafers, how many years' worth would it be?",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#1.2",
+   "en": "............Don't ask me.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#1.3",
+   "en": "I wasn't asking you, Shin-chan!",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#2.0",
+   "en": "With a view like this, it makes a perfectly good tourist route.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#2.1",
+   "en": "It already is one.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#2.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#2.3",
+   "en": "Because Mami used to work as a guide part-time!",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#2.4",
+   "en": "Mami as a guide, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#2.5",
+   "en": "Then maybe I'll ask you to be my guide.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#2.6",
+   "en": "Too bad! She's off today!",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#2.7",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#2.8",
+   "en": "Because I'm in my uniform today, I can't do my part-time job!",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#2.9",
+   "en": "I see. \"Part-time jobs are prohibited by school rules,\" huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#2.10",
+   "en": "Ding-dong! Bingo.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#3.0",
+   "en": "What's that round thing?",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#3.1",
+   "en": "The observation room!",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#3.2",
+   "en": "So people look down on the world from there for fun.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#3.3",
+   "en": "That's the \"Hahaha, you foolish peasants\" thing, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#3.4",
+   "en": "That's not my thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#3.5",
+   "en": "It's not Mami's thing either!",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#4.0",
+   "en": "The scent of the sea has a peculiar poison. Its sweet fragrance numbs a man's nerves and lures him down to the bottom of the dark sea.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#5.0",
+   "en": "There's a big ship caked in red rust.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#5.1",
+   "en": "What country's ship is it, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#5.2",
+   "en": "The company mark on the stern says ONO.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#5.3",
+   "en": "ONO... A multinational with its Far East branch in Landmark Tower.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#5.4",
+   "en": "Wasn't it the main sponsor of the balloon festival...",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#6.0",
+   "en": "Tugboats keep coming and going.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#6.1",
+   "en": "It's a sight that leaves a strong impression of Yokohama as a port city.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#7.0",
+   "en": "A scorching sun shining in the blue sky...",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#7.1",
+   "en": "It's over 30 degrees again today.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#7.2",
+   "en": "When it's this hot, Mami's gonna melt. Mmmm...",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#7.3",
+   "en": "Hey now, if you melt in a place like this, you'll fall into the sea.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#8.0",
+   "en": "Is something flying?",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#8.1",
+   "en": "A Harpoon anti-ship missile.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#8.2",
+   "en": "Honestly, Shin-chan, you're always joking around.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#9.0",
+   "en": "What if I'm not?",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#9.1",
+   "en": "There's no way it's real!",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#10.0",
+   "en": "By the way, Shin-chan...",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#10.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#10.2",
+   "en": "By the way, what's a harp-oon?",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#10.3",
+   "en": "...............................",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#10.4",
+   "en": "Was she getting mad without even knowing what it means?",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#11.0",
+   "en": "Just staring at the sky is boring.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#11.1",
+   "en": "That's not true.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#11.2",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#11.3",
+   "en": "The sky you see from here is different from every other sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#11.4",
+   "en": "What do you mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#11.5",
+   "en": "I mean the sky is wider.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#11.6",
+   "en": "I don't really get it, but I do get that you love the sky, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#12.0",
+   "en": "Her hair, pinned up on both sides, sways in the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#12.1",
+   "en": "The green uniform is easy on the eyes.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#12.2",
+   "en": "Yeah. Green really is the best color.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#12.3",
+   "en": "Come to think of it, why is she here, of all places?",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#13.0",
+   "en": "Compared to the standard uniform, the much shorter skirt strengthens Mami's active image.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#13.1",
+   "en": "It matches her hairstyle and vibe, too. It looks really good.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#14.0",
+   "en": "What's wrong, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#14.1",
+   "en": "It's really hot again today.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#14.2",
+   "en": "Saying that makes Mami turn into a puddle!",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#14.3",
+   "en": "Got it. For now, I'll refrain from saying it here.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#15.0",
+   "en": "Why are you here, of all places?",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#15.1",
+   "en": "Scouting a date course! I'm looking for a spot where we can soak in a romantic mood.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#15.2",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#15.3",
+   "en": "Doesn't this Bay Bridge look like a giant harp?",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#15.4",
+   "en": "Well, it's a suspension bridge.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#15.5",
+   "en": "Honestly. You have no romance in you!",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#16.0",
+   "en": "What are you up to, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#16.1",
+   "en": "I came to feel the wind, the sea, and the sun, and to talk with the clouds.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#16.2",
+   "en": "Nooo, Shin-chan's broken!",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#16.3",
+   "en": "What's that supposed to mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#16.4",
+   "en": "Ha ha ha!",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#17.0",
+   "en": "At night this Bay Bridge is all lit up, and it's really pretty!",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#17.1",
+   "en": "Oh? Next time I should definitely visit at night.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#17.2",
+   "en": "If you're in Yokohama, you should see it at least once.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#18.0",
+   "en": "Well, I've got somewhere to be.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#19.0",
+   "en": "Whoa! Since when have you been there?!",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#19.1",
+   "en": "\"Whoa\" like a fish?",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#19.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#19.3",
+   "en": "...Since when have you been here?",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#19.4",
+   "en": "Um, since around \"Overflowing light...\"",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#19.5",
+   "en": "...Noooo.",
+   "status": "edited"
+  },
+  {
+   "id": "SC035A.MSG#19.6",
+   "en": "You see...",
+   "status": "edited"
+  }
+ ]
+}

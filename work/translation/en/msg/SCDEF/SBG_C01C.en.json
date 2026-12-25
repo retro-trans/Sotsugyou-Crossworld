@@ -1,0 +1,91 @@
+{
+ "file": "SBG_C01C.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_C01C.MSG#0.0",
+   "en": "This place is a bit too classy. My clothes don't match it.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C01C.MSG#1.0",
+   "en": "Hey, hey, is this okay? Walking into a place like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C01C.MSG#2.0",
+   "en": "I can't relax. This might be a little too high-class for the likes of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C01C.MSG#3.0",
+   "en": "Ooh, so this is the rotating table. Isn't this where, a couple of years ago, some chick with a fan danced like crazy?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C01C.MSG#4.0",
+   "en": "Maybe talks that decided Japan's fate happened on this table. Passing a contract around to the person sitting on the other side and all that.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C01C.MSG#5.0",
+   "en": "Whoa, that looks so good. Fried meat with a straw mushroom sauce poured over it.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C01C.MSG#6.0",
+   "en": "Oh, so that's the famous shark fin. It looks kind of gooey.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C01C.MSG#7.0",
+   "en": "Wow! Now there's a dish like a painting being served. A giant phoenix spreading its wings right on the plate. Chinese cuisine really is something, 4,000 years of history isn't for nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C01C.MSG#8.0",
+   "en": "Right now I've got almost no money. Honestly, it's one lonely Soseki bill. And yet the food here looks so delicious! And so expensive!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C01C.MSG#9.0",
+   "en": "If the menu doesn't list prices, that means people who care about that kind of thing don't come to this restaurant.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C01C.MSG#10.0",
+   "en": "Excuse me, this menu doesn't have any prices.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C01C.MSG#10.1",
+   "en": "Yes. If you tell us your budget, we'd be happy to prepare a menu for you.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C01C.MSG#10.2",
+   "en": "Then, 1,000 yen.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C01C.MSG#10.3",
+   "en": "Understood. In that case, the jasmine tea we've already served will exactly cover your budget.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C01C.MSG#10.4",
+   "en": "Whaaat?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C01C.MSG#11.0",
+   "en": "Forget it. I'd better take my time savoring this jasmine tea.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_C01C.MSG#12.0",
+   "en": "Let's get out of here quick. This isn't a place for me.",
+   "status": "edited"
+  }
+ ]
+}

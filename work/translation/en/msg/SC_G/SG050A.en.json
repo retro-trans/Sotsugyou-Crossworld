@@ -1,0 +1,151 @@
+{
+ "file": "SG050A.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG050A.MSG#0.0",
+   "en": "...Well, what should I do now?",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#0.1",
+   "en": "...Oh, Shinjo!",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#0.2",
+   "en": "Huh, that voice...?",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#1.0",
+   "en": "Hey, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#1.1",
+   "en": "Hello, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#2.0",
+   "en": "Delicious smells are coming from the stalls all over the place.",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#2.1",
+   "en": "They really do smell wonderful...",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#3.0",
+   "en": "Hey, Megumi, what's that?",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#3.1",
+   "en": "Oh, takoyaki. Would you like one?",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#3.2",
+   "en": "Yeah. Don't mind if I do... wow, that's good.",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#3.3",
+   "en": "Yes. This takoyaki stand has a great reputation. It's run by a girl with a Kansai accent and a really spirited, easygoing way about her.",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#3.4",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#4.0",
+   "en": "Megumi, do you like takoyaki?",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#4.1",
+   "en": "Yes. What about you, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#4.2",
+   "en": "I love it.",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#4.3",
+   "en": "Then would you like another one?",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#4.4",
+   "en": "Oh, can I? Then I'll take you up on that... ow, hot!",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#4.5",
+   "en": "Hee hee.",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#5.0",
+   "en": "Is everything okay at home today?",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#5.1",
+   "en": "Yes. For now.",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#5.2",
+   "en": "You're pretty busy, Megumi. Even if I wanted to invite you somewhere, I never get the chance.",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#5.3",
+   "en": "...I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#5.4",
+   "en": "No, I don't mean it like that. But if I did invite you, would you say yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#5.5",
+   "en": "Yes, of course.",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#5.6",
+   "en": "Great. Then I'll aim for a time when you're free.",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#5.7",
+   "en": "Hee hee, that sounds good.",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#6.0",
+   "en": "Well, I really should be getting back.",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#6.1",
+   "en": "I see. Then I guess I'll head home, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SG050A.MSG#6.2",
+   "en": "Goodbye, Shinjo.",
+   "status": "edited"
+  }
+ ]
+}

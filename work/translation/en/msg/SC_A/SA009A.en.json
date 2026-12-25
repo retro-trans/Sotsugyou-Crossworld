@@ -1,0 +1,501 @@
+{
+ "file": "SA009A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA009A.MSG#0.0",
+   "en": "Hey, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#0.1",
+   "en": "Oh?",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#0.2",
+   "en": "What's with that look?",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#0.3",
+   "en": "It's just rare to see you in a school uniform, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#0.4",
+   "en": "Is it a problem if I wear one?",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#0.5",
+   "en": "I didn't say that.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#1.0",
+   "en": "Repair parts are lined up.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#1.1",
+   "en": "Honestly, I can't tell what any of these parts are for.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#1.2",
+   "en": "Bikes have so many parts, after all...",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#2.0",
+   "en": "Motorcycle oil, motorcycle brake fluid...",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#2.1",
+   "en": "A specialty shop really is different.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#2.2",
+   "en": "Everything here is for bikes.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#3.0",
+   "en": "Looking closely, there's a helmet at the back of the shelf.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#3.1",
+   "en": "Kiyomi's, maybe?",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#3.2",
+   "en": "...Better not touch it.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#3.3",
+   "en": "If I mess with it carelessly, I'll get yelled at.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#4.0",
+   "en": "It's pitch black with oil stains.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#5.0",
+   "en": "There are small holes here and there.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#5.1",
+   "en": "Apparently they were drilled to attach stands.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#5.2",
+   "en": "They got creative to hold the bikes steady.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#6.0",
+   "en": "It's dirty, but there isn't a scrap of trash lying around.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#6.1",
+   "en": "A workspace really ought to be kept tidy.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#7.0",
+   "en": "Whoa, an American-made wrench.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#7.1",
+   "en": "When it comes to tools, American-made is the way to go.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#7.2",
+   "en": "Where did that come from all of a sudden?",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#8.0",
+   "en": "This pressure gauge is German-made.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#8.1",
+   "en": "A pressure gauge measures tire pressure.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#8.2",
+   "en": "For precision instruments, German-made is the way to go.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#9.0",
+   "en": "What are you looking around for?",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#9.1",
+   "en": "Tools.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#9.2",
+   "en": "You're a weird one.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#9.3",
+   "en": "I just thought, these are some good tools.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#9.4",
+   "en": "Of course. A skilled craftsman uses good tools.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#9.5",
+   "en": "Agreed.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#10.0",
+   "en": "Where's the bike Kiyomi rides around on, I wonder?",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#10.1",
+   "en": "All that's lined up in front are scooters...",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#11.0",
+   "en": "Don't you sell big bikes?",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#11.1",
+   "en": "We don't stock anything nobody's ordered.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#11.2",
+   "en": "What about scooters?",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#11.3",
+   "en": "Those sell without us doing anything, so we keep them around. And you don't have to tinker with them.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#11.4",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#11.5",
+   "en": "We don't sell to customers who can't even take care of their own machine.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#11.6",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#11.7",
+   "en": "Unless it's really necessary, I don't want the craftsmen to have to bail people out.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#11.8",
+   "en": "Isn't that bad for business?",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#11.9",
+   "en": "We don't sell bikes. We sell skill.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#11.10",
+   "en": "Sounds like they have a firm policy.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#12.0",
+   "en": "No point looking for what isn't here. It's a waste of time.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#13.0",
+   "en": "She looks kind of sleepy.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#13.1",
+   "en": "Maybe she just woke up.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#14.0",
+   "en": "Kiyomi is looking this way in her sailor uniform.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#14.1",
+   "en": "Looking closely, the scarf at her chest is missing.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#14.2",
+   "en": "And so is the chest plate.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#15.0",
+   "en": "Something wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#15.1",
+   "en": "Nothing... I was just thinking you look cute, as always.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#16.0",
+   "en": "Cut it out. You're making me blush...",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#16.1",
+   "en": "Kiyomi...",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#17.0",
+   "en": "Just kidding. As if I'd get serious with you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#17.1",
+   "en": "Damn it. For a second, my heart actually skipped.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#17.2",
+   "en": "Idiot.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#18.0",
+   "en": "So, what do you want today?",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#18.1",
+   "en": "Do I need a reason to come here?",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#18.2",
+   "en": "Of course you do. This is a bike shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#18.3",
+   "en": "I'm not here for the shop. I came to see you, Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#18.4",
+   "en": "I'm not free enough to put up with your nonsense.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#18.5",
+   "en": "Ugh...",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#18.6",
+   "en": "Did you seriously come here just to goof around?",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#19.0",
+   "en": "Come to think of it, don't you ever go on long-distance tours, Kiyomi?",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#19.1",
+   "en": "Already did.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#19.2",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#19.3",
+   "en": "A week in Hokkaido this summer.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#19.4",
+   "en": "Wow, that must have felt amazing.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#19.5",
+   "en": "Yeah, it was the best. If only that hadn't happened on the way back.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#19.6",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#19.7",
+   "en": "Some idiot's paper airplane stuck to my visor...",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#19.8",
+   "en": "...My bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#19.9",
+   "en": "Are you sorry?",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#20.0",
+   "en": "I am, I am. I haven't thrown any near main roads since then...",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#21.0",
+   "en": "Then I'll forgive you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#22.0",
+   "en": "Not a chance.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#23.0",
+   "en": "Guys like you cause traffic accidents!",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#23.1",
+   "en": "What did you say?!",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#23.2",
+   "en": "Get out, now!",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#24.0",
+   "en": "Damn, she's quick to pick a fight.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#25.0",
+   "en": "I'll go somewhere else until Kiyomi cools down.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#26.0",
+   "en": "Mind if I ask something?",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#26.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#26.2",
+   "en": "Why aren't you wearing the chest plate?",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#26.3",
+   "en": "It's a pain.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#26.4",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#26.5",
+   "en": "What's with that look?",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#27.0",
+   "en": "If you're done, go home.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#27.1",
+   "en": "I'm heading out soon.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#27.2",
+   "en": "Go right ahead. Suit yourself.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#28.0",
+   "en": "I can't leave the house empty with you here!",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#28.1",
+   "en": "Good point.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#28.2",
+   "en": "Then get out already!",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#29.0",
+   "en": "Okay, I'll come back another time.",
+   "status": "edited"
+  },
+  {
+   "id": "SA009A.MSG#29.1",
+   "en": "Don't bother!",
+   "status": "edited"
+  }
+ ]
+}

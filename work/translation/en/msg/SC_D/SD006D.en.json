@@ -1,0 +1,236 @@
+{
+ "file": "SD006D.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD006D.MSG#0.0",
+   "en": "Yurika is here, in her street clothes.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#0.1",
+   "en": "She's munching away happily on some takoyaki.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#0.2",
+   "en": "Maybe I shouldn't get in the way of her break?",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#1.0",
+   "en": "Besides Yurika, there's only the guy at the food stall and a few shoppers.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#1.1",
+   "en": "I've got no business with the old guy or the shoppers.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#1.2",
+   "en": "If I keep looking around like this, they'll think I'm some kind of weirdo.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#2.0",
+   "en": "What are you looking around for?",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#2.1",
+   "en": "Ah, I guess I do look weird.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#3.0",
+   "en": "That soft summer sweater really suits you.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#3.1",
+   "en": "She seems to be having fun.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#4.0",
+   "en": "Well, she always seems to be having fun.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#5.0",
+   "en": "What's wrong, Hayato? Is there something funny about Yurika?",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#5.1",
+   "en": "No, nothing like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#6.0",
+   "en": "Why is she so happy, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#6.1",
+   "en": "Maybe she's at that age where it's \"food over flowers\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#7.0",
+   "en": "Why the serious face?",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#7.1",
+   "en": "Really? I didn't mean to.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#8.0",
+   "en": "I should save the deep thinking for when I'm alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#9.0",
+   "en": "Don't you have to help at the shop today?",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#9.1",
+   "en": "Hee hee, they told me to go take a little break.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#9.2",
+   "en": "Well, Yurika is a hard worker.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#9.3",
+   "en": "Wow! Hayato, how did you know Yurika's a hard worker?",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#9.4",
+   "en": "I can tell anything about Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#9.5",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#9.6",
+   "en": "As long as Yurika's thinking the same thing I am.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#9.7",
+   "en": "Then that doesn't count at all!",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#9.8",
+   "en": "Ha ha ha.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#9.9",
+   "en": "But... I'd like it if we could get there.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#10.0",
+   "en": "You seem happy about something today.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#10.1",
+   "en": "Can you tell?",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#10.2",
+   "en": "Oh, I can tell. I can totally tell, you bet.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#10.3",
+   "en": "Heh, you sound kind of hyped up too, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#10.4",
+   "en": "It's because Yurika's so full of energy. It makes me happy too.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#10.5",
+   "en": "Honestly, you're such a smooth talker. I'm not falling for it, so there!",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#10.6",
+   "en": "Whoa, her guard is surprisingly tough.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#10.7",
+   "en": "Except with you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#10.8",
+   "en": "That was a loaded line...",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#11.0",
+   "en": "The reason Yurika looks so happy right now is that she ate something yummy.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#11.1",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#11.2",
+   "en": "It's definitely not because she ran into you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#11.3",
+   "en": "Huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#11.4",
+   "en": "Okay, see you later, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#11.5",
+   "en": "Huh, you're leaving already?",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#11.6",
+   "en": "It's my one break. I have to make good use of it.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#12.0",
+   "en": "I shouldn't get in the way of her break.",
+   "status": "edited"
+  },
+  {
+   "id": "SD006D.MSG#13.0",
+   "en": "All right, let's go somewhere else.",
+   "status": "edited"
+  }
+ ]
+}

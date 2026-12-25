@@ -1,0 +1,151 @@
+{
+ "file": "SA089A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA089A.MSG#0.0",
+   "en": "Hello, Fieldscape.",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#0.1",
+   "en": "Hello, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#0.2",
+   "en": "That voice is Kiyomi, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#0.3",
+   "en": "Busted already?",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#0.4",
+   "en": "\"Busted already?\" Come on. What's going on?",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#0.5",
+   "en": "Actually, it's about Sunday the 18th.",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#0.6",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#0.7",
+   "en": "Are you free?",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#0.8",
+   "en": "What's this? Out of nowhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#0.9",
+   "en": "Never mind that, are you free on the 18th or not?",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#0.10",
+   "en": "Hold on a sec, let me check my schedule.",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#1.0",
+   "en": "Sorry, I'm busy that day.",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#1.1",
+   "en": "Oh, okay.",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#1.2",
+   "en": "What's it about?",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#1.3",
+   "en": "If you're busy, it doesn't matter. Later.",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#1.4",
+   "en": "*Click!*",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#1.5",
+   "en": "...What was that about, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#2.0",
+   "en": "It's okay. I've got no plans that day.",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#2.1",
+   "en": "Okay, then come to my place at ten.",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#2.2",
+   "en": "Are you going to treat me to a home-cooked meal or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#2.3",
+   "en": "Idiot, it's nothing like that. Just come at ten on the 18th, that's all.",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#2.4",
+   "en": "Got it. So it's a date.",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#2.5",
+   "en": "Dunno, idiot.",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#2.6",
+   "en": "If we're meeting at your place, I can't really be late.",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#2.7",
+   "en": "So you won't be late, I'll call you that morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#2.8",
+   "en": "A morning call?",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#2.9",
+   "en": "...It's just an alarm clock.",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#2.10",
+   "en": "*Click!*",
+   "status": "edited"
+  },
+  {
+   "id": "SA089A.MSG#2.11",
+   "en": "Kiyomi was embarrassed, wasn't she...",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,466 @@
+{
+ "file": "SM029.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM029.MSG#0.0",
+   "en": "Well, well, what do you want, Japanese?",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#0.1",
+   "en": "Geez, there's that jerk.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#0.2",
+   "en": "Maki's not here. Too bad, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#1.0",
+   "en": "As usual, the place is packed with American soldiers.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#2.0",
+   "en": "... And right in front of me, Fred Verhoeven.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#3.0",
+   "en": "Man, he's huge. Guess that's what a meat-eating people looks like.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#3.1",
+   "en": "I'm not big, you're small, Japanese.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#4.0",
+   "en": "But why do Americans all chew gum, every last one of them?",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#5.0",
+   "en": "Hey, Japanese. There's no place for you here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#5.1",
+   "en": "Is that so? Is this your place?",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#5.2",
+   "en": "It's where me and my buddies hang out. And you're not my buddy. Get it, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#5.3",
+   "en": "... It really is like some movie.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#5.4",
+   "en": "What's that? Did you say something, Japanese?",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#6.0",
+   "en": "Kids better go home early or Mama will scold you. Ha ha ha!",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#7.0",
+   "en": "Hey, the Japanese boy is leaving!",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#7.1",
+   "en": "Yeah. I'm leaving. No point if Nishikawa's not here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#7.2",
+   "en": "Heh, even if Maki were here, it'd be pointless.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#7.3",
+   "en": "Keep dreaming...",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#8.0",
+   "en": "... You came again, Japanese.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#8.1",
+   "en": "Yeah. I came again, American.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#9.0",
+   "en": "This place is always doing great business. They must be raking it in...",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#10.0",
+   "en": "The American soldiers seem to be getting used to me, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#10.1",
+   "en": "... Except for the one exception right in front of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#11.0",
+   "en": "Whenever I come in, he spots me right away and comes over. Maybe he wants to be my friend?",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#11.1",
+   "en": "Me? With you? Ha ha ha! That's a hell of a joke, Japanese!",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#12.0",
+   "en": "... If at all possible, I'd rather not look at a sweaty guy's face...",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#12.1",
+   "en": "I don't want to deal with a Japanese monkey either.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#12.2",
+   "en": "Then don't come over here. Please.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#13.0",
+   "en": "You're really persistent, you know that? Maki doesn't give a damn about you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#13.1",
+   "en": "Is that so? We're actually pretty close, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#13.2",
+   "en": "Heh, Maki tells me she's troubled by a persistent guy.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#13.3",
+   "en": "Heh, Nishikawa tells me she's troubled by a lecherous Yankee hitting on her.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#13.4",
+   "en": "... Hmph, you never run out of lip, Japanese.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#14.0",
+   "en": "But don't you guys come here every night? Are soldiers really that free?",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#14.1",
+   "en": "No, no, we've got more to do than lazy students.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#15.0",
+   "en": "See ya, Japanese. Don't come back!",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#15.1",
+   "en": "See ya, soldier boy. I'll be back!",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#16.0",
+   "en": "Hey, Maki... Oh, it's just the Japanese guy.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#16.1",
+   "en": "Hey, soldier boy.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#17.0",
+   "en": "Oh, there's a new band?",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#18.0",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#18.1",
+   "en": "Too bad, Maki's not here. She says she doesn't want to see you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#18.2",
+   "en": "Yeah, yeah, thanks a lot.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#19.0",
+   "en": "You seem kind of irritated, Fred.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#19.1",
+   "en": "... It's because you're right in front of me, Japanese.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#19.2",
+   "en": "Oh yeah? Then go somewhere else. I won't stop you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#19.3",
+   "en": "I want to be here. You go somewhere else.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#20.0",
+   "en": "The soldier looks really dissatisfied. He's got a scary look on his face.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#21.0",
+   "en": "What's wrong, soldier boy? Why the scary face?",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#21.1",
+   "en": "... I told you to stay away from Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#21.2",
+   "en": "What, you're still saying that?",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#21.3",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#21.4",
+   "en": "You and I are on equal footing. Let Maki decide which of us she chooses. Right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#21.5",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#21.6",
+   "en": "Maki isn't mine, and she isn't yours. In the first place, Maki isn't an object. She decides about herself. Isn't that the kind of girl Maki is?",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#21.7",
+   "en": "... Shit.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#21.8",
+   "en": "Well, let's both do our best.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#22.0",
+   "en": "... Want a drink, Japanese?",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#22.1",
+   "en": "I'll pass.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#23.0",
+   "en": "Well, I'm heading home.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#23.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#24.0",
+   "en": "Hey, Japanese, glad you came!",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#24.1",
+   "en": "W-what? That's creepy.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#24.2",
+   "en": "Well, we've had our differences, but let's let bygones be bygones and be friends.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#24.3",
+   "en": "... Geez.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#25.0",
+   "en": "It's the same lively place as always.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#25.1",
+   "en": "... Yeah, same as always.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#26.0",
+   "en": "Ever since that chicken race, he's been acting all chummy like he did a complete one-eighty.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#26.1",
+   "en": "I like you, Japanese. You took my challenge head-on and you won. When you lose that spectacularly, it actually feels good!",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#26.2",
+   "en": "... What a simple guy.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#27.0",
+   "en": "Well, it's way better than being glared at with a scary face.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#28.0",
+   "en": "So, Japanese, are you doing well with Maki since then?",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#28.1",
+   "en": "Since when?",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#28.2",
+   "en": "Since the last time you came here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#28.3",
+   "en": "Yeah. We're doing well enough.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#28.4",
+   "en": "So how far have you two gotten?",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#28.5",
+   "en": "...It's a bit complicated, so I can't answer that.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#28.6",
+   "en": "Ha ha ha! Be happy with her, then!",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#29.0",
+   "en": "Come to think of it, you said you wanted to fly, right, Japanese?",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#29.1",
+   "en": "... Did I tell you that?",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#29.2",
+   "en": "I heard it from Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#29.3",
+   "en": "I guess so.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#29.4",
+   "en": "Want me to make you fly?",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#29.5",
+   "en": "How?",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#29.6",
+   "en": "I'll put you in my Tomcat. If the back seat's okay with you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#29.7",
+   "en": "... No, I'll pass.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#29.8",
+   "en": "What? I won't dump you out in the sky, you know?",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#29.9",
+   "en": "I want to make my dream come true with my own power.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#29.10",
+   "en": "... Geez, you're just like Maki. Stubborn in weird places.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#30.0",
+   "en": "Oh, leaving already?",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#30.1",
+   "en": "Sort of.",
+   "status": "edited"
+  },
+  {
+   "id": "SM029.MSG#30.2",
+   "en": "See ya, Japanese. Come back anytime.",
+   "status": "edited"
+  }
+ ]
+}

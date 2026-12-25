@@ -1,0 +1,391 @@
+{
+ "file": "SM023.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM023.MSG#0.0",
+   "en": "Whoa, Golden Alley at night is something else. It's got a \"Let's play!\" feel.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#0.1",
+   "en": "And what kind of feel is that, exactly?",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#1.0",
+   "en": "What's your problem, mister?",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#1.1",
+   "en": "That's my line. You're the airplane boy, Hayato Shinjo, aren't you? What are you doing in a place like this? Surely you're not teaching our students any improper amusements?",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#1.2",
+   "en": "And who are you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#1.3",
+   "en": "I'm Keijiro Akagi, in charge of student discipline at Seika Girls' High School.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#2.0",
+   "en": "There's Blues Alley too, but this place feels a bit more downtown and old-school.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#3.0",
+   "en": "I guess \"bar district\" is the right term. Blues Alley feels more like an entertainment district. But I bet if you go one backstreet over, it suddenly turns into \"Whoa!\"",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#3.1",
+   "en": "What exactly is this \"Whoa\" feeling?",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#3.2",
+   "en": "Well, don't ask me what feeling. It's just a \"Whoa\" feeling.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#3.3",
+   "en": "I haven't the faintest idea.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#3.4",
+   "en": "Well, it's probably beyond an old man.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#3.5",
+   "en": "How rude! I'll have you know I'm thirty-four.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#3.6",
+   "en": "...You don't look it. Life's rough, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#3.7",
+   "en": "Yes, it's rough... The students find me stuffy at school, and at home... Wait, what are you making me say, boy!",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#4.0",
+   "en": "Still, this isn't a place for me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#4.1",
+   "en": "Indeed. This isn't a place for a youth like you to set foot in. Be a proper high schooler and have wholesome fun, like playing sports.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#4.2",
+   "en": "Well, I don't hate sports, but... that \"wholesome\" part bugs me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#4.3",
+   "en": "It bugs you? What are you talking about, you whippersnapper.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#4.4",
+   "en": "Ever heard \"When you're old, defer to the young\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#4.5",
+   "en": "Mmgh.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#5.0",
+   "en": "Nice, a navy curtain and a red lantern. It's chilly today, so how about a drink, Mr. Akagi?",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#5.1",
+   "en": "It's summer.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#5.2",
+   "en": "Aw, don't say that, you're ruining it!",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#5.3",
+   "en": "Just who are you, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#5.4",
+   "en": "I'm a man of twenty-six special skills.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#5.5",
+   "en": "What on earth are you talking about? I haven't a clue. This is why people who talk big about their dreams...",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#5.6",
+   "en": "Heh heh.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#6.0",
+   "en": "Don't be so uptight, let's have a drink! Come on, Mr. Akagi!",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#6.1",
+   "en": "You're persistent, aren't you. I have no hobby of drinking with minors.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#6.2",
+   "en": "It would probably wash away your work stress.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#6.3",
+   "en": "Gah.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#7.0",
+   "en": "Well, Teacher? Are you in the mood to go in?",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#7.1",
+   "en": "Work stress... You'd... listen to it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#7.2",
+   "en": "Sure, as much as you like.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#7.3",
+   "en": "I see... No, no good! No alcohol! Let's go to that coffee shop instead!",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#7.4",
+   "en": "Huh? No way.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#7.5",
+   "en": "Hmm, but no alcohol.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#7.6",
+   "en": "Damn, I almost had him.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#8.0",
+   "en": "Huh? There's a poster up.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#8.1",
+   "en": "Y-yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#8.2",
+   "en": "Mr. Akagi, what's that, hmm?",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#8.3",
+   "en": "That is... um, a poster.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#9.0",
+   "en": "What's that poster on the utility pole for, hmm?",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#9.1",
+   "en": "For what... for a shop, obviously.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#9.2",
+   "en": "I'm asking what kind of shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#9.3",
+   "en": "Well, it's, um, a massage place, isn't it? To work out your body's fatigue...",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#10.0",
+   "en": "Then what's the word written before \"massage\" on the poster?",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#10.1",
+   "en": "Gr-grrr.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#10.2",
+   "en": "You don't know? A teacher who doesn't know something? Oh, God. What are we poor innocent high schoolers supposed to live by? The teachers who should guide us say there are things they don't know. In times like this, who should I turn to for instruction?",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#10.3",
+   "en": "All right, all right, I get it. Lend me your ear.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#10.4",
+   "en": "Hm?",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#10.5",
+   "en": "It's, well... mumble mumble.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#10.6",
+   "en": "Heh, you finally said it! Now you're a lousy teacher who dragged a youth down the wrong path!",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#10.7",
+   "en": "W-w-what?",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#10.8",
+   "en": "Ha ha ha, kidding, kidding. I was just teasing you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#10.9",
+   "en": "How rude!",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#10.10",
+   "en": "Did I go a little too far? Sorry, Teacher.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#11.0",
+   "en": "He's serious and stiff, but he might actually be easy to talk to.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#12.0",
+   "en": "Should I tease him a bit more? But there's no point in dawdling forever.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#13.0",
+   "en": "Mr. Akagi, isn't that a Seika student over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#13.1",
+   "en": "What? Where?",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#13.2",
+   "en": "Look, she just turned the corner...",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#13.3",
+   "en": "Hmm, it may well be.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#14.0",
+   "en": "There's a Seika student. Aren't you going to chase her?",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#14.1",
+   "en": "Hmph. As if one of our students would be here.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#14.2",
+   "en": "Don't blame me, then. No matter what happens to your precious students.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#14.3",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#14.4",
+   "en": "Fooling a high school girl would be a piece of cake for a battle-hardened gigolo.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#14.5",
+   "en": "Hm, hmm. No, it would be absurd for me to be fooled by you. You can't pull the wool over my eyes with that little trick.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#14.6",
+   "en": "...Maybe \"gigolo\" was a bit outdated.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#15.0",
+   "en": "Well, whatever. I'm heading home.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#15.1",
+   "en": "You should. I don't have time to spare on you either. Excuse me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#16.0",
+   "en": "What a fool. He got tricked after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#16.1",
+   "en": "Did you say something?",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#17.0",
+   "en": "Whoa!",
+   "status": "edited"
+  },
+  {
+   "id": "SM023.MSG#18.0",
+   "en": "Now, where should I go?",
+   "status": "edited"
+  }
+ ]
+}

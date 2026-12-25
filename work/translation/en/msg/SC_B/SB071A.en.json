@@ -1,0 +1,36 @@
+{
+ "file": "SB071A.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB071A.MSG#0.0",
+   "en": "Do you like soba?",
+   "status": "edited"
+  },
+  {
+   "id": "SB071A.MSG#0.1",
+   "en": "I don't dislike it.",
+   "status": "edited"
+  },
+  {
+   "id": "SB071A.MSG#0.2",
+   "en": "Do you like healthy girls?",
+   "status": "edited"
+  },
+  {
+   "id": "SB071A.MSG#0.3",
+   "en": "I don't dislike it.",
+   "status": "edited"
+  },
+  {
+   "id": "SB071A.MSG#0.4",
+   "en": "...I see...",
+   "status": "edited"
+  },
+  {
+   "id": "SB071A.MSG#1.0",
+   "en": "She just left.",
+   "status": "edited"
+  }
+ ]
+}

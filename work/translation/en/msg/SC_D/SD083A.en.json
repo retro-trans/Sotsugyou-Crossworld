@@ -1,0 +1,421 @@
+{
+ "file": "SD083A.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD083A.MSG#0.0",
+   "en": "Now, maybe I'll read a book.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#0.1",
+   "en": "Huh? Yurika's here.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#0.2",
+   "en": "Maybe I'll say hi.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.0",
+   "en": "Hey, Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.1",
+   "en": "Oh, Hayato, hello.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.2",
+   "en": "What are you looking for?",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.3",
+   "en": "I'm looking for a book for my summer vacation book report. How about you, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.4",
+   "en": "I thought I'd read some books on aviation. I heard this library has a good selection of specialist books.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.5",
+   "en": "Yeah, that's true. But...",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.6",
+   "en": "But?",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.7",
+   "en": "There are so many books that I can't find \"the one.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.8",
+   "en": "Huh, did you try the computer search?",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.9",
+   "en": "No good. Yurika doesn't understand computers at all. Aww, I should've asked Maina to come along... Oh, right. Hayato, can you use a computer?",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.10",
+   "en": "No, I'm bad with them too.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.11",
+   "en": "Oh, well, then help me look!",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.12",
+   "en": "Sure, I don't mind. What's the title?",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.13",
+   "en": "......I haven't decided yet...",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.14",
+   "en": "Hold on, you were going to search without even picking a book?",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.15",
+   "en": "Shh, quiet! This is a library.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.16",
+   "en": "Oh, sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.17",
+   "en": "This year it's a free assignment and we can pick any book we like, but that just makes it hard to decide. Don't you think it's better when it's already decided what to read?",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.18",
+   "en": "Well, easier is easier, I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.19",
+   "en": "So I'm thinking of doing my favorite, a mystery novel... but...",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.20",
+   "en": "You can't find the book you want.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.21",
+   "en": "Exactly. Come on, help me look.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.22",
+   "en": "In that case, I'll help. I never thanked you for that meal the other day, either.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.23",
+   "en": "Thank you, Hayato! I love you!",
+   "status": "reviewed"
+  },
+  {
+   "id": "SD083A.MSG#1.24",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.25",
+   "en": "What's wrong, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.26",
+   "en": "A girl your age shouldn't go blurting out things like that without thinking.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.27",
+   "en": "Hmm, is that so?",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.28",
+   "en": "Anyway, let's pick a book. A mystery... How about the Boy Detectives? The nostalgic BD-7.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.29",
+   "en": "Hmm, Edogawa Rampo, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.30",
+   "en": "Then how about Mike Hammer, Detective?",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.31",
+   "en": "That's a hard-boiled detective novel.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.32",
+   "en": "Hmm, mystery novels, huh. Hercule Poirot, Inspector Maigret, Telly Savalas's Kojak... Oh, that last one's TV.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.33",
+   "en": "Oh, let's go with this one!",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.34",
+   "en": "Let's see... Oho, Columbo?",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.35",
+   "en": "No, this one right next to it.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.36",
+   "en": "......\"Fog of Waterloo\"? Never heard of it.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.37",
+   "en": "Of course you haven't! This is an incredibly rare book!",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.38",
+   "en": "Oh, then that's the one, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.39",
+   "en": "Yeah, I'll go with it. Thanks for helping me look, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#1.40",
+   "en": "Nah, I didn't really do anything.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.0",
+   "en": "Glad you found the book you wanted.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.1",
+   "en": "Yeah. This \"Fog of Waterloo\" is a rare book. There are only five copies in all the libraries in the country. Even if it was by chance, to come across a book like this!",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.2",
+   "en": "It's that great?",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.3",
+   "en": "Great doesn't even begin to cover it. It's a legendary work that's said to be in a class of its own among mysteries. And the translation only exists in this first printing!",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.4",
+   "en": "You even know about a book like that? Yurika, you're quite the maniac.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.5",
+   "en": "Maniac? I just know a little!",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.6",
+   "en": "Hm. But you do like mystery novels, no question.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.7",
+   "en": "Of course. As much as you like the sky, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.8",
+   "en": "Why do you like mystery novels so much?",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.9",
+   "en": "I guess it's the mystery that deepens as you read on, and then solving it step by step. Do you like mystery novels, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.10",
+   "en": "I don't dislike them, but I don't read them much... The only ones I've read are probably Sherlock Holmes.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.11",
+   "en": "Holmes isn't a mystery, he's a superman detective story. The main character has to be an ordinary person.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.12",
+   "en": "Huh, is that how it works?",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.13",
+   "en": "That's how it works.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.14",
+   "en": "Hmm, I still don't quite get it...",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.15",
+   "en": "Come to think of it, cooking is similar to mystery novels, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.16",
+   "en": "Isn't that a bit of a stretch?",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.17",
+   "en": "Decide whether it's a stretch after you hear me out. Say you ate something delicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.18",
+   "en": "Uh-huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.19",
+   "en": "Then the deducing begins. How do they make this flavor? What ingredients did they use?",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.20",
+   "en": "The spirit of inquiry into the unknown, in other words.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.21",
+   "en": "I think that's the same as your longing for the sky, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.22",
+   "en": "True... Maybe it is similar.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.23",
+   "en": "Come to think of it, that thing of yours, Hayato... Did it get better?",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.24",
+   "en": "That thing?",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.25",
+   "en": "Your fear of heights...",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.26",
+   "en": "Oh, that. Not at all. The other day I just went up to the observation deck at Landmark Tower and started shaking. In the end I took the elevator right back down. Pathetic, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.27",
+   "en": "It's not pathetic at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.28",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.29",
+   "en": "You knew you were scared and tried to overcome it, right? I think taking on the challenge is admirable.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.30",
+   "en": "Yurika...",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.31",
+   "en": "I know! To thank you for today, Yurika will help you.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.32",
+   "en": "Are you sure?",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.33",
+   "en": "It's fine, it's fine, don't hold back. You ate my cooking and helped me look for books, so this much is only natural!",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.34",
+   "en": "Thanks, Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#2.35",
+   "en": "Okay, I'll get in touch again sometime.",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#3.0",
+   "en": "\"I'll get in touch again sometime\"...",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#3.1",
+   "en": "Isn't that a date invitation?",
+   "status": "edited"
+  },
+  {
+   "id": "SD083A.MSG#4.0",
+   "en": "Now, time to leave the library.",
+   "status": "edited"
+  }
+ ]
+}

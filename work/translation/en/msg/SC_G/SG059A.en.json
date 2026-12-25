@@ -1,0 +1,91 @@
+{
+ "file": "SG059A.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG059A.MSG#0.0",
+   "en": "...Huh, isn't that Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SG059A.MSG#0.1",
+   "en": "Oh, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG059A.MSG#0.2",
+   "en": "What brings you all the way over here, Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SG059A.MSG#0.3",
+   "en": "Um, this...",
+   "status": "edited"
+  },
+  {
+   "id": "SG059A.MSG#0.4",
+   "en": "Oh, a paper airplane.",
+   "status": "edited"
+  },
+  {
+   "id": "SG059A.MSG#0.5",
+   "en": "I found another one, so I brought it over.",
+   "status": "edited"
+  },
+  {
+   "id": "SG059A.MSG#0.6",
+   "en": "Sorry for the trouble. You could've just given it to me next time I came by the shrine.",
+   "status": "edited"
+  },
+  {
+   "id": "SG059A.MSG#0.7",
+   "en": "I'm sorry. I thought sooner would be better.",
+   "status": "edited"
+  },
+  {
+   "id": "SG059A.MSG#0.8",
+   "en": "Anyway, thanks... Hey, want to come in? I can at least offer you some tea. I can't promise anything on the snacks, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SG059A.MSG#0.9",
+   "en": "I'd love to, but not today. I have a lot to take care of at home.",
+   "status": "edited"
+  },
+  {
+   "id": "SG059A.MSG#0.10",
+   "en": "I see, that's a real shame.",
+   "status": "edited"
+  },
+  {
+   "id": "SG059A.MSG#0.11",
+   "en": "Well then, I'll be going.",
+   "status": "edited"
+  },
+  {
+   "id": "SG059A.MSG#0.12",
+   "en": "Yeah, thanks a lot.",
+   "status": "edited"
+  },
+  {
+   "id": "SG059A.MSG#1.0",
+   "en": "...Bringing it all the way here, what a nice person Megumi is.",
+   "status": "edited"
+  },
+  {
+   "id": "SG059A.MSG#1.1",
+   "en": "Now, what should I do next?",
+   "status": "edited"
+  },
+  {
+   "id": "SG059A.MSG#2.0",
+   "en": "Maybe I'll help out at the shop for once.",
+   "status": "edited"
+  },
+  {
+   "id": "SG059A.MSG#3.0",
+   "en": "Guess I'll head back to my room for now.",
+   "status": "edited"
+  }
+ ]
+}

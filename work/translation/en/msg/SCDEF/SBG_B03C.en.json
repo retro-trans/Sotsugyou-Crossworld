@@ -1,0 +1,481 @@
+{
+ "file": "SBG_B03C.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_B03C.MSG#0.0",
+   "en": "Coming back to my own room really does help me relax.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#1.0",
+   "en": "I'm a little tired. Now, what should I do?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#2.0",
+   "en": "Someone's waiting for me outside the window... yeah, like that'd happen.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#3.0",
+   "en": "I'll close the curtains.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#4.0",
+   "en": "I don't feel like studying.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#5.0",
+   "en": "I should read that aerodynamics book, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#5.1",
+   "en": "Nah, I'll do it tomorrow.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#6.0",
+   "en": "I know, maybe I'll look at the photo album.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#7.0",
+   "en": "I say I'll fly, but I can't handle heights. A pilot wannabe with a fear of heights is no joke.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#8.0",
+   "en": "Heights, huh. I go up telling myself I absolutely won't be scared, but it never works. When I look down, my knees start shaking and there's nothing I can do.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#9.0",
+   "en": "I wonder if my fear of heights will ever get better.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#10.0",
+   "en": "Who should I call?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#11.0",
+   "en": "I'm kind of tired today. Time to sleep.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#11.1",
+   "en": "I'll set the alarm for how long I want to sleep.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#12.0",
+   "en": "Maybe I'll head out for a bit.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#13.0",
+   "en": "The girls I've met so far...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#14.0",
+   "en": "Reiko Takagi. Born October 3. Libra, blood type AB.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#14.1",
+   "en": "Seika Girls' High School, class 3-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#14.2",
+   "en": "Heiress of the Takagi Group, with a slightly prim and proper air about her.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#14.3",
+   "en": "Owner of Fieldscape, and she chats with my uncle about one thing or another.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#15.0",
+   "en": "Reiko Takagi. Born October 3. Libra, blood type AB.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#15.1",
+   "en": "Seika Girls' High School, class 3-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#15.2",
+   "en": "Surprisingly, she's pretty kind and gentle.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#15.3",
+   "en": "She's funding the construction of the hot-air balloon my uncle has always dreamed of.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#16.0",
+   "en": "Kiyomi Arai. Born December 3. Sagittarius. Blood type O.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#16.1",
+   "en": "Seika Girls' High School, class 3-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#16.2",
+   "en": "The only daughter of Arai Motors in Sakaemachi. Flies off the handle at the drop of a hat.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#16.3",
+   "en": "A huge motorbike fan who goes to the racing circuit in Honmoku.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#17.0",
+   "en": "Kiyomi Arai. Born December 3. Sagittarius. Blood type O.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#17.1",
+   "en": "Seika Girls' High School, class 3-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#17.2",
+   "en": "The only daughter of Arai Motors in Sakaemachi. Has a big-sister streak and looks out for people.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#17.3",
+   "en": "Her dream is to enter the Paris-Dakar Rally.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#18.0",
+   "en": "Mami Shimura. Born January 4. Capricorn.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#18.1",
+   "en": "Seika Girls' High School, class 3-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#18.2",
+   "en": "A girl with a distinctive hairstyle, curled on both sides. Laughs a lot, no matter what.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#18.3",
+   "en": "I run into her when I go around the restaurants in Naka Ward.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#19.0",
+   "en": "Mami Shimura. Born January 4. Capricorn.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#19.1",
+   "en": "Seika Girls' High School, class 3-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#19.2",
+   "en": "Her mother runs a hair salon and her father runs a boutique.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#19.3",
+   "en": "She has a bright, fun, mischievous personality.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#20.0",
+   "en": "Mika Kato. Born July 23. Leo. Blood type A.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#20.1",
+   "en": "Seika Girls' High School, class 3-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#20.2",
+   "en": "The super refreshing poster girl of \"Choju-an.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#20.3",
+   "en": "Over the summer, she seems to be busy helping out at her family's place and with her school club.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#21.0",
+   "en": "Shizuka Nakamoto. Born September 18. Virgo.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#21.1",
+   "en": "Seika Girls' High School, class 3-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#21.2",
+   "en": "A shy, fragile-looking girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#21.3",
+   "en": "Sometimes I see her reading at the library in Sakuramachi.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#22.0",
+   "en": "Shizuka Nakamoto. Born September 18. Virgo.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#22.1",
+   "en": "Seika Girls' High School, class 3-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#22.2",
+   "en": "She loves reading, and studying itself seems to have become a hobby.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#22.3",
+   "en": "Her dream for the future seems to be becoming a doctor.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#23.0",
+   "en": "Misako Ishibashi. Born October 21. Libra.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#23.1",
+   "en": "Seika Girls' High School, class 2-B. A rare girl these days who values courtesy and good manners.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#23.2",
+   "en": "She seems to commute to school by train, and I sometimes see her in front of Honmotomachi Station.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#24.0",
+   "en": "Saori Inuzuka. Birthday is February 18. Aquarius.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#24.1",
+   "en": "Seika Girls' High School, class 2-B. Known for her Kansai dialect. Throws a powerful straight punch.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#24.2",
+   "en": "Has a part-time job selling takoyaki in Komarusaka.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#25.0",
+   "en": "Cindy Sakurai. Birthday is August 23. Virgo. Blood type AB.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#25.1",
+   "en": "Seika Girls' High School, class 2-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#25.2",
+   "en": "A cheerful, energetic returnee from Brazil who's always high.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#25.3",
+   "en": "A regular at Think 1215 in Yamanoshita.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#26.0",
+   "en": "Yurika Tani. Birthday is May 17. Taurus.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#26.1",
+   "en": "Seika Girls' High School, class 2-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#26.2",
+   "en": "The poster girl of the French restaurant \"Sakuratei\" in Yamanote.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#26.3",
+   "en": "A girl who laughs a lot and is brimming with energy.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#27.0",
+   "en": "Yurika Tani. Birthday is May 17. Taurus.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#27.1",
+   "en": "Seika Girls' High School, class 2-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#27.2",
+   "en": "The poster girl of the French restaurant \"Sakuratei\" in Yamanote.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#27.3",
+   "en": "Her cooking skills are already at a pro level.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#27.4",
+   "en": "A mystery novel maniac who visits the library all the time.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#28.0",
+   "en": "Maina Yasuda. Birthday is June 4. Gemini.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#28.1",
+   "en": "Seika Girls' High School, class 2-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#28.2",
+   "en": "A young lady from a proper, distinguished family, as they say. Quite easygoing and does things at her own pace.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#28.3",
+   "en": "Takes walks in the early morning through the upscale residential area of Yamanote.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#29.0",
+   "en": "Seika Girls' High School, class 2-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#29.1",
+   "en": "A young lady from a proper, distinguished Yamanote family, as they say. Good at operating computers.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#29.2",
+   "en": "Often says and does mysterious things, giving off a somewhat mystical feeling.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#30.0",
+   "en": "Maki Nishikawa. Born April 15. Aries.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#30.1",
+   "en": "Has a driver's license and drives around in a Trans Am.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#30.2",
+   "en": "Always cool in personality, the type who likes to keep her distance from others.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#30.3",
+   "en": "Seems to be a regular at the Sakaemachi jazz cafe \"Blue Label.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#31.0",
+   "en": "Maki Nishikawa. Born April 15. Aries.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#31.1",
+   "en": "Seika Girls' High School, class 3-A.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#31.2",
+   "en": "Her personality is cool, but her feelings about her dream are extremely passionate.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#31.3",
+   "en": "Has a driver's license and drives around in a Trans Am.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#31.4",
+   "en": "Her dream for the future is to become an F1 driver.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#32.0",
+   "en": "Megumi Yokoyama. Born November 17. Scorpio.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#32.1",
+   "en": "Seika Girls' High School, class 3-A. A quiet, reserved girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#32.2",
+   "en": "Works as a shrine maiden at Samidare Shrine in Yamanote.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#32.3",
+   "en": "She seems to run the household by herself, and I sometimes see her shopping at places like the Shin-Motomachi shopping street.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#33.0",
+   "en": "Megumi Yokoyama. Born November 17. Scorpio.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#33.1",
+   "en": "Seika Girls' High School, class 3-A. A girl who's the very picture of a Yamato Nadeshiko.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#33.2",
+   "en": "Works as a shrine maiden at Samidare Shrine in Yamanote.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_B03C.MSG#33.3",
+   "en": "She seems to defer to her grandfather, the shrine priest, but I feel like she could stand up for herself a little more.",
+   "status": "edited"
+  }
+ ]
+}

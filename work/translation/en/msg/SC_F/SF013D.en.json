@@ -1,0 +1,251 @@
+{
+ "file": "SF013D.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF013D.MSG#0.0",
+   "en": "Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#0.1",
+   "en": "Hey, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#1.0",
+   "en": "Komarusaka is the food-stall district. Come here and you can get any stall food there is.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#1.1",
+   "en": "Any?",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#1.2",
+   "en": "Yeah. There should be everything.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#1.3",
+   "en": "Hmm, is that so...",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#1.4",
+   "en": "Is there something you want to eat?",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#1.5",
+   "en": "Candied apples.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#1.6",
+   "en": "Oh, those apples stuck on chopsticks and coated in syrup.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#1.7",
+   "en": "I always eat one at festivals, but every once in a while I get a crazy craving for one.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#1.8",
+   "en": "Oh, you go to festivals, Maki?",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#1.9",
+   "en": "Yeah, I do.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#1.10",
+   "en": "Do you wear a yukata?",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#1.11",
+   "en": "Yeah, not every time, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#1.12",
+   "en": "Maki, let's go together next time!",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#1.13",
+   "en": "S-sure. What's with you, getting so fired up?",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#1.14",
+   "en": "Well, I just kinda wanna see you in a yukata, Maki...",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#1.15",
+   "en": "...Honestly, you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#2.0",
+   "en": "...Look, they're selling candied apples over there.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#2.1",
+   "en": "Oh, you're right. I'll buy one later!",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#3.0",
+   "en": "Maki at a food-stall village. What an odd combination.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#4.0",
+   "en": "Come to think of it, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#4.1",
+   "en": "Hm?",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#4.2",
+   "en": "Hayato, you said something before. 'Maki doesn't suit places like this.'",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#4.3",
+   "en": "Did I say that?",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#4.4",
+   "en": "You did.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#4.5",
+   "en": "What about it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#4.6",
+   "en": "What do you think of me, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#4.7",
+   "en": "What do I think? I like you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#4.8",
+   "en": "That's not what I meant. I mean, how do I look in your eyes?",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#4.9",
+   "en": "Let me think... Kind of a big-city image, I guess...",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#4.10",
+   "en": "Big-city?",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#4.11",
+   "en": "But I get a wild vibe from you at the same time.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#4.12",
+   "en": "I don't really get it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#4.13",
+   "en": "Hmm, it's a vague impression. Let's see... Maybe \"a wild panther prowling the city\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#4.14",
+   "en": "That's kind of... embarrassing.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#4.15",
+   "en": "It sounds cool, so what's wrong with that?",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#4.16",
+   "en": "...I'm not really trying to act cool, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#4.17",
+   "en": "That's exactly why you're cool.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#4.18",
+   "en": "...I see... But I'm happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#5.0",
+   "en": "...Oh, right.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#5.1",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#5.2",
+   "en": "I forgot I left a friend waiting over there!",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#5.3",
+   "en": "That's not good.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#5.4",
+   "en": "Is it okay if I go now?",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#5.5",
+   "en": "Yeah, no problem at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#5.6",
+   "en": "Sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#6.0",
+   "en": "Well, I'll go too. Sorry for calling out to you so suddenly.",
+   "status": "edited"
+  },
+  {
+   "id": "SF013D.MSG#6.1",
+   "en": "No, it's fine. See you.",
+   "status": "edited"
+  }
+ ]
+}

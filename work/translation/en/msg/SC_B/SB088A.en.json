@@ -1,0 +1,351 @@
+{
+ "file": "SB088A.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB088A.MSG#0.0",
+   "en": "Are you okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#0.1",
+   "en": "Y-yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#0.2",
+   "en": "Oh, thank goodness. I was afraid you wouldn't wake up, Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#0.3",
+   "en": "I'm fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#0.4",
+   "en": "Sylphide... fell, didn't she.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#0.5",
+   "en": "...Sorry. I dragged you into this too, Shizuka...",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#0.6",
+   "en": "No, it's all right. Don't worry about it. I'm the one who decided to get on the balloon.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#0.7",
+   "en": "...Where are we?",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#0.8",
+   "en": "I don't know. But anyway, let's look for somewhere we can rest. Can you stand, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#0.9",
+   "en": "Yeah. First, we'd better take our things out of the gondola before dark.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#1.0",
+   "en": "Where are we, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#1.1",
+   "en": "For now, both Shizuka and I need somewhere to rest.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#2.0",
+   "en": "We found a cave not far from the shore and decided to take shelter there.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#2.1",
+   "en": "Here, we won't get soaked even if it rains, and we can see the shore, so if a rescue team comes we can get out right away.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#2.2",
+   "en": "But... where are we, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#3.0",
+   "en": "Are you okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#3.1",
+   "en": "Yes...",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#3.2",
+   "en": "You're shivering... Right, you got wet when we fell into the sea. We need to dry your clothes quickly.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#3.3",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#3.4",
+   "en": "...Oh, right. I'll step out for a bit.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#3.5",
+   "en": "...I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#3.6",
+   "en": "I'm the one who should apologize. There should be an emergency blanket in the survival kit, so use that.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#3.7",
+   "en": "But you're soaked too, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#3.8",
+   "en": "I'm fine. You come first, Shizuka. I can't let the partner who flew with me catch a cold.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#3.9",
+   "en": "...Okay. Thank you.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#4.0",
+   "en": "Whoa...",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#4.1",
+   "en": "That's a shameful thing for a man to do.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#5.0",
+   "en": "Aren't you cold?",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#5.1",
+   "en": "No, this rescue blanket is warmer than I expected.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#5.2",
+   "en": "If it couldn't help at a time like this, it wouldn't be rescue gear.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#5.3",
+   "en": "No, I don't think that's the only reason.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#5.4",
+   "en": "...Meaning?",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#5.5",
+   "en": "...Because I can clearly feel your heartbeat.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#5.6",
+   "en": "Sorry. It's originally one-person gear, so there's only one blanket. I'll go out after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#5.7",
+   "en": "No, this is fine. It's warmer like this...",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#5.8",
+   "en": "But... um... well... it's bothering me.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#5.9",
+   "en": "What is? It doesn't bother me... See? It's warmer like this, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#5.10",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#5.11",
+   "en": "...Hey, do you remember? What you said before... \"I'll help you make your dream come true.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#5.12",
+   "en": "Yeah. I remember.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#5.13",
+   "en": "...This time, please lend me your strength. So that I don't collapse...",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#5.14",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#5.15",
+   "en": "...Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#5.16",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#5.17",
+   "en": "Hey, give me your answer...",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#5.18",
+   "en": "You helped with my dream, Shizuka. So of course I'll help this time. For starters, where should I begin?",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#5.19",
+   "en": "You don't have to do anything. Just stay by my side.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#5.20",
+   "en": "...I'll be by your side. Always, together.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#5.21",
+   "en": "...Hey... may I kiss you?",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#5.22",
+   "en": "...That's not a line a girl should have to start.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#5.23",
+   "en": "I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#5.24",
+   "en": "I wish you'd let me say it.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#6.0",
+   "en": "...Hey, Hayato, don't you hear something?",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#6.1",
+   "en": "Huh? What?",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#6.2",
+   "en": "Quiet... I do hear it. The rescue team has come!",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#6.3",
+   "en": "...You're right, I can hear them calling for us.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#6.4",
+   "en": "Let's go, Hayato... Can you stand?",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#6.5",
+   "en": "Yeah, of course I'm fine. Let's go!",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#6.6",
+   "en": "Yes!",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#7.0",
+   "en": "Doesn't look like a very big island.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#8.0",
+   "en": "I wonder if the balloon washed ashore.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#9.0",
+   "en": "We're definitely somewhere in Tokyo Bay.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#10.0",
+   "en": "So after all that, I never did swim this year.",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#11.0",
+   "en": "Where's the balloon...?",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#11.1",
+   "en": "The gondola has an emergency kit on board. I hope it washed up in one piece somehow...",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#12.0",
+   "en": "...There it is! The gondola!",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#12.1",
+   "en": "...No good. It'll never fly again...",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#12.2",
+   "en": "Right. The emergency kit...",
+   "status": "edited"
+  },
+  {
+   "id": "SB088A.MSG#12.3",
+   "en": "Found it! This should get us through two or three days.",
+   "status": "edited"
+  }
+ ]
+}

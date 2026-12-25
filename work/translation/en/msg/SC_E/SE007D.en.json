@@ -1,0 +1,426 @@
+{
+ "file": "SE007D.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE007D.MSG#0.0",
+   "en": "Good afternoon, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#0.1",
+   "en": "Hey, Maina. Are you okay without a hat?",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#0.2",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#0.3",
+   "en": "I mean heatstroke.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#0.4",
+   "en": "No need to worry. I've taken all the proper precautions.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#1.0",
+   "en": "What's the matter, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#1.1",
+   "en": "I just wanted to see your face.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#2.0",
+   "en": "Oh... you're such a smooth talker...",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#3.0",
+   "en": "There's hardly any sign of people around here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#3.1",
+   "en": "It does feel a little lonely lately.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#4.0",
+   "en": "Why is it that I can't feel any sign of people...?",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#4.1",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#4.2",
+   "en": "I get it!",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#4.3",
+   "en": "It's because I can't see a single garbage collection spot.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#4.4",
+   "en": "That's why it feels like nobody lives here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#5.0",
+   "en": "Is your house close?",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#5.1",
+   "en": "Maina's house is on this very street.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#5.2",
+   "en": "Wow, so you're a Yamanote young lady, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#5.3",
+   "en": "Oh, no. My family has just lived here for a long time...",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#5.4",
+   "en": "A long time?",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#5.5",
+   "en": "Yes. Ever since our ancestors' time.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#6.0",
+   "en": "A road as straight as a runway.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#6.1",
+   "en": "A light plane could probably take off and land here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#7.0",
+   "en": "With a road this wide, we could play catch.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#7.1",
+   "en": "Roads aren't playgrounds. But...",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#7.2",
+   "en": "But?",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#7.3",
+   "en": "I could play lacrosse.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#7.4",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#7.5",
+   "en": "Polo requires a horse, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#7.6",
+   "en": "If you say so...",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#8.0",
+   "en": "I wonder whose car that is, parked over there.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#8.1",
+   "en": "It's always parked there, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#8.2",
+   "en": "But until now, Maina never paid it any mind.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#9.0",
+   "en": "What a dazzling summer sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#10.0",
+   "en": "What are you looking at over there? Could it be a UFO...?",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#10.1",
+   "en": "It'd be fun if one were flying.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#10.2",
+   "en": "That's where a new story would begin.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#11.0",
+   "en": "No matter how wide I open my eyes, there's no UFO in the sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#12.0",
+   "en": "She's looking at me with a smile.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#12.1",
+   "en": "The slight shyness in it is so ladylike.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#13.0",
+   "en": "Out in this midsummer sun, and without even a parasol...",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#13.1",
+   "en": "Midsummer sunlight is what causes spots and freckles, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#14.0",
+   "en": "What's the matter? Is something wrong with Maina?",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#14.1",
+   "en": "That's not true.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#14.2",
+   "en": "Oh, good. Maina does pay attention to coordinating her outfits, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#14.3",
+   "en": "It suits you. You have good taste.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#14.4",
+   "en": "Thank you very much.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#15.0",
+   "en": "Hey, Maina. Out for a walk?",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#15.1",
+   "en": "Yes, exactly! How did you know?",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#15.2",
+   "en": "I can see right through whatever you're thinking, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#15.3",
+   "en": "...Honestly. You say the silliest things, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#15.4",
+   "en": "You know what, Maina?",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#15.5",
+   "en": "Yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#15.6",
+   "en": "Anyone can become an ESP user for the person they love.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#15.7",
+   "en": "Then Maina must be an ESP user too.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#15.8",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#16.0",
+   "en": "Oh, by the way, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#16.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#16.2",
+   "en": "Have you heard that summer sunlight contains a special kind of energy?",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#16.3",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#16.4",
+   "en": "Sunflowers always face the sun to receive that energy, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#16.5",
+   "en": "I see. I learned something new again.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#17.0",
+   "en": "Energy's a nice topic and all, but do you know that summer sun is the number one enemy of your skin?",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#17.1",
+   "en": "Yes, I'm aware.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#17.2",
+   "en": "Then you should at least wear a straw hat.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#17.3",
+   "en": "It's perfectly fine. I'm wearing foundation with UV protection.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#18.0",
+   "en": "But why are you worried about Maina's skin?",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#18.1",
+   "en": "Because I want you to always look beautiful, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#19.0",
+   "en": "Oh, stop it. You're embarrassing me, Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#20.0",
+   "en": "Well, I've got somewhere else to be.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#20.1",
+   "en": "Please take care!",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#21.0",
+   "en": "Maybe I'll go see Maina's house.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#22.0",
+   "en": "Good evening, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#22.1",
+   "en": "Hey, Maina. No hat? Will you be okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#22.2",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#22.3",
+   "en": "I mean heatstroke.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#22.4",
+   "en": "Oh, Hayato. The sun has already gone all the way down.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#23.0",
+   "en": "This time of year, it's hot even after sundown.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#23.1",
+   "en": "Oh, by the way, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#23.2",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#23.3",
+   "en": "Have you heard that summer sunlight contains a special kind of energy?",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#23.4",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#23.5",
+   "en": "Sunflowers always face the sun to receive that energy, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SE007D.MSG#24.0",
+   "en": "The sun has already set, and the stars are twinkling.",
+   "status": "edited"
+  }
+ ]
+}

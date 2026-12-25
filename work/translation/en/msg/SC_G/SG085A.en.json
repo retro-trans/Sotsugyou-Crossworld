@@ -1,0 +1,676 @@
+{
+ "file": "SG085A.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG085A.MSG#0.0",
+   "en": "...Ahh, that was a good sleep.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#0.1",
+   "en": "...Wait, today I'm supposed to go see a movie with Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#0.2",
+   "en": "What time is it... Oh no, I overslept!",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#0.3",
+   "en": "I-I've got to hurry!",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#1.0",
+   "en": "...Here you go, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#1.1",
+   "en": "Oh, thanks. Sorry for making you go out of your way.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#1.2",
+   "en": "Mmm. It's fine, I'm the one who invited you...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#1.3",
+   "en": "But it's a surprise, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#1.4",
+   "en": "Yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#1.5",
+   "en": "That you like action movies, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#1.6",
+   "en": "Is that so surprising?",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#1.7",
+   "en": "I totally figured you'd like literary works or romances, that kind of thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#1.8",
+   "en": "So that's how... I look...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#1.9",
+   "en": "Sorry. Did I offend you?",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#1.10",
+   "en": "Not at all. Yes, maybe it really is strange.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#1.11",
+   "en": "In terms of being unexpected, maybe it is.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#1.12",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#1.13",
+   "en": "But movies are entertainment, so the fun ones are better, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#1.14",
+   "en": "That's right. Movies should be entertainment, after all. I've been looking forward to today's \"Special Action Day\" so much.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#1.15",
+   "en": "I wanted to see it, too. Oh, I know, to thank you for the juice, I'll go buy us a program.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#1.16",
+   "en": "Um...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#1.17",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#1.18",
+   "en": "That's kind of you, but no, thank you. I don't need a program...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#1.19",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#1.20",
+   "en": "The trailers are about to start.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#1.21",
+   "en": "Whoa, can't miss that. At the movies, you've got to watch the ads before the trailers!",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#1.22",
+   "en": "The ones for inns and diamonds, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#1.23",
+   "en": "Yes, exactly. You really know your stuff.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.0",
+   "en": "...Shinjo...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.1",
+   "en": "I'm going to buy a program for you after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.2",
+   "en": "That's kind of you, but it's fine. I don't need one.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.3",
+   "en": "Why not?",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.4",
+   "en": "Grandfather doesn't approve. Of me watching this kind of thing... Today, too, I told him I was going to a theater in Tokyo to see a literary film...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.5",
+   "en": "...The old man again.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.6",
+   "en": "...I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.7",
+   "en": "Like I said, don't apologize before you've heard me out.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.8",
+   "en": "...I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.9",
+   "en": "Argh! Seriously!",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.10",
+   "en": "Shhh!",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.11",
+   "en": "Oh, sorry... (Oops, this is a movie theater.) A-anyway, you're in high school now. There's nothing wrong with deciding things for yourself.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.12",
+   "en": "...But I'm fine with it.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.13",
+   "en": "Argh, come on! You're so devoted to that old shrine geezer...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.14",
+   "en": "Grandfather isn't the one to blame!",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.15",
+   "en": "Shhh!",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.16",
+   "en": "Grandfather... Grandfather took in me and my brother after the accident seven years ago left us with no family. When we had nowhere to go...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.17",
+   "en": "I-I see... So that's how it was... But...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.18",
+   "en": "Grandfather isn't at fault. I'm sorry, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.19",
+   "en": "Hmm, I just can't accept that!",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.20",
+   "en": "...Sir.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.21",
+   "en": "I mean, no matter how much he's standing in for your parents, he has no right to restrict a girl your age that much!",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.22",
+   "en": "Sir!",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.23",
+   "en": "Shouldn't you live more like yourself?",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.24",
+   "en": "...Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.25",
+   "en": "Do you understand?",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.26",
+   "en": "...Behind you...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.27",
+   "en": "...Sir, you're disturbing the other patrons, so I'll have to ask you to leave.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#2.28",
+   "en": "Gah, sorry...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#3.0",
+   "en": "We got thrown out of the theater...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#3.1",
+   "en": "Sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#3.2",
+   "en": "I'm the one who should apologize. I yelled without even thinking about where we were.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#3.3",
+   "en": "No, it's my fault. If I could just explain myself a little better...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#3.4",
+   "en": "Ahh, enough, enough. Let's change the mood. Do you still have time?",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#3.5",
+   "en": "Yes, I told them I'd be in Tokyo today, so I can stay until evening.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#3.6",
+   "en": "Evening, huh... Eighteen hundred hours should be okay, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#3.7",
+   "en": "Eighteen hundred... what is that?",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#3.8",
+   "en": "18:00, which is 6 p.m. Okay, let's go.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#3.9",
+   "en": "Where to?",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#3.10",
+   "en": "The pool! I haven't swum yet this year. Let's swim together.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#3.11",
+   "en": "But I didn't bring a swimsuit...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#3.12",
+   "en": "No problem. We can just rent one. Come on, let's go!",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#4.0",
+   "en": "All right, let's swim right away.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#4.1",
+   "en": "...Please wait a moment...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#4.2",
+   "en": "What's wrong? Why the towel?",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#4.3",
+   "en": "I'm just... embarrassed...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#4.4",
+   "en": "Hmm, actually, the towel is worse for my eyes...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#4.5",
+   "en": "R-really?",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#4.6",
+   "en": "That look is actually more thrilling.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#4.7",
+   "en": "Then... I'll take off the towel.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#5.0",
+   "en": "Whoa!",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#5.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#5.2",
+   "en": "H-her chest... it's big...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#5.3",
+   "en": "I'm embarrassed, so please don't stare...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#5.4",
+   "en": "You look really beautiful.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#5.5",
+   "en": "R-really?",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#5.6",
+   "en": "Yeah. I think you should have more confidence in yourself.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#5.7",
+   "en": "But... if somebody saw us like this...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#5.8",
+   "en": "We're not doing anything we'd be in trouble for if someone saw, so it's fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#5.9",
+   "en": "Yes. Shinjo...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#5.10",
+   "en": "Okay, let's swim. Today, I'm swimming till I drop!",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#5.11",
+   "en": "...Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.0",
+   "en": "Did you have fun today?",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.1",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.2",
+   "en": "Good. If you hadn't, I'd have had no excuse.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.3",
+   "en": "I'm sorry... for making you go out of your way.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.4",
+   "en": "Don't worry about it, I didn't mean it like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.5",
+   "en": "I'm sorry, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.6",
+   "en": "Like I said, don't apologize. Being modest and being shy are different things.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.7",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.8",
+   "en": "Anyway, Megumi, you look better when you're smiling.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.9",
+   "en": "Better when I'm smiling... You're right. I always have such a gloomy face...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.10",
+   "en": "That's what I'm talkiiing about, no faces like that. Smile, smile!",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.11",
+   "en": "I'm sorry. I did it again...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.12",
+   "en": "No \"sorry\" either. At least when we're together, let's go with smiles. Okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.13",
+   "en": "...Right. You look better when you smile, too, Shinjo, don't you.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.14",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.15",
+   "en": "It's nothing. Please don't worry about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.16",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.17",
+   "en": "Thank you for today.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.18",
+   "en": "Oh, I'll walk you up there.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.19",
+   "en": "No, today I'm supposed to have gone to Tokyo alone...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.20",
+   "en": "...I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.21",
+   "en": "Well, excuse me.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.22",
+   "en": "Oh, right.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.23",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.24",
+   "en": "Hey, can we meet again?",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.25",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.26",
+   "en": "No?",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#6.27",
+   "en": "If it's not a bother, I'll call you... Goodbye...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#7.0",
+   "en": "...Megumi Yokoyama... I wish she'd live more cheerfully.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#7.1",
+   "en": "Whoops, it's gotten this dark already. Guess I'll head home.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#8.0",
+   "en": "Heeey, Megumi!",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#8.1",
+   "en": "Oh, Shinjo. Good morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#8.2",
+   "en": "Morning... Sorry, did I keep you waiting?",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#8.3",
+   "en": "No. I just got here myself.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#8.4",
+   "en": "Oh, good, that's a relief...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#8.5",
+   "en": "You're soaked in sweat, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#8.6",
+   "en": "Yeah, I ran the whole way...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#8.7",
+   "en": "Oh, here, a handkerchief. Please use it, if you like.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#8.8",
+   "en": "O-oh, thanks...",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#8.9",
+   "en": "Hehe, you didn't have to rush. I'd have waited for you.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#8.10",
+   "en": "No, I hate making you wait... So where are we watching it today?",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#8.11",
+   "en": "Oh, Cinema Rouge Motomachi. The one near our school... you know it, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#8.12",
+   "en": "Oh, that place. Okay, let's go.",
+   "status": "edited"
+  },
+  {
+   "id": "SG085A.MSG#8.13",
+   "en": "Yes.",
+   "status": "edited"
+  }
+ ]
+}

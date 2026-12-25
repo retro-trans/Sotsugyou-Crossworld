@@ -1,0 +1,291 @@
+{
+ "file": "SA003A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA003A.MSG#0.0",
+   "en": "This spot is usually packed with couples, but at this hour there's no one here.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#1.0",
+   "en": "All I can hear is the exhaust note of an occasional passing car and the sound of the waves.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#2.0",
+   "en": "The illuminated bridge towers up as if piercing the night sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#2.1",
+   "en": "From above, it must look like a giant river of light.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#3.0",
+   "en": "The lit-up Bay Bridge fully shows off the distinctive beauty of modern architecture.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#4.0",
+   "en": "No point in just staring at the bridge.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#4.1",
+   "en": "I didn't come here to see the bridge.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#5.0",
+   "en": "Why is the sea dark at night?",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#5.1",
+   "en": "Because it reflects the darkness in people's hearts... just kidding.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#6.0",
+   "en": "At this hour, the number of ships passing through has dropped way off.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#7.0",
+   "en": "Come to think of it, I haven't been to the beach this year.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#7.1",
+   "en": "Will I get a chance to go swimming?",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#8.0",
+   "en": "The Bay Bridge lights are drowning out the stars.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#9.0",
+   "en": "The night sky has romance.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#9.1",
+   "en": "Do I pick that romance, or the beauty of the illuminated view...",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#9.2",
+   "en": "That's a really tough call.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#10.0",
+   "en": "A night sky without stars is dull and dry.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#11.0",
+   "en": "This spot, with the best view of the Bay Bridge, is packed with couples looking for a romantic mood, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#11.1",
+   "en": "At this hour, there's nobody...",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#12.0",
+   "en": "The sound of a bell?",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#12.1",
+   "en": "Meow",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#12.2",
+   "en": "Oh, it's just a cat.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#12.3",
+   "en": "It's wearing a collar, so it's somebody's pet.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#12.4",
+   "en": "Hurry on home to your owner.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#12.5",
+   "en": "Meow",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#13.0",
+   "en": "Huh? Kiyomi's over there.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#14.0",
+   "en": "I never thought I'd run into Kiyomi at this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#14.1",
+   "en": "Maybe she's been riding all night?",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#15.0",
+   "en": "She looks kind of sleepy.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#15.1",
+   "en": "Well, it's this late. Normally she'd be in bed.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#16.0",
+   "en": "Think I'll say hi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#17.0",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#17.1",
+   "en": "Geez, what a curt reply.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#17.2",
+   "en": "Sorry for being curt.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#17.3",
+   "en": "If you're sorry, why not fix it?",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#17.4",
+   "en": "Mind your own business. You're the one who started talking to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#17.5",
+   "en": "I was just curious what you're doing in a place like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#17.6",
+   "en": "None of your concern.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#18.0",
+   "en": "What about you, Shinjo? What were you doing here?",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#18.1",
+   "en": "Hm? Oh, I was enjoying the night breeze.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#18.2",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#18.3",
+   "en": "I'm serious, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#18.4",
+   "en": "...Are you an idiot, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#18.5",
+   "en": "Come on, you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#18.6",
+   "en": "I answered honestly, even though I was a little embarrassed. And you... calling me an idiot is uncalled for.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#19.0",
+   "en": "Well, I'm heading home.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#20.0",
+   "en": "What were you doing here?",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#20.1",
+   "en": "I got so sleepy I couldn't help it, so I was taking a nap.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#20.2",
+   "en": "Then shouldn't you head home soon?",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#20.3",
+   "en": "That's what I'm about to do. Later, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#21.0",
+   "en": "Oh, and she's gone.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#22.0",
+   "en": "I'll go somewhere else too.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#23.0",
+   "en": "Don't get mad, it was just a light jab.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#23.1",
+   "en": "Kiyomi...",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#23.2",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#23.3",
+   "en": "If that's a jab, you're a world-ranked boxer.",
+   "status": "edited"
+  },
+  {
+   "id": "SA003A.MSG#23.4",
+   "en": "What's that supposed to mean?",
+   "status": "edited"
+  }
+ ]
+}

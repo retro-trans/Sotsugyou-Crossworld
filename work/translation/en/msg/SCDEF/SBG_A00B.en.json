@@ -1,0 +1,81 @@
+{
+ "file": "SBG_A00B.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_A00B.MSG#0.0",
+   "en": "A school at night is pretty creepy.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A00B.MSG#1.0",
+   "en": "There's really not a soul around.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A00B.MSG#2.0",
+   "en": "I'd be in big trouble if a cop stopped to question me. No point hanging around.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A00B.MSG#3.0",
+   "en": "It looms up out of the dark like a haunted house.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A00B.MSG#4.0",
+   "en": "It feels like something's going to come out. A chill is running down my spine.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A00B.MSG#5.0",
+   "en": "Whoa! Th-that scared me!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A00B.MSG#6.0",
+   "en": "They say monsters make their homes in old places like this. Is there some kind of monster that haunts gates?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A00B.MSG#7.0",
+   "en": "I'm kind of tired. I'll lean on this pillar for a bit.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A00B.MSG#8.0",
+   "en": "I must look pretty weird right now to anyone watching, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A00B.MSG#9.0",
+   "en": "Even the cherry trees look terrifying when the night wind blows through them.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A00B.MSG#10.0",
+   "en": "A ghost under the cherry tree... no, ghosts haunt willows. Then the loach in that old proverb... no, that's under a willow too.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SBG_A00B.MSG#11.0",
+   "en": "That's right, a school at night means the Seven Mysteries, doesn't it? Piano notes plink-plonking out of the empty music room. Heh heh heh, now you can't escape! ...Who am I even talking to?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A00B.MSG#12.0",
+   "en": "Dammit, this is depressing. Maybe I'll sing my school song. On the gree-een hi-ill... This is stupid. Forget it.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A00B.MSG#13.0",
+   "en": "Hellooo, is anybody there?... Of course nobody's going to answer. Hold on, if I just sneak into the school and stay, I could meet the Seika students tomorrow morning... Wait wait wait, that's trespassing! Besides, it's summer vacation!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A00B.MSG#14.0",
+   "en": "A school at night has absolutely nothing good about it. Time to go home.",
+   "status": "edited"
+  }
+ ]
+}

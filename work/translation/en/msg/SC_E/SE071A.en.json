@@ -1,0 +1,51 @@
+{
+ "file": "SE071A.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE071A.MSG#0.0",
+   "en": "Hey, isn't that Maina?",
+   "status": "edited"
+  },
+  {
+   "id": "SE071A.MSG#0.1",
+   "en": "Oh, Shinjo, hello.",
+   "status": "edited"
+  },
+  {
+   "id": "SE071A.MSG#0.2",
+   "en": "Heading out?",
+   "status": "edited"
+  },
+  {
+   "id": "SE071A.MSG#0.3",
+   "en": "Yes. I ran out of MO discs, so I came to buy some.",
+   "status": "edited"
+  },
+  {
+   "id": "SE071A.MSG#0.4",
+   "en": "Oh. They sell them here?",
+   "status": "edited"
+  },
+  {
+   "id": "SE071A.MSG#0.5",
+   "en": "Yes, System 5 is inside here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE071A.MSG#0.6",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SE071A.MSG#0.7",
+   "en": "Well then, excuse me.",
+   "status": "edited"
+  },
+  {
+   "id": "SE071A.MSG#0.8",
+   "en": "Oh, yeah. See ya.",
+   "status": "edited"
+  }
+ ]
+}

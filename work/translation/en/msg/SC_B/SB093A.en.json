@@ -1,0 +1,61 @@
+{
+ "file": "SB093A.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB093A.MSG#0.0",
+   "en": "Before summer ends, there's something I have to tell you.",
+   "status": "edited"
+  },
+  {
+   "id": "SB093A.MSG#0.1",
+   "en": "I might not be able to support you, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SB093A.MSG#0.2",
+   "en": "Even so, I...",
+   "status": "edited"
+  },
+  {
+   "id": "SB093A.MSG#0.3",
+   "en": "I love you, Shizuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SB093A.MSG#0.4",
+   "en": "Any answer is fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SB093A.MSG#0.5",
+   "en": "Please give me your reply.",
+   "status": "edited"
+  },
+  {
+   "id": "SB093A.MSG#1.0",
+   "en": "Are you really sure about someone like me?",
+   "status": "edited"
+  },
+  {
+   "id": "SB093A.MSG#1.1",
+   "en": "...I might be a bother, but please take care of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SB093A.MSG#2.0",
+   "en": "...Yes, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SB093A.MSG#3.0",
+   "en": "As a friend, right? In that case, I like you too, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB093A.MSG#4.0",
+   "en": "I'm sorry... I can't see you that way, Shinjo.",
+   "status": "edited"
+  }
+ ]
+}

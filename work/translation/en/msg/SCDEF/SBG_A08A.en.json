@@ -1,0 +1,86 @@
+{
+ "file": "SBG_A08A.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_A08A.MSG#0.0",
+   "en": "Wow, there are a lot of food stalls here. What a fun place.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08A.MSG#1.0",
+   "en": "Oh, a takoyaki stand. There are all kinds of other stalls too.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08A.MSG#2.0",
+   "en": "I can't see well from here, but there's a park next to the stalls.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08A.MSG#3.0",
+   "en": "The great smell of takoyaki cooking... no wait, this is akashiyaki! Who'd have thought I'd run into it in Yokohama, of all places! Japan really is a small country.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08A.MSG#4.0",
+   "en": "That takoyaki stand over there looks delicious. Should I buy some?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08A.MSG#5.0",
+   "en": "There are a bunch of stalls, and they all look so good I can't decide. My wallet's pretty warm today, so I should be able to enjoy myself.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08A.MSG#6.0",
+   "en": "I never thought Yokohama had a place like this. It reminds me of Hakata, where I went before.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08A.MSG#7.0",
+   "en": "Maybe I'll stroll around a bit. It's not like I'm in any particular hurry, and a change of pace now and then is nice. ...Wait, wasn't there something I really needed to do in a hurry?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08A.MSG#8.0",
+   "en": "Looks delicious. Could I get one of those yakisoba?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08A.MSG#8.1",
+   "en": "Welcome! One yakisoba, 400 yen!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08A.MSG#8.2",
+   "en": "400 yen? For this? It used to be about 200 yen.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08A.MSG#8.3",
+   "en": "Prices keep going up. But we run an honest business here. There's pork in it, too!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08A.MSG#8.4",
+   "en": "Okay, here's 400 yen.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08A.MSG#8.5",
+   "en": "Thanks a lot!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08A.MSG#9.0",
+   "en": "It's hot and looks delicious. Let's see... Oh? Red pickled ginger! Now that's real food-stall yakisoba!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08A.MSG#10.0",
+   "en": "I'll come back at night next time.",
+   "status": "edited"
+  }
+ ]
+}

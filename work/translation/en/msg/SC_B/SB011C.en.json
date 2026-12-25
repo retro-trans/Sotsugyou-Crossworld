@@ -1,0 +1,306 @@
+{
+ "file": "SB011C.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB011C.MSG#0.0",
+   "en": "Huh, isn't that Shizuka?",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#0.1",
+   "en": "Good evening, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#1.0",
+   "en": "Blue Label... A place rumored to be packed lately with American servicemen who come all the way from Yokosuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#1.1",
+   "en": "Never mind me -- what is Shizuka doing at this place?",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#2.0",
+   "en": "If I remember right, I heard a rumor that a Seika girl hangs out at this place...",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#2.1",
+   "en": "...No way.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#2.2",
+   "en": "It can't be Shizuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#2.3",
+   "en": "I've seen her around Blues Alley a few times, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#3.0",
+   "en": "Right now I'd better watch Shizuka instead of the shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#4.0",
+   "en": "It's a narrow, filthy street.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#4.1",
+   "en": "I don't really want to walk around here.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#5.0",
+   "en": "If I collapsed here, I'd get pretty grimy.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#5.1",
+   "en": "There's not even a sign that anyone has ever cleaned this street.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#6.0",
+   "en": "Frankly, the streets around Sakaemachi's restaurants and entertainment district aren't clean.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#6.1",
+   "en": "Maybe that's why it always gets singled out for redevelopment?",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#7.0",
+   "en": "The people loitering around here are punks in loud-colored slacks, or ladies in heavy, gaudy makeup, and that's about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#7.1",
+   "en": "And then there are the groupies chasing after the American soldiers, I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#7.2",
+   "en": "Don't tell me Shizuka too!",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#7.3",
+   "en": "Is the old saying true that the quiet-looking girls are secretly the bold ones?!",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#7.4",
+   "en": "If so, I'd be totally shocked.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#8.0",
+   "en": "There's a stale smell in the air too.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#9.0",
+   "en": "Come to think of it, I heard someone saw a black Trans Am around here.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#9.1",
+   "en": "Who the heck drives it?",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#10.0",
+   "en": "Come to think of it, the place Nishikawa hangs out is around here, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#11.0",
+   "en": "What did she come here for, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#11.1",
+   "en": "Don't tell me Shizuka...",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#11.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#11.3",
+   "en": "No way! That's awful!)(<-- squirming over his own wild imagination",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#12.0",
+   "en": "What is she doing in a place like this in the dead of night?",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#12.1",
+   "en": "I hope this doesn't turn into something bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#13.0",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#13.1",
+   "en": "A worried gaze...",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#13.2",
+   "en": "From behind a telephone pole?",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#13.3",
+   "en": "It's tradition, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#14.0",
+   "en": "What's wrong, Shinjo? Out at this hour?",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#14.1",
+   "en": "I should be asking you that.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#14.2",
+   "en": "Hm?",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#14.3",
+   "en": "I don't think this is a place for you to be wandering around, Shizuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#14.4",
+   "en": "Why not?",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#14.5",
+   "en": "It's not safe around here.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#14.6",
+   "en": "That's not true.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#14.7",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#14.8",
+   "en": "Because I've been here more often than you have, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#15.0",
+   "en": "This is Blue Label, a jazz cafe. Frankly, it's not a place for an underage girl to be hanging around.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#16.0",
+   "en": "It's fine. I'm not going inside.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#16.1",
+   "en": "But...",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#16.2",
+   "en": "Are you the kind of person who judges things only by rumors and hearsay, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#16.3",
+   "en": "No.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#16.4",
+   "en": "Then believe what I'm telling you.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#16.5",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#17.0",
+   "en": "You won't believe me?",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#17.1",
+   "en": "I believe you.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#18.0",
+   "en": "Thank you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#19.0",
+   "en": "I wonder what Shizuka is here for?",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#20.0",
+   "en": "At least it's nothing like what you're thinking, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#20.1",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#20.2",
+   "en": "Besides, no matter what you say, Shinjo, I'm staying right here.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#20.3",
+   "en": "Better back off here.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#21.0",
+   "en": "Well, let's go somewhere else.",
+   "status": "edited"
+  },
+  {
+   "id": "SB011C.MSG#22.0",
+   "en": "After warning her that much, I'm going in myself?",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,676 @@
+{
+ "file": "SE085A.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE085A.MSG#0.0",
+   "en": "Good morning! Were you still asleep? But since you've picked up this call, that means you're awake, doesn't it? Then I'll be looking forward to meeting you today.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#0.1",
+   "en": "That was an unusually one-sided call for Maina. Is she nervous?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#0.2",
+   "en": "We're meeting at Samidare Shrine at ten, right.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#1.0",
+   "en": "Did you wait long?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#1.1",
+   "en": "Not at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#1.2",
+   "en": "Good.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#1.3",
+   "en": "Then let's get going right away.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#1.4",
+   "en": "Where to?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#1.5",
+   "en": "It's one of Maina's favorite places.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#1.6",
+   "en": "That sounds fun.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#2.0",
+   "en": "Hayato! This way! Over here!",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#2.1",
+   "en": "No need to rush. The exhibits aren't going anywhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#2.2",
+   "en": "But I want to see them quickly!",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#2.3",
+   "en": "The sign said no running in the building, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#2.4",
+   "en": "Oh, that's right, it did.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#2.5",
+   "en": "Honestly, you're such a hasty one.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#2.6",
+   "en": "I'm sorry. It's just been so long since I've been to a museum.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#2.7",
+   "en": "Still, you know...",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#2.8",
+   "en": "Yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#2.9",
+   "en": "I'm a little surprised you like this kind of thing, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#2.10",
+   "en": "Surprised? Hee hee. Everyone says that.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#3.0",
+   "en": "Why do you like machines?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#3.1",
+   "en": "Well, that's because machines like these are the crystallization of human dreams and effort.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#3.2",
+   "en": "Dreams and effort...",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#3.3",
+   "en": "Yes, exactly. A sewing machine, for example, is the dream of people who wished they could sew clothes faster, made into form, and a rocket, I think, was made from the crystallized dreams and effort of people who wanted to go to space.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#3.4",
+   "en": "Crystallized dreams, huh... That's romantic.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#3.5",
+   "en": "I wonder what shape your dream will take, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#3.6",
+   "en": "My dream is probably somewhere among the things on display here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#3.7",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#3.8",
+   "en": "My dream is to become a pilot and carry on my dad's will.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#3.9",
+   "en": "...No, you mustn't! A pilot?! That's far too dangerous!",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#3.10",
+   "en": "What's gotten into you all of a sudden?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#4.0",
+   "en": "What if you crash? You'd die!",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#4.1",
+   "en": "H-hold on a second. Modern airplanes don't crash that easily.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#4.2",
+   "en": "But, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#4.3",
+   "en": "Come on, calm down. If you only think about the bad side, you often get bad results.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#4.4",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#4.5",
+   "en": "Besides, shouting inside the museum isn't great.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#4.6",
+   "en": "...I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#4.7",
+   "en": "Why are you so fixated on plane crashes?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#4.8",
+   "en": "Well... it's...",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#4.9",
+   "en": "If you don't mind, would you tell me?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#4.10",
+   "en": "Actually...",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#4.11",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#4.12",
+   "en": "Do you know about my parents, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#4.13",
+   "en": "Not in detail. Does it have something to do with your family, Maina?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#4.14",
+   "en": "Yes. A great deal. Because of their work, my parents often travel overseas. And of course, they travel by airplane.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#4.15",
+   "en": "Sure. Nobody goes overseas by ship these days.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#4.16",
+   "en": "So what frightens me most is a plane crash. If one crashed, Maina would, Maina would be left all alone...",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#4.17",
+   "en": "I see... Now I understand why you fear plane crashes, Maina. But...",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#4.18",
+   "en": "But?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#5.0",
+   "en": "Thinking about the bad side isn't good. You said it yourself earlier, Maina: machines are crystallized dreams. Then airplanes must be full of the dreams of the people who built them, too. The dream of making something safe and comfortable... Do you see what I mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#5.1",
+   "en": "Yes... vaguely, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#5.2",
+   "en": "Vaguely is fine. As long as you don't think about the bad side.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#5.3",
+   "en": "Yes!",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#6.0",
+   "en": "Where are we going?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#6.1",
+   "en": "To eat.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#6.2",
+   "en": "Oh right, it's already evening.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#6.3",
+   "en": "We stayed at the museum far too long, didn't we?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#7.0",
+   "en": "It's a nice place, isn't it? I love the atmosphere here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#7.1",
+   "en": "Do you come to places like this often?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#7.2",
+   "en": "I stop by once in a whiiile on my way home from school.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#7.3",
+   "en": "With friends?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#7.4",
+   "en": "Yes. A friend told me about this place too. The tea is wonderfully delicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#7.5",
+   "en": "You're right, this cinnamon tea is great.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#7.6",
+   "en": "The cheesecake is delicious too.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#7.7",
+   "en": "Hmm. This taste is...",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#7.8",
+   "en": "What's the matter?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#7.9",
+   "en": "I-it's good, way too good!",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#7.10",
+   "en": "!",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#7.11",
+   "en": "Sorry. Did I startle you?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#7.12",
+   "en": "Just a little bit.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#7.13",
+   "en": "Ha ha, sorry. This cake was just so delicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#7.14",
+   "en": "I know, right? I love the cake here too.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#7.15",
+   "en": "I think I get how you feel.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#7.16",
+   "en": "Right? ...Oh?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#7.17",
+   "en": "Huh, what is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#7.18",
+   "en": "Please hold still for a moment.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#7.19",
+   "en": "Whoa!",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#8.0",
+   "en": "W-what are you doing?!",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#8.1",
+   "en": "Shh! Please don't move.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#8.2",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#8.3",
+   "en": "There. Got it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#8.4",
+   "en": "...Huh? Got what?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#8.5",
+   "en": "A crumb of cheesecake. It was on the corner of your mouth. Hee hee. Honestly, Hayato, you're just like a child.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#8.6",
+   "en": "...Whew, that startled me.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#9.0",
+   "en": "It got really late, didn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#9.1",
+   "en": "It really did.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#9.2",
+   "en": "I'll see you home.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#10.0",
+   "en": "I had fun today.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#10.1",
+   "en": "Maina had fun too.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#10.2",
+   "en": "Well then, that's it for today.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.0",
+   "en": "I had such a wonderful time today.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.1",
+   "en": "Did you?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.2",
+   "en": "Yes, I had a wonderful time. Didn't you enjoy it, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.3",
+   "en": "Not at all. I got a big payoff out of it, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.4",
+   "en": "A payoff?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.5",
+   "en": "I found out why you're afraid of plane crashes.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.6",
+   "en": "That's so mean! Honestly, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.7",
+   "en": "Ha ha ha, you'll ruin your cute face if you get angry.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.8",
+   "en": "Honestly. You always smooth things over.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.9",
+   "en": "Come to think of it, Maina, have you never gone out with a guy?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.10",
+   "en": "The only gentlemen I've ever gone out with are Father and Big Brother Osamu.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.11",
+   "en": "Who's Big Brother Osamu?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.12",
+   "en": "A relative of mine, like an older brother. He's very kind and handsome.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.13",
+   "en": "Hmm. Which of us is more handsome?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.14",
+   "en": "Big Brother Osamu is more handsome.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.15",
+   "en": "...Oh, okay.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.16",
+   "en": "Big Brother has lots of girlfriends.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.17",
+   "en": "So he's what you'd call a playboy.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.18",
+   "en": "Yes, \"Date lots of different people while you're young\" is practically his catchphrase.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.19",
+   "en": "Do you think so too, Maina?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.20",
+   "en": "I don't think so, personally, but are men just like that?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.21",
+   "en": "Can't say across the board. I can't think about many things at once.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.22",
+   "en": "Is that so?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.23",
+   "en": "Right. So I only have one dream.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.24",
+   "en": "To fly in the sky. Right?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.25",
+   "en": "Exactly. So... what should we do now?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.26",
+   "en": "I'm sorry. I absolutely must get home today.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.27",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.28",
+   "en": "Father is calling me today, for the first time in a week.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.29",
+   "en": "All right, then shall I walk you home, Maina?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.30",
+   "en": "But that would be a detour for you.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.31",
+   "en": "Don't worry about it. I want to be with you as long as I can.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.32",
+   "en": "In that case, let's stay here and watch the night view for a while. Please? Is that all right?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#11.33",
+   "en": "Yeah, sure.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#12.0",
+   "en": "Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#12.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#12.2",
+   "en": "Dreams always come true. So please do your best.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#12.3",
+   "en": "Yeah, I won't let the chance slip by.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#12.4",
+   "en": "Well then, good night.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#13.0",
+   "en": "Well, time for me to head home too.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#14.0",
+   "en": "Come to think of it, I wonder how Unc is doing.",
+   "status": "edited"
+  },
+  {
+   "id": "SE085A.MSG#14.1",
+   "en": "I should stop by the shop once in a while.",
+   "status": "edited"
+  }
+ ]
+}

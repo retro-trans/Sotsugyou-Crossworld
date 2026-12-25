@@ -1,0 +1,201 @@
+{
+ "file": "SF010D.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF010D.MSG#0.0",
+   "en": "Hey, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#0.1",
+   "en": "Oh, it's Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#1.0",
+   "en": "It's a little cooler around here.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#1.1",
+   "en": "It's probably because we're by the sea.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#2.0",
+   "en": "Maki's Trans Am is over there. Always the same spot, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#2.1",
+   "en": "No particular reason. That spot's just always open.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#3.0",
+   "en": "The Bay Bridge... It's just a bridge, so why does it look so beautiful at night?",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#3.1",
+   "en": "I'm not that into it, myself. Isn't that true of everyone who comes here?",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#3.2",
+   "en": "Is that so?",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#3.3",
+   "en": "Nobody comes to the Bay Bridge to look at the Bay Bridge.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#3.4",
+   "en": "Then what are they looking at?",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#3.5",
+   "en": "The face of whoever they came with, obviously.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#3.6",
+   "en": "Oh, right, that makes sense.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#4.0",
+   "en": "Then maybe I should look at your face, Maki?",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#4.1",
+   "en": "...Could you not do that kind of thing?",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#5.0",
+   "en": "Come to think of it, Maki, are you coming back from school?",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#5.1",
+   "en": "Yeah. I had a committee meeting.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#5.2",
+   "en": "But your Trans Am is here. Don't you go to school by train?",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#5.3",
+   "en": "I couldn't be bothered, so I just drove.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#5.4",
+   "en": "Don't get caught.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#5.5",
+   "en": "I'm not that dumb.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#6.0",
+   "en": "You look kind of strange in a uniform, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#6.1",
+   "en": "Strange how?",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#6.2",
+   "en": "No, I don't mean it like that. I'm just used to your usual driving outfit, so this looks fresh.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#6.3",
+   "en": "Hmm, I'm still me, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#7.0",
+   "en": "What are you up to?",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#7.1",
+   "en": "Nothing. I just felt like looking at the sea for a bit.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#7.2",
+   "en": "Huh, the sea.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#7.3",
+   "en": "What brings you here, Hayato? There aren't any paper airplanes lying around, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#7.4",
+   "en": "I'm not flying paper airplanes anymore.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#8.0",
+   "en": "I found a paper airplane around here once.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#8.1",
+   "en": "It flew all the way here?",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#8.2",
+   "en": "I can't think of any other way. Though maybe somebody picked it up, carried it over here, and threw it away...",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#8.3",
+   "en": "Better to think of it the nice way. The paper airplane you made flew all the way here, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#8.4",
+   "en": "I'd be happy if that's true.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#8.5",
+   "en": "I want to believe it. The things you do seem like they'd produce results like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#8.6",
+   "en": "Thanks, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#9.0",
+   "en": "Well, I'm off.",
+   "status": "edited"
+  },
+  {
+   "id": "SF010D.MSG#9.1",
+   "en": "See you, Hayato.",
+   "status": "edited"
+  }
+ ]
+}

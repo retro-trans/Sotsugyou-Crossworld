@@ -1,0 +1,271 @@
+{
+ "file": "SM008.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM008.MSG#0.0",
+   "en": "Wow, there's a shrine here. That was a seriously tall flight of stairs, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#0.1",
+   "en": "Hey, you! What do you think you're doing there!",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#0.2",
+   "en": "Whoa, you scared me! I'm not doing anything, I just came to pray.",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#0.3",
+   "en": "...Is that so? Honestly, kids these days don't know how to talk. Anyway, I am the chief priest, Sadakane Yokoyama.",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#0.4",
+   "en": "...Thanks for the sudden introduction. I'm Hayato Shinjo. Nice to meet you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#1.0",
+   "en": "What a big torii. I bet tons of people come for the first shrine visit at New Year's.",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#1.1",
+   "en": "You must rake in the offerings, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#1.2",
+   "en": "Hmph, that's no concern of yours. It has nothing to do with you.",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#1.3",
+   "en": "Well, yeah, I guess that's true.",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#2.0",
+   "en": "That's a really old torii. How long ago was it built?",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#2.1",
+   "en": "What, are you saying it's old and about to fall apart?",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#2.2",
+   "en": "No, not at all. It has a rustic charm that's really nice, so I just wondered what era it was built in.",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#2.3",
+   "en": "...It's from the Kamakura period, but the first chief priest is said to have carried the raw stone here from Izumo, made it, and set it up.",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#2.4",
+   "en": "Wow, Kamakura. That's Ikkyu's era, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#2.5",
+   "en": "......That was the Muromachi period.",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#3.0",
+   "en": "Hmm, you can really feel the history...",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#3.1",
+   "en": "I've been looking at this torii for over seventy years. It hasn't changed at all since I was little. In rain or wind, it always stands there quietly, facing the sea.",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#3.2",
+   "en": "A torii that keeps gazing at the sea, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#4.0",
+   "en": "That's a really small offertory box. With that, you can't collect much, can you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#4.1",
+   "en": "Fool!",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#4.2",
+   "en": "Yikes!",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#4.3",
+   "en": "Offerings are not given to us! They are the vessel through which worshippers entrust their wishes to the gods. We don't need a big offertory box.",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#5.0",
+   "en": "Then how do you make a living, gramps?",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#5.1",
+   "en": "Who are you calling gramps! And you've suddenly gotten all familiar. Don't you know manners toward your elders? Honestly, young people these days...",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#5.2",
+   "en": "Sorry. I just wondered how you live at a shrine that doesn't even take offerings.",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#5.3",
+   "en": "Hmph, when you reach my age, you can live without eating at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#5.4",
+   "en": "Not eating? What are you, gramps, some kind of hermit wizard?",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#6.0",
+   "en": "The money in the offertory box is offered to the gods... So you don't touch the offerings at all?",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#6.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#6.2",
+   "en": "Huh? Why'd you go quiet?",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#6.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#6.4",
+   "en": "Don't tell me gramps tripped out... Hey! Gramps!",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#6.5",
+   "en": "Oh, be quiet! I gratefully accept the offerings!",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#6.6",
+   "en": "So you do take the offerings after all! Don't act so high and mighty, old geezer.",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#7.0",
+   "en": "He's a shabby old geezer, but he seems tough on the inside. Well, you could also call that stubborn.",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#8.0",
+   "en": "Hey, old man.",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#8.1",
+   "en": "What is it, you whelp!",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#8.2",
+   "en": "Sorry about that, Mr. Sadakane. I'd like to ask a bit about this shrine's history or something.",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#8.3",
+   "en": "There's not much to say.",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#9.0",
+   "en": "Since it's by the sea, you must enshrine a sea god, right? What's the sacred object? I hear drifting stuff that washes ashore is often enshrined.",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#9.1",
+   "en": "I told you, I've nothing to say.",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#9.2",
+   "en": "Aw, don't say that, tell me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#9.3",
+   "en": "I've nothing to say! Now go home!",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#10.0",
+   "en": "Is the sacred object a piece of driftwood? Maybe a coconut, ha. ...Or is it something totally different?",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#10.1",
+   "en": "As if it'd be a coconut!",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#10.2",
+   "en": "Then what is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#10.3",
+   "en": "It's not a coconut.",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#10.4",
+   "en": "No, I'm asking what it IS!",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#10.5",
+   "en": "A ship. Ask no more.",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#10.6",
+   "en": "A ship...? Something that big -- or is it small?",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#10.7",
+   "en": "............",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#11.0",
+   "en": "That old geezer. Damn, he makes me so mad.",
+   "status": "edited"
+  },
+  {
+   "id": "SM008.MSG#12.0",
+   "en": "I'll be back.",
+   "status": "edited"
+  }
+ ]
+}

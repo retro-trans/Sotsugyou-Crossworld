@@ -1,0 +1,636 @@
+{
+ "file": "SF001A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF001A.MSG#0.0",
+   "en": "...Wow, what an impressive building.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#0.1",
+   "en": "...What are you doing here?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#1.0",
+   "en": "Huh, Nishikawa...?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#1.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#1.2",
+   "en": "Is this by any chance your house?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#1.3",
+   "en": "...I told you I don't like being called \"you,\" didn't I?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#1.4",
+   "en": "Oh, sorry. You did.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#2.0",
+   "en": "An iron gate. It's not big, but it's solidly built.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#2.1",
+   "en": "It's not iron.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#2.2",
+   "en": "Then is it aluminum?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#2.3",
+   "en": "...It's super alloy.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#2.4",
+   "en": "Super alloy? Oh, the armor material of that robot that can be a god or a devil, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#2.5",
+   "en": "...Pretty much.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#2.6",
+   "en": "...W-why aren't you denying it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#3.0",
+   "en": "Beyond the gate, stairs continue on. It's a pretty big mansion.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#4.0",
+   "en": "But the gate isn't that tall, so it looks easy to climb over.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#4.1",
+   "en": "...I wouldn't if I were you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#4.2",
+   "en": "Why not?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#4.3",
+   "en": "High-voltage current runs through it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#4.4",
+   "en": "C-current?!",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#4.5",
+   "en": "You'd be burnt to a crisp in one shot. Want to try it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#4.6",
+   "en": "N-no, I'll pass.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#5.0",
+   "en": "There's no nameplate.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#6.0",
+   "en": "Come to think of it, there's no mailbox either. What do they do about mail?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#7.0",
+   "en": "That hut next to the gate, is it a guard post or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#7.1",
+   "en": "It's none of your business.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#7.2",
+   "en": "But it's not something an ordinary house has...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#7.3",
+   "en": "...There's no one in it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#7.4",
+   "en": "Hmm, is that so.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#7.5",
+   "en": "A computer monitors the place, so we don't need guards.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#7.6",
+   "en": "A computer, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#8.0",
+   "en": "But if it's computer-managed, why is there a guard post there?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#8.1",
+   "en": "...Why do you ask that?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#8.2",
+   "en": "I don't mean anything shady. I'm just genuinely curious.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#8.3",
+   "en": "Yeah, right...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#9.0",
+   "en": "...I've got it. When a burglar breaks in, arms and legs sprout out of that hut, and with its seven functions it goes \"At your service!\"... Something like that, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#9.1",
+   "en": "...Are you stupid?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#10.0",
+   "en": "Maybe because this is a high-class residential area, it's really quiet.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#11.0",
+   "en": "Still, there's a lot of greenery. The air even seems to taste better.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#11.1",
+   "en": "...Do you like plants?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#11.2",
+   "en": "Yeah. More than a town packed with concrete. They say nature has \"love\" in it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#11.3",
+   "en": "Love...?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#11.4",
+   "en": "Might sound like a weird way to put it, but, you know, the so-called concrete jungle... no, that's a dead phrase, oh well. Anyway, they say people's hearts are generally calmer than in a town full of buildings. Don't you think so too?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#12.0",
+   "en": "...Well, yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#12.1",
+   "en": "See, a place with lots of green really soothes the heart.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#12.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#12.3",
+   "en": "This is your house, right? A house surrounded by greenery, everyone must envy you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#13.0",
+   "en": "...You don't understand anything.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#13.1",
+   "en": "...Huh? What do you mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#13.2",
+   "en": "...Right, you don't understand anything at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#13.3",
+   "en": "???",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#14.0",
+   "en": "...Looks like there's some story behind this.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#14.1",
+   "en": "...It doesn't matter.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#14.2",
+   "en": "What do you mean? I think telling someone your troubles makes you feel at least a bit better...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#14.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#14.4",
+   "en": "Well, fine. But if there's anything I can do to help, tell me. For example... watering the plants in the garden, or something.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#14.5",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#15.0",
+   "en": "It curves to the right and keeps going far into the back. If you went straight, it'd probably lead to this house's front door.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#16.0",
+   "en": "Stone stairs. They match the greenery around them, and it looks pretty nice.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#17.0",
+   "en": "Maki Nishikawa... that's what she said, right? She gives a tough impression, but she's a real beauty.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#17.1",
+   "en": "I wonder how old she is. She drives a car, so unless she's unlicensed, she's definitely older than me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#17.2",
+   "en": "Hey, mind if I ask you something?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#17.3",
+   "en": "...What?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#17.4",
+   "en": "Well, how old are you? If it's okay, tell me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#17.5",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#17.6",
+   "en": "Oh, for the record, I'm seventeen, a senior in high school.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#17.7",
+   "en": "...Why do I have to tell you my age?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#17.8",
+   "en": "Well, when you put it like that, you've got a point.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#18.0",
+   "en": "She's glaring at me with a scary face. Did I do something to upset her?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#18.1",
+   "en": "...............",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#18.2",
+   "en": "Nope. I have absolutely, positively no idea.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#18.3",
+   "en": "Does she hate me...?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#18.4",
+   "en": "Hey, did I do something bad to you?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#18.5",
+   "en": "...Not really.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#18.6",
+   "en": "Then why are you glaring at me?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#18.7",
+   "en": "...I'm not glaring.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#18.8",
+   "en": "You are glaring. Can't you smile a little, you know?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#18.9",
+   "en": "...I can't smile when I'm not happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#18.10",
+   "en": "Then at least drop that \"ready to intercept!\" pose.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#18.11",
+   "en": "...Why do I have to do what pleases you?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#18.12",
+   "en": "...Well, that's true, but",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#18.13",
+   "en": "I hate being ordered around. Could you leave me alone?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#19.0",
+   "en": "Wow, talk about getting the cold shoulder.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#20.0",
+   "en": "We meet again.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#20.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#20.2",
+   "en": "Is this your house?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#20.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#20.4",
+   "en": "Come to think of it, I don't see the Trans Am. Did you walk?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#20.5",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#20.6",
+   "en": "Nice weather again today.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#20.7",
+   "en": "...You know...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#20.8",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#20.9",
+   "en": "You... really talk a lot.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#20.10",
+   "en": "Don't mention it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#21.0",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#21.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#21.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#21.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#21.4",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#21.5",
+   "en": "...Could you stop staying silent?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#21.6",
+   "en": "You seemed to dislike chatter, so I was keeping quiet...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#21.7",
+   "en": "I dislike sullen guys even more.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#21.8",
+   "en": "...Yeah, yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#22.0",
+   "en": "...Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#22.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#22.2",
+   "en": "Why are you here?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#22.3",
+   "en": "...No particular reason.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#22.4",
+   "en": "What's that supposed to mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#22.5",
+   "en": "I like wandering around. I came here because my feet just took me, no particular reason.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#22.6",
+   "en": "...Weirdo.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#22.7",
+   "en": "Is it weird to walk around without a purpose?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#22.8",
+   "en": "...I don't get it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#22.9",
+   "en": "Why don't you try it sometime? Something good might happen.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#22.10",
+   "en": "...Something good?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#22.11",
+   "en": "Yeah. Like me meeting you here.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#23.0",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#23.1",
+   "en": "Ha ha, that was a little cheesy, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#24.0",
+   "en": "Y-you're an idiot...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#25.0",
+   "en": "Well then, standing and talking is awkward, so shall we go inside?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#25.1",
+   "en": "...Hey, where do you think you're going?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#25.2",
+   "en": "No, I mean, inside...",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#25.3",
+   "en": "Don't be ridiculous.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#25.4",
+   "en": "Ah, so that's a no after all?",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#26.0",
+   "en": "Aw, shucks, she won't let me in.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#27.0",
+   "en": "Well then, I guess I should be going.",
+   "status": "edited"
+  },
+  {
+   "id": "SF001A.MSG#27.1",
+   "en": "...",
+   "status": "edited"
+  }
+ ]
+}

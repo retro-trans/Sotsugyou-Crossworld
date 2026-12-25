@@ -1,0 +1,341 @@
+{
+ "file": "SB015C.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB015C.MSG#0.0",
+   "en": "At this hour, the place really starts to feel sketchy.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#0.1",
+   "en": "When it gets this late, the drunks start wandering around.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#0.2",
+   "en": "I need to be careful not to get hassled.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#1.0",
+   "en": "Deep in this street is Blue Label... a place rumored to be packed lately with American servicemen who come all the way from Yokosuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#1.1",
+   "en": "Unless I have a specific reason, I'd better not go there.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#2.0",
+   "en": "It's a bit of a dangerous place.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#2.1",
+   "en": "Better not stop by while I'm still a student.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#3.0",
+   "en": "A pretty lady is beckoning me over.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#3.1",
+   "en": "Ah, my eyes keep drifting to her chest!",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#3.2",
+   "en": "Such is the sad nature of men, I suppose.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#4.0",
+   "en": "It's a narrow, filthy street.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#4.1",
+   "en": "Frankly, this place feels sketchy.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#5.0",
+   "en": "If I collapsed here, I'd get pretty grimy.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#5.1",
+   "en": "There's not even a sign that anyone has ever cleaned this street.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#6.0",
+   "en": "Do you really like roads that much?",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#7.0",
+   "en": "This corner of Naka Ward with a slightly adult atmosphere is Blues Alley.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#7.1",
+   "en": "Snack bars and clubs line an alley barely wide enough for one car.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#7.2",
+   "en": "The people hanging around here are either punks in flashy slacks or ladies in gaudy makeup.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#8.0",
+   "en": "There's a sour, stale smell in the air too.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#9.0",
+   "en": "Huh, isn't that Shizuka over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#10.0",
+   "en": "Come to think of it, I heard a Seika girl works part-time around here...",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#10.1",
+   "en": "Don't tell me Shizuka is...",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#10.2",
+   "en": "No way, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#10.3",
+   "en": "Maybe I should call out to her, just in case.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#11.0",
+   "en": "Her outfit doesn't match this place at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#11.1",
+   "en": "...Though it beats walking around in her school uniform.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#11.2",
+   "en": "But if she stands out that much, she's easy to single out.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#12.0",
+   "en": "Even if she's out for a walk, it's strange.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#12.1",
+   "en": "It's not a time when a girl should be out walking in the first place.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#13.0",
+   "en": "Just watching isn't good.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#13.1",
+   "en": "Let's start by talking to her.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#14.0",
+   "en": "Hey, boy, you handsome, yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#14.1",
+   "en": "Miss, your intonation is off.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#14.2",
+   "en": "Oh, sorry. Me come from the west, so my Japanese little bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#14.3",
+   "en": "The west? Like Kansai?",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#14.4",
+   "en": "Farther west!",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#14.5",
+   "en": "Then it's Yamaguchi Prefecture.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#14.6",
+   "en": "Even farther west, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#14.7",
+   "en": "Hmm. I give up.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#14.8",
+   "en": "Hee hee, it's a secret.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#15.0",
+   "en": "How about stopping in? We give service, service!",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#15.1",
+   "en": "Sorry, but I'm underage, so I can't go into places like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#15.2",
+   "en": "Aww, what a shame.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#15.3",
+   "en": "It's a shame for me too.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#15.4",
+   "en": "Come back when you're older.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#16.0",
+   "en": "Heeey, Na-ka-moto!",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#16.1",
+   "en": "Oh!",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#17.0",
+   "en": "Where did she go?",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#17.1",
+   "en": "I hope she hasn't gotten mixed up in anything dangerous.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#17.2",
+   "en": "I'm worried.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#18.0",
+   "en": "Now, is my yokai antenna picking anything up...",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#18.1",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#18.2",
+   "en": "Nope.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#18.3",
+   "en": "...Wait a second.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#18.4",
+   "en": "What's a yokai antenna...",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#19.0",
+   "en": "It's no good. I can't find her.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#19.1",
+   "en": "If I've searched this much and still can't find her, it's more natural to assume she's no longer on this street.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#20.0",
+   "en": "Why did she disappear the second she saw my face?",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#20.1",
+   "en": "Don't tell me she hates me...",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#21.0",
+   "en": "No dark thoughts. Think positive. Positive!",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#22.0",
+   "en": "This isn't a place for healthy boys and girls to be wandering around at night.",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#23.0",
+   "en": "In the first place, why would she be in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#23.1",
+   "en": "Wouldn't it be trouble if she got picked up by the police here?",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#23.2",
+   "en": "Don't tell me she's hanging out with some shady crowd...",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#23.3",
+   "en": "Or if not that, maybe some dangerous part-time job...",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#23.4",
+   "en": "No dark thoughts. Think positive. Positive!",
+   "status": "edited"
+  },
+  {
+   "id": "SB015C.MSG#24.0",
+   "en": "Well, time to get going.",
+   "status": "edited"
+  }
+ ]
+}

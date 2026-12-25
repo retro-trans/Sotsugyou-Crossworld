@@ -1,0 +1,196 @@
+{
+ "file": "SB026C.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB026C.MSG#0.0",
+   "en": "As expected, there are far fewer people around this late.",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#0.1",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#0.2",
+   "en": "Shizuka's there.",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#1.0",
+   "en": "Golden Alley is the old-guy town of Naka Ward.",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#1.1",
+   "en": "The area is packed with izakaya, snack bars, and the like.",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#1.2",
+   "en": "What's Shizuka doing in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#2.0",
+   "en": "She looks kind of sad...",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#3.0",
+   "en": "Wasn't there a ramen shop around here somewhere?",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#4.0",
+   "en": "The area comes alive more at night, which gives it that seedy, run-down feel.",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#5.0",
+   "en": "If I keep gawking around, I feel like I'll get dragged into something weird.",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#6.0",
+   "en": "It's a narrow, filthy street.",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#6.1",
+   "en": "Around the drain are the remains of what used to be food.",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#7.0",
+   "en": "If I collapsed here, I'd probably get filthy.",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#8.0",
+   "en": "I'm sick of looking at the road.",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#9.0",
+   "en": "Club Love...",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#9.1",
+   "en": "...What kind of club could that even be?",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#9.2",
+   "en": "...There's no Japanese on it besides that.",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#10.0",
+   "en": "Karaoke Snack \"Ballad,\" spelled with a bunch of fancy kanji... Why do bar signs always write their names in kanji, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#11.0",
+   "en": "Staring at signs isn't getting me anywhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#12.0",
+   "en": "This is no place for a prim and proper girl like Shizuka to be walking around.",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#13.0",
+   "en": "Why is she in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#13.1",
+   "en": "Don't tell me she's hanging out with some shady crowd...",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#14.0",
+   "en": "Heeey.",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#14.1",
+   "en": "...Oh.",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#14.2",
+   "en": "What are you doing in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#14.3",
+   "en": "S-Shinjo...",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#14.4",
+   "en": "This isn't a time for a girl like you to be out.",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#14.5",
+   "en": "...............",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#14.6",
+   "en": "I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#15.0",
+   "en": "Before you apologize, could you explain what's going on?",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#15.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#16.0",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#16.1",
+   "en": "If you don't want to say, you don't have to, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#16.2",
+   "en": "...Shinjo...",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#17.0",
+   "en": "Looks like I'm in the way, so I'll go somewhere else.",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#17.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#17.2",
+   "en": "You shouldn't stay long either, Shizuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SB026C.MSG#18.0",
+   "en": "Well, let's go somewhere else.",
+   "status": "edited"
+  }
+ ]
+}

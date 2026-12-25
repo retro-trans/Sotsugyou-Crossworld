@@ -1,0 +1,316 @@
+{
+ "file": "SH004.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SH004.MSG#0.0",
+   "en": "Well, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#0.1",
+   "en": "Hey, Reiko.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#0.2",
+   "en": "Taking a stroll at this time of night?",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#0.3",
+   "en": "Yeah. Kind of.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#1.0",
+   "en": "It feels lonely here.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#1.1",
+   "en": "Western-style architecture can give a cold impression, depending on how you look at it.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#1.2",
+   "en": "I wonder if the difference between Europe's climate and Japan's surroundings is the cause of this loneliness.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#2.0",
+   "en": "Still, there really aren't many people around here.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#3.0",
+   "en": "You can hardly feel anyone living here at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#4.0",
+   "en": "Looking at it like this, it looks just like a river at night.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#5.0",
+   "en": "This road's wide enough that I could probably break-dance on it.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#5.1",
+   "en": "Go ahead and try it. I'll watch.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#5.2",
+   "en": "...Sorry. I can't.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#5.3",
+   "en": "You shouldn't say things you can't do.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#5.4",
+   "en": "So, put your money where your mouth is.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#5.5",
+   "en": "The ideal would be to act without saying anything, I suppose.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#6.0",
+   "en": "Somehow, it feels like the ground is wet.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#6.1",
+   "en": "Did a street-sprinkler truck pass through?",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#7.0",
+   "en": "It's not quite a winter sky, but the sky is full of stars.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#7.1",
+   "en": "We're on high ground, so I can see the North Star clearly.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#8.0",
+   "en": "Oh, a shooting star!",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#8.1",
+   "en": "Make a wish... Ah, it's gone.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#9.0",
+   "en": "This time I'll make a wish on a shooting star for sure!",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#9.1",
+   "en": "If you only look up, you'll get swept off your feet.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#9.2",
+   "en": "Thanks for the advice.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#10.0",
+   "en": "She's a rich young lady with a body no high-schooler should have.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#10.1",
+   "en": "By the way, her measurements are 86-52-88, from top to bottom, apparently.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#11.0",
+   "en": "She looks different in the moonlight...",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#11.1",
+   "en": "...How is it different, you ask...",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#11.2",
+   "en": "It's softer than usual, somehow.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#12.0",
+   "en": "...What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#12.1",
+   "en": "No, nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#12.2",
+   "en": "You're free to stare at me, but I'd like you to pay some attention to how you do it.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#13.0",
+   "en": "A walk at this hour of night is rare for you.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#13.1",
+   "en": "Even I take a walk once in a while.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#13.2",
+   "en": "Looks like you don't have an escort.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#13.3",
+   "en": "An escort?",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#13.4",
+   "en": "The chubby chauffeur.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#13.5",
+   "en": "Miyata is on his summer vacation right now.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#13.6",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#14.0",
+   "en": "Walking in the moonlight is good for your health, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#14.1",
+   "en": "That's something you picked up from Kamijo.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#14.2",
+   "en": "Busted?",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#14.3",
+   "en": "I spend more time talking with Kamijo than you do, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#14.4",
+   "en": "True, you talk with my uncle even when I'm not around.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#14.5",
+   "en": "Besides, I also take walks to build up my stamina.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#14.6",
+   "en": "Build up your stamina?",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#14.7",
+   "en": "This autumn I'm planning a field trek in the Japanese Alps.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#14.8",
+   "en": "In other words, mountain hiking.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#14.9",
+   "en": "I mustn't cause trouble for Kamijo, who'll be our guide.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#14.10",
+   "en": "So someone who stands above others can't show an embarrassing side, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#14.11",
+   "en": "You may take it that way.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#15.0",
+   "en": "Walking alone at night is dangerous.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#16.0",
+   "en": "Oh, are you worried about me?",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#16.1",
+   "en": "Sort of. Naturally I worry about a girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#16.2",
+   "en": "My, you might make an excellent knight, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#16.3",
+   "en": "I'll choose who I pledge my sword to.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#16.4",
+   "en": "Does that mean I'm not eligible?",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#16.5",
+   "en": "That's a secret.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#17.0",
+   "en": "Well, I've got somewhere else to be.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#17.1",
+   "en": "Don't stay up too late.",
+   "status": "edited"
+  },
+  {
+   "id": "SH004.MSG#18.0",
+   "en": "Maybe I'll go see Maina.",
+   "status": "edited"
+  }
+ ]
+}

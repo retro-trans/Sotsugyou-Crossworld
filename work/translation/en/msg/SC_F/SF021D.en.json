@@ -1,0 +1,191 @@
+{
+ "file": "SF021D.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF021D.MSG#0.0",
+   "en": "I made it to the shopping mall.",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#0.1",
+   "en": "Oh, it's Maki's Trans Am.",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#1.0",
+   "en": "Oh, Hayato. Shopping?",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#1.1",
+   "en": "Not really. Are you shopping, Maki?",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#1.2",
+   "en": "Yeah. I'm already done, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#2.0",
+   "en": "This place is the same no matter when I come.",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#2.1",
+   "en": "It's kind of inconvenient to come by car. The roads clog up fast, and there's no parking...",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#3.0",
+   "en": "Come to think of it, isn't it bad to leave your car parked over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#3.1",
+   "en": "Yeah. I can't leave it for very long.",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#4.0",
+   "en": "It's the Sakuramachi shopping arcade.",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#4.1",
+   "en": "Did you know, Hayato? That ceiling actually opens electrically.",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#4.2",
+   "en": "Huh, but it's always closed?",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#4.3",
+   "en": "I heard it's broken.",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#4.4",
+   "en": "Hmm. Is that so.",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#5.0",
+   "en": "At least it didn't break while open, so that's something.",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#5.1",
+   "en": "True.",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#6.0",
+   "en": "What did you buy in that paper bag?",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#6.1",
+   "en": "Oh, this? A fog lamp bulb.",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#6.2",
+   "en": "For the Trans Am?",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#6.3",
+   "en": "It burned out, so I thought I'd swap it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#7.0",
+   "en": "You maintain your car yourself?",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#7.1",
+   "en": "Of course.",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#7.2",
+   "en": "Wow, that's amazing.",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#7.3",
+   "en": "It's not impressive. It's perfectly normal.",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#8.0",
+   "en": "If you're done shopping, are you heading home?",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#8.1",
+   "en": "Yeah, that's the plan. I can't leave the car here long anyway.",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#9.0",
+   "en": "What are you up to, Hayato? Still just wandering around?",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#9.1",
+   "en": "Ha, yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#9.2",
+   "en": "You always seem so free, Hayato. That's nice.",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#9.3",
+   "en": "Go ahead, call me a layabout.",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#9.4",
+   "en": "Ha ha, you get it. Looks like I don't have to hold back.",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#9.5",
+   "en": "Right. Why not take it easy around me?",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#9.6",
+   "en": "Yeah, let's do that.",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#9.7",
+   "en": "Yeah. I want us to be that kind of friends, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#9.8",
+   "en": "I want to be that kind of friends with you too, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#10.0",
+   "en": "Well, I'm off.",
+   "status": "edited"
+  },
+  {
+   "id": "SF021D.MSG#10.1",
+   "en": "I'm going home too. See you, Hayato.",
+   "status": "edited"
+  }
+ ]
+}

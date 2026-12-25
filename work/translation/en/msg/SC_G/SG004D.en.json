@@ -1,0 +1,136 @@
+{
+ "file": "SG004D.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG004D.MSG#0.0",
+   "en": "Shin-Motomachi Shopping Street... Hey, wait?",
+   "status": "edited"
+  },
+  {
+   "id": "SG004D.MSG#0.1",
+   "en": "That's Megumi. Is she out shopping?",
+   "status": "edited"
+  },
+  {
+   "id": "SG004D.MSG#1.0",
+   "en": "Oh, Shinjo. Hello.",
+   "status": "edited"
+  },
+  {
+   "id": "SG004D.MSG#1.1",
+   "en": "Hey, are you shopping?",
+   "status": "edited"
+  },
+  {
+   "id": "SG004D.MSG#1.2",
+   "en": "Yes, I am.",
+   "status": "edited"
+  },
+  {
+   "id": "SG004D.MSG#2.0",
+   "en": "The area is packed with shoppers.",
+   "status": "edited"
+  },
+  {
+   "id": "SG004D.MSG#2.1",
+   "en": "Are you shopping too, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SG004D.MSG#2.2",
+   "en": "No, I'm just wandering around, as usual.",
+   "status": "edited"
+  },
+  {
+   "id": "SG004D.MSG#3.0",
+   "en": "What's on the menu today?",
+   "status": "edited"
+  },
+  {
+   "id": "SG004D.MSG#3.1",
+   "en": "I haven't decided yet. I plan to decide after looking at the ingredients.",
+   "status": "edited"
+  },
+  {
+   "id": "SG004D.MSG#3.2",
+   "en": "Wow, like a professional chef.",
+   "status": "edited"
+  },
+  {
+   "id": "SG004D.MSG#3.3",
+   "en": "Hee hee, do you think so?",
+   "status": "edited"
+  },
+  {
+   "id": "SG004D.MSG#4.0",
+   "en": "But deciding on a menu every single day must be tough.",
+   "status": "edited"
+  },
+  {
+   "id": "SG004D.MSG#4.1",
+   "en": "It is. It can be pretty hard... but that's part of the fun, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SG004D.MSG#4.2",
+   "en": "You like cooking, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SG004D.MSG#4.3",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SG004D.MSG#5.0",
+   "en": "You keep glancing toward the fish shop. Is there something good there?",
+   "status": "edited"
+  },
+  {
+   "id": "SG004D.MSG#5.1",
+   "en": "The salmon looks cheap. Salt-grilled might be nice, too...",
+   "status": "edited"
+  },
+  {
+   "id": "SG004D.MSG#6.0",
+   "en": "But I always think, you're really good at telling good ingredients from bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SG004D.MSG#6.1",
+   "en": "It's just practice. If you look at them all the time, you gradually come to know.",
+   "status": "edited"
+  },
+  {
+   "id": "SG004D.MSG#6.2",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SG004D.MSG#6.3",
+   "en": "Besides, once you get friendly with the shop people, they teach you all sorts of things.",
+   "status": "edited"
+  },
+  {
+   "id": "SG004D.MSG#7.0",
+   "en": "Well, I'll head back here.",
+   "status": "edited"
+  },
+  {
+   "id": "SG004D.MSG#7.1",
+   "en": "I see. I still have shopping to do...",
+   "status": "edited"
+  },
+  {
+   "id": "SG004D.MSG#7.2",
+   "en": "Thanks for your hard work.",
+   "status": "edited"
+  },
+  {
+   "id": "SG004D.MSG#7.3",
+   "en": "Goodbye, Shinjo.",
+   "status": "edited"
+  }
+ ]
+}

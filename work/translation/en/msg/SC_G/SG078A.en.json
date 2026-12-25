@@ -1,0 +1,41 @@
+{
+ "file": "SG078A.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG078A.MSG#0.0",
+   "en": "...Oh, M-Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG078A.MSG#0.1",
+   "en": "S-Shinjo...",
+   "status": "edited"
+  },
+  {
+   "id": "SG078A.MSG#1.0",
+   "en": "U-um, listen...",
+   "status": "edited"
+  },
+  {
+   "id": "SG078A.MSG#1.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SG078A.MSG#2.0",
+   "en": "Oh, w-wait a second...",
+   "status": "edited"
+  },
+  {
+   "id": "SG078A.MSG#2.1",
+   "en": "...She's gone.",
+   "status": "edited"
+  },
+  {
+   "id": "SG078A.MSG#2.2",
+   "en": "...Damn, what am I supposed to do?",
+   "status": "edited"
+  }
+ ]
+}

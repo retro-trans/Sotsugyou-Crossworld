@@ -1,0 +1,191 @@
+{
+ "file": "SG002D.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG002D.MSG#0.0",
+   "en": "...Hey, isn't that Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#1.0",
+   "en": "Oh, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#2.0",
+   "en": "What about the shrine today?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#2.1",
+   "en": "Oh, Grandfather is watching it for me.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#2.2",
+   "en": "Watching it? Isn't it your grandpa's shrine?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#2.3",
+   "en": "Yes. But Grandfather often has to go out for work.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#2.4",
+   "en": "Huh, like weddings and funerals?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#2.5",
+   "en": "Yes. It's a shrine with a long history, so Grandfather is quite busy.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#2.6",
+   "en": "Oh, I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#3.0",
+   "en": "But what do you do when you're at school, Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#3.1",
+   "en": "There's no helping it then, so when Grandfather goes out, we close it up.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#3.2",
+   "en": "Huh, so nobody's there.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#3.3",
+   "en": "Yes. Once I graduate, that problem will be gone, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#4.0",
+   "en": "...What is it, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#4.1",
+   "en": "Nothing, I just got lost staring. It must bother you. I'll be careful.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#4.2",
+   "en": "Oh, I don't mind. If I'm good enough for you, please look.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#5.0",
+   "en": "Shinjo, what do you think of me?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#5.1",
+   "en": "I think you're beautiful.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#6.0",
+   "en": "Please don't come to dislike me...",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#6.1",
+   "en": "Of course not. Why would you say that?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#6.2",
+   "en": "I'm... somehow scared. I've never felt this happy before. I wonder if it's a dream. That if I woke up for some reason, it would all be gone... I don't want to lose now, or this feeling.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#6.3",
+   "en": "It's okay. I'm not going anywhere.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#7.0",
+   "en": "...You're right. I'm sorry for saying something strange.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#8.0",
+   "en": "Did you come to Nishikawa's house today?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#8.1",
+   "en": "Yes. I wanted to talk to her about committee matters, but nobody was home.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#8.2",
+   "en": "She's always wandering off somewhere. Well, I can't talk.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#8.3",
+   "en": "Maki is really busy. It can't be helped.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#9.0",
+   "en": "Did you come to your friend's house today?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#9.1",
+   "en": "Yes. I wanted to talk to her about committee matters, but nobody was home.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#10.0",
+   "en": "Then I guess you're going home. Want me to walk you?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#10.1",
+   "en": "I'm sorry, I have something important, so I'll wait for Maki a little longer.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#10.2",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#11.0",
+   "en": "Then I guess you're going home. Want me to walk you?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#11.1",
+   "en": "I'm sorry, I have something important, so I'll wait a little longer.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#11.2",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#12.0",
+   "en": "Well, I'll get going.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002D.MSG#12.1",
+   "en": "Yes. Goodbye, Shinjo.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "file": "SD010D.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD010D.MSG#0.0",
+   "en": "Huh? Yurika looks downcast.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#1.0",
+   "en": "Sakuratei is apparently a converted mansion that once housed a foreign diplomat.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#1.1",
+   "en": "No wonder it has such a nice atmosphere.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#2.0",
+   "en": "A spacious garden, an entrance leading to the front door...",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#2.1",
+   "en": "Everything seems designed for relaxing.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#2.2",
+   "en": "Even at night, the layout gives off a unique atmosphere.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#3.0",
+   "en": "It looks like harmony with the garden was the top priority.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#4.0",
+   "en": "As expected of Yamanote, the cleaning is thorough.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#5.0",
+   "en": "Not a scrap of trash.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#5.1",
+   "en": "I bet everyone here keeps an eye on it.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#6.0",
+   "en": "Yurika is standing in front of Sakuratei.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#6.1",
+   "en": "It should be closing time. I wonder what's going on.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#7.0",
+   "en": "It's a relatively open spot, even for Yamanote.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#7.1",
+   "en": "So naturally, it's breezy, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#7.2",
+   "en": "The paper airplane I threw before made it all the way out here, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#8.0",
+   "en": "If I keep looking around, they'll mistake me for a suspicious character.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#9.0",
+   "en": "What's wrong? She seems kind of downcast.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#9.1",
+   "en": "She doesn't seem to have much energy.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#10.0",
+   "en": "Standing in front of the shop at this hour... What's going on?",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#10.1",
+   "en": "Number one: she stayed out too late partying and got locked out.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#10.2",
+   "en": "Number two: she forgot her key and can't get in.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#10.3",
+   "en": "Number three: Papa yelled at her.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#10.4",
+   "en": "...They're all pretty ordinary...",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#10.5",
+   "en": "Maybe I should offer to talk it over?",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#11.0",
+   "en": "Yurika...",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#11.1",
+   "en": "Oh... Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#11.2",
+   "en": "Hey. What are you doing out here in the middle of the night?",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#11.3",
+   "en": "Actually...",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#11.4",
+   "en": "...What?!",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#11.5",
+   "en": "Hayato, Yurika hasn't said anything yet!",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#11.6",
+   "en": "Just kidding. But seriously, what's going on?",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#11.7",
+   "en": "I got home late today... and Papa said I don't have to help out starting tomorrow...",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#11.8",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#11.9",
+   "en": "Hey, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#11.10",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#11.11",
+   "en": "What should Yurika do?",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#12.0",
+   "en": "So basically, Yurika was eating food all over town for her cooking research...",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#12.1",
+   "en": "Yeah, that's right.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#12.2",
+   "en": "Then it got late, you missed curfew, and your dad got mad at you. Is that it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#12.3",
+   "en": "...Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#12.4",
+   "en": "Then the answer's simple.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#12.5",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#12.6",
+   "en": "Why not just apologize honestly? Say, \"Papa, I'm sorry.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#12.7",
+   "en": "Do you think he'll forgive me if I apologize?",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#12.8",
+   "en": "He will.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#13.0",
+   "en": "You're right. Thanks, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#13.1",
+   "en": "No big deal.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#14.0",
+   "en": "Okay, Yurika is going to go apologize right now.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#14.1",
+   "en": "Yeah, go on. And if he doesn't forgive you, just come find me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#14.2",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#14.3",
+   "en": "I'll apologize with you.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#14.4",
+   "en": "Honestly, Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#15.0",
+   "en": "See you.",
+   "status": "edited"
+  },
+  {
+   "id": "SD010D.MSG#15.1",
+   "en": "Yeah. Thank you, Hayato.",
+   "status": "edited"
+  }
+ ]
+}

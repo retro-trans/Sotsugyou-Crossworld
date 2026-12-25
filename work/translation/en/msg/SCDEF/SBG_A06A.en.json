@@ -1,0 +1,81 @@
+{
+ "file": "SBG_A06A.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_A06A.MSG#0.0",
+   "en": "Wh-what is this place...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06A.MSG#1.0",
+   "en": "Tyrannosaurus and Triceratops? Don't tell me inside the shop there's Diplodocus, Orcenix, Ankylosaurus, Copernicus, and even Herodotus... Huh? It went off the rails somewhere in the middle.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06A.MSG#2.0",
+   "en": "What kind of shop is this, anyway? It says \"parlor,\" so they probably serve parfaits and stuff.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06A.MSG#3.0",
+   "en": "Tyrannosaurus rex. One of the most ferocious meat-eaters of the Cretaceous.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06A.MSG#3.1",
+   "en": "Triceratops was an herbivore, right? Like a rhino, in modern terms.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06A.MSG#4.0",
+   "en": "Open from 10:00 to 19:00, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06A.MSG#4.1",
+   "en": "I guess their main customers are high school girls on their way home from school and office ladies on their way home from work.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06A.MSG#5.0",
+   "en": "Huh, they've got more customers than I expected...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06A.MSG#6.0",
+   "en": "Wh-what is that? A p-parfait? Is that thing forty centimeters tall?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06A.MSG#6.1",
+   "en": "I'm a little curious, but I can't understand anyone who'd eat that.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06A.MSG#7.0",
+   "en": "Phew, I'm starting to lose my appetite.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06A.MSG#8.0",
+   "en": "Seriously, why did they make the place like this? Do dinosaurs and parfaits have something to do with each other?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06A.MSG#9.0",
+   "en": "Hmm, I can't figure out what the guy who made this shop was going for.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06A.MSG#10.0",
+   "en": "Mister Tyrannosaurus... like he's going to answer. And if he did, that'd be creepy too.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A06A.MSG#11.0",
+   "en": "I'm not good with sweet stuff.",
+   "status": "edited"
+  }
+ ]
+}

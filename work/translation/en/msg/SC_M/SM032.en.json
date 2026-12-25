@@ -1,0 +1,146 @@
+{
+ "file": "SM032.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM032.MSG#0.0",
+   "en": "Hey, Ryu!",
+   "status": "edited"
+  },
+  {
+   "id": "SM032.MSG#0.1",
+   "en": "Hey, if it isn't Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM032.MSG#1.0",
+   "en": "It's Honmotomachi Station.",
+   "status": "edited"
+  },
+  {
+   "id": "SM032.MSG#2.0",
+   "en": "Hot again today. It's killing me.",
+   "status": "edited"
+  },
+  {
+   "id": "SM032.MSG#2.1",
+   "en": "Well, it is summer.",
+   "status": "edited"
+  },
+  {
+   "id": "SM032.MSG#2.2",
+   "en": "Summer just makes me sluggish.",
+   "status": "edited"
+  },
+  {
+   "id": "SM032.MSG#3.0",
+   "en": "Being here with you like this reminds me of middle school.",
+   "status": "edited"
+  },
+  {
+   "id": "SM032.MSG#3.1",
+   "en": "You mean when the two of us were raising hell?",
+   "status": "edited"
+  },
+  {
+   "id": "SM032.MSG#3.2",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SM032.MSG#3.3",
+   "en": "I'm the same as ever, but you've calmed down, haven't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SM032.MSG#3.4",
+   "en": "Sort of.",
+   "status": "edited"
+  },
+  {
+   "id": "SM032.MSG#4.0",
+   "en": "Come to think of it, Ryu, didn't you ride a bike?",
+   "status": "edited"
+  },
+  {
+   "id": "SM032.MSG#4.1",
+   "en": "Oh, the White Crow? It's in the shop right now.",
+   "status": "edited"
+  },
+  {
+   "id": "SM032.MSG#4.2",
+   "en": "Is something wrong with it?",
+   "status": "edited"
+  },
+  {
+   "id": "SM032.MSG#4.3",
+   "en": "Nah, it's just an old bike. It gets moody a lot.",
+   "status": "edited"
+  },
+  {
+   "id": "SM032.MSG#4.4",
+   "en": "So you're on foot for now?",
+   "status": "edited"
+  },
+  {
+   "id": "SM032.MSG#4.5",
+   "en": "Yeah, it's a pain.",
+   "status": "edited"
+  },
+  {
+   "id": "SM032.MSG#5.0",
+   "en": "Summer vacation is so boring it's killing me. I wish second term would hurry up and start.",
+   "status": "edited"
+  },
+  {
+   "id": "SM032.MSG#5.1",
+   "en": "Really? I'd be happy if vacation just kept going forever.",
+   "status": "edited"
+  },
+  {
+   "id": "SM032.MSG#6.0",
+   "en": "Well, guess I'll get going.",
+   "status": "edited"
+  },
+  {
+   "id": "SM032.MSG#6.1",
+   "en": "Okay. Later, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SM032.MSG#7.0",
+   "en": "Oh, Ryu.",
+   "status": "edited"
+  },
+  {
+   "id": "SM032.MSG#7.1",
+   "en": "...Hmph.",
+   "status": "edited"
+  },
+  {
+   "id": "SM032.MSG#8.0",
+   "en": "Hey, wait, Ryu! Hear me out!",
+   "status": "edited"
+  },
+  {
+   "id": "SM032.MSG#9.0",
+   "en": "...It's no use. Ryu's gone.",
+   "status": "edited"
+  },
+  {
+   "id": "SM032.MSG#10.0",
+   "en": "Ryu's not here anymore...",
+   "status": "edited"
+  },
+  {
+   "id": "SM032.MSG#11.0",
+   "en": "I've got to settle things with him somehow...",
+   "status": "edited"
+  },
+  {
+   "id": "SM032.MSG#12.0",
+   "en": "...There's no point in staying here...",
+   "status": "edited"
+  }
+ ]
+}

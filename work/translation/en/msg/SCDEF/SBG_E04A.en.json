@@ -1,0 +1,66 @@
+{
+ "file": "SBG_E04A.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_E04A.MSG#0.0",
+   "en": "This is one of the best upscale residential areas in Yamanote.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E04A.MSG#1.0",
+   "en": "It's a quiet neighborhood lined with fairly big mansions.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E04A.MSG#2.0",
+   "en": "Whoever lives around here must be rich.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E04A.MSG#3.0",
+   "en": "A lot of the parked cars are imports, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E04A.MSG#4.0",
+   "en": "Then again, the idea that imported car equals rich is outdated.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E04A.MSG#5.0",
+   "en": "A big four-wheel drive.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E04A.MSG#6.0",
+   "en": "Speaking of 4WDs, the outdoor boom riding on the recent RV craze is really something.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E04A.MSG#7.0",
+   "en": "Well, thanks to that, Unc is raking it in.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E04A.MSG#8.0",
+   "en": "Maybe it was rebuilt recently? It's a nice house.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E04A.MSG#9.0",
+   "en": "Or maybe they do something to keep it as pretty as when it was new?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E04A.MSG#10.0",
+   "en": "I wonder what kind of people live here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E04A.MSG#11.0",
+   "en": "Hanging around here is a waste of time. Let's try somewhere else.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "file": "SD026A.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD026A.MSG#0.0",
+   "en": "At this hour, a shady atmosphere starts to creep in.",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#1.0",
+   "en": "Deep down this street is Blue Label... a place rumored to be packed lately with American soldiers who make the trip all the way from Yokosuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#2.0",
+   "en": "It's a bit of a dangerous place.",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#2.1",
+   "en": "Better stay away from it while I'm still a student.",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#2.2",
+   "en": "What kind of place is it? Well...",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#2.3",
+   "en": "In other words, it's a place a minor like me can't get into.",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#3.0",
+   "en": "A pretty lady is beckoning me over.",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#4.0",
+   "en": "It's a narrow, filthy street.",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#4.1",
+   "en": "There's a slightly dangerous air about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#5.0",
+   "en": "Wouldn't it be pretty filthy to collapse here?",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#5.1",
+   "en": "There's not even a sign anyone has ever cleaned this road.",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#6.0",
+   "en": "No point just staring at the road.",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#7.0",
+   "en": "Even within Naka Ward, this is the corner with a slightly adult atmosphere: Blues Alley.",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#7.1",
+   "en": "Snack bars and clubs line a narrow lane barely wide enough for one car.",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#7.2",
+   "en": "The only people wandering around here are thugs in loud-colored slacks and ladies in gaudy makeup.",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#8.0",
+   "en": "It smells stale. Like blues or jazz might come drifting out any moment.",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#8.1",
+   "en": "And it's \"blooz,\" with a Z sound, not \"bloose.\"",
+   "status": "reviewed"
+  },
+  {
+   "id": "SD026A.MSG#8.2",
+   "en": "But this street's name is Blues Alley...",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#9.0",
+   "en": "Huh? Yurika's here.",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#10.0",
+   "en": "Yurika is in the corner of the motley street.",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#10.1",
+   "en": "Maybe because it's summer vacation... the place is full of girls out having fun.",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#11.0",
+   "en": "She seems relaxed today.",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#11.1",
+   "en": "There's a karaoke place around here, so maybe she came to hang out with friends.",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#12.0",
+   "en": "Oh, she's looking this way.",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#13.0",
+   "en": "Yoo-hoo, Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#13.1",
+   "en": "Hey, Yurika. If you wander around at this hour, the student guidance teacher will bust you.",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#13.2",
+   "en": "Then I'll get out of it by blaming you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#13.3",
+   "en": "Ouch.",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#13.4",
+   "en": "Ha ha ha!",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#14.0",
+   "en": "Even if it's for your sake, I don't want to be cast as the bad guy.",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#15.0",
+   "en": "Yeah, I guess not.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SD026A.MSG#15.1",
+   "en": "Not normally, anyway.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SD026A.MSG#16.0",
+   "en": "Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#16.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#16.2",
+   "en": "No. It's nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#16.3",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#16.4",
+   "en": "Yurika's going home soon.",
+   "status": "edited"
+  },
+  {
+   "id": "SD026A.MSG#17.0",
+   "en": "Well, time to head home.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "file": "SBG_A03C.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_A03C.MSG#0.0",
+   "en": "It really is summer vacation. It's dead quiet.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A03C.MSG#1.0",
+   "en": "It's incredibly hot in here. Is it because everything's shut tight?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A03C.MSG#2.0",
+   "en": "Where did that hot-air balloon go? Maybe I can see something from the window.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A03C.MSG#3.0",
+   "en": "Maybe I'll just step inside for a bit... no, better not.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A03C.MSG#4.0",
+   "en": "I'd love to scribble something on the blackboard, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A03C.MSG#5.0",
+   "en": "Huh? What's that caught in that tree...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A03C.MSG#6.0",
+   "en": "That thing caught in the tree... no doubt about it, it's the balloon!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A03C.MSG#7.0",
+   "en": "The balloon's caught in the tree. Can I get it? No, not from here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A03C.MSG#8.0",
+   "en": "Career guidance schedule? Oh, so some students come to school even during summer vacation.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A03C.MSG#9.0",
+   "en": "Hm? The track team's practice schedule? They only put up the July one, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A03C.MSG#10.0",
+   "en": "So quiet. It's fine in the daytime, but at night there'd be no place scarier. A school at night... brrr.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A03C.MSG#11.0",
+   "en": "Nobody's here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A03C.MSG#12.0",
+   "en": "If I shouted in a place like this, the old security guard would come running and I'd be in a world of trouble.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A03C.MSG#13.0",
+   "en": "Maybe I'll head toward the entrance.",
+   "status": "edited"
+  }
+ ]
+}

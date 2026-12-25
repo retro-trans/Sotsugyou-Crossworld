@@ -1,0 +1,296 @@
+{
+ "file": "SE014A.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE014A.MSG#0.0",
+   "en": "Good evening, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#0.1",
+   "en": "Hey, Maina!",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#1.0",
+   "en": "The inside of the shop has a calm atmosphere.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#1.1",
+   "en": "Looks like I can have a pleasant time here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#2.0",
+   "en": "None of them seem to be around today, but apparently the waitresses here are mostly cute.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#2.1",
+   "en": "Some high school guy passing by said so once...",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#3.0",
+   "en": "Mixed in with the old regulars, I can see some office ladies, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#3.1",
+   "en": "Well, it's already after five, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#4.0",
+   "en": "The tables are polished clean.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#4.1",
+   "en": "Attention to even the smallest details is the sign of a good place.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#4.2",
+   "en": "It's smooth as if it had been polished with rubbing compound.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#5.0",
+   "en": "Looking closely, there are traces of repaired scratches.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#6.0",
+   "en": "Behind the counter, someone who looks like the manager is polishing glasses.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#6.1",
+   "en": "A hardworking manager, it seems.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#6.2",
+   "en": "Nothing like the big bear who runs our shop.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SE014A.MSG#7.0",
+   "en": "Speaking of counters, I'm reminded of a classic Western scene.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#7.1",
+   "en": "Yep, a shootout over the counter.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#8.0",
+   "en": "The counter seems to be the best seat for cool, tough guys.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#9.0",
+   "en": "She's enjoying the aroma of cinnamon...",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#10.0",
+   "en": "Looks like she's drinking cinnamon tea today.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#10.1",
+   "en": "Gently writing the name of the one you love on the glass with a cinnamon stick... or so I imagine.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#11.0",
+   "en": "She's smiling and looking my way.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#11.1",
+   "en": "Maybe I'm doing something that makes her stifle a laugh...",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#12.0",
+   "en": "There's a grown-up air about the place.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#13.0",
+   "en": "Twilight and jazz...",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#13.1",
+   "en": "...What a good combination.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#13.2",
+   "en": "Well, the shop's name is Twilight, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#13.3",
+   "en": "...I ended up having a conversation with the Master.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#14.0",
+   "en": "I want to send you my feelings. Will you accept this?",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#14.1",
+   "en": "How many months' salary did it cost?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SE014A.MSG#14.2",
+   "en": "Three months...",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#14.3",
+   "en": "Come back when you've done better.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#14.4",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#14.5",
+   "en": "The guy started crying. Maybe they'd be better off breaking up...",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#15.0",
+   "en": "I hear ONO is going to strengthen its racing team.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#15.1",
+   "en": "I see... So that's why Hamada was invited to the Far East branch...",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#15.2",
+   "en": "What are they talking about?",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#16.0",
+   "en": "I shouldn't eavesdrop.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#17.0",
+   "en": "Maina hasn't taken a single step out of Yamanote today.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#17.1",
+   "en": "How come?",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#17.2",
+   "en": "Hee hee, try to guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#17.3",
+   "en": "All right, I'm not going to lose at a riddle.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#18.0",
+   "en": "Got it. You were shut in to ward off bad luck.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SE014A.MSG#18.1",
+   "en": "Sorry, wrong!",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#18.2",
+   "en": "Then the energy outside Yamanote was disturbed, so you couldn't leave.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#18.3",
+   "en": "...Maina isn't quite that mystical.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#18.4",
+   "en": "Any hints?",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#18.5",
+   "en": "Your answer is what you'd call \"not exactly right, but not far off.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#18.6",
+   "en": "Don't tell me you just didn't feel like it or something...",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#18.7",
+   "en": "Exactly!",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#18.8",
+   "en": "...Listen.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#18.9",
+   "en": "Eek, please don't be angry! It was just a little prank!",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#19.0",
+   "en": "Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#19.1",
+   "en": "Hm?",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#19.2",
+   "en": "Are you angry?",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#19.3",
+   "en": "I'm not angry.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#19.4",
+   "en": "That's a relief.",
+   "status": "edited"
+  },
+  {
+   "id": "SE014A.MSG#20.0",
+   "en": "Well, see you.",
+   "status": "edited"
+  }
+ ]
+}

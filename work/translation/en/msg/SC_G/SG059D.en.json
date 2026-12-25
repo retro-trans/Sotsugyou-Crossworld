@@ -1,0 +1,111 @@
+{
+ "file": "SG059D.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG059D.MSG#0.0",
+   "en": "...Huh, isn't that Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SG059D.MSG#0.1",
+   "en": "Hello, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG059D.MSG#0.2",
+   "en": "What's up? Oh, want to come in?",
+   "status": "edited"
+  },
+  {
+   "id": "SG059D.MSG#0.3",
+   "en": "I'm sorry, I have to head back right away.",
+   "status": "edited"
+  },
+  {
+   "id": "SG059D.MSG#0.4",
+   "en": "Huh, then did you need something?",
+   "status": "edited"
+  },
+  {
+   "id": "SG059D.MSG#1.0",
+   "en": "...I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SG059D.MSG#1.1",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SG059D.MSG#1.2",
+   "en": "I just happened to be passing by.",
+   "status": "edited"
+  },
+  {
+   "id": "SG059D.MSG#1.3",
+   "en": "Oh, is that all.",
+   "status": "edited"
+  },
+  {
+   "id": "SG059D.MSG#2.0",
+   "en": "But I was thinking I might run into you, Shinjo. And then I really did... I'm so happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SG059D.MSG#2.1",
+   "en": "Unexpected meetings are nice, aren't they?",
+   "status": "edited"
+  },
+  {
+   "id": "SG059D.MSG#2.2",
+   "en": "...Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SG059D.MSG#3.0",
+   "en": "Oh, I really have to go now.",
+   "status": "edited"
+  },
+  {
+   "id": "SG059D.MSG#3.1",
+   "en": "Shrine maiden work?",
+   "status": "edited"
+  },
+  {
+   "id": "SG059D.MSG#3.2",
+   "en": "Yes. It's a busy day.",
+   "status": "edited"
+  },
+  {
+   "id": "SG059D.MSG#3.3",
+   "en": "Don't push yourself too hard and wear yourself out.",
+   "status": "edited"
+  },
+  {
+   "id": "SG059D.MSG#3.4",
+   "en": "Thank you. You too, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG059D.MSG#3.5",
+   "en": "I'm fine. Being sturdy is my one strength.",
+   "status": "edited"
+  },
+  {
+   "id": "SG059D.MSG#3.6",
+   "en": "Hee hee, well, I'll be going.",
+   "status": "edited"
+  },
+  {
+   "id": "SG059D.MSG#4.0",
+   "en": "Megumi is always giving it her all... I've got to try harder, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SG059D.MSG#4.1",
+   "en": "Now, what should I do next?",
+   "status": "edited"
+  }
+ ]
+}

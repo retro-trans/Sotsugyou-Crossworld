@@ -1,0 +1,381 @@
+{
+ "file": "SC012A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC012A.MSG#0.0",
+   "en": "Shin-chan. Good evening!",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#0.1",
+   "en": "Hey, Mami. Out for a walk?",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#1.0",
+   "en": "It's a nice place, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#1.1",
+   "en": "Hehe, it's one of our usual detours on the way home from school.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#1.2",
+   "en": "Oh?",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#1.3",
+   "en": "Even Reiko-chan says, \"I shall deign to stop in, if it is here.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#1.4",
+   "en": "She should just say she wants to stop by.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#1.5",
+   "en": "Well, you know, Reiko-chan is \"the Young Lady.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#1.6",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#2.0",
+   "en": "Why is it called \"Twilight,\" I wonder?",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#2.1",
+   "en": "Dunno.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#3.0",
+   "en": "I shouldn't peek inside so much.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#3.1",
+   "en": "That looks so bad!",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#3.2",
+   "en": "Ugh, getting told that by Mami is kind of humiliating.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#3.3",
+   "en": "What's humiliating?",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#3.4",
+   "en": "Never mind. Forget it.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#4.0",
+   "en": "The sidewalks are wide.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#4.1",
+   "en": "It's built to put pedestrians ahead of cars.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#5.0",
+   "en": "Why are the roads in Yamanote so wide?",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#5.1",
+   "en": "It's because imported cars drive here.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#5.2",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#5.3",
+   "en": "I'm sure that's it. Mami has never seen anything on Yamanote except Benzes and Rolls-Royces.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#5.4",
+   "en": "And black Trans Ams.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#5.5",
+   "en": "What's a \"Trans Am\"? Is it an imported car?",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#5.6",
+   "en": "It's an American sports car. Supposedly it only gets two kilometers to the liter.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#5.7",
+   "en": "Hmm. Mami has no idea.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#6.0",
+   "en": "Not a speck of trash.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#6.1",
+   "en": "Maybe it's cleaner than the school hallways.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#6.2",
+   "en": "Seika's hallways...",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#7.0",
+   "en": "Venus is shining in the western sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#7.1",
+   "en": "It's going to be hot tomorrow too, no doubt...",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#7.2",
+   "en": "When it's this hot, Mami's gonna melt. Mmmm...",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#8.0",
+   "en": "Is something flying?",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#8.1",
+   "en": "A silver alien... and fifty meters tall, to boot.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#8.2",
+   "en": "Huh, where, where?",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#8.3",
+   "en": "Just kidding.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#8.4",
+   "en": "Geez, Shin-chan! Mami was seriously looking!",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#9.0",
+   "en": "Just staring at the sky is boring.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#9.1",
+   "en": "Good point.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#10.0",
+   "en": "Her skirt hem is fluttering in the breeze.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#10.1",
+   "en": "It must be soft fabric.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#11.0",
+   "en": "She seems to be in a good mood.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#11.1",
+   "en": "Did something good happen?",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#12.0",
+   "en": "What's wrong, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#12.1",
+   "en": "You seem to be in a good mood.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#12.2",
+   "en": "You can tell?",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#12.3",
+   "en": "Of course I can, when it's Mami's mood.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#12.4",
+   "en": "What's that supposed to mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#12.5",
+   "en": "That's a secret, miss.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#12.6",
+   "en": "Geez, you always dodge like that!",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#13.0",
+   "en": "Aren't you stopping in today?",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#13.1",
+   "en": "Nope, Mami's got somewhere to go today.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#13.2",
+   "en": "Somewhere to go?",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#13.3",
+   "en": "Yup. It's a secret from you, Shin-chan.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#13.4",
+   "en": "What's that? A secret from me?",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#13.5",
+   "en": "It's a secret because it's a secret!",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#13.6",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#14.0",
+   "en": "What are you up to, Shin-chan?",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#14.1",
+   "en": "It's a secret.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#14.2",
+   "en": "Hmph.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#14.3",
+   "en": "Heh heh heh heh.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#14.4",
+   "en": "Ahahahahahaha!",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#14.5",
+   "en": "Fwahahahahahaha!",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#14.6",
+   "en": "Nyahahahahahahaha!",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#14.7",
+   "en": "...Okay, that's enough. Let's stop this laughing contest.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#14.8",
+   "en": "...Yeah. Mami's tired too.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#15.0",
+   "en": "Mami is going to Papa's boutique to get some fall clothes.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#15.1",
+   "en": "Oh, \"get\" them, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#15.2",
+   "en": "Yep, get them.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#15.3",
+   "en": "Do you know what the word \"get\" means?",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#15.4",
+   "en": "No...",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#15.5",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#16.0",
+   "en": "Well, I've got somewhere to be.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#17.0",
+   "en": "Mami recommends the cheesecake.",
+   "status": "edited"
+  },
+  {
+   "id": "SC012A.MSG#17.1",
+   "en": "Thanks.",
+   "status": "edited"
+  }
+ ]
+}

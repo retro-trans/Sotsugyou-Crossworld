@@ -1,0 +1,141 @@
+{
+ "file": "SBG_F04C.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_F04C.MSG#0.0",
+   "en": "Mmm. A library with air conditioning.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04C.MSG#0.1",
+   "en": "It's a little chilly... with this big a temperature difference, I could get sick.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04C.MSG#1.0",
+   "en": "Bookshelves that go on forever. Now that's what I call a library.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04C.MSG#2.0",
+   "en": "On the right side of the nearest shelf, there's a sofa where you can take your time reading.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04C.MSG#2.1",
+   "en": "Maybe I'll sit down and read a book for a while.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04C.MSG#2.2",
+   "en": "Besides, making noise in a library isn't right.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04C.MSG#3.0",
+   "en": "This is the shelf numbered 13.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04C.MSG#3.1",
+   "en": "Mostly children's books.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04C.MSG#4.0",
+   "en": "I love picture books. After all, they're full of dreams.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04C.MSG#5.0",
+   "en": "Natural Science / Education",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04C.MSG#5.1",
+   "en": "...Natural science is fine... but education, not so much.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04C.MSG#5.2",
+   "en": "I mean, hardly anyone watches the educational channel on public TV either, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04C.MSG#5.3",
+   "en": "It's the same thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04C.MSG#5.4",
+   "en": "But natural science is great. I don't know why, but it gets me excited.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04C.MSG#6.0",
+   "en": "Contemporary Fiction",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04C.MSG#6.1",
+   "en": "Hmm. Isn't there a historical fiction section?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04C.MSG#6.2",
+   "en": "Maybe they have some Saint-Exupery.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04C.MSG#6.3",
+   "en": "I like \"Flight to Arras\" better than \"The Little Prince,\" though.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04C.MSG#6.4",
+   "en": "...Forget it. It can't possibly be in the contemporary fiction section.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04C.MSG#7.0",
+   "en": "Technology / Industry",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04C.MSG#7.1",
+   "en": "Whoa! This section is a man's world!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04C.MSG#7.2",
+   "en": "Of course, if you're not looking at the \"Aircraft Encyclopedia,\" what are you even looking at?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04C.MSG#8.0",
+   "en": "Now, let's settle in and read.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04C.MSG#9.0",
+   "en": "Ahh, that was satisfying. Reading a book carefully once in a while isn't bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04C.MSG#10.0",
+   "en": "I don't have time to read books.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04C.MSG#11.0",
+   "en": "Yeah, nothing's going to happen if I stay here.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F04C.MSG#11.1",
+   "en": "Let's try somewhere else.",
+   "status": "edited"
+  }
+ ]
+}

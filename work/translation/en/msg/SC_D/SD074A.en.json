@@ -1,0 +1,51 @@
+{
+ "file": "SD074A.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD074A.MSG#0.0",
+   "en": "Oh, Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SD074A.MSG#0.1",
+   "en": "Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SD074A.MSG#0.2",
+   "en": "Did you come to Twilight?",
+   "status": "edited"
+  },
+  {
+   "id": "SD074A.MSG#0.3",
+   "en": "Sort of. How about some tea together?",
+   "status": "edited"
+  },
+  {
+   "id": "SD074A.MSG#0.4",
+   "en": "I'm sorry, I have to go to school now.",
+   "status": "edited"
+  },
+  {
+   "id": "SD074A.MSG#0.5",
+   "en": "Oh, club activities or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SD074A.MSG#0.6",
+   "en": "Yeah. I'm really sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SD074A.MSG#0.7",
+   "en": "Don't worry about it. Another time, then.",
+   "status": "edited"
+  },
+  {
+   "id": "SD074A.MSG#0.8",
+   "en": "Okay. Well then, bye-bye.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "file": "SB002C.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB002C.MSG#0.0",
+   "en": "Hello, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#0.1",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#0.2",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#0.3",
+   "en": "You look well right now.",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#1.0",
+   "en": "Bookshelves going on endlessly. Now this feels like a library.",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#1.1",
+   "en": "I mean, you can't even see the other side...",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#1.2",
+   "en": "...Just kidding. Anyway, Shizuka's right in front of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#2.0",
+   "en": "On the right side of the nearest shelf, there's a sofa where you can take your time reading.",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#2.1",
+   "en": "Doesn't look like many people use it.",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#3.0",
+   "en": "Shizuka's right in front of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#3.1",
+   "en": "No chatting in the library.",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#4.0",
+   "en": "She looks slender, but her proportions are surprisingly good.",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#4.1",
+   "en": "A swimsuit might look good on her.",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#5.0",
+   "en": "What's wrong, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#5.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#5.2",
+   "en": "Could it be... you're imagining something dirty?",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#6.0",
+   "en": "Shinjo, you aren't the kind of person I thought you were.",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#7.0",
+   "en": "Ah, I made her mad.",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#7.1",
+   "en": "I only told her my feelings honestly...",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#8.0",
+   "en": "Did I pick the wrong choice?",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#8.1",
+   "en": "Better try again another time.",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#9.0",
+   "en": "Is that so?",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#9.1",
+   "en": "Then why have you been staring at my ankles this whole time?",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#10.0",
+   "en": "I can see her slender ankles.",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#10.1",
+   "en": "Skin as white as snow...",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#10.2",
+   "en": "If I keep looking, she might get mad at me.",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#11.0",
+   "en": "Why have you been staring at my ankles this whole time?",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#11.1",
+   "en": "I was just thinking what pretty legs you have...",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#11.2",
+   "en": "Heh... You're an interesting person, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#11.3",
+   "en": "You think so?",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#12.0",
+   "en": "Come to think of it, why did you come to this library, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#12.1",
+   "en": "Thought I'd read a book or something.",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#12.2",
+   "en": "What kind of books do you read, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#12.3",
+   "en": "Adventure novels, I guess. Though I tend to watch more than I read.",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#12.4",
+   "en": "Heh.",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#13.0",
+   "en": "And maybe because I caught sight of you.",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#13.1",
+   "en": "...Are you serious?",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#13.2",
+   "en": "I wouldn't joke about something like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#13.3",
+   "en": "...You're lying.",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#13.4",
+   "en": "Do I look like I'm lying?",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#13.5",
+   "en": "Heh... You really are an interesting person, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#14.0",
+   "en": "Well, I'm heading out.",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#14.1",
+   "en": "It's hot outside, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SB002C.MSG#14.2",
+   "en": "I can't stand air conditioning even more.",
+   "status": "edited"
+  }
+ ]
+}

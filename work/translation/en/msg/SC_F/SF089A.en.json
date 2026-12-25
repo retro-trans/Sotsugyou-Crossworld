@@ -1,0 +1,106 @@
+{
+ "file": "SF089A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF089A.MSG#0.0",
+   "en": "Oh, the phone. Who could it be...",
+   "status": "edited"
+  },
+  {
+   "id": "SF089A.MSG#1.0",
+   "en": "Hello, Shinjo speaking.",
+   "status": "edited"
+  },
+  {
+   "id": "SF089A.MSG#1.1",
+   "en": "Hello, it's Maki. Do you have a minute?",
+   "status": "edited"
+  },
+  {
+   "id": "SF089A.MSG#1.2",
+   "en": "Huh? Oh, sure. What's up?",
+   "status": "edited"
+  },
+  {
+   "id": "SF089A.MSG#1.3",
+   "en": "Who do you think will win the next F1 Grand Prix?",
+   "status": "edited"
+  },
+  {
+   "id": "SF089A.MSG#1.4",
+   "en": "Huh, wh-what? F-F-F-One?",
+   "status": "edited"
+  },
+  {
+   "id": "SF089A.MSG#1.5",
+   "en": "Well, it'll probably be Schumacher, but personally I'd like Herbert or someone around there to win...",
+   "status": "edited"
+  },
+  {
+   "id": "SF089A.MSG#1.6",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF089A.MSG#1.7",
+   "en": "Hey, what do you think, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SF089A.MSG#1.8",
+   "en": "N-N-N...",
+   "status": "edited"
+  },
+  {
+   "id": "SF089A.MSG#1.9",
+   "en": "N?",
+   "status": "edited"
+  },
+  {
+   "id": "SF089A.MSG#1.10",
+   "en": "Nick Lambda.",
+   "status": "edited"
+  },
+  {
+   "id": "SF089A.MSG#1.11",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SF089A.MSG#1.12",
+   "en": "No, you know, that guy. The legendary masked racer who got badly burned in a crash and made a comeback.",
+   "status": "edited"
+  },
+  {
+   "id": "SF089A.MSG#1.13",
+   "en": "...You mean Niki Lauda, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF089A.MSG#1.14",
+   "en": "Yeah, yeah, that's the one.",
+   "status": "edited"
+  },
+  {
+   "id": "SF089A.MSG#1.15",
+   "en": "...Maybe that was too hard a topic for you, Hayato. Sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SF089A.MSG#1.16",
+   "en": "No, sorry I'm no help.",
+   "status": "edited"
+  },
+  {
+   "id": "SF089A.MSG#1.17",
+   "en": "No, it's fine. Bye.",
+   "status": "edited"
+  },
+  {
+   "id": "SF089A.MSG#2.0",
+   "en": "...Maybe I really should watch it... F1.",
+   "status": "edited"
+  }
+ ]
+}

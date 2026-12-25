@@ -1,0 +1,291 @@
+{
+ "file": "SG016A.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG016A.MSG#0.0",
+   "en": "Seika Girls' School.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#0.1",
+   "en": "...Huh, is that Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#0.2",
+   "en": "Hey!",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#1.0",
+   "en": "Oh, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#1.1",
+   "en": "What, you had school today?",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#1.2",
+   "en": "Yes. There was a broadcasting committee meeting.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#1.3",
+   "en": "Oh, really...",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#2.0",
+   "en": "Lots of students are coming and going. Club activities, maybe?",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#2.1",
+   "en": "Yes. Seika has very active clubs.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#3.0",
+   "en": "...Somehow it feels like the other students are staring at me.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#3.1",
+   "en": "They must be curious.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#3.2",
+   "en": "Curious?",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#3.3",
+   "en": "It's fairly common for boyfriends to come meet girls at the school gate. They're probably suspecting you're my boyfriend, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#3.4",
+   "en": "Megumi's boyfriend, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#4.0",
+   "en": "I'm sorry. I've made you uncomfortable because of me...",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#4.1",
+   "en": "Uncomfortable?",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#4.2",
+   "en": "Yes. I'm really sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#4.3",
+   "en": "Not at all!",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#4.4",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#4.5",
+   "en": "Having a beauty like you for a girlfriend, even by mistake, makes me really, really happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#4.6",
+   "en": "...Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#4.7",
+   "en": "If I could, I'd like it to not be a mistake, but the real thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#4.8",
+   "en": "...Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#4.9",
+   "en": "I-I mean, aren't you the one who's inconvenienced, Megumi? People suspecting a guy like me is your boyfriend?",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#4.10",
+   "en": "Inconvenienced... of course not... that's... that's not true at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#4.11",
+   "en": "I see. Then we don't need to worry about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#5.0",
+   "en": "...I suppose not.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#6.0",
+   "en": "Still, seeing you like this, I'm reminded that you really are a high school student, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#6.1",
+   "en": "Of course I am. Why so suddenly?",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#6.2",
+   "en": "Well, when you're in your shrine maiden outfit, you look so grown up. You're almost too beautiful, kind of hard to approach...",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#6.3",
+   "en": "...Kind of hard to approach, but what?",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#6.4",
+   "en": "No, I just mean it's easier to be relaxed around you in your uniform.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#6.5",
+   "en": "...No matter what I'm wearing, I'm still me. Nothing changes.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#6.6",
+   "en": "Yeah, I know that. But I can still loosen up more around you like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#6.7",
+   "en": "Hmm... is that how it is...?",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#6.8",
+   "en": "But I think you look great in your shrine maiden outfit, too, Megumi... though that sounds kind of flippant, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#6.9",
+   "en": "Hee hee, I think it's nice that you're honest.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#7.0",
+   "en": "Whatever she's wearing, Megumi is still Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#8.0",
+   "en": "Is your committee thing over already?",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#8.1",
+   "en": "No, not yet. We're just on a little break.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#8.2",
+   "en": "I see. Oh, tell me when it's time. I'm just killing time anyway.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#8.3",
+   "en": "Yes. I'm sorry, but I'll take you up on that.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#9.0",
+   "en": "By the way, what does the broadcasting committee actually do?",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#9.1",
+   "en": "Hmm, anything to do with broadcasting inside the school. Oh, that's right.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#9.2",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#9.3",
+   "en": "They let me appear on a radio show.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#9.4",
+   "en": "Wow, is that so?",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#9.5",
+   "en": "Yes. It was a wonderful experience.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#9.6",
+   "en": "Maybe you'll end up going in that direction someday?",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#9.7",
+   "en": "Huh? I-I've never even thought about that...",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#9.8",
+   "en": "Just in case, maybe I should get your autograph now?",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#9.9",
+   "en": "Oh, you're mean, Shinjo...",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#10.0",
+   "en": "Oh no, I have to go now!",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#10.1",
+   "en": "The committee?",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#10.2",
+   "en": "Yes. I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#10.3",
+   "en": "Then I'll get going, too. Do your best.",
+   "status": "edited"
+  },
+  {
+   "id": "SG016A.MSG#10.4",
+   "en": "Yes, well then...",
+   "status": "edited"
+  }
+ ]
+}

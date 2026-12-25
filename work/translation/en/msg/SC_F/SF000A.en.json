@@ -1,0 +1,376 @@
+{
+ "file": "SF000A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF000A.MSG#0.0",
+   "en": "...Well, now. What should I do next... Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#1.0",
+   "en": "Oh, a black Trans Am...",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#1.1",
+   "en": "That's the redesigned version of the Pontiac Firebird Trans Am.",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#1.2",
+   "en": "...Oh, it stopped?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#1.3",
+   "en": "The driver who got out is... whoa, a girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#1.4",
+   "en": "She looks a bit tough, but she's a real beauty.",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#1.5",
+   "en": "...Huh, is she coming over here?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#2.0",
+   "en": "There's nobody else around, so does she want something with me?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#3.0",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#3.1",
+   "en": "...W-what?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#3.2",
+   "en": "...Nothing. Bye.",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#4.0",
+   "en": "H-hey, wait a second!",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#5.0",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#5.1",
+   "en": "Who are you?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#5.2",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#5.3",
+   "en": "A stranger walks up to me, and then she suddenly says \"Bye\"? That makes no sense. Who are you?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#5.4",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#5.5",
+   "en": "...I'll introduce myself first. I'm Hayato Shinjo. Nice to meet you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#5.6",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#5.7",
+   "en": "I don't know you. Have we met somewhere?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#5.8",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#5.9",
+   "en": "Come on, just answer me, anything.",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#5.10",
+   "en": "...Maki Nishikawa.",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#5.11",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#5.12",
+   "en": "That's my name. I don't like being called \"you.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#5.13",
+   "en": "I see. Nishikawa, then. So what's your connection to me?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#5.14",
+   "en": "We don't have any particular connection... Is this yours?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#5.15",
+   "en": "Yeah, that paper airplane is definitely mine. Where did you get it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#5.16",
+   "en": "On the Bayshore Expressway... Can I go now? I have no business with you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#5.17",
+   "en": "...Yeah. Well, bye.",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#6.0",
+   "en": "...She's gone. Seriously, what was that all about?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#6.1",
+   "en": "Nishikawa... Maki, wasn't it? I'll remember that. She seems to know me somehow.",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#6.2",
+   "en": "Well, time to go back to my room and compile the flight data for the paper airplane.",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#7.0",
+   "en": "...What's that?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#7.1",
+   "en": "Some guy just pulled up in front of the shop in an American car.",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#7.2",
+   "en": "Let's go see who's in it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#8.0",
+   "en": "Oh, someone's getting out.",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#9.0",
+   "en": "A girl?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#9.1",
+   "en": "She looks a bit tough, but she's a real beauty.",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#9.2",
+   "en": "...Huh, is she coming over here?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#9.3",
+   "en": "There's nobody else around, so does she want something with me?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#10.0",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#10.1",
+   "en": "...W-what?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#10.2",
+   "en": "...Nothing much.",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#11.0",
+   "en": "H-hey, wait a second!",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#12.0",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#12.1",
+   "en": "Who are you?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#12.2",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#12.3",
+   "en": "Do you need something from me?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#12.4",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#12.5",
+   "en": "...My name's Hayato Shinjo. Nice to meet you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#12.6",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#12.7",
+   "en": "I don't know you. Have we met somewhere?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#12.8",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#12.9",
+   "en": "Come on, just answer me, anything.",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#12.10",
+   "en": "...Maki Nishikawa.",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#12.11",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#12.12",
+   "en": "That's my name. I don't like being called \"you.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#12.13",
+   "en": "I see. Nishikawa, then. So what's your connection to me?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#12.14",
+   "en": "We don't have any particular connection.",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#12.15",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#12.16",
+   "en": "Just, when you fly a paper airplane, I'd like you to pick it up afterward.",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#12.17",
+   "en": "T-that's my paper airplane!",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#12.18",
+   "en": "So it was you after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#12.19",
+   "en": "Could you tell me where you picked it up?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#12.20",
+   "en": "If I tell you, will you leave?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#12.21",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#12.22",
+   "en": "I don't like noisy people.",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#12.23",
+   "en": "Fine. I'll go, so tell me. Where did you pick up that paper airplane?",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#12.24",
+   "en": "My house in Yamanote.",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#12.25",
+   "en": "Thanks. Now I can finish my flight data.",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#13.0",
+   "en": "Phew... I guess that's about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#13.1",
+   "en": "Huh... two hours have already gone by.",
+   "status": "edited"
+  },
+  {
+   "id": "SF000A.MSG#13.2",
+   "en": "That took quite a while.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "file": "SE022A.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE022A.MSG#0.0",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#0.1",
+   "en": "What's up? In a school uniform at this hour...",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#1.0",
+   "en": "It's a fitness club that's said to be popular with Seika students.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#1.1",
+   "en": "Being on a building's first floor gives it that members-only atmosphere.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#2.0",
+   "en": "Get a magnificent body with state-of-the-art training... huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#2.1",
+   "en": "I'd probably end up ridiculously muscular.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#3.0",
+   "en": "The owner of this fitness club is the same person as one of Seika's board directors.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#3.1",
+   "en": "Oh yeah? I didn't know that.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#4.0",
+   "en": "The road is wide and well maintained.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#4.1",
+   "en": "I guess they're expecting customers to drive here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#5.0",
+   "en": "They probably repaved it to match the building.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#5.1",
+   "en": "It's neatly paved with fine-grained asphalt.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#6.0",
+   "en": "There isn't a single piece of trash on the ground.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#6.1",
+   "en": "Since it's in front of a store, the contractors must be careful.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#7.0",
+   "en": "Go a little way down the street and you reach the front of Honmotomachi Station.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#8.0",
+   "en": "This area was redeveloped recently.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#8.1",
+   "en": "Look around, and what you see isn't the old Motomachi but a cluster of brand-new office buildings.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#8.2",
+   "en": "It feels kind of charmless.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#9.0",
+   "en": "Not many people around at night.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#10.0",
+   "en": "What's wrong? Something's off.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#11.0",
+   "en": "She's looking around with an anxious expression.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#12.0",
+   "en": "She seems to be deep in thought.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#13.0",
+   "en": "What's wrong? You look troubled.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#13.1",
+   "en": "I sense something bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#13.2",
+   "en": "Yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#14.0",
+   "en": "Didn't you sense a flow of evil aura?",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#14.1",
+   "en": "E-evil aura?",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#14.2",
+   "en": "Maybe Maina was just imagining it?",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#14.3",
+   "en": "Maybe it's best to leave it at that.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#14.4",
+   "en": "You seem sensitive to even the tiniest things, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#14.5",
+   "en": "Is that so?",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#14.6",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#15.0",
+   "en": "What will you do now, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#15.1",
+   "en": "Actually, I haven't decided yet.",
+   "status": "edited"
+  },
+  {
+   "id": "SE022A.MSG#16.0",
+   "en": "Well, I've decided where to go for now.",
+   "status": "edited"
+  }
+ ]
+}

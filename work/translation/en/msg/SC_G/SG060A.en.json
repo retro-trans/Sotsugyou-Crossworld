@@ -1,0 +1,156 @@
+{
+ "file": "SG060A.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG060A.MSG#0.0",
+   "en": "Gotta keep quiet in a library...",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#0.1",
+   "en": "Pat!",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#0.2",
+   "en": "Whoa!",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#1.0",
+   "en": "Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#1.1",
+   "en": "...Whoa, you scared me...",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#1.2",
+   "en": "I'm sorry, I didn't think you'd be that startled...",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#2.0",
+   "en": "This is a library. Quiet, quiet...",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#2.1",
+   "en": "I'm really sorry...",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#3.0",
+   "en": "Lots of students here.",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#3.1",
+   "en": "It's the biggest library around here, so everyone comes to research their homework and such.",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#3.2",
+   "en": "So you're here for that, too, Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#3.3",
+   "en": "Yes. I came to work on my homework.",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#4.0",
+   "en": "But I just saw a side of you I didn't expect, Megumi.",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#5.0",
+   "en": "...I'm really sorry. I didn't think you'd be so startled.",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#5.1",
+   "en": "No, forget it. It actually makes me happy to see another side of you.",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#5.2",
+   "en": "...Happy?",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#5.3",
+   "en": "Yeah. I mean, you've got a playful streak, too. I think that's kind of nice.",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#6.0",
+   "en": "R-really...?",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#6.1",
+   "en": "Yeah, I do.",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#7.0",
+   "en": "So, how's the homework going?",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#7.1",
+   "en": "I'm still in the middle of researching.",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#7.2",
+   "en": "Huh, want me to help, if you like?",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#7.3",
+   "en": "No, that's all right. Homework is something you really have to do on your own.",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#7.4",
+   "en": "Good point.",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#8.0",
+   "en": "Are you doing your homework properly, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#8.1",
+   "en": "...You just hit a really sore spot.",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#8.2",
+   "en": "Hee hee, maybe it's about time you got serious?",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#8.3",
+   "en": "I know I should, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#9.0",
+   "en": "Well, I'll get going. Sorry to bother you.",
+   "status": "edited"
+  },
+  {
+   "id": "SG060A.MSG#9.1",
+   "en": "Well then, see you...",
+   "status": "edited"
+  }
+ ]
+}

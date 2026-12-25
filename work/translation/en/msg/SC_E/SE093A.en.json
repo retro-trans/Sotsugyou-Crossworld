@@ -1,0 +1,66 @@
+{
+ "file": "SE093A.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE093A.MSG#0.0",
+   "en": "What is it? Why did you call me out to a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SE093A.MSG#0.1",
+   "en": "Sorry, it was sudden. You were surprised, weren't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SE093A.MSG#0.2",
+   "en": "Yes. I'm surprised.",
+   "status": "edited"
+  },
+  {
+   "id": "SE093A.MSG#0.3",
+   "en": "Can you listen calmly to what I'm about to say?",
+   "status": "edited"
+  },
+  {
+   "id": "SE093A.MSG#0.4",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SE093A.MSG#0.5",
+   "en": "I... Hayato Shinjo... like Maina Yasuda.",
+   "status": "edited"
+  },
+  {
+   "id": "SE093A.MSG#0.6",
+   "en": "I want to see, hear, and feel the same things as you, and spend my time with you. That's how I feel.",
+   "status": "edited"
+  },
+  {
+   "id": "SE093A.MSG#0.7",
+   "en": "So before I leave this city, I want to hear how you really feel.",
+   "status": "edited"
+  },
+  {
+   "id": "SE093A.MSG#1.0",
+   "en": "If you'll have someone like me... You know my answer, don't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SE093A.MSG#2.0",
+   "en": "Of course I won't turn you down. I like you too, Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SE093A.MSG#3.0",
+   "en": "Yes. Let's start out as friends.",
+   "status": "edited"
+  },
+  {
+   "id": "SE093A.MSG#4.0",
+   "en": "Um... I appreciate it, but... I'm sorry. Maina just can't do that sort of thing.",
+   "status": "edited"
+  }
+ ]
+}

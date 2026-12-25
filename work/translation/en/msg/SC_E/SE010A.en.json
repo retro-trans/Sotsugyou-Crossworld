@@ -1,0 +1,241 @@
+{
+ "file": "SE010A.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE010A.MSG#0.0",
+   "en": "Good afternoon, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#0.1",
+   "en": "Hey.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#1.0",
+   "en": "What's the matter, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#1.1",
+   "en": "I came because I wanted to see you.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#1.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#2.0",
+   "en": "A mansion with an impressive entrance.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#2.1",
+   "en": "...............",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#2.2",
+   "en": "It's a little small to call a mansion.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#3.0",
+   "en": "There's plenty of distance from the gate to the entrance.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#3.1",
+   "en": "It's less plain Western architecture and more French style, I'd say.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#4.0",
+   "en": "It's a cute house.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#4.1",
+   "en": "My father built this house, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#5.0",
+   "en": "The ground is wet from the water Maina sprinkled.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#5.1",
+   "en": "So that's why it's cool around here.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#6.0",
+   "en": "Lucky! Found a 500-yen coin!",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#7.0",
+   "en": "Is something there?",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#7.1",
+   "en": "No, nothing at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#8.0",
+   "en": "A summer blue sky... a pleasantly deep blue.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#9.0",
+   "en": "Together with Maina's house, it feels sort of like Provence in the south of France.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#10.0",
+   "en": "No UFOs flying around tonight.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#10.1",
+   "en": "No plasma flying around either...",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#10.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#11.0",
+   "en": "There's a rubber hose at her feet. She must have been sprinkling water until just now.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#12.0",
+   "en": "Her outfit is exactly what you'd expect of a Yamanote young lady.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#12.1",
+   "en": "Her skirt swaying in the wind goes perfectly with her neat, pure look.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#12.2",
+   "en": "It's no exaggeration to call her the finest young lady in Naka Ward.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#13.0",
+   "en": "I can't stare too much.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#14.0",
+   "en": "Please be careful. It's slippery there.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#14.1",
+   "en": "Whoa!",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#15.0",
+   "en": "Oh no, are you all right? I told you to be careful!",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#15.1",
+   "en": "I'm fine. I didn't fall.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#15.2",
+   "en": "Wow, recovering from that posture...",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#15.3",
+   "en": "I'm a man who aims to be a pilot, you know. A little thing like this won't... whoa!",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#16.0",
+   "en": "...Are you all right?",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#16.1",
+   "en": "I'm not hurt, so I'm fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#16.2",
+   "en": "Thank goodness. If you got hurt from the water I sprinkled, it would be my responsibility.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#17.0",
+   "en": "Why are you sprinkling water in the first place?",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#17.1",
+   "en": "Hee hee, it makes the breeze that comes into the house cooler.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#17.2",
+   "en": "You don't use the air conditioner?",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#17.3",
+   "en": "Nothing beats a natural cool breeze. Besides, if I close the windows, I can't smell the summer.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#18.0",
+   "en": "The smell of summer, huh... How elegant.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#18.1",
+   "en": "My father taught me that.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#19.0",
+   "en": "Well, I've got somewhere else to be.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#19.1",
+   "en": "Please take care!",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#20.0",
+   "en": "Well, see you.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#20.1",
+   "en": "Yes. Let's meet again.",
+   "status": "edited"
+  },
+  {
+   "id": "SE010A.MSG#21.0",
+   "en": "Honestly, if you keep saying things like that, I'll spray you with water!",
+   "status": "edited"
+  }
+ ]
+}

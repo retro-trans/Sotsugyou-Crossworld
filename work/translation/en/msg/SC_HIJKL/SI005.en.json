@@ -1,0 +1,386 @@
+{
+ "file": "SI005.MSG",
+ "group": "SC_HIJKL",
+ "rows": [
+  {
+   "id": "SI005.MSG#0.0",
+   "en": "Of course, at this hour, some shops still aren't open.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#1.0",
+   "en": "Hm? A girl's running this way.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#2.0",
+   "en": "Oh, good mornin... Huh? I don't recognize you.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#2.1",
+   "en": "Oh, I'm Hayato Shinjo. I work part-time at Fieldscape.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#2.2",
+   "en": "Oh, the famous paper-airplane boy? I'm...",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#2.3",
+   "en": "Mika Kato from Choju-an, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#2.4",
+   "en": "How do you know that?",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#2.5",
+   "en": "There's no way I wouldn't know the best poster girl in the whole shopping district.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#2.6",
+   "en": "Ha ha, thanks. But flattery won't get you anything extra.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#3.0",
+   "en": "Where are you headed?",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#3.1",
+   "en": "To school.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#3.2",
+   "en": "In regular clothes?",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#3.3",
+   "en": "It's not summer classes or anything. Running to school has just kind of become my daily routine.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#4.0",
+   "en": "There sure are a lot of shops open even at this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#4.1",
+   "en": "Yeah, mornings start early in Shin-Motomachi.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#4.2",
+   "en": "...Sounds like the opening of a novel.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#4.3",
+   "en": "R-really?",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#5.0",
+   "en": "Is it commuting time? I see some salarymen.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#5.1",
+   "en": "Yeah. Seems like quite a few of them commute to Tokyo.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#5.2",
+   "en": "Thanks for your hard work in this summer heat.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#5.3",
+   "en": "Hang in there, Japan's dads!",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#5.4",
+   "en": "...You sound like an energy-drink commercial.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#5.5",
+   "en": "Do I?",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#6.0",
+   "en": "Still, if you're going from Yokohama to Tokyo anyway, I'd think you might as well live closer.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#6.1",
+   "en": "Isn't it cool, though?",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#6.2",
+   "en": "What is?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SI005.MSG#6.3",
+   "en": "Like, at a company in Tokyo: \"Where do you live?\" \"Yokohama.\" \"Ehh? Will you show me around if I visit?\" \"Sure.\" That kind of thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#6.4",
+   "en": "Mika, did something bad happen to you in the past?",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#6.5",
+   "en": "No, not really.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#7.0",
+   "en": "Oh, that shop's open. I can see a few others that look like they're about to open, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#7.1",
+   "en": "Yeah. The cafes that serve morning sets, for example, since it's their rush time. Oh, but our place opens a bit later.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#8.0",
+   "en": "The greengrocers and other fresh-food shops are open, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#8.1",
+   "en": "They have to buy stock.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#8.2",
+   "en": "Buy stock?",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#8.3",
+   "en": "Yeah. The restaurants in Yamanote and Sakaemachi mostly buy their supplies around here. The French restaurant Sakuratei in Yamanote does, too. My junior Yurika Tani seems to help with the buying during summer break.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#9.0",
+   "en": "I guess evening is the liveliest time.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#9.1",
+   "en": "Yeah. Seika students stroll around, looking at clothes and stuff.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#10.0",
+   "en": "A row of ginkgo trees. They must be beautiful in early autumn.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#10.1",
+   "en": "You think? Well, the yellow is vivid, I'll give you that.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#11.0",
+   "en": "You don't like ginkgos much?",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#11.1",
+   "en": "We get tons of ginkgo nuts, so we use them at our shop, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#11.2",
+   "en": "More into the food than the flowers, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#11.3",
+   "en": "I guess so? Ha ha ha!",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#12.0",
+   "en": "Huh? Wasn't someone just behind that roadside tree?",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#12.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#12.2",
+   "en": "Um, I thought it was a tall, kind of thin guy...",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#13.0",
+   "en": "No way?",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#13.1",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#13.2",
+   "en": "Where did he go?",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#13.3",
+   "en": "Um, he walked off the other way.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#13.4",
+   "en": "Got it...",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#13.5",
+   "en": "Is something going on?",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#13.6",
+   "en": "It's nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#13.7",
+   "en": "Now I'm curious.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#14.0",
+   "en": "It's nothing. Guys who pry get disliked, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#14.1",
+   "en": "O-okay...",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#15.0",
+   "en": "What an energetic girl. It'd be fun to hang out with a girl like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#16.0",
+   "en": "Phew, standing around chatting isn't ideal. Next time, I'll go talk at Choju-an.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#17.0",
+   "en": "By the way, changing the subject?",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#17.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#17.2",
+   "en": "Um, why don't you wear your uniform?",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#17.3",
+   "en": "It's summer break, for one. Plus I move around a lot, so it gets dirty fast.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#17.4",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#18.0",
+   "en": "Choju-an is always packed, so it's hard to go in.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#18.1",
+   "en": "Ha ha, I'm grateful to our customers. It means they like our flavor. My dad's soba is the best in the land.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#18.2",
+   "en": "No doubt.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#19.0",
+   "en": "Have you ever been to our shop?",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#19.1",
+   "en": "Fieldscape? Yeah. There's a hat I like, but outdoor stuff is pretty expensive, isn't it? I can't quite afford it.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#19.2",
+   "en": "I see. Then I'll tell Unc to hold a sale.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#19.3",
+   "en": "Really! Then I'll treat you to soba!",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#19.4",
+   "en": "I get it, a black-market deal.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#19.5",
+   "en": "Heh heh heh, Echigoya. You're a wicked one too.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#19.6",
+   "en": "...I-I never expected you to come back with that.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#19.7",
+   "en": "Was that too standard?",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#20.0",
+   "en": "Well, good luck with practice.",
+   "status": "edited"
+  },
+  {
+   "id": "SI005.MSG#20.1",
+   "en": "Thanks. See you!",
+   "status": "edited"
+  }
+ ]
+}

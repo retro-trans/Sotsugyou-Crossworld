@@ -1,0 +1,101 @@
+{
+ "file": "SM067.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM067.MSG#0.0",
+   "en": "The place I fly my paper airplanes is a corner of the park up on the hill.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM067.MSG#0.1",
+   "en": "It's where you can catch the best wind in this whole town.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM067.MSG#0.2",
+   "en": "After I launch a plane, I take a break in the shade, then go pick it up.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM067.MSG#0.3",
+   "en": "By repeating that slow, steady routine, I've come to know how the wind moves through Naka Ward.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM067.MSG#0.4",
+   "en": "But... I'm so sleepy... It's gotta be from minding the shop late at night for my uncle lately...",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM067.MSG#1.0",
+   "en": "...Maybe I'll take a nap... There's a nice breeze blowing, too...",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM067.MSG#2.0",
+   "en": "Okay, I'll be right back.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM067.MSG#2.1",
+   "en": "Hold it, Hayato.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM067.MSG#2.2",
+   "en": "What?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM067.MSG#2.3",
+   "en": "Sorry, but looks like someone's here. Take care of it for me.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM067.MSG#2.4",
+   "en": "Didn't you say I had today off?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM067.MSG#2.5",
+   "en": "Just see to them on your way out.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM067.MSG#2.6",
+   "en": "Fine.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM067.MSG#3.0",
+   "en": "The place I fly my paper airplanes is a corner of the park up on the hill.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM067.MSG#3.1",
+   "en": "That's where you can catch the best wind in this whole town.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM067.MSG#3.2",
+   "en": "After I launch a plane, I take a break in the shade, then go pick it up.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM067.MSG#3.3",
+   "en": "By repeating that slow, steady routine, I've come to know how the wind moves through Naka Ward.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM067.MSG#4.0",
+   "en": "Whoa... A jet-black Trans Am.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SM067.MSG#4.1",
+   "en": "Huh, it's coming this way. A customer of ours?",
+   "status": "reviewed"
+  }
+ ]
+}

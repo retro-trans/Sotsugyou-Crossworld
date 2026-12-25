@@ -1,0 +1,286 @@
+{
+ "file": "SD032A.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD032A.MSG#0.0",
+   "en": "Good morning, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#0.1",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#1.0",
+   "en": "Endless bookshelves. This is the quintessential library.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#2.0",
+   "en": "On the right side of the nearest shelf, there's a sofa where you can take your time reading.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#3.0",
+   "en": "Yurika is right in front of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#3.1",
+   "en": "No talking in the library.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#3.2",
+   "en": "Sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#3.3",
+   "en": "Also, I don't think you need to narrate your surroundings while you walk.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#3.4",
+   "en": "Sorry about that.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#4.0",
+   "en": "Huge books are packed in tightly here.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#4.1",
+   "en": "This is right where the dictionaries are. There are photo books, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#4.2",
+   "en": "Photo books, you mean the swimsuit kind?",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#4.3",
+   "en": "You like that kind of thing?",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#4.4",
+   "en": "Ha ha ha!",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#5.0",
+   "en": "Is this the historical fiction section?",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#5.1",
+   "en": "It's less historical fiction and more the history section. There's even one called \"Himiko of Yamatai Was a Relative of the Chinese Dynasty.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#5.2",
+   "en": "That's already science fiction territory.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#5.3",
+   "en": "But if it were true, I'd be shocked.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#5.4",
+   "en": "Truth is stranger than fiction, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#6.0",
+   "en": "There's something called \"The Complete Poisons of the World.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#6.1",
+   "en": "Cycads are poisonous, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#6.2",
+   "en": "Huh... You know a lot.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#6.3",
+   "en": "They say animals that carry poison taste better.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#6.4",
+   "en": "Pufferfish too, maybe?",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#6.5",
+   "en": "Yeah, exactly.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#7.0",
+   "en": "Yurika is here in the library, in the morning when it's still quiet.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#7.1",
+   "en": "A cool chill hangs in the air.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#7.2",
+   "en": "Isn't a direct blast from the AC bad for your health?",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#8.0",
+   "en": "Looking for something?",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#8.1",
+   "en": "No, it's not like that...",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#8.2",
+   "en": "Then you'd better stop looking around. You stand out.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#9.0",
+   "en": "Yurika is looking at me, all smiles.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#9.1",
+   "en": "Since we're in a library, she seems to be keeping the noise down.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#9.2",
+   "en": "Impressive, impressive.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#10.0",
+   "en": "Yurika lowered her voice to talk to me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#10.1",
+   "en": "She's sticking to the \"quiet in the library\" rule.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#11.0",
+   "en": "Now then? Why is Yurika so happy?",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#11.1",
+   "en": "I get it. She found the mystery novel she's been looking for.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#12.0",
+   "en": "I should talk to Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#13.0",
+   "en": "Did you find what you were looking for?",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#13.1",
+   "en": "Totally.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#13.2",
+   "en": "I see, so the book's in the bag.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#13.3",
+   "en": "What about you, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#13.4",
+   "en": "A secret?",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#13.5",
+   "en": "Geez, you're nothing but secrets.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#13.6",
+   "en": "Being mysterious is more attractive, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#14.0",
+   "en": "................",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#14.1",
+   "en": "......That was a little cheesy, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#14.2",
+   "en": "Honestly... Hayato... people don't normally say that about themselves.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#15.0",
+   "en": "Okay, Yurika's going now.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#15.1",
+   "en": "Huh? Isn't that early?",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#15.2",
+   "en": "Because I have to help out at home today.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#15.3",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#15.4",
+   "en": "See you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#15.5",
+   "en": "Get home safe.",
+   "status": "edited"
+  },
+  {
+   "id": "SD032A.MSG#15.6",
+   "en": "I'll head home too.",
+   "status": "edited"
+  }
+ ]
+}

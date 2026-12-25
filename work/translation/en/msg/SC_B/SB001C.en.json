@@ -1,0 +1,236 @@
+{
+ "file": "SB001C.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB001C.MSG#0.0",
+   "en": "I ended up at the hospital without thinking.",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#0.1",
+   "en": "It's not that I feel sick or anything...",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#0.2",
+   "en": "Weirdly, neither Dr. Shiba nor the nurse seems to be here. I wonder what happened.",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#1.0",
+   "en": "This is the exam room. Nobody seems to be around, so let me take a look around.",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#1.1",
+   "en": "First, right in front is the chair the director sits in during exams.",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#1.2",
+   "en": "Opposite that is the examination bed.",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#2.0",
+   "en": "The light panel in front of the desk is for viewing X-rays.",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#2.1",
+   "en": "Put an X-ray up here and make a grim face, and the patient gets worried.",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#3.0",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#3.1",
+   "en": "Isn't that Shizuka over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#4.0",
+   "en": "She seems to have been resting behind that screen until just now.",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#4.1",
+   "en": "Which means she's been listening to my muttering this whole time, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#5.0",
+   "en": "Her hand is on her chest... She looks like she's in pain.",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#6.0",
+   "en": "It's a sailor uniform done in calm shades of green.",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#6.1",
+   "en": "The Seika Girls' High School uniform is apparently popular with the students themselves.",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#6.2",
+   "en": "Otherwise nobody would wear a uniform during summer break.",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#7.0",
+   "en": "A completely unmodified uniform.",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#7.1",
+   "en": "Lately lots of girls wear short skirts, but Shizuka's is standard length.",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#8.0",
+   "en": "She looks like she's really suffering...",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#8.1",
+   "en": "Maybe I shouldn't talk to her.",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#9.0",
+   "en": "Girls with glasses are nice, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#9.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#9.2",
+   "en": "Aaaaaah, what am I thinking?!",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#10.0",
+   "en": "What's wrong with her, I wonder?",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#10.1",
+   "en": "A summer cold, maybe?",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#11.0",
+   "en": "What kind of illness is it...",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#12.0",
+   "en": "You look like you're not feeling well. Are you okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#12.1",
+   "en": "...I'm fine... It's always like this...",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#12.2",
+   "en": "Is she really okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#13.0",
+   "en": "Always...? You always feel that bad?",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#13.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#13.2",
+   "en": "I'm just feeling a little off... I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#13.3",
+   "en": "Sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#13.4",
+   "en": "You have no reason to apologize.",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#13.5",
+   "en": "...Oh. Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#14.0",
+   "en": "I'd better stop talking to her.",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#14.1",
+   "en": "It'd be a pain if someone came...",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#14.2",
+   "en": "Heh...",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#14.3",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#14.4",
+   "en": "You're right. Someone who isn't a patient being in the exam room while the doctor's away might be a problem.",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#14.5",
+   "en": "Yeah, got it.",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#14.6",
+   "en": "You'd better slip out quickly.",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#15.0",
+   "en": "She says so herself, so I'd better clear out.",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#16.0",
+   "en": "Maybe I'll take a look around while I'm at it?",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#17.0",
+   "en": "I think you should go home soon.",
+   "status": "edited"
+  },
+  {
+   "id": "SB001C.MSG#17.1",
+   "en": "Dr. Shiba is scary when angry.",
+   "status": "edited"
+  }
+ ]
+}

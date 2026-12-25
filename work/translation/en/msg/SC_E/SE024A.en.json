@@ -1,0 +1,226 @@
+{
+ "file": "SE024A.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE024A.MSG#0.0",
+   "en": "Oh, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#0.1",
+   "en": "Hey, Maina. Hot again today, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#1.0",
+   "en": "This is the first shop I went into after coming to Naka Ward.",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#1.1",
+   "en": "Only because it's close to Fieldscape, that's all.",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#2.0",
+   "en": "A noren curtain, wax food samples...",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#2.1",
+   "en": "A textbook soba shop, through and through.",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#3.0",
+   "en": "This shop is the home of Maina's senior.",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#3.1",
+   "en": "Oh yeah? I didn't know that.",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#4.0",
+   "en": "Compared to Yamanote and Sakuramachi, this place feels nostalgic.",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#5.0",
+   "en": "It feels like an everyday neighborhood street.",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#5.1",
+   "en": "A delivery bike seems to be parked in the shadows.",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#6.0",
+   "en": "There isn't a single piece of trash on the ground.",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#6.1",
+   "en": "I bet everyone here keeps an eye on it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#6.2",
+   "en": "Found a slogan! \"Let's all build a beautiful Naka Ward,\" it says.",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#7.0",
+   "en": "This is a residential area. With a downtown feel, at that...",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#8.0",
+   "en": "It might be lacking in mood as a date spot...",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#8.1",
+   "en": "Well, a date at a soba shop...",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#8.2",
+   "en": "might not be bad, depending on how you look at it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#9.0",
+   "en": "What are you looking around at?",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#9.1",
+   "en": "The scenery.",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#9.2",
+   "en": "Please answer seriously!",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#10.0",
+   "en": "Is something the matter?",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#10.1",
+   "en": "Nothing... I was just thinking you look cute, as always.",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#10.2",
+   "en": "Honestly, no girl these days falls for lines like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#11.0",
+   "en": "Aren't you worried about getting sunburned?",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#11.1",
+   "en": "I'm fine. I use UV-blocking foundation.",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#12.0",
+   "en": "If I stare too much, she might say \"Please don't look.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#12.1",
+   "en": "Being stared at so much makes Maina embarrassed.",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#13.0",
+   "en": "What brings you here, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#13.1",
+   "en": "Hee hee, this shop is the home of Maina's senior.",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#13.2",
+   "en": "Which senior?",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#13.3",
+   "en": "Kato, from Class 3-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#14.0",
+   "en": "By the way, why are you here, Maina?",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#14.1",
+   "en": "Didn't you sense a flow of evil aura?",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#14.2",
+   "en": "E-evil aura?",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#14.3",
+   "en": "Maybe Maina was just imagining it?",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#14.4",
+   "en": "Maybe it's best to leave it at that.",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#14.5",
+   "en": "You seem sensitive to even the tiniest things, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#14.6",
+   "en": "Is that so?",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#14.7",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#15.0",
+   "en": "What will you do now, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#15.1",
+   "en": "I haven't decided yet.",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#16.0",
+   "en": "Well, I've decided where to go for now.",
+   "status": "edited"
+  },
+  {
+   "id": "SE024A.MSG#17.0",
+   "en": "Soba's the thing for summer, right? Huh?",
+   "status": "edited"
+  }
+ ]
+}

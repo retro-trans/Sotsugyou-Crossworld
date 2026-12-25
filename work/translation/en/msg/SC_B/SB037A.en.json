@@ -1,0 +1,276 @@
+{
+ "file": "SB037A.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB037A.MSG#0.0",
+   "en": "Good morning, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#0.1",
+   "en": "Morning, Nakamoto.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#1.0",
+   "en": "Why are hospital walls white, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#1.1",
+   "en": "I think it's to give off a clean impression.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#1.2",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#2.0",
+   "en": "Rumor has it the director here is young but a real go-getter, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#3.0",
+   "en": "But the director is a good doctor. Dr. Shiba even listens to patients' concerns.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#3.1",
+   "en": "I meant a go-getter in a good way, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#3.2",
+   "en": "Then wouldn't it have been better to just say \"a good doctor\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#3.3",
+   "en": "Ha ha, you're right.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#4.0",
+   "en": "I hate shots.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#4.1",
+   "en": "Me too.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#4.2",
+   "en": "Is there anyone who actually likes shots?",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#4.3",
+   "en": "I don't think there are many.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#4.4",
+   "en": "Right?",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#4.5",
+   "en": "But you can get used to them, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#4.6",
+   "en": "Even that kind of bugs me, somehow.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#5.0",
+   "en": "It's a big double door.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#5.1",
+   "en": "I can't see it from here, but there's a red emergency light.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#6.0",
+   "en": "It's so wide you could probably play pool in here.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#6.1",
+   "en": "Pool, at a hospital entrance?",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#7.0",
+   "en": "Not a speck of trash.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#7.1",
+   "en": "A hospital has to be clean at all times.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#8.0",
+   "en": "The nurses here are real neat freaks.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#8.1",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#9.0",
+   "en": "What a refreshing blue sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#9.1",
+   "en": "It really is lovely weather.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#10.0",
+   "en": "That summer-sky blue feels good on the eyes.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#10.1",
+   "en": "If I keep staring, I think my head will start spinning...",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#10.2",
+   "en": "You don't have to look that hard, I think.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#11.0",
+   "en": "Can you see a UFO or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#11.1",
+   "en": "Sorry to disappoint, but nothing like that is flying around.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#11.2",
+   "en": "It'd be fun if there were.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#12.0",
+   "en": "Maybe today's checkup is already over.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#12.1",
+   "en": "She's oddly brighter and more cheerful than usual.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#13.0",
+   "en": "She's looking at me with a smile.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#13.1",
+   "en": "Girls look better when they're smiling.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#14.0",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#14.1",
+   "en": "Oh, I was just thinking you're cute...",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#15.0",
+   "en": "Are you done with your checkup?",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#15.1",
+   "en": "I just happened to be passing by. Even I'm not at the hospital every day.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#15.2",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#15.3",
+   "en": "Besides, if I were that sick, they'd obviously have me admitted.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#15.4",
+   "en": "True enough.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#16.0",
+   "en": "Don't you have business at the hospital too, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#16.1",
+   "en": "It's nothing major.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#16.2",
+   "en": "Is that so?",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#16.3",
+   "en": "Ha ha, actually, I forgot while I was talking with you, Nakamoto.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#17.0",
+   "en": "Standing around chatting here isn't great, so I'll be going now.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#17.1",
+   "en": "Yeah, you're right.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#18.0",
+   "en": "Well, I've got somewhere to go too.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#19.0",
+   "en": "Maybe I'll stop in once in a while.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#20.0",
+   "en": "They do say a loose tongue invites disaster.",
+   "status": "edited"
+  },
+  {
+   "id": "SB037A.MSG#21.0",
+   "en": "Honestly... Oh, Shinjo.",
+   "status": "edited"
+  }
+ ]
+}

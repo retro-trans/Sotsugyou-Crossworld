@@ -1,0 +1,256 @@
+{
+ "file": "SD016D.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD016D.MSG#0.0",
+   "en": "Huh? Yurika, is that you?",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#0.1",
+   "en": "Good evening.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#0.2",
+   "en": "What are you doing out at this hour?",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#0.3",
+   "en": "I'm taking a walk to clear my head.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#1.0",
+   "en": "There's a lonely feel to this place.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#1.1",
+   "en": "Depending on how you look at it, Western-style architecture can feel cold.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#1.2",
+   "en": "Maybe the difference between the climates of Europe and Japan is the cause of this loneliness.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#2.0",
+   "en": "The lights are on, so someone must live here.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#2.1",
+   "en": "Still, there really aren't many people around here.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#3.0",
+   "en": "There's really no sense of people's daily lives here.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#3.1",
+   "en": "I guess you can't tell unless you actually live here?",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#4.0",
+   "en": "Looking at it like this, it looks just like a river at night.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#5.0",
+   "en": "This road's wide enough to break-dance on.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#5.1",
+   "en": "Don't!",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#5.2",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#5.3",
+   "en": "Your clothes would get all ripped up, and your back would be covered in scrapes!",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#5.4",
+   "en": "Well, yeah, if you think about it calmly.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#5.5",
+   "en": "But there are people who do that on the street, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#5.6",
+   "en": "Yeah. I wonder how they do it.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#6.0",
+   "en": "It feels kind of wet, somehow.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#6.1",
+   "en": "Did a street-sprinkler truck pass through?",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#7.0",
+   "en": "It's not quite a winter sky, but the sky is full of stars.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#7.1",
+   "en": "We're on high ground here, so I can see the North Star clearly.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#8.0",
+   "en": "Oh! A shooting star!",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#8.1",
+   "en": "I have to make a wish... Aw, it's gone.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#9.0",
+   "en": "Wishing upon a star, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#10.0",
+   "en": "Yurika's already right in front of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#11.0",
+   "en": "Oh, Hayato. Good evening.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#11.1",
+   "en": "Hey, did something good happen?",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#11.2",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#11.3",
+   "en": "You just seem to be in a good mood.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#12.0",
+   "en": "Oh, right, did you know, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#12.1",
+   "en": "Know what?",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#12.2",
+   "en": "There's going to be a balloon festival soon.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#12.3",
+   "en": "A balloon festival, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#12.4",
+   "en": "Not interested?",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#12.5",
+   "en": "No, I'm fascinated by anything that flies.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#12.6",
+   "en": "Good.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#13.0",
+   "en": "Where did you hear about it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#13.1",
+   "en": "I overheard the mayor talking about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#13.2",
+   "en": "Apparently the Seika chairman is putting up the money to build a hot-air balloon.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#13.3",
+   "en": "Whoa.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#14.0",
+   "en": "Well, I'd better head home before it gets too late.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#14.1",
+   "en": "Yeah. It's already this late.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#14.2",
+   "en": "Want me to see you home?",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#14.3",
+   "en": "No, that might make Dad even angrier.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#14.4",
+   "en": "\"Out this late with a boy, are you?\" Is that it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#14.5",
+   "en": "We're not that old-fashioned a family, but you might be right, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#14.6",
+   "en": "R-really?",
+   "status": "edited"
+  },
+  {
+   "id": "SD016D.MSG#15.0",
+   "en": "Bye then. Bye-bye!",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,286 @@
+{
+ "file": "SD027A.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD027A.MSG#0.0",
+   "en": "What's wrong, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#0.1",
+   "en": "Huh? Isn't it summer vacation?",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#1.0",
+   "en": "Yurika is standing in front of the old school gate.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#2.0",
+   "en": "Speaking of school gates, I used to vault over mine like a hurdle every morning and have fierce battles with the week-duty student... It was only about a month ago, but it feels like ages.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#2.1",
+   "en": "What are you grinning about?",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#2.2",
+   "en": "Ha ha! It's nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#2.3",
+   "en": "You're acting suspicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#3.0",
+   "en": "Wow, what a magnificent row of cherry trees.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#3.1",
+   "en": "They start blooming around graduation season.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#3.2",
+   "en": "The blossoms are gone and it's just leaves now, but I bet it's beautiful.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#3.3",
+   "en": "Yeah. They're really beautiful.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#4.0",
+   "en": "The school building sits on a hill overlooking Naka Ward... It's impressive.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#5.0",
+   "en": "They say that clock tower was moved here from the old school building.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#5.1",
+   "en": "Are you looking at the clock tower?",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#5.2",
+   "en": "How can you tell?",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#5.3",
+   "en": "I can tell from your eyes. It's just like a tennis match.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#5.4",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#5.5",
+   "en": "You watch where your opponent is looking and read their next move.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#5.6",
+   "en": "Wow, you're like a ninja.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#6.0",
+   "en": "I'd better not look at anything weirder than this.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#7.0",
+   "en": "The wind-scented Seika Girls' High School.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#7.1",
+   "en": "It's a school on high ground overlooking the residential area and the city of Yokohama.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#8.0",
+   "en": "Yurika is standing in front of the school gate.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#8.1",
+   "en": "So it must be a school day or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#9.0",
+   "en": "Yurika, in her uniform, is looking this way.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#9.1",
+   "en": "Her skirt, a little shorter than regulation, sways in the wind.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#10.0",
+   "en": "What's the matter, Hayato? Why are you staring...",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#10.1",
+   "en": "Seika's sailor uniform is such an easy-on-the-eyes color.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#10.2",
+   "en": "Right? Yurika loves this color.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#11.0",
+   "en": "Judging by her stuff, at least, it's not club activities.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#11.1",
+   "en": "After all, her hands are empty.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#12.0",
+   "en": "Hayato, if you stand thinking in front of the school, people will think you're suspicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#12.1",
+   "en": "You're right.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#12.2",
+   "en": "Then you shouldn't brood.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#12.3",
+   "en": "I'd better stop thinking here.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#13.0",
+   "en": "Being taken for some uniform-fetish creep brooding outside a girls' school would be humiliating.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SD027A.MSG#14.0",
+   "en": "Today was a school day. You're a high-schooler too, aren't you, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#14.1",
+   "en": "Yeah, I am.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#14.2",
+   "en": "Doesn't your school have attendance days?",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#14.3",
+   "en": "Ours doesn't.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#14.4",
+   "en": "Lucky! Yurika hates them. They're a hassle.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#14.5",
+   "en": "But you like school, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#14.6",
+   "en": "Of course!",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#14.7",
+   "en": "Then it's fine, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#15.0",
+   "en": "You'd better leave here soon, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#15.1",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#15.2",
+   "en": "Seika is a prestigious girls' school, so if someone found out you were talking to a student from another school in front of the gate...",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#15.3",
+   "en": "I see. I'd better go before things get complicated.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#15.4",
+   "en": "That's right.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#15.5",
+   "en": "Got it. I'll clear out.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#16.0",
+   "en": "I decided to make my exit.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#16.1",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#16.2",
+   "en": "Oh, don't mind me. I'm just talking to myself.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#16.3",
+   "en": "Hayato's so weird.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#17.0",
+   "en": "See you.",
+   "status": "edited"
+  },
+  {
+   "id": "SD027A.MSG#17.1",
+   "en": "Yep.",
+   "status": "edited"
+  }
+ ]
+}

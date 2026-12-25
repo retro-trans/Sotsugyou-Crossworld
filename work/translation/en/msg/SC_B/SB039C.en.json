@@ -1,0 +1,371 @@
+{
+ "file": "SB039C.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB039C.MSG#0.0",
+   "en": "Oh, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#0.1",
+   "en": "Hey, you look well today.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#1.0",
+   "en": "Shinjo. You came again?",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#1.1",
+   "en": "I dropped by while visiting my uncle.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#1.2",
+   "en": "Oh, so I'm just an afterthought?",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#2.0",
+   "en": "N-no, that's not it.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#3.0",
+   "en": "Did you think I was really angry?",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#4.0",
+   "en": "For now, it's just Shizuka and me in this room.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#4.1",
+   "en": "It's probably an unneeded worry, but isn't it a bit much that there are hardly any patients...",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#4.2",
+   "en": "Dr. Shiba's motto is home care over long hospital stays.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#4.3",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#4.4",
+   "en": "I suppose what heals illness is people's hearts more than modern medicine.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#5.0",
+   "en": "Don't you get lonely?",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#5.1",
+   "en": "No. Everyone comes to visit me, so I'm fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#5.2",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#5.3",
+   "en": "And you come too, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#5.4",
+   "en": "Wow.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#6.0",
+   "en": "There's not a speck of dust.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#6.1",
+   "en": "They clean three times a day.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#6.2",
+   "en": "Whoa, three times!",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#6.3",
+   "en": "A hospital room must always be clean.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#6.4",
+   "en": "It's only natural, but it must be hard to actually keep it up.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#7.0",
+   "en": "What a fluffy bed.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#7.1",
+   "en": "Do you think so?",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#7.2",
+   "en": "Compared to the one I sleep on, even a floor cushion is fluffy.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#7.3",
+   "en": "Do you air it out properly?",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#7.4",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#7.5",
+   "en": "That's no good. You shouldn't leave your futon out all the time.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#8.0",
+   "en": "Pure white sheets.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#8.1",
+   "en": "Some hospitals these days even have light blue or pink ones.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#8.2",
+   "en": "You know a lot about this.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#8.3",
+   "en": "Not really...",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#9.0",
+   "en": "Is the bed here easy to sleep in?",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#9.1",
+   "en": "I sleep soundly.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#9.2",
+   "en": "Oh...",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#9.3",
+   "en": "And the air conditioning is just right, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#9.4",
+   "en": "They really pay attention to the little details.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#10.0",
+   "en": "You're in your uniform, so are you getting out soon?",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#11.0",
+   "en": "I wish that were true...",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#11.1",
+   "en": "Sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#12.0",
+   "en": "You don't need to apologize, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#13.0",
+   "en": "She looks healthy. She'll be discharged soon.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#13.1",
+   "en": "Hm?",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#13.2",
+   "en": "You look like you're doing well today.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#13.3",
+   "en": "Yes. Seeing your face perked me right up, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#14.0",
+   "en": "Why are you wearing your uniform inside the hospital, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#14.1",
+   "en": "Does it bother you?",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#14.2",
+   "en": "It does.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#14.3",
+   "en": "Actually, my father brought me a change of clothes, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#14.4",
+   "en": "I can practically feel the anguish of a father who couldn't pick out clothes for his teenage daughter.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#14.5",
+   "en": "Is that how it works?",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#14.6",
+   "en": "That's how it works.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#15.0",
+   "en": "Still, seeing you in your uniform, Shizuka, makes it feel like you'll be discharged soon.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#15.1",
+   "en": "Do I look like it?",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#15.2",
+   "en": "Yeah, like you could walk out right now.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#15.3",
+   "en": "Then maybe I should just leave like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#15.4",
+   "en": "No way.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#15.5",
+   "en": "Why not?",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#15.6",
+   "en": "If you go out without Dr. Shiba's permission, you'll get a really thick needle in the butt.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#15.7",
+   "en": "That sounds painful.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#15.8",
+   "en": "Right?",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#15.9",
+   "en": "But that much won't make me back down.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#15.10",
+   "en": "She's a tough one.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#15.11",
+   "en": "Hee hee.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#16.0",
+   "en": "Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#16.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#16.2",
+   "en": "Please don't give up on your dream.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#16.3",
+   "en": "Of course not. But why bring that up now?",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#16.4",
+   "en": "I'm just a little worried.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#16.5",
+   "en": "Don't worry. I'll make my dream come true for sure, so get well soon, Shizuka.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#17.0",
+   "en": "Well, see you.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#18.0",
+   "en": "Maybe I'll go talk with Dr. Shiba.",
+   "status": "edited"
+  },
+  {
+   "id": "SB039C.MSG#19.0",
+   "en": "Should I stop by another room?",
+   "status": "edited"
+  }
+ ]
+}

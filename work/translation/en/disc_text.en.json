@@ -1,0 +1,20 @@
+{
+ "_doc": "Disc information files (ISO 9660 abstract / bibliographic / copyright). Not read by the game; seen when the disc is opened on a PC.",
+ "rows": [
+  {
+   "id": "SCW_ABS.TXT",
+   "en": "\"Sotsugyou: Crossworld\" for Sega Saturn is an adventure game with a cast of twelve: the characters of \"Sotsugyou\" and \"Sotsugyou II\", joined by two original characters.",
+   "status": "edited"
+  },
+  {
+   "id": "SCW_BIB.TXT",
+   "en": "Original game: \"Sotsugyou: Crossworld\" (E3 Staff, 1995, 1996)",
+   "status": "edited"
+  },
+  {
+   "id": "SCW_CPY.TXT",
+   "en": "Copyright SOFIX / E3 STAFF 1995,1996\r\nCopyright MARCUS / SHOGAKUKAN PRODUCTION 1996\r\n",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,291 @@
+{
+ "file": "SF007A.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF007A.MSG#0.0",
+   "en": "This is Blue Label, the jazz cafe.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#0.1",
+   "en": "...See you. I'll be back.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#0.2",
+   "en": "Hey, isn't that Nishikawa?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#1.0",
+   "en": "...Oh.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#1.1",
+   "en": "Hey, Nishikawa!",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#2.0",
+   "en": "...What are you here for?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#2.1",
+   "en": "...Come on, you don't have to get mad the second you see my face, do you?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#3.0",
+   "en": "The faces of various artists painted on the wall look pretty creepy at night.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#3.1",
+   "en": "...Hmph, are you stupid?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#3.2",
+   "en": "You say that, but look, that Elvis face is like something out of a Japanese ghost story. Wooo-ooo, crane and tortoise, crane and tortoise...",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#4.0",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#4.1",
+   "en": "...Scary, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#5.0",
+   "en": "...Not at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#5.1",
+   "en": "Aw, man.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#6.0",
+   "en": "It looks pretty lively inside.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#6.1",
+   "en": "...You're going in?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#6.2",
+   "en": "Yeah. Maybe I will.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#6.3",
+   "en": "You'd better not.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#6.4",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#7.0",
+   "en": "It's full of American soldiers... You'll end up getting knocked flat and thrown out in no time.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#7.1",
+   "en": "...Are you worried?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#8.0",
+   "en": "...Go in, then. It's got nothing to do with me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#9.0",
+   "en": "Whenever I run into Nishikawa, things always get awkward.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#9.1",
+   "en": "That curt attitude of hers...",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#9.2",
+   "en": "...But she was all smiles when she came out of the shop, so she must not be like this with everybody...",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#9.3",
+   "en": "Maybe there's something at Blue Label that opens Nishikawa's heart.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#10.0",
+   "en": "Nishikawa is silently glaring at me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#10.1",
+   "en": "If she hated me, she could just ignore me and leave. Why doesn't she?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#10.2",
+   "en": "...What a mysterious girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#10.3",
+   "en": "...Don't stare at me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#10.4",
+   "en": "...She really is a mystery.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#11.0",
+   "en": "Do you come here a lot, Nishikawa?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#11.1",
+   "en": "...What if I do?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#11.2",
+   "en": "Well, if so, then coming here means I can see you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#11.3",
+   "en": "...Why would you need to see me?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#11.4",
+   "en": "No reason, but... if I had to give one...",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#11.5",
+   "en": "...If you had to give one, what?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#11.6",
+   "en": "I guess it's because I want to get friendly with a cute girl.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#11.7",
+   "en": "...Are you stupid?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#11.8",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#11.9",
+   "en": "I'm saying nobody says stuff like that these days.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#11.10",
+   "en": "Well, isn't that okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#11.11",
+   "en": "...What's that supposed to mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#11.12",
+   "en": "They say to each their own, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#11.13",
+   "en": "...Hmph.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#12.0",
+   "en": "Are you heading home already today?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#12.1",
+   "en": "That's none of your business.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#12.2",
+   "en": "It does concern me. If you're going home, there's no point in my staying here.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#12.3",
+   "en": "...I absolutely hate that kind of line.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#13.0",
+   "en": "Then I guess I'll go into the shop. Want to come along?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#13.1",
+   "en": "I just came out of there. I'm going home now.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#13.2",
+   "en": "I see. Then I'll go in alone, I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#14.0",
+   "en": "Well, then, I guess I'll go home.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#14.1",
+   "en": "...Didn't you come to Blue Label?",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#14.2",
+   "en": "I did, but if you're going home, Nishikawa, I'll come back another time.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#14.3",
+   "en": "...Do whatever you want.",
+   "status": "edited"
+  },
+  {
+   "id": "SF007A.MSG#14.4",
+   "en": "Yeah, I will. See you, Nishikawa.",
+   "status": "edited"
+  }
+ ]
+}

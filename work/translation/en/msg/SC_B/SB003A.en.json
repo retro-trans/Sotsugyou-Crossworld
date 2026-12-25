@@ -1,0 +1,251 @@
+{
+ "file": "SB003A.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB003A.MSG#0.0",
+   "en": "Hello, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#0.1",
+   "en": "Hey, it's rare to run into you in a place like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#0.2",
+   "en": "Is that so?",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#1.0",
+   "en": "This area is one of the liveliest spots in Naka Ward.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#1.1",
+   "en": "Around the food stalls there are lots of girls done with club activities, and lots of people who love the stall atmosphere.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#2.0",
+   "en": "Nakamoto's here.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#2.1",
+   "en": "It's unusual to see her in a place like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#3.0",
+   "en": "Takoyaki, akashiyaki, obanyaki, okonomiyaki... There are all kinds of stalls.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#4.0",
+   "en": "Stalls from all over the country are lined up side by side.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#4.1",
+   "en": "Is there a Hakata ramen stall...",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#4.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#4.3",
+   "en": "Doesn't look like it.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#5.0",
+   "en": "Food stalls remind me of festival days.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#6.0",
+   "en": "Beside Komarusaka, there's a small park.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#7.0",
+   "en": "It looks like it's well maintained.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#8.0",
+   "en": "She seems to be having fun.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#8.1",
+   "en": "Looks like her health isn't bad, either.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#9.0",
+   "en": "Hanging around here in uniform, won't the discipline teacher scold her?",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#9.1",
+   "en": "Or maybe the stall guys give about 20 percent off if you're wearing a uniform?",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#10.0",
+   "en": "Why is Nakamoto so excited?",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#10.1",
+   "en": "Maybe she likes festival-type atmospheres?",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#11.0",
+   "en": "When you can't figure something out no matter how much you think, talking is the best way.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#12.0",
+   "en": "Did something good happen? You look happy.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#12.1",
+   "en": "Yes, the takoyaki here is really delicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#12.2",
+   "en": "Takoyaki, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#12.3",
+   "en": "Just like Mami said.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#12.4",
+   "en": "Mami?",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#12.5",
+   "en": "She's my classmate. She's really energetic and cute.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#12.6",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#12.7",
+   "en": "I guess you prefer energetic girls too, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#13.0",
+   "en": "I'm sorry. I'm starting to feel sick.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#14.0",
+   "en": "Let's do that. There's no point staying here anyway.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#15.0",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#15.1",
+   "en": "Really.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#15.2",
+   "en": "If you'd like, would you go around with me? I know a delicious takoyaki place.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#16.0",
+   "en": "Man, that was great takoyaki.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#16.1",
+   "en": "I heard the owner of that takoyaki stand is the real deal, straight from Osaka.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SB003A.MSG#16.2",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#16.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#16.4",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#16.5",
+   "en": "Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#16.6",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#16.7",
+   "en": "Thank you for today. Please go around with me again sometime.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#17.0",
+   "en": "Huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#17.1",
+   "en": "She's gone...",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#18.0",
+   "en": "I'm sorry. I'm starting to feel sick.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#19.0",
+   "en": "Let's do that. There's no point staying here anyway.",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#20.0",
+   "en": "...Did I say something wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SB003A.MSG#20.1",
+   "en": "I'd better try again another time.",
+   "status": "edited"
+  }
+ ]
+}

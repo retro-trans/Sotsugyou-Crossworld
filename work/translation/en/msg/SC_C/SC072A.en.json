@@ -1,0 +1,46 @@
+{
+ "file": "SC072A.MSG",
+ "group": "SC_C",
+ "rows": [
+  {
+   "id": "SC072A.MSG#0.0",
+   "en": "Yahoo, Shin-chan!",
+   "status": "edited"
+  },
+  {
+   "id": "SC072A.MSG#0.1",
+   "en": "Hey, it's Mami. Want me to treat you to a parfait?",
+   "status": "edited"
+  },
+  {
+   "id": "SC072A.MSG#0.2",
+   "en": "Yaaay! But next time's fine!",
+   "status": "edited"
+  },
+  {
+   "id": "SC072A.MSG#0.3",
+   "en": "T-that's rare. Is something up?",
+   "status": "edited"
+  },
+  {
+   "id": "SC072A.MSG#0.4",
+   "en": "Yep, Mami is going out now!",
+   "status": "edited"
+  },
+  {
+   "id": "SC072A.MSG#0.5",
+   "en": "I see. I don't know where you're going, but be careful.",
+   "status": "edited"
+  },
+  {
+   "id": "SC072A.MSG#0.6",
+   "en": "Thanks. Then treat me next time!",
+   "status": "edited"
+  },
+  {
+   "id": "SC072A.MSG#1.0",
+   "en": "But where could she be going that's a higher priority than a parfait?",
+   "status": "edited"
+  }
+ ]
+}

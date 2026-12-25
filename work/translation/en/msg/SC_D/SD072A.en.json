@@ -1,0 +1,56 @@
+{
+ "file": "SD072A.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD072A.MSG#0.0",
+   "en": "Hey!",
+   "status": "edited"
+  },
+  {
+   "id": "SD072A.MSG#0.1",
+   "en": "Oh, Hayato, good evening.",
+   "status": "edited"
+  },
+  {
+   "id": "SD072A.MSG#0.2",
+   "en": "Huh, you were at school?",
+   "status": "edited"
+  },
+  {
+   "id": "SD072A.MSG#0.3",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SD072A.MSG#0.4",
+   "en": "Heading home now?",
+   "status": "edited"
+  },
+  {
+   "id": "SD072A.MSG#0.5",
+   "en": "Yeah. I'm a little late.",
+   "status": "edited"
+  },
+  {
+   "id": "SD072A.MSG#0.6",
+   "en": "That's rough. Want me to walk you home?",
+   "status": "edited"
+  },
+  {
+   "id": "SD072A.MSG#0.7",
+   "en": "Oh, I'm fine. Yurika can get home by herself.",
+   "status": "edited"
+  },
+  {
+   "id": "SD072A.MSG#0.8",
+   "en": "Okay. Get home safe, then.",
+   "status": "edited"
+  },
+  {
+   "id": "SD072A.MSG#0.9",
+   "en": "Yeah, goodbye, Hayato.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,381 @@
+{
+ "file": "SA025D.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA025D.MSG#0.0",
+   "en": "Hey, if it isn't Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#0.1",
+   "en": "...Oh, it's just Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#1.0",
+   "en": "...There really aren't many people around at this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#1.1",
+   "en": "Yeah. Just the two of us, I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#1.2",
+   "en": "...Right, it's just me and Kiyomi.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#1.3",
+   "en": "Nobody's watching.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#1.4",
+   "en": "Actually, there's one.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#1.5",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#1.6",
+   "en": "The moon's watching.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#2.0",
+   "en": "Hahaha, honestly, you're something else.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#2.1",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#3.0",
+   "en": "Didn't think anyone these days could say a line like that with a straight face.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#4.0",
+   "en": "Oh, a ship's coming in. Is the port open even at this hour?",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#4.1",
+   "en": "Sailors work 24 hours a day.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#4.2",
+   "en": "You know a lot.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#4.3",
+   "en": "A regular at our shop is a sailor.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#4.4",
+   "en": "Huh... What does he ride?",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#4.5",
+   "en": "A Pointer.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#4.6",
+   "en": "Cool... That's Shin Meiwa's legendary bike, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#4.7",
+   "en": "Still, it's better than if it were a shaft-drive Lilac.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#4.8",
+   "en": "...What a super-maniacal world.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#5.0",
+   "en": "Just ahead is the warehouse my uncle is renting.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#5.1",
+   "en": "Officially, the renter is the Takagi Group, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#6.0",
+   "en": "It's starting to get faintly bright.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#6.1",
+   "en": "Summer dawns come early.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#7.0",
+   "en": "There's a certain color to the moment night turns into morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#7.1",
+   "en": "From dark blue, the color of night, to grape purple, then for just an instant milky white, and then blue sky, a summer sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#7.2",
+   "en": "It's magical.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#8.0",
+   "en": "Is she on her way back from the circuit?",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#8.1",
+   "en": "She's still in her riding suit.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#9.0",
+   "en": "Isn't she hot in that getup...",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#9.1",
+   "en": "Leather one-piece suits get pretty stuffy.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#9.2",
+   "en": "In winter, steam practically rises off you when you take it off.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#10.0",
+   "en": "Her gaze is fixed on something far away.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#11.0",
+   "en": "Hey, how's it going?",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#11.1",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#11.2",
+   "en": "How are you?",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#11.3",
+   "en": "You're always in good spirits, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#11.4",
+   "en": "Hahaha, my selling point is always 100% natural energy.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#11.5",
+   "en": "Yours isn't so much natural energy as an energy explosion.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#11.6",
+   "en": "What's that supposed to mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#11.7",
+   "en": "Exactly what it sounds like.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#11.8",
+   "en": "So I'm someone with mind-blowing energy.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#11.9",
+   "en": "Right, so much energy it wears me out.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#11.10",
+   "en": "Should I tone it down a little?",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#11.11",
+   "en": "Hayato, you're better off lively.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#12.0",
+   "en": "When you're full of energy, I get energized too.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#12.1",
+   "en": "What am I, a tonic?",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#12.2",
+   "en": "One with way too many warnings on the label.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#13.0",
+   "en": "What did you come here for, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#13.1",
+   "en": "I came to see the wind crossing the pier. That's all.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#13.2",
+   "en": "...So I guess we're just friends for now.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#13.3",
+   "en": "Do you like me acting tough?",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#14.0",
+   "en": "Hahaha, quit talking nonsense.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#14.1",
+   "en": "I want to be more than friends.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#15.0",
+   "en": "Right now we're more than friends, less than lovers, I'd say.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#15.1",
+   "en": "What would it take to get past that?",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#16.0",
+   "en": "Not telling.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#16.1",
+   "en": "Aw, man.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#17.0",
+   "en": "You pouting isn't cute, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#18.0",
+   "en": "What are you doing here, Kiyomi?",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#18.1",
+   "en": "Enjoying the night breeze.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#18.2",
+   "en": "So you're cooling off your overheated body.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#18.3",
+   "en": "Yeah, something like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#18.4",
+   "en": "Don't catch a cold.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#18.5",
+   "en": "Don't lump me in with you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#18.6",
+   "en": "What do you mean by that?",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#18.7",
+   "en": "Secret. Figure it out yourself.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#18.8",
+   "en": "You mean only idiots catch summer colds?",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#18.9",
+   "en": "Bingo. You're quick.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#18.10",
+   "en": "Didn't see that coming.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#19.0",
+   "en": "I'm heading out now. Are you staying, Kiyomi?",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#19.1",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#19.2",
+   "en": "See you, Kiyomi. Don't stay up too late.",
+   "status": "edited"
+  },
+  {
+   "id": "SA025D.MSG#19.3",
+   "en": "Yeah, I'm about to head home.",
+   "status": "edited"
+  }
+ ]
+}

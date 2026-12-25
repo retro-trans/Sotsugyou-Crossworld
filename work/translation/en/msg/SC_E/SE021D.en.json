@@ -1,0 +1,316 @@
+{
+ "file": "SE021D.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE021D.MSG#0.0",
+   "en": "Oh, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#0.1",
+   "en": "Hey, Maina. Hot again today, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#1.0",
+   "en": "The only motorcycle specialty shop in Sakaemachi.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#1.1",
+   "en": "Not counting the manufacturer-run dealerships, that is.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#2.0",
+   "en": "It calls itself \"Motors,\" but the storefront is all scooters...",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#2.1",
+   "en": "...Not a single bicycle, which proves this is a true motorcycle shop.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#3.0",
+   "en": "This shop is the home of Maina's senior.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#3.1",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#3.2",
+   "en": "She rides a motorcycle.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#3.3",
+   "en": "Hmm.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#4.0",
+   "en": "Compared to Yamanote and Sakuramachi, it's an ordinary-looking street.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#5.0",
+   "en": "It feels like an everyday neighborhood street.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#5.1",
+   "en": "A delivery bike is parked in the shadows.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#5.2",
+   "en": "There's more traffic than in Yamanote.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#6.0",
+   "en": "Not a speck of litter.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#6.1",
+   "en": "I guess everybody pitches in to keep it clean.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#6.2",
+   "en": "Found a slogan! \"Let's all build a beautiful Naka Ward,\" it says.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#7.0",
+   "en": "This is a residential area, with a bit of a downtown feel.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#8.0",
+   "en": "Even within Sakaemachi, this is a calm spot.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#8.1",
+   "en": "Sakaemachi isn't only an entertainment district.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#9.0",
+   "en": "What are you looking around at?",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#9.1",
+   "en": "The scenery.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#10.0",
+   "en": "Please answer seriously!",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#10.1",
+   "en": "There's no need to get mad.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#10.2",
+   "en": "Well, you're not answering me seriously, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#11.0",
+   "en": "Is something the matter?",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#11.1",
+   "en": "Nothing... I was just thinking you look cute, as always.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#11.2",
+   "en": "Honestly, no girl these days falls for lines like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#11.3",
+   "en": "...Ha ha...",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#12.0",
+   "en": "But I wouldn't mind being fooled by you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#13.0",
+   "en": "Aren't you worried about getting sunburned?",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#13.1",
+   "en": "I'm fine. I use UV-blocking foundation.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#13.2",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#13.3",
+   "en": "With this, I'm fine even under the summer sun.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#14.0",
+   "en": "If I stare too much, she might say \"Please don't look.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#14.1",
+   "en": "Being stared at that much embarrasses me.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#14.2",
+   "en": "Oh, sorry...",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#15.0",
+   "en": "But I do want you to look at me, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#15.1",
+   "en": "Which is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#16.0",
+   "en": "What brings you here, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#16.1",
+   "en": "Hee hee, this shop is the home of Maina's senior.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#16.2",
+   "en": "Which senior?",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#16.3",
+   "en": "Arai, from Class 3-B.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#16.4",
+   "en": "She's rough and tomboyish, with a big-sister vibe, but she's really a very kind person.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#17.0",
+   "en": "By the way, why are you here, Maina?",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#17.1",
+   "en": "Didn't you sense a flow of evil aura?",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#17.2",
+   "en": "E-evil aura?",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#17.3",
+   "en": "Maybe Maina was just imagining it?",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#17.4",
+   "en": "Maybe it's best to leave it at that.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#17.5",
+   "en": "You seem sensitive to even the tiniest things, Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#17.6",
+   "en": "Is that so?",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#17.7",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#17.8",
+   "en": "But please be careful.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#17.9",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#17.10",
+   "en": "People with purifying power are being targeted.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#17.11",
+   "en": "W-what is this even about...",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#18.0",
+   "en": "From here, it's flowing toward Sakuramachi.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#18.1",
+   "en": "What is?",
+   "status": "reviewed"
+  },
+  {
+   "id": "SE021D.MSG#18.2",
+   "en": "The flow of aura.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#18.3",
+   "en": "Aura, huh...",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#19.0",
+   "en": "Well, I've decided where to go for now.",
+   "status": "edited"
+  },
+  {
+   "id": "SE021D.MSG#20.0",
+   "en": "Now then, is anyone around?",
+   "status": "edited"
+  }
+ ]
+}

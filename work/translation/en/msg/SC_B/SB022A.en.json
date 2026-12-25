@@ -1,0 +1,291 @@
+{
+ "file": "SB022A.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB022A.MSG#0.0",
+   "en": "Good evening, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#0.1",
+   "en": "Huh, what are you doing out this late at night?",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#0.2",
+   "en": "I was out for a walk and just happened to end up here.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#1.0",
+   "en": "It's the outdoor shop my uncle manages.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#1.1",
+   "en": "It's the only specialty store in Shin-Motomachi.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#2.0",
+   "en": "It's closed right now.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#2.1",
+   "en": "We don't have nearly enough people to stay open 24 hours.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#3.0",
+   "en": "I can see the shop anytime.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#3.1",
+   "en": "Maybe I should look at something else.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#4.0",
+   "en": "A pretty sturdy tree.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#4.1",
+   "en": "Looks like the replanting went well.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#5.0",
+   "en": "Plenty of greenery is a good thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#5.1",
+   "en": "It's calming, for one.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#6.0",
+   "en": "A walk, huh... On a night like this, I can understand wanting to walk around town.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#6.1",
+   "en": "Still, I don't really approve of a girl walking alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#7.0",
+   "en": "The night sky has romance.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#7.1",
+   "en": "Even that night sky gets washed out by the artificial light of the city.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#7.2",
+   "en": "Do you choose the romance of a starry sky, or the beauty of an illuminated cityscape...",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#7.3",
+   "en": "That's a really tough call.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#8.0",
+   "en": "I have no interest in a night sky without stars.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#9.0",
+   "en": "She looks kind of anxious.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#9.1",
+   "en": "Maybe something is worrying her.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#10.0",
+   "en": "If something is bothering her, I should hear her out.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#10.1",
+   "en": "Even if I can't fix it, just having someone to listen to your troubles can be a big relief.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#11.0",
+   "en": "What's wrong?",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#11.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#11.2",
+   "en": "Is something worrying you?",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#11.3",
+   "en": "...Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#11.4",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#11.5",
+   "en": "Do you really want to fly that badly?",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#11.6",
+   "en": "Why do you ask that?",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#11.7",
+   "en": "Because I'm worried...",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#11.8",
+   "en": "That's a silly question.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#12.0",
+   "en": "Silly... Did you just call it silly?!",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#12.1",
+   "en": "\"Silly\" might be too strong. But what are you trying to get out of asking something so obvious?",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#13.0",
+   "en": "What are you worried about?",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#13.1",
+   "en": "About you flying, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#13.2",
+   "en": "Is that all?",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#14.0",
+   "en": "\"Is that all?\" Shinjo, I'm serious.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#14.1",
+   "en": "Then, Nakamoto...",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#14.2",
+   "en": "Yes?",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#14.3",
+   "en": "Can I ask you something?",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#14.4",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#14.5",
+   "en": "Nakamoto, do you like guys who give up on their dreams?",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#15.0",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#15.1",
+   "en": "I don't think a guy like that is attractive.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#16.0",
+   "en": "You have nothing to worry about, Nakamoto.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#16.1",
+   "en": "All right.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#16.2",
+   "en": "Thanks.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#16.3",
+   "en": "In the end, I can't take the place of your dream, can I.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#16.4",
+   "en": "...Someday, I'll tell you everything properly. Could you wait until then?",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#17.0",
+   "en": "Well, I'm going to bed.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#17.1",
+   "en": "Goodbye.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#18.0",
+   "en": "Well, I'm heading out.",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#18.1",
+   "en": "Where are you going?",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#18.2",
+   "en": "For a walk!",
+   "status": "edited"
+  },
+  {
+   "id": "SB022A.MSG#19.0",
+   "en": "Well, I can't help worrying.",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "file": "SA072A.MSG",
+ "group": "SC_A",
+ "rows": [
+  {
+   "id": "SA072A.MSG#0.0",
+   "en": "Welcome... oh, it's just you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SA072A.MSG#0.1",
+   "en": "What do you mean, \"just you\"?",
+   "status": "edited"
+  },
+  {
+   "id": "SA072A.MSG#0.2",
+   "en": "Well, you're not a customer, are you?",
+   "status": "edited"
+  },
+  {
+   "id": "SA072A.MSG#0.3",
+   "en": "How do you know I'm not a customer?",
+   "status": "edited"
+  },
+  {
+   "id": "SA072A.MSG#0.4",
+   "en": "Then are you buying a bike? Or getting one repaired?",
+   "status": "edited"
+  },
+  {
+   "id": "SA072A.MSG#0.5",
+   "en": "No, neither.",
+   "status": "edited"
+  },
+  {
+   "id": "SA072A.MSG#0.6",
+   "en": "Then you're not a customer after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SA072A.MSG#0.7",
+   "en": "Just browsing, just browsing.",
+   "status": "edited"
+  },
+  {
+   "id": "SA072A.MSG#0.8",
+   "en": "...Browsing doesn't make you a customer, does it?",
+   "status": "edited"
+  },
+  {
+   "id": "SA072A.MSG#0.9",
+   "en": "Hey, Kiyomi, how's that delivery coming?",
+   "status": "edited"
+  },
+  {
+   "id": "SA072A.MSG#0.10",
+   "en": "Yeah, I'm about to go... So that's why I can't hang around with you.",
+   "status": "edited"
+  },
+  {
+   "id": "SA072A.MSG#0.11",
+   "en": "I see. Well, be careful out there.",
+   "status": "edited"
+  },
+  {
+   "id": "SA072A.MSG#0.12",
+   "en": "See you.",
+   "status": "edited"
+  }
+ ]
+}

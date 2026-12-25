@@ -1,0 +1,51 @@
+{
+ "file": "SM061.MSG",
+ "group": "SC_M",
+ "rows": [
+  {
+   "id": "SM061.MSG#0.0",
+   "en": "...It's finished.",
+   "status": "edited"
+  },
+  {
+   "id": "SM061.MSG#0.1",
+   "en": "It's finished!",
+   "status": "edited"
+  },
+  {
+   "id": "SM061.MSG#0.2",
+   "en": "The balloon's good, the burner and gondola are good, and I've checked all the connections and the balance. Everything's done!",
+   "status": "edited"
+  },
+  {
+   "id": "SM061.MSG#0.3",
+   "en": "...What, it doesn't look finished at all?",
+   "status": "edited"
+  },
+  {
+   "id": "SM061.MSG#0.4",
+   "en": "That's because I've taken each part apart. That's how it gets carried to the venue.",
+   "status": "edited"
+  },
+  {
+   "id": "SM061.MSG#0.5",
+   "en": "...Now all that's left is to wait for the contest...",
+   "status": "edited"
+  },
+  {
+   "id": "SM061.MSG#1.0",
+   "en": "I went straight to the hospital and told my uncle the balloon was finished.",
+   "status": "edited"
+  },
+  {
+   "id": "SM061.MSG#1.1",
+   "en": "That bearded bear was tearing up with joy. Seriously, it totally ruins his tough-guy image.",
+   "status": "edited"
+  },
+  {
+   "id": "SM061.MSG#1.2",
+   "en": "And then, at last, the day I'd fulfill my dream arrived: the day of the balloon tournament.",
+   "status": "edited"
+  }
+ ]
+}

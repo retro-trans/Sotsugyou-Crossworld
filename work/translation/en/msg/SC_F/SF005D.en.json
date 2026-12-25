@@ -1,0 +1,141 @@
+{
+ "file": "SF005D.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF005D.MSG#0.0",
+   "en": "Hey, if it isn't Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005D.MSG#0.1",
+   "en": "...Oh, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005D.MSG#0.2",
+   "en": "What's wrong? You seem kind of down.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005D.MSG#0.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF005D.MSG#1.0",
+   "en": "Maki's Trans Am is parked over there.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005D.MSG#2.0",
+   "en": "Is this the time to be looking around?",
+   "status": "edited"
+  },
+  {
+   "id": "SF005D.MSG#3.0",
+   "en": "She's staring at the sea with a look like she's thinking too hard about something.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005D.MSG#4.0",
+   "en": "She won't even look at my face. What on earth is going on?",
+   "status": "edited"
+  },
+  {
+   "id": "SF005D.MSG#5.0",
+   "en": "What's wrong? Did something happen?",
+   "status": "edited"
+  },
+  {
+   "id": "SF005D.MSG#5.1",
+   "en": "...It's nothing.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005D.MSG#5.2",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SF005D.MSG#5.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SF005D.MSG#6.0",
+   "en": "If something happened, tell me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005D.MSG#6.1",
+   "en": "...I'm sorry, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005D.MSG#7.0",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SF005D.MSG#8.0",
+   "en": "How could I leave and go somewhere with Maki like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SF005D.MSG#9.0",
+   "en": "Hey Maki, what's wrong? Did Verhoeven do something to you?",
+   "status": "edited"
+  },
+  {
+   "id": "SF005D.MSG#9.1",
+   "en": "...He didn't do anything.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005D.MSG#9.2",
+   "en": "Hey, Maki. Isn't there something I can do to help?",
+   "status": "edited"
+  },
+  {
+   "id": "SF005D.MSG#9.3",
+   "en": "...Sorry, leave me alone.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005D.MSG#9.4",
+   "en": "...Okay. If anything happens, tell me anytime.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005D.MSG#9.5",
+   "en": "...Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005D.MSG#9.6",
+   "en": "Well, I'm off...",
+   "status": "edited"
+  },
+  {
+   "id": "SF005D.MSG#9.7",
+   "en": "...Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005D.MSG#9.8",
+   "en": "Hm?",
+   "status": "edited"
+  },
+  {
+   "id": "SF005D.MSG#9.9",
+   "en": "...Thank you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF005D.MSG#9.10",
+   "en": "...",
+   "status": "edited"
+  }
+ ]
+}

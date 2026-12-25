@@ -1,0 +1,76 @@
+{
+ "file": "SBG_F00B.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_F00B.MSG#0.0",
+   "en": "Even the biggest shopping center in Naka Ward looks lonely like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00B.MSG#1.0",
+   "en": "Every shop on this floor has its shutters down.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00B.MSG#1.1",
+   "en": "Except for the restaurants upstairs, most of the shops should be closed.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00B.MSG#2.0",
+   "en": "There isn't a single customer in sight.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00B.MSG#3.0",
+   "en": "The only lights on are the emergency lights.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00B.MSG#4.0",
+   "en": "I told you, there's nobody here!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00B.MSG#4.1",
+   "en": "It'd be creepy if I got an answer when nobody's here, wouldn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00B.MSG#5.0",
+   "en": "A place like this really needs its shops open.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00B.MSG#5.1",
+   "en": "It's too lonely, and it feels like something could show up.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00B.MSG#5.2",
+   "en": "And it's summer, too...",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00B.MSG#6.0",
+   "en": "...Waaaaaaaah!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00B.MSG#6.1",
+   "en": "I scared myself with that thought.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00B.MSG#7.0",
+   "en": "It's scary, so let's not think about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_F00B.MSG#8.0",
+   "en": "I've got no business in a shopping mall with the shops closed.",
+   "status": "edited"
+  }
+ ]
+}

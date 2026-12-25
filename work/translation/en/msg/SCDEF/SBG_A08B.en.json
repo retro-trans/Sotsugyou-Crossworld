@@ -1,0 +1,86 @@
+{
+ "file": "SBG_A08B.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_A08B.MSG#0.0",
+   "en": "Wow, there are lots of food stalls even at night. What a fun place, great for a stroll.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08B.MSG#1.0",
+   "en": "Oh, a takoyaki stand. There are all kinds of other stalls too.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08B.MSG#2.0",
+   "en": "The energy doesn't die down even at night. I guess that's thanks to the stalls.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08B.MSG#3.0",
+   "en": "The great smell of takoyaki cooking... no wait, this is akashiyaki! Who'd have thought I'd run into it in Yokohama, of all places! Japan really is a small country.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08B.MSG#4.0",
+   "en": "That takoyaki stand over there looks delicious. Should I buy some?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08B.MSG#5.0",
+   "en": "There are a bunch of stalls, and they all look so good I can't decide. My wallet's pretty warm tonight, so I should be able to enjoy myself.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08B.MSG#6.0",
+   "en": "I never thought Yokohama had a place like this. It reminds me of Hakata, where I went before.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08B.MSG#7.0",
+   "en": "Maybe I'll stroll around a bit. It's not like I'm in any particular hurry, and a change of pace now and then is nice. The night breeze is cool, too... Wait, wasn't there something I really needed to do in a hurry?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08B.MSG#8.0",
+   "en": "Looks delicious. Could I get one of those takoyaki?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08B.MSG#8.1",
+   "en": "Welcome! One takoyaki, 400 yen!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08B.MSG#8.2",
+   "en": "400 yen? For eight pieces? It used to be about 200 yen for twelve.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08B.MSG#8.3",
+   "en": "Prices keep going up. But we run an honest business here. Every single takoyaki has real octopus in it!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08B.MSG#8.4",
+   "en": "Okay, here's 400 yen.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08B.MSG#8.5",
+   "en": "Thanks a lot!",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08B.MSG#9.0",
+   "en": "It's hot and looks delicious. Let's see... Huh? Is this supposed to be the octopus? It's tiny, like a bit of eraser.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_A08B.MSG#10.0",
+   "en": "I'll come back in the daytime.",
+   "status": "edited"
+  }
+ ]
+}

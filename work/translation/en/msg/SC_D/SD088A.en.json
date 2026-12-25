@@ -1,0 +1,581 @@
+{
+ "file": "SD088A.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD088A.MSG#0.0",
+   "en": "You're okay, right? You can't be dead...",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#0.1",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#0.2",
+   "en": "His heart's beating, and he's breathing...",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#0.3",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#0.4",
+   "en": "Oh, right. I have to take off his wet clothes.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#0.5",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#0.6",
+   "en": "...Wow.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#0.7",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#0.8",
+   "en": "Hayato's the type who looks skinnier with his clothes on, huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#0.9",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#0.10",
+   "en": "Next, the pants...",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#0.11",
+   "en": "......Hm...?",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#0.12",
+   "en": "Heave-ho.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#0.13",
+   "en": "!",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#0.14",
+   "en": "!",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#0.15",
+   "en": "Wh-wh-wh-wh-wh-what the!!",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#0.16",
+   "en": "Eeeeeeek!",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#1.0",
+   "en": "I'm the one who wants to scream!",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#1.1",
+   "en": "!",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#1.2",
+   "en": "Okay, you've calmed down.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#1.3",
+   "en": "...Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#1.4",
+   "en": "Why were you trying to take my clothes off...? Ah! Don't tell me you're after my body!?",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#1.5",
+   "en": "N-no I'm not!",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#1.6",
+   "en": "...Just kidding...",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#1.7",
+   "en": "It's been so hard since the balloon fell, you know! Somehow we washed up on this island, and then I went looking for you and carried you to this cave!",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#1.8",
+   "en": "Sorry. This is no time for stupid jokes.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#1.9",
+   "en": "Right. You could at least listen to what Yurika has to say!",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#1.10",
+   "en": "Yes, ma'am, I'll listen seriously. So, what happened?",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#1.11",
+   "en": "Right, so I dragged you, lying there on the beach, into this cave",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#1.12",
+   "en": "And undressed me... is that it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#1.13",
+   "en": "Right, undressed you...",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#1.14",
+   "en": "Eeek! How naughty!",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#1.15",
+   "en": "SLAP!",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#2.0",
+   "en": "Ow!",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#2.1",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#2.2",
+   "en": "Sorry. My bad.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#2.3",
+   "en": "Anyway, I thought you shouldn't get cold, so I took off your wet clothes. Because you were completely knocked out, Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#2.4",
+   "en": "...Ha ha, I've got no excuse.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#3.0",
+   "en": "Where are we, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#3.1",
+   "en": "First, we need a place where the two of us can rest.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#3.2",
+   "en": "It's okay. I already carried our stuff into the cave.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#3.3",
+   "en": "Thanks for taking care of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#4.0",
+   "en": "Don't go too far out, it's dangerous.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#4.1",
+   "en": "It's fine! Yurika's a great swimmer!",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#4.2",
+   "en": "Even so...",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#4.3",
+   "en": "It feels great. Why don't you come in too, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#4.4",
+   "en": "Nah, I'm good.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#4.5",
+   "en": "Don't tell me you can't swim, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#4.6",
+   "en": "No, nothing like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#4.7",
+   "en": "Then you should just come over here!",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#4.8",
+   "en": "But we're castaways, technically. Is it okay to be playing around in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#4.9",
+   "en": "So we should sit still until help comes? That's boring!",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#4.10",
+   "en": "...Well, that's true, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#4.11",
+   "en": "Besides, Yurika hasn't swum in the ocean yet this year.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#4.12",
+   "en": "Still, what if a big wave comes and soaks you? Your nicely dried clothes would be...",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#4.13",
+   "en": "It's fine, no waves like that will come.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#4.14",
+   "en": "But what if you step on a jellyfish? It's almost the season, and it's gross.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#4.15",
+   "en": "Eww. Don't say such awful things!",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#4.16",
+   "en": "It's the sea at the end of summer, so better safe than sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#4.17",
+   "en": "I get what you're saying, but if things can't get any worse, don't you think we should enjoy ourselves?",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#4.18",
+   "en": "Well, you're right about that, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#4.19",
+   "en": "Then play with me, Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#4.20",
+   "en": "...Yeah. I think I'll go along with your positive thinking, Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#4.21",
+   "en": "See? See?!",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#4.22",
+   "en": "All right, here I come! Whoa!",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#5.0",
+   "en": "...And so it ends up like this.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#5.1",
+   "en": "Well, you fell so hard, Hayato!",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#5.2",
+   "en": "Run, slip, spectacular wipeout. Haven't pulled off that combo in a while.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#5.3",
+   "en": "Geez. And they'd just finished drying!",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#5.4",
+   "en": "Ha ha ha... Sorry, sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#5.5",
+   "en": "But it's lucky we have a blanket.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#5.6",
+   "en": "If we didn't have a blanket, I'd have been too ruined to ever get married.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#5.7",
+   "en": "...Idiot.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#5.8",
+   "en": "Anyway, joking aside, Yurika?",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#5.9",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#5.10",
+   "en": "Where are we, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#5.11",
+   "en": "Um, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#5.12",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#5.13",
+   "en": "I'm really bad at geography, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#5.14",
+   "en": "My bad for asking...",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#6.0",
+   "en": "It's completely dark out now.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#6.1",
+   "en": "Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#6.2",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#6.3",
+   "en": "Your clothes... are they dry?",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#6.4",
+   "en": "They're plenty dry.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#7.0",
+   "en": "It ended up being night after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#7.1",
+   "en": "Yeah, you're right.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#7.2",
+   "en": "Is it good?",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#7.3",
+   "en": "It's delicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#7.4",
+   "en": "Hey?",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#7.5",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#7.6",
+   "en": "This is boring. You've suddenly gotten so quiet...",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#7.7",
+   "en": "Not at all. But...",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#7.8",
+   "en": "But?",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#7.9",
+   "en": "I was just thinking about what to do from here.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#7.10",
+   "en": "From here?",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#7.11",
+   "en": "Yeah, from here. A rescue team will probably come by tomorrow morning at the latest. The problem is after that.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#7.12",
+   "en": "After that?",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#7.13",
+   "en": "They'll probably never let me fly again. My first flight ended in a crash, and on top of that we got stranded. That's more than enough.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#7.14",
+   "en": "It's okay. Don't worry.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#7.15",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#7.16",
+   "en": "If you believe you'll see that sky again, your dream will come true. Right? This time, too, you were about to give up. But the balloon really did fly. That's because you never stopped wanting to fly, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#7.17",
+   "en": "This is the second time you've cheered me up, Yurika. Thank you.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#7.18",
+   "en": "Hee hee, that's my thanks for that amazing view, and for saying Yurika's cooking is delicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#7.19",
+   "en": "Ha ha, I can't ever stand up to you, Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#7.20",
+   "en": "Hey, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#7.21",
+   "en": "?",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#7.22",
+   "en": "Promise me you won't give up on your dream.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#7.23",
+   "en": "Yeah. I promise. I'll fly again, you'll see.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#8.0",
+   "en": "msg",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#9.0",
+   "en": "msg",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#10.0",
+   "en": "msg",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#11.0",
+   "en": "msg",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#12.0",
+   "en": "Doesn't look like a very big island.",
+   "status": "edited"
+  },
+  {
+   "id": "SD088A.MSG#13.0",
+   "en": "I wonder if the balloon washed ashore.",
+   "status": "edited"
+  }
+ ]
+}

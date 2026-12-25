@@ -1,0 +1,521 @@
+{
+ "file": "SF008D.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF008D.MSG#0.0",
+   "en": "Oh, Hayato, welcome.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#0.1",
+   "en": "\"Welcome\"? Do you work here part-time?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#0.2",
+   "en": "Sort of. I'm just helping out a little.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#1.0",
+   "en": "Packed as ever... There's no seat for me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#1.1",
+   "en": "Sorry, Hayato. To make it up to you, I'll take ten percent off your drink.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#1.2",
+   "en": "Hey, Maki, you can't just decide that on your own.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#1.3",
+   "en": "Oh, come on. It's fine, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#1.4",
+   "en": "...Well, I can't stop you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#1.5",
+   "en": "That's more like it. Now we're talking.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#1.6",
+   "en": "Lucky me, thanks to Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#1.7",
+   "en": "Heh, you'd better be grateful, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#2.0",
+   "en": "Doesn't look like Verhoeven is here...",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#2.1",
+   "en": "Fred already went home today. He said he has flight training early tomorrow morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#2.2",
+   "en": "Flight training? He's still in training?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#2.3",
+   "en": "He's an instructor, apparently. Being an instructor at his age is supposedly impressive.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#2.4",
+   "en": "How old is Verhoeven, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#2.5",
+   "en": "Let's see... Twenty-seven, I think.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#2.6",
+   "en": "T-twenty-seven?!",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#2.7",
+   "en": "And his rank was lieutenant, I think?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#2.8",
+   "en": "Lieeeutenaaant?!",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#2.9",
+   "en": "...Is that a big deal?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#2.10",
+   "en": "It's huge! A lieutenant at twenty-seven is a serious elite.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#2.11",
+   "en": "Huh... Then maybe I should be a bit nicer to him?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#3.0",
+   "en": "The counter is full of American soldiers.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#3.1",
+   "en": "Did you know? Everybody has their own assigned seat there.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#3.2",
+   "en": "Oh, reserved seating, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#3.3",
+   "en": "They seem to have decided among themselves, but look, there's one seat open all the way at the end, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#3.4",
+   "en": "...Oh yeah, it's empty.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#3.5",
+   "en": "That one's Fred's seat, apparently.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#3.6",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#4.0",
+   "en": "But if it's empty, can't I just sit there?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#4.1",
+   "en": "I wouldn't. You'd probably make enemies of everyone in here.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#4.2",
+   "en": "Whoa, scary. Then I won't.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#4.3",
+   "en": "Good idea.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#5.0",
+   "en": "The Master is bustling around behind the counter.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#5.1",
+   "en": "...Not one wasted motion, though. That's years of experience for you. Impressive.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#6.0",
+   "en": "The tables are packed with customers, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#6.1",
+   "en": "The part-time waiters aren't enough, so I came to help out.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#7.0",
+   "en": "Hey, we'd like to order over here!",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#7.1",
+   "en": "Hey, Maki, I think someone's calling you.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#7.2",
+   "en": "Oh, just let them call. I'm talking with you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#7.3",
+   "en": "Is that really okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#7.4",
+   "en": "It's fine, it's fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#7.5",
+   "en": "Heeey, order...",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#8.0",
+   "en": "There are three waiters. They're all working hard.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#8.1",
+   "en": "They're all hard workers. Not a single break since they started.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#9.0",
+   "en": "With this much business, is the pay pretty good?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#9.1",
+   "en": "Hmm, I think it's good. Quite...",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#9.2",
+   "en": "\"I think\"? Aren't you working part-time right now, Maki?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#9.3",
+   "en": "No. I'm just helping. I don't get any money.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#9.4",
+   "en": "R-really?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#10.0",
+   "en": "All the customers are U.S. Navy servicemen.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#10.1",
+   "en": "They come here every day. I wonder if their jobs are okay with that.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#11.0",
+   "en": "You really seem to enjoy it here, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#11.1",
+   "en": "Yeah. I've got plenty of friends among the soldiers, I like the Master, and most of all, the atmosphere here suits me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#11.2",
+   "en": "Huh, I don't have a place like that, so I'm jealous.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#12.0",
+   "en": "If you want, why not become a regular here too, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#12.1",
+   "en": "...I feel like I'm already a regular.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#13.0",
+   "en": "By the way, Maki, mind if I ask a boring question?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#13.1",
+   "en": "Huh? What?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#13.2",
+   "en": "Maki, have you been doing your homework?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#13.3",
+   "en": "Homework?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#13.4",
+   "en": "From school. You have some, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#13.5",
+   "en": "Of course I do. Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#13.6",
+   "en": "Well, you look pretty busy, so I wondered if you even have time for it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#13.7",
+   "en": "I finished my homework in the first week of summer vacation...",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#13.8",
+   "en": "I-I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#13.9",
+   "en": "Don't tell me you haven't done yours yet, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#13.10",
+   "en": "Yeah... I haven't even touched it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#13.11",
+   "en": "You'd better get started. Panicking at the last minute is so uncool.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#13.12",
+   "en": "...You're right.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#14.0",
+   "en": "Hayato, do you like studying?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#14.1",
+   "en": "Hate it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#14.2",
+   "en": "...You said that pretty quick.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#14.3",
+   "en": "Only school studying, though. I just can't warm to that cram-it-all-in way of learning. Take, for example... you, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#14.4",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#14.5",
+   "en": "You speak fluent English, right?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#14.6",
+   "en": "I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#14.7",
+   "en": "But you didn't learn it by studying at school, did you?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#14.8",
+   "en": "Well, no.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#14.9",
+   "en": "If they're going to hold us for set hours and teach us anyway, I wish they'd teach us something more worthwhile.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#14.10",
+   "en": "...Heh.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#14.11",
+   "en": "What's funny?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#14.12",
+   "en": "Your argument sounds reasonable, Hayato, but it's totally obvious you just don't want to do your homework.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#14.13",
+   "en": "I-is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#14.14",
+   "en": "Isn't saying so when you don't like something your style, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#14.15",
+   "en": "Right.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#15.0",
+   "en": "I'll take your order. What'll it be?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#15.1",
+   "en": "Yeah, let's see. An apple juice.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#15.2",
+   "en": "...Don't you always order that?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#15.3",
+   "en": "Fine. Then I'll have the molokhia juice!",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#15.4",
+   "en": "Master, one molokhia juice, please.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#15.5",
+   "en": "Coming right up.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#15.6",
+   "en": "O-oh no. They actually have it?!",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#15.7",
+   "en": "It's too late to regret it now.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#16.0",
+   "en": "Are you really taking ten percent off this?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#16.1",
+   "en": "Yes, I'll take it off properly. Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#16.2",
+   "en": "No, it just feels kind of wrong.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#16.3",
+   "en": "Don't worry about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#17.0",
+   "en": "Well, I'm heading home.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#17.1",
+   "en": "Okay. I'm helping until closing.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#17.2",
+   "en": "I see. Hang in there.",
+   "status": "edited"
+  },
+  {
+   "id": "SF008D.MSG#17.3",
+   "en": "Thanks. See you.",
+   "status": "edited"
+  }
+ ]
+}

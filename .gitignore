@@ -1,0 +1,24 @@
+# Original game data and builds (copyrighted / large)
+*.bin
+*.cue
+*.iso
+*.chd
+*.7z
+*.xdelta
+work/source/
+work/output/
+work/emulator/
+incoming/
+
+# Translation working files contain Japanese script text: commit only the *.en.json
+# copies written by tools/strip_jp.py (AGENTS.md). gfx/ holds English image text only.
+work/translation/**/*.json
+!work/translation/**/*.en.json
+!work/translation/en/gfx/*.json
+work/translation/**/tm/
+
+# Extracted game artwork and screenshots; keep them local
+work/ui/
+
+__pycache__/
+*.pyc

@@ -1,0 +1,116 @@
+{
+ "file": "SE089A.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE089A.MSG#0.0",
+   "en": "Hello, Fieldscape.",
+   "status": "edited"
+  },
+  {
+   "id": "SE089A.MSG#0.1",
+   "en": "Hello, Hayato? It's Maina.",
+   "status": "edited"
+  },
+  {
+   "id": "SE089A.MSG#0.2",
+   "en": "Oh, hi. What's up?",
+   "status": "edited"
+  },
+  {
+   "id": "SE089A.MSG#0.3",
+   "en": "Actually, this is terribly sudden, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SE089A.MSG#0.4",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SE089A.MSG#0.5",
+   "en": "About the 18th, do you have any time free?",
+   "status": "edited"
+  },
+  {
+   "id": "SE089A.MSG#0.6",
+   "en": "Is that an invitation for a date?",
+   "status": "edited"
+  },
+  {
+   "id": "SE089A.MSG#0.7",
+   "en": "...Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SE089A.MSG#1.0",
+   "en": "Sorry, I'm busy that day. Sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SE089A.MSG#1.1",
+   "en": "That's all right. I didn't consider your schedule... I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SE089A.MSG#1.2",
+   "en": "*Click!*",
+   "status": "edited"
+  },
+  {
+   "id": "SE089A.MSG#1.3",
+   "en": "...Did I do something bad?",
+   "status": "edited"
+  },
+  {
+   "id": "SE089A.MSG#2.0",
+   "en": "Sure. I don't have any plans that day anyway.",
+   "status": "edited"
+  },
+  {
+   "id": "SE089A.MSG#2.1",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SE089A.MSG#2.2",
+   "en": "Where should we meet?",
+   "status": "edited"
+  },
+  {
+   "id": "SE089A.MSG#2.3",
+   "en": "Let's see. How about ten o'clock at Samidare Shrine?",
+   "status": "edited"
+  },
+  {
+   "id": "SE089A.MSG#2.4",
+   "en": "Oh, that shrine. Got it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE089A.MSG#2.5",
+   "en": "Then I'll be waiting for you at Samidare Shrine at ten on the 18th.",
+   "status": "edited"
+  },
+  {
+   "id": "SE089A.MSG#2.6",
+   "en": "I'll definitely be there.",
+   "status": "edited"
+  },
+  {
+   "id": "SE089A.MSG#2.7",
+   "en": "On the morning of the day, I'll give you a wake-up call.",
+   "status": "edited"
+  },
+  {
+   "id": "SE089A.MSG#2.8",
+   "en": "I'll be looking forward to it.",
+   "status": "edited"
+  },
+  {
+   "id": "SE089A.MSG#2.9",
+   "en": "*Click!*",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "file": "SE002D.MSG",
+ "group": "SC_E",
+ "rows": [
+  {
+   "id": "SE002D.MSG#0.0",
+   "en": "Good afternoon, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#0.1",
+   "en": "Hey!",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#1.0",
+   "en": "From comics to history books, PBC Shopping Mall Store",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#1.1",
+   "en": "A bookstore... Come to think of it, I haven't read that novel I bought recently.",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#2.0",
+   "en": "I've heard that sign design fees can get pretty expensive.",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#2.1",
+   "en": "The really fancy ones apparently have no ceiling.",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#3.0",
+   "en": "No point in staring at signs.",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#4.0",
+   "en": "It's summer vacation, so the place is packed with people enjoying some window-shopping.",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#4.1",
+   "en": "\"Window shopping\" sounds classy, but it really just means looking.",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#4.2",
+   "en": "If it's fun, maybe that's fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#5.0",
+   "en": "With the huge open atrium in the middle, the view is great.",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#5.1",
+   "en": "Supposedly the light coming in is 100% natural.",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#6.0",
+   "en": "There's no point just staring at the place next door...",
+   "status": "reviewed"
+  },
+  {
+   "id": "SE002D.MSG#7.0",
+   "en": "Did she come to buy something?",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#7.1",
+   "en": "Yet she's empty-handed...",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#7.2",
+   "en": "Maybe Maina's a window-shopper too.",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#8.0",
+   "en": "Come to think of it, what are Maina's hobbies, anyway?",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#8.1",
+   "en": "Maybe I don't know her as well as I thought.",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#8.2",
+   "en": "Then again, Maina doesn't know everything about me, either.",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#9.0",
+   "en": "Being stared at so much is embarrassing.",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#9.1",
+   "en": "Oh, sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#9.2",
+   "en": "But I'd like you to look at me, Hayato... Oh, I said it!",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#9.3",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#10.0",
+   "en": "Hey, Maina. Out shopping?",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#10.1",
+   "en": "Yes. That's the plan.",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#10.2",
+   "en": "What did you come to buy?",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#10.3",
+   "en": "Just scouting for now.",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#10.4",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#10.5",
+   "en": "Even for Maina, it's not something I can just get bought for me so easily, so I started by picking up some catalogs.",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#10.6",
+   "en": "So you're doing your homework first, huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#10.7",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#11.0",
+   "en": "May I ask you something out of the blue?",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#11.1",
+   "en": "Sure, go ahead and ask me anything.",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#11.2",
+   "en": "Hayato, do you like computers?",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#11.3",
+   "en": "Computers?",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#11.4",
+   "en": "Maina thinks that in the near future, computers won't be tools but more like friends... What do you think?",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#11.5",
+   "en": "Well, if they can become what you're describing, Maina, I think I could come to like them.",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#12.0",
+   "en": "I'm glad.",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#13.0",
+   "en": "Are you shopping too, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#13.1",
+   "en": "Yeah, kind of the same thing.",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#13.2",
+   "en": "Did you come to look at computers too, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#13.3",
+   "en": "Not exactly, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#13.4",
+   "en": "You really should.",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#13.5",
+   "en": "Maybe a tactical retreat is in order.",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#14.0",
+   "en": "Sorry, but I've got somewhere to be...",
+   "status": "edited"
+  },
+  {
+   "id": "SE002D.MSG#14.1",
+   "en": "I really don't, though...",
+   "status": "edited"
+  }
+ ]
+}

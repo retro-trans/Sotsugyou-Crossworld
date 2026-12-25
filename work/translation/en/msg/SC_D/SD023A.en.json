@@ -1,0 +1,231 @@
+{
+ "file": "SD023A.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD023A.MSG#0.0",
+   "en": "Huh? The place feels kind of different than usual.",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#0.1",
+   "en": "Hayato, did you look at the sign on the door?",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#0.2",
+   "en": "No, I didn't see it.",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#1.0",
+   "en": "There aren't any customers.",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#1.1",
+   "en": "Of course not, it's not opening time yet.",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#1.2",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#2.0",
+   "en": "It's just Yurika in her street clothes.",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#3.0",
+   "en": "Yurika, you don't wear the waitress outfit, do you?",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#3.1",
+   "en": "Oh, that?",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#3.2",
+   "en": "Yeah. That outfit.",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#3.3",
+   "en": "That's because Yurika's just helping out.",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#3.4",
+   "en": "Meaning?",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#3.5",
+   "en": "Dad says waitress outfits are for the people who do that job professionally.",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#3.6",
+   "en": "In other words, a helper from the family isn't qualified to wear the waitress outfit. Is that it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#3.7",
+   "en": "I guess that's how it works?",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#4.0",
+   "en": "You do seem more like you're helping out at your own home in casual clothes.",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#4.1",
+   "en": "You think?",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#4.2",
+   "en": "Yeah. It feels homey.",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#5.0",
+   "en": "Why does the atmosphere feel different?",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#5.1",
+   "en": "Well, yeah, it's before opening.",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#5.2",
+   "en": "Wow, that's a blunt answer...",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#6.0",
+   "en": "Maybe it was a bad idea to come before you open?",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#6.1",
+   "en": "As a customer, yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#6.2",
+   "en": "What if I'm not a customer?",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#6.3",
+   "en": "I don't answer hard questions, so nyah!",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#7.0",
+   "en": "Oh, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#7.1",
+   "en": "What's up? It feels different than usual.",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#7.2",
+   "en": "Didn't you see the \"Preparing\" sign out?",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#7.3",
+   "en": "Oh, it's still being prepared... So I can't have a meal yet.",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#7.4",
+   "en": "That's right.",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#7.5",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#7.6",
+   "en": "If you want, come back a little later.",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#8.0",
+   "en": "I'll eat later, but what's today's recommendation?",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#8.1",
+   "en": "The cucumber sandwich, I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#8.2",
+   "en": "That one's good, and healthy too.",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#8.3",
+   "en": "It's a popular menu item.",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#8.4",
+   "en": "Huh.",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#8.5",
+   "en": "We even get requests to put it in a special lunch box.",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#8.6",
+   "en": "Oh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#8.7",
+   "en": "The request came from an office lady in the neighborhood.",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#8.8",
+   "en": "I've never heard of a French-food lunch box.",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#8.9",
+   "en": "Right? Yurika was surprised, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#8.10",
+   "en": "Well... all this chatting is just getting in the way of your prep.",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#9.0",
+   "en": "Come again, okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SD023A.MSG#9.1",
+   "en": "Yeah, I'll come back later.",
+   "status": "edited"
+  }
+ ]
+}

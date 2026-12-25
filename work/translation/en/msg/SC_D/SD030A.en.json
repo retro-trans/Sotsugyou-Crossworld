@@ -1,0 +1,366 @@
+{
+ "file": "SD030A.MSG",
+ "group": "SC_D",
+ "rows": [
+  {
+   "id": "SD030A.MSG#0.0",
+   "en": "Huh? The place feels kind of different than usual.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#0.1",
+   "en": "It's like the air is different.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#0.2",
+   "en": "Maybe there's less lighting?",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#1.0",
+   "en": "There aren't any customers.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#1.1",
+   "en": "Today you're the only customer, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#1.2",
+   "en": "Why?",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#1.3",
+   "en": "It's special.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#2.0",
+   "en": "It's just Yurika here.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#2.1",
+   "en": "What are you looking around for?",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#2.2",
+   "en": "Nothing, it just feels different...",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#3.0",
+   "en": "It's her usual casual clothes, but...",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#3.1",
+   "en": "Something's different...",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#3.2",
+   "en": "Can you tell?",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#3.3",
+   "en": "Are you wearing cologne or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#3.4",
+   "en": "Correct.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#3.5",
+   "en": "Did you break a sweat or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#4.0",
+   "en": "No!",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#5.0",
+   "en": "Geez, you're so dense.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#6.0",
+   "en": "Are you plotting something, by any chance?",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#6.1",
+   "en": "No matter how much I like mystery novels, I'd never set up a trick in real life.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#6.2",
+   "en": "I see.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#6.3",
+   "en": "Or maybe you just don't trust Yurika...",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#6.4",
+   "en": "Well, the flight is finally tomorrow, right? I guess I'm nervous, mentally. Sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#6.5",
+   "en": "Then eat something yummy and relax, okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#7.0",
+   "en": "Why does the atmosphere feel different?",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#7.1",
+   "en": "Think about it really hard, okay?",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#8.0",
+   "en": "Is it because of Yurika after all?",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#8.1",
+   "en": "You're brooding again, aren't you?",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#8.2",
+   "en": "Gah! She sees right through me!",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#8.3",
+   "en": "I can tell, since you're saying it out loud.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#9.0",
+   "en": "I absolutely have to fly tomorrow.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#9.1",
+   "en": "For everyone who's cheering me on like this!",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#10.0",
+   "en": "Today, the food is free for you and you alone, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#10.1",
+   "en": "What do you mean?",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#10.2",
+   "en": "When I told Dad about the balloon, he said to let you eat as much as you want before the competition.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#10.3",
+   "en": "The competition is tomorrow, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#10.4",
+   "en": "Right? So after 8 PM, we've been keeping the whole place reserved.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#10.5",
+   "en": "Really?",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#10.6",
+   "en": "It's true. So you're the only customer here right now, see?",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#11.0",
+   "en": "......That's kind of moving.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#11.1",
+   "en": "Dad has a message for you, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#11.2",
+   "en": "What?",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#11.3",
+   "en": "\"Eat well and fly well,\" he says. And of course the meal is free as an early celebration, so don't worry about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#11.4",
+   "en": "So that means the meal's free!",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#11.5",
+   "en": "That's right. Eat up, eat up!",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#12.0",
+   "en": "Thanks for the meal.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#12.1",
+   "en": "You're welcome.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#12.2",
+   "en": "I'll definitely fly tomorrow.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#12.3",
+   "en": "Do your best.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#13.0",
+   "en": "Thanks, Yurika.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#13.1",
+   "en": "No need to thank me.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#13.2",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#13.3",
+   "en": "Make sure you really fly in the sky.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#14.0",
+   "en": "I did say thanks, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#15.0",
+   "en": "What's wrong? You look so serious.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#15.1",
+   "en": "I'll definitely fly tomorrow.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#15.2",
+   "en": ".........",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#15.3",
+   "en": "It's not just for my own dream.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#15.4",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#15.5",
+   "en": "I'll definitely show everyone who's been cheering me on that I can fly.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#15.6",
+   "en": "......Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#15.7",
+   "en": "Well then, see you at the venue tomorrow.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#16.0",
+   "en": "No need to say it twice.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#17.0",
+   "en": "Tomorrow's finally the day.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#18.0",
+   "en": "Thank you, really, for today.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#18.1",
+   "en": "No, it's fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#18.2",
+   "en": "I'll definitely fly.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#18.3",
+   "en": "Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#18.4",
+   "en": "What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#18.5",
+   "en": "......No. It's nothing. Do your best.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#18.6",
+   "en": "Yeah.",
+   "status": "edited"
+  },
+  {
+   "id": "SD030A.MSG#18.7",
+   "en": "Good night.",
+   "status": "edited"
+  }
+ ]
+}

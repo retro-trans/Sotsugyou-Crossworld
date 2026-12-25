@@ -1,0 +1,51 @@
+{
+ "file": "SG095A.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG095A.MSG#0.0",
+   "en": "...What's the matter? At this time of night.",
+   "status": "edited"
+  },
+  {
+   "id": "SG095A.MSG#0.1",
+   "en": "I'm sorry. For calling you out so suddenly. There was something I really wanted you to hear.",
+   "status": "edited"
+  },
+  {
+   "id": "SG095A.MSG#0.2",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SG095A.MSG#0.3",
+   "en": "That hill wasn't the first place I met you... You probably didn't notice. I've known about you for a long time. When I heard you'd come to this town, I put my hair in a ponytail for the first time.",
+   "status": "edited"
+  },
+  {
+   "id": "SG095A.MSG#0.4",
+   "en": "Is that so?",
+   "status": "edited"
+  },
+  {
+   "id": "SG095A.MSG#0.5",
+   "en": "Because it's the hairstyle you like, isn't it? ...But I don't like it. With this hairstyle, I feel like my bare skin is being seen from the nape of my neck, and it's embarrassing and I hate it.",
+   "status": "edited"
+  },
+  {
+   "id": "SG095A.MSG#0.6",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SG095A.MSG#0.7",
+   "en": "I went through all that to wear this hairstyle... but you never looked at me. So... there's no point in wearing a ponytail anymore.",
+   "status": "edited"
+  },
+  {
+   "id": "SG095A.MSG#1.0",
+   "en": "...Goodbye, Hayato.",
+   "status": "edited"
+  }
+ ]
+}

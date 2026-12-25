@@ -1,0 +1,371 @@
+{
+ "file": "SG002A.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG002A.MSG#0.0",
+   "en": "...Huh, Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#1.0",
+   "en": "Oh, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#1.1",
+   "en": "You're in uniform, so are you on your way home from school? Or on your way to school?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#1.2",
+   "en": "No, I normally wear my uniform all the time.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#1.3",
+   "en": "Oh, really...",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#2.0",
+   "en": "...It's strange, isn't it? But Grandfather tells me to do it.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#2.1",
+   "en": "Why not just ignore him?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#2.2",
+   "en": "I can't do that. If I did, it would make my grandfather sad.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#2.3",
+   "en": "Wow, you really care about your grandpa. By the way, what are you doing here?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#3.0",
+   "en": "Oh, this is a friend's house.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#4.0",
+   "en": "This place is... if I remember right...",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#4.1",
+   "en": "Oh, do you know Maki?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#4.2",
+   "en": "Maki... You mean Nishikawa?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#4.3",
+   "en": "Oh, Shinjo, you know Maki?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#4.4",
+   "en": "Yeah, sort of.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#4.5",
+   "en": "So that's how it is. Honestly, Maki never tells me anything. She's so mean...",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#5.0",
+   "en": "A friend?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#5.1",
+   "en": "She's my classmate. Her name is Maki Nishikawa.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#6.0",
+   "en": "The one you mentioned the other day... what was her name again?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#6.1",
+   "en": "It's \"Maki Nishikawa.\"",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#7.0",
+   "en": "Huh, so Nishikawa and Megumi are friends...",
+   "status": "reviewed"
+  },
+  {
+   "id": "SG002A.MSG#7.1",
+   "en": "Yes. We've been friends since middle school.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#8.0",
+   "en": "So do you come here pretty often, Megumi?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#8.1",
+   "en": "Yes. But Maki's such a busy girl, so I don't get to see her much.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#9.0",
+   "en": "......Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#9.1",
+   "en": "What is it?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#9.2",
+   "en": "That thing at the tip of your hair... is it a bell?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#9.3",
+   "en": "Oh, this... Yes, it's a bell.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#9.4",
+   "en": "That's an unusual thing to wear.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#9.5",
+   "en": "Is it strange?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#9.6",
+   "en": "No, quite the opposite. I think it's pretty nice.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#9.7",
+   "en": "Thank you very much.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#9.8",
+   "en": "But it doesn't seem to ring?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#9.9",
+   "en": "Oh, this one has nothing inside it. It would be noisy if it jingled all the time...",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#10.0",
+   "en": "......",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#10.1",
+   "en": "Wh-what is it, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#10.2",
+   "en": "No, I just had a slightly improper thought. Sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#10.3",
+   "en": "An improper thought?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#10.4",
+   "en": "No, I was just thinking, Megumi, your chest is big.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#11.0",
+   "en": "M-my chest?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#11.1",
+   "en": "S-sorry. Forget I said that!",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#11.2",
+   "en": "...Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#11.3",
+   "en": "Y-yes. What is it...",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#11.4",
+   "en": "...Do you... dislike girls with... big chests?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#11.5",
+   "en": "...Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#11.6",
+   "en": "...Well... do you?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#11.7",
+   "en": "Well, I mean, come on...",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#11.8",
+   "en": "...Then you don't dislike them?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#11.9",
+   "en": "Huh? Oh, yeah. That's right.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#12.0",
+   "en": "...Oh, thank goodness.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#12.1",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#12.2",
+   "en": "If someone dislikes you for something you can change, like your personality, you can work on it and manage somehow, but I can't make my chest smaller...",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#12.3",
+   "en": "...I-is that how it works?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#12.4",
+   "en": "It's fine. I'm sorry for asking something so strange.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#12.5",
+   "en": "N-no, I think I'm the one who should apologize...",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#13.0",
+   "en": "So, did you come to Nishikawa's house today?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#13.1",
+   "en": "Yes. But nobody was home.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#13.2",
+   "en": "So you're heading back, then.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#13.3",
+   "en": "Yes, I am.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#14.0",
+   "en": "Then shall we walk back to the shrine together?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#15.0",
+   "en": "...I'm sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#15.1",
+   "en": "Do you have plans or something?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#15.2",
+   "en": "Yes. I have to do some shopping on the way.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#15.3",
+   "en": "Could it be that you cook the meals?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#15.4",
+   "en": "Yes. It's just Grandfather and me at home, so I have to do it.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#15.5",
+   "en": "Wow, your cooking, huh. I'd love to try it.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#15.6",
+   "en": "...Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#15.7",
+   "en": "No, I just figured that anything you make must be delicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#15.8",
+   "en": "...",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#15.9",
+   "en": "Oh, that was too forward of me. Sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#15.10",
+   "en": "...N-no, no... I'm just happy...",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#16.0",
+   "en": "Well, I'll get going.",
+   "status": "edited"
+  },
+  {
+   "id": "SG002A.MSG#16.1",
+   "en": "Yes. Goodbye.",
+   "status": "edited"
+  }
+ ]
+}

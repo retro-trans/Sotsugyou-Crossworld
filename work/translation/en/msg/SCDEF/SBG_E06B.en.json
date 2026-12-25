@@ -1,0 +1,86 @@
+{
+ "file": "SBG_E06B.MSG",
+ "group": "SCDEF",
+ "rows": [
+  {
+   "id": "SBG_E06B.MSG#0.0",
+   "en": "This cafe is in a really out-of-the-way spot.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06B.MSG#1.0",
+   "en": "At night, you can't even tell what kind of shop it is.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06B.MSG#2.0",
+   "en": "It's exactly the kind of run-down place that has a lot of hidden fans.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06B.MSG#3.0",
+   "en": "I can't tell what language that is, but either way, I can't read it.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06B.MSG#4.0",
+   "en": "What language is that sign even in? I can't read it... which means it's a foreign language! Yep, foreign language, case closed.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06B.MSG#5.0",
+   "en": "A faintly glowing sign. Something like that might go pretty well at Fieldscape, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06B.MSG#6.0",
+   "en": "Ivy's growing all over it. It must be old.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06B.MSG#7.0",
+   "en": "It must have watched over hundreds and thousands of nights. All those years gave these pillars their shine and depth.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06B.MSG#8.0",
+   "en": "It looks a little unreliable, but that's actually part of the charm.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06B.MSG#9.0",
+   "en": "More like a mountain hut than a cafe.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06B.MSG#10.0",
+   "en": "Is it built log-cabin style?",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06B.MSG#11.0",
+   "en": "A place like this always has great coffee. You must never order a parfait here. A real man sips his espresso with a face as rugged and bitter as the brew.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SBG_E06B.MSG#12.0",
+   "en": "There's nobody here. It gives me an uneasy feeling.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06B.MSG#13.0",
+   "en": "There's really nobody here. It might actually be kind of lonely.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06B.MSG#14.0",
+   "en": "Anyway, let's go inside.",
+   "status": "edited"
+  },
+  {
+   "id": "SBG_E06B.MSG#15.0",
+   "en": "I'll come back if I feel like it.",
+   "status": "edited"
+  }
+ ]
+}

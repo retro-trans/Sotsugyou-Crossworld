@@ -1,0 +1,146 @@
+{
+ "file": "SF014D.MSG",
+ "group": "SC_F",
+ "rows": [
+  {
+   "id": "SF014D.MSG#0.0",
+   "en": "Hmm, as I figured, there's nobody here at this hour.",
+   "status": "edited"
+  },
+  {
+   "id": "SF014D.MSG#0.1",
+   "en": "...Huh, isn't that Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SF014D.MSG#1.0",
+   "en": "Hey, Maki.",
+   "status": "edited"
+  },
+  {
+   "id": "SF014D.MSG#1.1",
+   "en": "What are you doing in a place like this?",
+   "status": "edited"
+  },
+  {
+   "id": "SF014D.MSG#2.0",
+   "en": "It really does empty out around here at night.",
+   "status": "edited"
+  },
+  {
+   "id": "SF014D.MSG#2.1",
+   "en": "It's far from the residential area, after all.",
+   "status": "edited"
+  },
+  {
+   "id": "SF014D.MSG#3.0",
+   "en": "But this is a proper residential neighborhood, isn't it?",
+   "status": "edited"
+  },
+  {
+   "id": "SF014D.MSG#3.1",
+   "en": "Sort of. But it's pretty far out on the edge.",
+   "status": "edited"
+  },
+  {
+   "id": "SF014D.MSG#4.0",
+   "en": "You're in uniform today. Coming back from school?",
+   "status": "edited"
+  },
+  {
+   "id": "SF014D.MSG#4.1",
+   "en": "I guess.",
+   "status": "edited"
+  },
+  {
+   "id": "SF014D.MSG#5.0",
+   "en": "So what are you doing here? Your house isn't this way, is it, Maki?",
+   "status": "edited"
+  },
+  {
+   "id": "SF014D.MSG#5.1",
+   "en": "Oh, I walked a friend home.",
+   "status": "edited"
+  },
+  {
+   "id": "SF014D.MSG#5.2",
+   "en": "A friend... here?",
+   "status": "edited"
+  },
+  {
+   "id": "SF014D.MSG#5.3",
+   "en": "Yeah, that's right.",
+   "status": "edited"
+  },
+  {
+   "id": "SF014D.MSG#6.0",
+   "en": "So you're friends with Megumi Yokoyama?",
+   "status": "edited"
+  },
+  {
+   "id": "SF014D.MSG#6.1",
+   "en": "Yeah. You know Megumi, Hayato?",
+   "status": "edited"
+  },
+  {
+   "id": "SF014D.MSG#6.2",
+   "en": "Sort of.",
+   "status": "edited"
+  },
+  {
+   "id": "SF014D.MSG#7.0",
+   "en": "Huh... I didn't think you knew Megumi, Hayato...",
+   "status": "edited"
+  },
+  {
+   "id": "SF014D.MSG#7.1",
+   "en": "H-hey, don't get the wrong idea. It's nothing like that...",
+   "status": "edited"
+  },
+  {
+   "id": "SF014D.MSG#7.2",
+   "en": "I'm not getting the wrong idea. Not at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SF014D.MSG#7.3",
+   "en": "Oh, good. You believe me that easily?",
+   "status": "edited"
+  },
+  {
+   "id": "SF014D.MSG#7.4",
+   "en": "Hayato, you don't know Megumi's little brother. Every guy who gets close to Megumi gets it bad from him. If you were making moves on Megumi, you wouldn't get off easy.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SF014D.MSG#7.5",
+   "en": "I see. So you don't really trust me.",
+   "status": "edited"
+  },
+  {
+   "id": "SF014D.MSG#7.6",
+   "en": "Heh heh.",
+   "status": "edited"
+  },
+  {
+   "id": "SF014D.MSG#8.0",
+   "en": "Well, I'd better go.",
+   "status": "edited"
+  },
+  {
+   "id": "SF014D.MSG#8.1",
+   "en": "I think I'll head home too. Want me to see you home?",
+   "status": "edited"
+  },
+  {
+   "id": "SF014D.MSG#8.2",
+   "en": "Don't be silly. What guy lets a girl walk him home?",
+   "status": "edited"
+  },
+  {
+   "id": "SF014D.MSG#8.3",
+   "en": "Ha ha. See you, Hayato.",
+   "status": "edited"
+  }
+ ]
+}

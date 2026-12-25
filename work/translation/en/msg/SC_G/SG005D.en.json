@@ -1,0 +1,266 @@
+{
+ "file": "SG005D.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG005D.MSG#0.0",
+   "en": "I wonder if Megumi's around...",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#0.1",
+   "en": "Oh, there she is.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#1.0",
+   "en": "Oh, Shinjo, good evening.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#1.1",
+   "en": "Hey, Megumi. You're always working so hard.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#1.2",
+   "en": "Not really. Besides, there are good things about it, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#1.3",
+   "en": "Oh yeah? Like what?",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#1.4",
+   "en": "...Shinjo came to see me.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#2.0",
+   "en": "Nobody's here. It's kind of lonely.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#2.1",
+   "en": "Not really. If you listen closely, you can hear the insects, and it's quiet enough that I can think things over, too.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#2.2",
+   "en": "If something's bothering you, I'm happy to listen, you know.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#2.3",
+   "en": "Thank you, Shinjo. But it's nothing like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#3.0",
+   "en": "It really is quiet, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#3.1",
+   "en": "It is. I love this quiet.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#4.0",
+   "en": "Yeah, the dim light of the night lanterns isn't nearly enough to see the whole shrine grounds.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#4.1",
+   "en": "You're right. Is it a little scary?",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#4.2",
+   "en": "Me? I'm fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#4.3",
+   "en": "If something came out, would you protect me?",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#4.4",
+   "en": "Of course. Relax, you'll be as safe as if you were on the Titanic.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SG005D.MSG#4.5",
+   "en": "My, hee hee...",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#5.0",
+   "en": "What a huge torii gate.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#6.0",
+   "en": "Are you done cleaning for today?",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#6.1",
+   "en": "Yes. Everything's finished.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#6.2",
+   "en": "I see. Maybe I should've come a little earlier?",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#6.3",
+   "en": "Thank you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#7.0",
+   "en": "Oh, it looks like the trash hasn't been taken out yet. I'll toss it on my way home.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#7.1",
+   "en": "Thank you. I'd appreciate that.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#8.0",
+   "en": "Shall I make you some tea?",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#8.1",
+   "en": "No, don't go to any trouble.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#8.2",
+   "en": "Oh, I know. Please wait here a moment...",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#9.0",
+   "en": "Here, please have some, if you like.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#9.1",
+   "en": "Hm... cookies?",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#9.2",
+   "en": "Yes. Some kids from the neighborhood came by this afternoon, so I baked some. They're just leftovers, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#9.3",
+   "en": "Wow, homemade cookies. Thanks, I'll dig in...",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#9.4",
+   "en": "...Well? I hope they suit your taste.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#9.5",
+   "en": "Yeah, they're delicious.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#9.6",
+   "en": "Oh, good... Oh, and please take these home with you.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#9.7",
+   "en": "Are you sure?",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#9.8",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#9.9",
+   "en": "Then I'll gladly take them... Maybe I'll share some with Unc.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#10.0",
+   "en": "Does your uncle like sweets, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#10.1",
+   "en": "It's less that he likes sweets and more that he'll eat anything. He's not picky at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#10.2",
+   "en": "What about you, Shinjo?",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#10.3",
+   "en": "Hmm, I guess I'll eat anything, too. I enjoy everything... but there's a catch.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#10.4",
+   "en": "A catch?",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#10.5",
+   "en": "Good food tastes even better. So make some more sometime, next time just for me.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#10.6",
+   "en": "Yes, I'd love to.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#11.0",
+   "en": "Well, I'm heading home.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#11.1",
+   "en": "Please get home safely...",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#12.0",
+   "en": "Well, I'm heading home... Is this all the trash?",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#12.1",
+   "en": "Yes. Sorry, but I'm counting on you.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#12.2",
+   "en": "It's nothing. See you later.",
+   "status": "edited"
+  },
+  {
+   "id": "SG005D.MSG#12.3",
+   "en": "Please get home safely...",
+   "status": "edited"
+  }
+ ]
+}

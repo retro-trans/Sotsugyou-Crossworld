@@ -1,0 +1,151 @@
+{
+ "file": "SG040A.MSG",
+ "group": "SC_G",
+ "rows": [
+  {
+   "id": "SG040A.MSG#0.0",
+   "en": "...Hey, is that Megumi coming out of the library?",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#1.0",
+   "en": "Oh, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#1.1",
+   "en": "Hey there.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#2.0",
+   "en": "I'm in front of the library. Megumi is right in front of me.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#2.1",
+   "en": "Hello, Hayato.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#3.0",
+   "en": "Megumi is always smiling at me so kindly.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#4.0",
+   "en": "Megumi, you give off such a vibe that makes me want to lean on you.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#4.1",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#4.2",
+   "en": "Oh, maybe that was a little rude. Sorry.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#4.3",
+   "en": "N-no, it's fine.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#5.0",
+   "en": "By the way, do you come to the library often?",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#5.1",
+   "en": "No, there was just something in my homework I didn't understand...",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#5.2",
+   "en": "Oh yeah? What kind of homework?",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#5.3",
+   "en": "It's world history... Hayato, do you know the Kingdom of Lesotho?",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#5.4",
+   "en": "What's that?",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#5.5",
+   "en": "It's a country in the middle of the Republic of South Africa. I had to research its history.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#5.6",
+   "en": "My school doesn't teach anything like that.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#6.0",
+   "en": "You're so diligent, though.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#6.1",
+   "en": "Oh, I'm not diligent at all...",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#6.2",
+   "en": "You're beautiful, kind, good at housework, smart, and on top of that...",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#6.3",
+   "en": "Oh, no, that's not true at all...",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#6.4",
+   "en": "And being so modest about it is so graceful, too...",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#6.5",
+   "en": "P-please stop. You're embarrassing me...",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#7.0",
+   "en": "Well, I've got some business at the library.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#7.1",
+   "en": "I see. I'm going home to finish my homework.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#7.2",
+   "en": "Good luck.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#7.3",
+   "en": "Yes.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#8.0",
+   "en": "Well, I'm off.",
+   "status": "edited"
+  },
+  {
+   "id": "SG040A.MSG#8.1",
+   "en": "Yes. See you...",
+   "status": "edited"
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "file": "SB018A.MSG",
+ "group": "SC_B",
+ "rows": [
+  {
+   "id": "SB018A.MSG#0.0",
+   "en": "At this hour, the sketchy atmosphere is gone too.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#0.1",
+   "en": "At this hour, there aren't any drunks either.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#1.0",
+   "en": "At this hour, most of the shops are closed.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#2.0",
+   "en": "Most of the shops are closed.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#3.0",
+   "en": "The only places open at this hour are all-night coffee shops and ramen joints.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#4.0",
+   "en": "The sky isn't washed-out white anymore. A full-on summer sky has spread out above.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#4.1",
+   "en": "Looks like another hot day.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#5.0",
+   "en": "Looking up at the blue sky like this makes me feel really light.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#5.1",
+   "en": "I want to fly up into that sky soon.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#5.2",
+   "en": "To do that, I have to clear my current problem first.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#6.0",
+   "en": "It's a narrow, filthy street.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#7.0",
+   "en": "If I collapsed here, I'd get pretty grimy.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#7.1",
+   "en": "There's not even a sign that anyone has ever cleaned this street.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#8.0",
+   "en": "Do you really like roads that much?",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#9.0",
+   "en": "This corner of Naka Ward with a slightly adult atmosphere is Blues Alley.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#9.1",
+   "en": "Snack bars and clubs line an alley barely wide enough for one car.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#9.2",
+   "en": "Slap an \"On location: Hong Kong\" caption in the bottom-right corner of the screen, and people might actually buy it.",
+   "status": "reviewed"
+  },
+  {
+   "id": "SB018A.MSG#10.0",
+   "en": "There's a sour, stale smell in the air.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#11.0",
+   "en": "Huh, isn't that Nakamoto over there?",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#12.0",
+   "en": "Come to think of it, I heard a Seika girl works part-time around here...",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#12.1",
+   "en": "Don't tell me Nakamoto is...",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#12.2",
+   "en": "No way, though...",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#12.3",
+   "en": "Maybe I should at least call out to her?",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#13.0",
+   "en": "That outfit doesn't fit the feel of this place at all.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#14.0",
+   "en": "Even if she's out for a walk, it's way too strange.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#14.1",
+   "en": "It's not a time when a girl should be out walking in the first place.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#15.0",
+   "en": "Just watching isn't good.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#15.1",
+   "en": "Let's start by talking to her.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#16.0",
+   "en": "Heeey, Na-ka-moto!",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#16.1",
+   "en": "Oh!",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#17.0",
+   "en": "Good morning.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#17.1",
+   "en": "Good morning, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#17.2",
+   "en": "You're up early.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#17.3",
+   "en": "Hee hee. So are you, Shinjo.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#17.4",
+   "en": "You look kind of sleepy, though. Are you all right?",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#17.5",
+   "en": "It seems like I keep making you worry.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#18.0",
+   "en": "I worry because I want to, so don't think about it.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#18.1",
+   "en": "Huh?",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#19.0",
+   "en": "What did you just say?",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#19.1",
+   "en": "I said I worry because I want to.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#20.0",
+   "en": "Judging by how you look, it seems I worried for nothing, at least for now.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#20.1",
+   "en": "Yes. I'm feeling really good today.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#20.2",
+   "en": "Then you'd better not hang around places like this too much.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#21.0",
+   "en": "Why not?",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#21.1",
+   "en": "Because it makes me worry.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#22.0",
+   "en": "Let's go somewhere else.",
+   "status": "edited"
+  },
+  {
+   "id": "SB018A.MSG#23.0",
+   "en": "Honestly. Oh, Shinjo.",
+   "status": "edited"
+  }
+ ]
+}
